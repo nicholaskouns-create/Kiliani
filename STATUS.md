@@ -22,6 +22,7 @@ is its argument, and this is the table that states it.
 | File | Class | Status |
 |---|---|---|
 | `texts/passio-minor/reading-text-la-en.md` | **E2** | Abridged reading text. **Not collated against Levison.** Four marked defects. Cite Levison, not this. |
+| `texts/passio-minor/revised-reading-edition-notes-2026.md` | E4 | Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects). |
 | `texts/passio-minor/apparatus.md` | E4 | Eight notes; nn. 4, 6, 7, 8 flag defects |
 | `texts/passio-minor/witnesses.md` | E4 | Contains an unresolved disagreement, recorded not settled |
 | `texts/passio-minor/editions.md` | E4 | Two unresolved page ranges |
@@ -53,6 +54,8 @@ evidence for Levison's dating. See
 | `cult/relics-and-pilgrimage.md` | E5 | Busts melted 1794, relics hidden 1795, rediscovered 1849, returned 1949 |
 | `cult/kilian-gospels.md` | **E4/A** | Würzburg UB M.p.th.q.1a located, dated by the library, digitised |
 | `cult/worldwide.md` | E5 | Dedications, Ireland, the papal texts, and why no canonisation act exists |
+| `cult/modeled-vatican-reception.md` | E7 | Predictive institutional model for reception of the reading edition |
+| `cult/formal-submissions/miracle-schultheiss-template.md` | E7 | Formal template for a contemporary-miracle submission; not a claim |
 
 ## Recensions
 
@@ -137,3 +140,11 @@ Queues:
 | Witnesses recorded for the *minor* | 5 → **19** |
 | Saints named Kilian distinguished | 1 → **3** |
 | Lineage generations struck as non-existent | **2** |
+
+## December 2026 additions
+
+Formal instruments added under explicit E7 / E4 labels:
+
+- Modeled Vatican reception of the abridged reading edition.
+- Template for a contemporary-miracle submission that would trigger Dicastery competence.
+- Notes registering the corrections present in the 2026 revised reading edition.
