@@ -56,6 +56,7 @@ evidence for Levison's dating. See
 | `cult/worldwide.md` | E5 | Dedications, Ireland, the papal texts, and why no canonisation act exists |
 | `cult/modeled-vatican-reception.md` | E7 | Predictive institutional model for reception of the reading edition |
 | `cult/formal-submissions/miracle-schultheiss-template.md` | E7 | Formal template for a contemporary-miracle submission; not a claim |
+| `cult/dicastery-miracle-evaluation-criteria.md` | E5 | Compiled criteria and procedure from 1983 Normae, 2016 Medical Board Regulations, and Benedict XIV |
 
 ## Recensions
 
@@ -143,8 +144,9 @@ Queues:
 
 ## December 2026 additions
 
-Formal instruments added under explicit E7 / E4 labels:
+Formal instruments added under explicit E7 / E4 / E5 labels:
 
 - Modeled Vatican reception of the abridged reading edition.
 - Template for a contemporary-miracle submission that would trigger Dicastery competence.
 - Notes registering the corrections present in the 2026 revised reading edition.
+- Compiled Dicastery miracle-evaluation criteria from primary norms and regulations.

@@ -9,6 +9,7 @@ Relics, churches, feast, manuscripts and pilgrimage — Würzburg and beyond.
 | [worldwide.md](worldwide.md) | Dedications, Ireland, the papal references, canonisation |
 | [modeled-vatican-reception.md](modeled-vatican-reception.md) | Predictive institutional model for reception of the reading edition |
 | [formal-submissions/miracle-schultheiss-template.md](formal-submissions/miracle-schultheiss-template.md) | Formal template for a contemporary-miracle submission (E7; not a claim) |
+| [dicastery-miracle-evaluation-criteria.md](dicastery-miracle-evaluation-criteria.md) | Compiled evaluation criteria and procedure of the Dicastery for the Causes of Saints (E5) |
 
 ---
 
