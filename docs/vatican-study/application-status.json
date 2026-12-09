@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "as_of": "2026-12-09",
+  "applicant": "Nicholas Shane Kouns, DO",
+  "project": "From Mission to Manuscript: Saint Kilian, Roman Ecclesiastical Authority, and the Transmission of Christian Memory in Early Medieval Europe",
+  "proposed_host": "RIGG, Campo Santo Teutonico",
+  "proposed_year": 2027,
+  "duration_weeks": [
+    4,
+    8
+  ],
+  "award_status": "not_awarded",
+  "formal_application": "not_submitted",
+  "routes": [
+    {
+      "id": "RIGG",
+      "status": "inquiry_sent",
+      "date": "2026-12-09",
+      "eligibility": "pending"
+    },
+    {
+      "id": "BAV",
+      "status": "inquiry_sent",
+      "date": "2026-12-09",
+      "admission": "pending"
+    },
+    {
+      "id": "MAA",
+      "status": "inquiry_sent",
+      "date": "2026-12-09",
+      "eligibility": "pending"
+    },
+    {
+      "id": "SLU",
+      "status": "followup_sent",
+      "date": "2026-12-09",
+      "eligibility": "pending"
+    },
+    {
+      "id": "NEH",
+      "status": "not_submitted"
+    }
+  ],
+  "archive_access": "pending",
+  "housing": "unconfirmed",
+  "private_enclosures": "incomplete",
+  "source_images_inspected": false
+}
