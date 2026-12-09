@@ -150,3 +150,8 @@ Formal instruments added under explicit E7 / E4 / E5 labels:
 - Template for a contemporary-miracle submission that would trigger Dicastery competence.
 - Notes registering the corrections present in the 2026 revised reading edition.
 - Compiled Dicastery miracle-evaluation criteria from primary norms and regulations.
+
+
+## Proposed Vatican study dossier — 9 December 2026
+
+[docs/vatican-study/](docs/vatican-study/README.md): applicant-prepared research plan and institutional application drafts, source inventory (E4), bibliography/host context (E5), proposed methods and logistics (planning, not medieval evidence). No source inspection, award, admission, accommodation, or formal application asserted. Existing evidence classes and text statuses unchanged.

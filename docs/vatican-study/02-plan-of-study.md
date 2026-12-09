@@ -1,0 +1,29 @@
+# Plan of study | staged work programme
+Dates are proposed, not confirmed. Aim for 20 focused archival/research days in four weeks, or 40 in eight weeks, adjusted for closures and appointments. No paid work or clinical practice in Rome is contemplated by this study plan.
+
+## Before arrival (6–10 weeks of part-time preparation)
+- Retrieve Levison MGH 5 pp. 722–728; transcribe the complete ending and reconcile notes 4, 6, 7, 8. Compare Emmerich pp. 3–10.
+- Verify shelfmarks, foliation, incipits and explicits against catalogues and available images; create a source ledger; request Admont scan quote (no order without approval).
+- Prepare one demonstrative folio transcription and an apparatus extract. Read Heid/Kolb, Heid on transalpine mission, Flachenecker on the Brotherhood, Petersohn and relevant dating literature.
+- Identify actual custodian, shelfmark and access conditions for the Brotherhood register/plate; verify relevant BAV holdings before seeking manuscript authorization.
+- Confirm dates, host status, accommodation, funding, private references and credentials.
+
+| Week | Work package | Inspectable output |
+|---|---|---|
+| 1 | Orientation, archive permissions, register inventory, bibliographic verification, consultation | Access log; source inventory; register description if authorized |
+| 2 | Register/plate examination, sample entries and pilgrimage context; local literature | Folio-linked notes; chronology; rights ledger; reading list |
+| 3 | Witness collation; compare Rome/Burchard/Boniface passages and royal titles; authentic maior comparison | Variant table; annotated translations; uncertainty log |
+| 4 | Synthesis of medieval and early modern strands, external review discussion, host report | Four-week interim report and next steps |
+| 5 | Expanded Brotherhood transcription, compare devotional material and secondary literature | Additional record samples; reception analysis |
+| 6 | Extend collation to Admont if available and controls for textual dependence | Updated apparatus; comparison matrix |
+| 7 | Reconcile critical notes, data provenance, export reproducible artifacts | Versioned TEI/CSV and audit instructions |
+| 8 | Draft article, proposed seminar, correction and handover | Final residency report, article draft, permitted archival outputs |
+
+## Four-week minimum
+Prioritize actual Rome-dependent materials in weeks 1–2. If the register is unavailable, seek related catalogues or alternative documents with host agreement; record the constraint and avoid inferring from unavailable records. Finish the remote manuscript work after the stay.
+
+## After residency (8–12 weeks proposed)
+Finalize annotated translation, permissions and corrections; send host report and bibliographic citations; prepare article for a suitable scholarly venue (e.g. Römische Quartalschrift, subject to scope and editorial review); publish allowed data and maintain unresolved readings. No promise of acceptance.
+
+## Assessment
+Weekly memo: sources consulted, location and date, readings verified, uncertainties, changes, next questions. No quotas for historical discoveries. Aim for independent checking of a sample by a Latin/paleography specialist, with reviewer consent and attribution. The host may advise; the independent repository remains under applicant control.
