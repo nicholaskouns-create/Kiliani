@@ -139,7 +139,8 @@ Its own closing sentence is the right standard for the whole archive:
 
 The archive became a dossier in two volumes with a single master copy of every
 derived table. Each change is listed with its reason. Nothing below deletes a
-document; where wording changed, the earlier wording is in the repository history.
+document; where wording changed, the earlier wording is in the repository history,
+except the template beneficiary's name and diagnosis (below).
 
 ## Scope
 
@@ -148,7 +149,7 @@ document; where wording changed, the earlier wording is in the repository histor
 | The family archive made **Volume II, a companion** with its own citation ([family/CITATION.cff](../family/CITATION.cff)) | The site already said it "runs parallel to the dossier; it is not part of it". Genealogy has its own subject and grades, and is evidence for nothing in Volume I. |
 | **33 E₄₇ / KKP-R files** and **seven front-page blocks** moved under [interpretive/](../interpretive/README.md), paths unchanged below `interpretive/e47/` | The README says the paradigm "is confined to interpretive/". Between 6 and 29 November it had stopped being true. A new boundary check keeps it true. |
 | The modeled Vatican reception, the miracle-submission template and the Dicastery criteria moved to [devotional/](../devotional/README.md) | They concern the living cult, not the history of the medieval one. |
-| The template's named beneficiary and diagnosis replaced with placeholders, and the file renamed `miracle-submission-template.md` | A public template carries placeholders; a real person's name and diagnosis belong only in a private submission. The earlier wording remains in the repository history. |
+| The template's named beneficiary and diagnosis replaced with placeholders, and the file renamed `miracle-submission-template.md` | A public template carries placeholders; a beneficiary's name and diagnosis belong only in a private submission. On 10 December 2026 the earlier wording was also removed from the repository history. |
 
 ## Citations
 

@@ -262,9 +262,9 @@ accommodation, or formal application asserted.
 |---|---|
 | Volumes | the dossier (I) and the family archive (II, companion) separated |
 | E₄₇ / KKP-R files moved into `interpretive/` | **33**, with seven front-page blocks |
-| Chat-export citation markers resolved | **109** of 109, into [references.bib](scholarship/references.bib) |
+| Chat-export citation markers replaced | **109** of 109: 100 traced to a source in [references.bib](scholarship/references.bib), 9 flagged because the page was never recorded ([concordance](scholarship/citation-concordance.md)) |
 | Corrections of this archive **reversed against it** | 1 more (the Erfurt homily; [D-13](family/discrepancies.md)) |
-| Witness descriptions reconciled | Emmerich's 7 against the repertory's 19; **6** differ ([conspectus](texts/passio-minor/conspectus-siglorum.md)) |
+| Witness descriptions compared | Emmerich's 7 against the repertory's 19; **6** differ, not yet settled ([conspectus](texts/passio-minor/conspectus-siglorum.md)) |
 | Family discrepancies under permanent IDs | **17** (D-00 – D-16), five settled under the FamilySearch stipulation |
 | Boundary checks | 14 → **17** |
 
