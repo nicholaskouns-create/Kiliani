@@ -132,3 +132,69 @@ Its own closing sentence is the right standard for the whole archive:
 
 > *As of this revision, only the facts linked above were checked against sources;
 > the rest of the apparatus comes from the earlier plate.*
+
+---
+
+# Version 1.0 — 10 December 2026
+
+The archive became a dossier in two volumes with a single master copy of every
+derived table. Each change is listed with its reason. Nothing below deletes a
+document; where wording changed, the earlier wording is in the repository history.
+
+## Scope
+
+| Change | Reason |
+|---|---|
+| The family archive made **Volume II, a companion** with its own citation ([family/CITATION.cff](../family/CITATION.cff)) | The site already said it "runs parallel to the dossier; it is not part of it". Genealogy has its own subject and grades, and is evidence for nothing in Volume I. |
+| **33 E₄₇ / KKP-R files** and **seven front-page blocks** moved under [interpretive/](../interpretive/README.md), paths unchanged below `interpretive/e47/` | The README says the paradigm "is confined to interpretive/". Between 6 and 29 November it had stopped being true. A new boundary check keeps it true. |
+| The modeled Vatican reception, the miracle-submission template and the Dicastery criteria moved to [devotional/](../devotional/README.md) | They concern the living cult, not the history of the medieval one. |
+| The template's named beneficiary and diagnosis replaced with placeholders, and the file renamed `miracle-submission-template.md` | A public template carries placeholders; a real person's name and diagnosis belong only in a private submission. The earlier wording remains in the repository history. |
+
+## Citations
+
+| Change | Reason |
+|---|---|
+| [scholarship/references.bib](../scholarship/references.bib) created; every work in the bibliography keyed | One citation key per work, checkable by machine. |
+| The research report's **109 chat-export markers** replaced with keys | They named pages by their place in a chat session and resolved nowhere. The mapping, its basis and its confidence are in [citation-concordance.md](../scholarship/citation-concordance.md). Six of the source handles (nine of the uses) point at pages that were not recorded; their claims are re-anchored where a source is in hand and marked *source not recovered* where not. |
+| Report, English commentary: "Gallonus and Arnualdus" → **Gallo and Arnual** | The correction of September 2026 had reached the reading text but not the report. |
+| Report, on the closing formula "ending with *Amen*": Emmerich's evidence added beside it | Emmerich's text ends at *feliciter*; only M² has a doxology. |
+| Bibliography: Levison's and Emmerich's page ranges stated as resolved | Both were settled in October 2026 (D-04, D-05); the bibliography still called them open. |
+
+## A correction reversed against this archive
+
+**The Erfurt homily.** In October 2026 this archive held that the sentence
+naming Kilian an itinerant missionary from Ireland belonged only to Vatican
+Radio's provisional text, and "corrected" the bibliography and the cult file
+accordingly. The official vatican.va text carries the sentence in German, English,
+Italian, Spanish, Portuguese and Polish, as does the Press Office bulletin of the
+day (checked 10 December 2026). The October correction is withdrawn in
+[bibliography.md](../scholarship/bibliography.md),
+[cult/worldwide.md](../cult/worldwide.md) and
+[family/discrepancies.md](../family/discrepancies.md) D-13. The research report,
+which had it right, needed no change on this point.
+
+## Texts and witnesses
+
+| Change | Reason |
+|---|---|
+| [witness-concordance.json](../texts/passio-minor/witness-concordance.json) and the generated [conspectus siglorum](../texts/passio-minor/conspectus-siglorum.md) | Emmerich's seven witnesses and the repertory's nineteen were held in separate files under different descriptions. Six of Emmerich's seven differ from the repertory in shelfmark, foliation or date; the multilingual dossier's own sigla collide with Emmerich's for M¹, M² and W. |
+| IIIF manifests entered for Sg and M¹ in `witnesses_data.py`; collation data rebuilt | The site already used them; the data said `null`. |
+| Queue item 1 rewritten: read Levison against Emmerich, then rebase the Latin | The 28 October evidence answered "recover the sentence"; what remains is the collation and the rebase. |
+| [texts/passio-maior/verification-queue.md](../texts/passio-maior/verification-queue.md) opened | The route to a text of the authentic *maior*, starting from Emmerich's pp. 11–25. |
+
+## One master copy
+
+| Change | Reason |
+|---|---|
+| [catalogue.toml](../catalogue.toml) lists every file with class, status and the hands that produced it; STATUS.md's tables are generated from it | STATUS.md had drifted from the files it described, and named no one. |
+| Family discrepancies given permanent IDs D-00 – D-16, with a generated scorecard | Items 9–11 were numbered twice and the scorecard had fallen behind. |
+| The FamilySearch stipulation of 19 November applied in the markdown and in the family page's own tables | It had been added to one section of the page only; the tables and every markdown file still read "unresolved". The settled items are D-00, D-01, D-11, D-14 and D-15; the earlier readings are kept as superseded notes. |
+| `tools/build_dossier.py` and the *Dossier build is current* workflow | Every generated file is rebuilt and compared on each push. |
+
+## Release
+
+| Change | Reason |
+|---|---|
+| Licence statements aligned with [LICENSE](../LICENSE) | The site's citation block said CC BY 4.0 and the site check looked for that token, so it failed; LICENSE says all rights reserved. No licence was changed. |
+| A share card for the reader page | The site check requires one for every page, and the reader had none. |
+| CITATION.cff at version 1.0.0 | A fixed version to cite. |

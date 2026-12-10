@@ -7,8 +7,10 @@ The earlier continuous narrative. Latin and English in parallel, with apparatus,
 | [reading-text-la-en.md](reading-text-la-en.md) | E2 | Abridged reading text. Not collated against Levison. |
 | [revised-reading-edition-notes-2026.md](revised-reading-edition-notes-2026.md) | E4 | Notes on the 2026 revised reading edition (dating, translation corrections, marked defects). |
 | [apparatus.md](apparatus.md) | E4 | Eight notes; defects flagged. |
-| [witnesses.md](witnesses.md) | E4 | |
+| [witnesses.md](witnesses.md) | E4 | Nineteen witnesses from the repertory, with foliation. |
+| [conspectus-siglorum.md](conspectus-siglorum.md) | E4 | Emmerich's sigla against the repertory, with every difference and what settles it. Generated from [witness-concordance.json](witness-concordance.json). |
 | [editions.md](editions.md) | E4 | |
 | [verification-queue.md](verification-queue.md) | E4 | Open items, including collation against Levison. |
+| [collation/](collation/README.md) | E4 | Emmerich's apparatus (1896) as data: 251 entries, 361 readings, 7 witnesses. |
 
 Cite the Latin from Levison, *MGH Scriptores rerum Merovingicarum* 5 (Hannover, 1910). Nothing here substitutes for that edition.

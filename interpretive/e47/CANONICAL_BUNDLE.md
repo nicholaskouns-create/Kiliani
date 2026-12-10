@@ -1,6 +1,6 @@
 # Canonical shared bundle
 
-Several files in this repository are byte-identical copies of files in the other E47 repositories. The canonical home for that shared template bundle is the hub:
+Several files in this directory are byte-identical copies of files in the other E47 repositories. The canonical home for that shared template bundle is the hub:
 
 **[E47-Kartekeya `canonical/`](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/canonical)**
 
@@ -9,3 +9,11 @@ Several files in this repository are byte-identical copies of files in the other
 - Certificate schema and index: [`certificates/SCHEMA.md`](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/certificates/SCHEMA.md) and [`certificates/INDEX.md`](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/certificates/INDEX.md).
 
 Nothing has been removed here. The local copies stay in place until a decision is made to remove them; please change shared files in the hub first.
+
+## Location since version 1.0 (10 December 2026)
+
+The hub manifest names seventeen Kiliani paths as identical copies. In version
+1.0 of the Kiliani dossier those files moved under `interpretive/e47/`, keeping
+their relative paths, so that the dossier's rule — mathematics confined to
+`interpretive/` — holds. A manifest path `P` is now `interpretive/e47/P`. All
+seventeen were checked against the manifest's blob hashes at the move and match.

@@ -101,9 +101,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for token in "Kouns" "Killion-Kouns family archive" "CC-BY-4.0"; do
+          for token in "Kouns" "Killion-Kouns family archive" "LICENSE"; do
             grep -q -- "$token" CITATION.cff || { echo "::error::CITATION.cff lost: $token"; exit 1; }
           done
+          # the licence is stated once, in LICENSE; the citation block must agree with it
+          grep -qi "all rights reserved" LICENSE \
+            || { echo "::error::LICENSE no longer states its terms"; exit 1; }
+          grep -qi "all rights reserved" docs/index.html \
+            || { echo "::error::the front page's citation no longer matches LICENSE"; exit 1; }
           grep -q "Killion–Kouns family archive" docs/index.html \
             || { echo "::error::the front page no longer carries the dataset title"; exit 1; }
           grep -q "Do not cite it for" docs/index.html \
