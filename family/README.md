@@ -74,6 +74,7 @@ Used identically everywhere in this directory.
 | [augsburg-artistic-corpus.md](augsburg-artistic-corpus.md) | The engravings, maps and portraits, with accession numbers |
 | [discrepancies.md](discrepancies.md) | Where the archive's own documents contradict each other |
 | [open-questions.md](open-questions.md) | The prioritised archival checklist |
+| [10 December genealogy audit](sources/genealogy-audit-2026-12-10.md) | Checked anchors, evidence limits and the records that would close the open links |
 | [iron-and-gold.txt](iron-and-gold.txt) | The full critical synthesis of both plates, as written |
 | [augsburg-artistic-corpus-source.txt](augsburg-artistic-corpus-source.txt) | The artistic monograph as written; note its interpretive register |
 

@@ -125,6 +125,7 @@ where no author was recorded, it says that too.
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
+| `family/sources/genealogy-audit-2026-12-10.md` | E6 | Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records. | N. S. Kouns (research) / ChatGPT (audit) | 2026-12-10 |
 | `family/README.md` | E4 | **States the claim boundary** and the companion-volume status. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/CITATION.cff` | — | Machine-readable citation for the companion volume. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `family/maternal-killion-line.md` | **E6** | Graded. The Atlantic hinge closed under the FamilySearch stipulation; the link from the Augsburg family to Johannes Killian (1689–1742) unestablished. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
@@ -197,7 +198,7 @@ where no author was recorded, it says that too.
 | `.github/workflows/share-metadata-once.yml` | tool | One-off workflow for page share metadata. |  | 2026-12-10 |
 | `scripts/share_metadata.py` | tool | Helper for page share-card and favicon metadata. |  | 2026-12-10 |
 
-*196 files; every one is listed above, individually or under a pattern.*
+*197 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

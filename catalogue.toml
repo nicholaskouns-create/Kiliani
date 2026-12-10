@@ -474,6 +474,14 @@ commit = "563dc72"
 sources = ["benedictxvi2011", "pressoffice2011-0553"]
 
 [[file]]
+path = "family/sources/genealogy-audit-2026-12-10.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records."
+hands = "N. S. Kouns (research) / ChatGPT (audit)"
+added = "2026-12-10"
+
+[[file]]
 path = "family/README.md"
 section = "Volume II · Family (companion)"
 class = "E4"
