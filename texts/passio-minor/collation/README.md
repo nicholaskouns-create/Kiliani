@@ -131,6 +131,13 @@ possessions and becomes their country.
 | `data/apparatus_tei.xml` | TEI P5 `<listWit>` and `<app>`/`<rdg>` encoding |
 | `passio_minor_collation.png` | the figure |
 
+## Separate manuscript pilot
+
+[From discovery to authorization: the Boniface comparison](boniface-discovery-and-raising.md)
+checks the Munich–Hannover ending and compares the Vatican abbreviations
+with Levison's apparatus. It does not change the scope or underlying data
+of the Emmerich transcription.
+
 ## Seven readings still needing autopsy
 
 Entries where Emmerich's own prose note is split by a semicolon, so the parser

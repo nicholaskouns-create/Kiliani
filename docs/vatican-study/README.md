@@ -29,6 +29,8 @@ The project establishes a source-linked annotated Latin–English translation of
 - [Public abridged reading text](https://www.aims.healthcare/journal/passio-minor-kiliani-reading-text-with-translation)
 - [Repository reading text](../../texts/passio-minor/reading-text-la-en.md), [revision notes](../../texts/passio-minor/revised-reading-edition-notes-2026.md), [apparatus](../../texts/passio-minor/apparatus.md), [witness inventory](../../texts/passio-minor/witnesses.md), [verification queue](../../texts/passio-minor/verification-queue.md)
 - [Emmerich printed apparatus data](../../texts/passio-minor/collation/README.md)
+- [Boniface and the raising of Kilian’s relics](../../texts/passio-minor/collation/boniface-discovery-and-raising.md)
+- [High-resolution Vatican facsimile index](https://nicholaskouns-create.github.io/Kiliani/vatican.html#high-resolution-index)
 - [Authentic maior versus modern adaptation](../../texts/passio-maior/CONFLATION-NOTICE.md)
 - [Research report](../../scholarship/research-report.md), [bibliography](../../scholarship/bibliography.md), [repository evidence classes](../../STATUS.md)
 
