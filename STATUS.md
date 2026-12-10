@@ -22,10 +22,7 @@ tables; the build fails if a file is missing from it or the tables have drifted.
 Files outside these classes are marked **site** (the published pages), **tool**
 (checks, builders, configuration) or **—** (front matter).
 
-**No file in this repository is class E1.** No manuscript has been transcribed
-and no witness has been inspected. Everything textual here descends from printed
-editions at one or more removes. That is the single most important line in this
-table.
+**No file in this repository is class E1 as a transcribed medieval text.** Seven supplied captures of four Vatican codices are now available for direct study in the [Vatican manuscript archive](docs/vatican.html). The full manuscript sequences have not been acquired or transcribed; the existing reading texts remain edition-derived.
 
 ⚠ **And it is known to have cost something.** The October 2026 research pass
 established that the archive's closing sentence for the *Passio minor* is **not
@@ -173,8 +170,9 @@ where no author was recorded, it says that too.
 | `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/family.html` | site | The companion volume as a page, under the FamilySearch stipulation. | Claude (Anthropic) | 2026-11-18 |
+| `docs/vatican.html` | site | Vatican manuscript gallery, seven original captures across four codices; offline reader and source registers. | N. S. Kouns (archive) / ChatGPT (implementation) | 2026-12-10 |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (18 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and the collation figure. | | |
+| `docs/assets/**` (31 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -196,7 +194,7 @@ where no author was recorded, it says that too.
 | `.github/workflows/site.yml` | tool | CI: validates the site served from docs/. | Claude (Anthropic) | 2026-11-18 |
 | `.github/workflows/dossier.yml` | tool | CI: fails if any generated table or copy has drifted from its master. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 
-*176 files; every one is listed above, individually or under a pattern.*
+*190 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
@@ -214,7 +212,7 @@ Carried on the files that need them, and enforced by
 
 ## What would change this table
 
-A single inspected manuscript would put the first E1 in it. A collation against
+A diplomatic transcription from the now-available Vatican captures would supply the first manuscript-derived textual entry. A collation against
 Levison would move the *minor*'s reading text from E2 toward E1. Transcribing
 Emmerich's apparatus to the *maior* (pp. 11–25) would give the archive its first
 text of the authentic *maior*. Reading the Augsburg family chronicle would move

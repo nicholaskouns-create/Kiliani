@@ -799,6 +799,15 @@ hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-10"
 commit = "—"
 
+[[file]]
+path = "docs/vatican.html"
+section = "Site"
+class = "site"
+status = "Vatican manuscript gallery, seven original captures across four codices; offline reader and source registers."
+hands = "N. S. Kouns (archive) / ChatGPT (implementation)"
+added = "2026-12-10"
+commit = "—"
+
 [[group]]
 pattern = "texts/passio-minor/collation/data/*"
 section = "Volume I · Texts"
@@ -815,7 +824,7 @@ status = "Copy of texts/passio-minor/collation/data/ for the site; the build fai
 pattern = "docs/assets/**"
 section = "Site"
 class = "site"
-status = "Site assets: style sheet, link-share cards, web copies of the family plates and the collation figure."
+status = "Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers."
 
 [[group]]
 pattern = "family/plates/*.png"
