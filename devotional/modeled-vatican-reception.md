@@ -18,7 +18,7 @@ An unsolicited abridged Latin-English reading edition of BHL 4660 is received as
 
 Inclusion of a completed contemporary-miracle dossier (medical records, sworn testimonies, explicit attribution, and formal petition) converts the instrument into a matter procedurally competent for referral to the Dicastery for the Causes of Saints.
 
-See the template: [formal-submissions/miracle-submission-template.md](formal-submissions/miracle-submission-template.md).
+See the template: [miracle-submission-template.md](miracle-submission-template.md).
 
 ## Constraints
 

@@ -72,7 +72,7 @@ accuracy of the medieval Passiones. 8
 The uploaded seventeen-page dossier and the connected Google Drive texts were treated as preliminary
 research and design materials rather than independent authorities. Their bibliographic leads were checked
 against MGH, the Bavarian Academy repertory, IRHT, institutional repositories, and official Vatican
-resources. fileciteturn0file0 The connected Passio minor documents are useful source plates but do
+resources. [@kouns-uploaded-dossier] The connected Passio minor documents are useful source plates but do
 not constitute codex-specific diplomatic editions, while the connected Passio maior PDF combines material
 from the two prose traditions and must be classified as a modern synthetic adaptation rather than a
 transcription of BHL 4661. 9     10  11

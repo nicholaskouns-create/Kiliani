@@ -1,7 +1,15 @@
-from PIL import Image, ImageDraw, ImageFont
-import pathlib, re
+"""Draw the site's 1200x630 link-share cards.
 
-F = "/tmp/fonts"
+    python3 tools/make_share_cards.py                # every card
+    python3 tools/make_share_cards.py og-reader.png  # only the named cards
+
+Fonts (Literata, IBM Plex Mono) are read as TTF from $KILIANI_FONTS (default
+/tmp/fonts); cards are written to docs/assets/og/ unless $KILIANI_OG_OUT is set.
+"""
+from PIL import Image, ImageDraw, ImageFont
+import os, pathlib, re, sys
+
+F = os.environ.get("KILIANI_FONTS", "/tmp/fonts")
 def lit(sz, w="400"): return ImageFont.truetype(f"{F}/literata-latin-{w}-normal.ttf", sz)
 def lit_i(sz):        return ImageFont.truetype(f"{F}/literata-latin-400-italic.ttf", sz)
 def mono(sz, med=False):
@@ -11,7 +19,10 @@ PAPER="#0E1215"; INK="#DCE3E7"; MUTED="#8B99A3"
 RULE="#263037"; RULE_STRONG="#3A474F"; SIGLUM="#E29286"; OPEN="#D7AC48"
 
 W, H, M = 1200, 630, 84
-OUT = pathlib.Path("/home/claude/ogk"); OUT.mkdir(exist_ok=True)
+OUT = pathlib.Path(os.environ.get("KILIANI_OG_OUT",
+                   pathlib.Path(__file__).resolve().parent.parent / "docs" / "assets" / "og"))
+OUT.mkdir(parents=True, exist_ok=True)
+ONLY = set(sys.argv[1:])
 
 def runs(text):
     """split *italic* markers into (text, is_italic) runs"""
@@ -52,6 +63,8 @@ def track(d, xy, text, font, fill, sp=0):
     return x
 
 def card(name, eyebrow, title, sub=None, facts=None, sigla=None, note=None, tag=None):
+    if ONLY and name not in ONLY:
+        return
     im = Image.new("RGB", (W, H), PAPER); d = ImageDraw.Draw(im)
     d.rectangle([0, 0, 7, H], fill=SIGLUM)                       # oxblood spine
 
@@ -128,3 +141,10 @@ card("og-verification.png", "Verification record",
      "Counts, residue, and the limits of the affinity figures",
      note="A signal, not a stemma.",
      facts=[("354 / 361", "readings parsed"), ("98%", "coverage"), ("7", "need autopsy")])
+
+card("og-reader.png", "Reader",
+     "The two *Passiones* of Kilian",
+     "Emmerich's printed pages, searchable, beside the reading text",
+     tag="BHL 4660 · 4661",
+     note="The OCR is unproofed; quote from the scan.",
+     facts=[("2", "Passiones"), ("23", "printed pages"), ("1896", "Emmerich")])

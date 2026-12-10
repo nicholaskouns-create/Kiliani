@@ -1,17 +1,29 @@
 cff-version: 1.2.0
-title: "Kiliani: a critical dossier of the Passiones, the Würzburg cult, and the Killion-Kouns family archive"
+title: "Kiliani: a critical dossier of the Passiones of St Kilian and the Würzburg cult, with the Killion-Kouns family archive as a companion volume"
 message: >-
   Cite this archive for its editorial apparatus, its recension history and its
-  genealogical analysis. Do NOT cite it for the Latin text of either Passio.
-  For the Passio minor cite Levison, MGH Scriptores rerum Merovingicarum 5
-  (Hannover, 1910). For the Passio maior no modern critical edition exists; see
-  texts/passio-maior/editions.md.
+  analyses. Do NOT cite it for the Latin text of either Passio. For the Passio
+  minor cite Levison, MGH Scriptores rerum Merovingicarum 5 (Hannover, 1910).
+  For the Passio maior no modern critical edition exists; see
+  texts/passio-maior/editions.md. The companion family volume has its own
+  citation in family/CITATION.cff.
 type: dataset
+version: 1.0.0
+date-released: 2026-12-10
+abstract: >-
+  A critical dossier of the two medieval Passiones of St Kilian of Würzburg
+  (BHL 4660, 4661): reading texts with facing translations, apparatus, a
+  concordance of the nineteen witnesses of the Passio minor, Emmerich's 1896
+  apparatus as data, the recension history of the archive's own texts, the
+  secondary literature with resolved citations, and the Würzburg cult. Every
+  file carries an evidence class; the boundaries the archive depends on are
+  checked on every change.
 authors:
   - family-names: Kouns
     given-names: Nicholas Shane
     name-suffix: DO
-year: 2026
+repository-code: "https://github.com/nicholaskouns-create/Kiliani"
+url: "https://nicholaskouns-create.github.io/Kiliani/"
 license-url: "https://github.com/nicholaskouns-create/Kiliani/blob/main/LICENSE"
 keywords:
   - Passio minor Kiliani
@@ -21,13 +33,14 @@ keywords:
   - Kilian of Würzburg
   - hagiography
   - manuscript transmission
-  - Augsburg engravers
-  - Germanna migration
-  - genealogy
+  - critical dossier
 references:
   - type: book
     title: "Passio Kiliani martyris Wirziburgensis"
     collection-title: "Monumenta Germaniae Historica, Scriptores rerum Merovingicarum 5"
+    authors:
+      - family-names: Levison
+        given-names: Wilhelm
     editors:
       - family-names: Levison
         given-names: Wilhelm
@@ -35,6 +48,15 @@ references:
     publisher:
       name: Hannover
     notes: "The standard critical edition of the Passio minor. Cite this, not the reading text in this repository."
+  - type: book
+    title: "Der heilige Kilian, Regionarbischof und Martyrer, historisch-kritisch dargestellt"
+    authors:
+      - family-names: Emmerich
+        given-names: Franz
+    year: 1896
+    publisher:
+      name: Würzburg
+    notes: "Prints both Passiones (minor pp. 3-10, maior pp. 11-25) with an apparatus; the source of this archive's collation data."
   - type: thesis
     title: "The 'Passiones' of St. Kilian: Cult, Politics and Society in the Carolingian and Ottonian Worlds"
     authors:
@@ -44,3 +66,4 @@ references:
     institution:
       name: University of St Andrews
     thesis-type: "PhD thesis"
+    url: "https://hdl.handle.net/10023/6953"

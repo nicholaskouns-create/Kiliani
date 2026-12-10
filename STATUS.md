@@ -1,7 +1,11 @@
 # Editorial status
 
-Every file, with what kind of claim it makes. The arrangement of this repository
-is its argument, and this is the table that states it.
+Every file, with what kind of claim it makes and who produced it. The arrangement
+of this repository is its argument, and this is the table that states it.
+
+The tables below are generated from [`catalogue.toml`](catalogue.toml) by
+[`tools/build_dossier.py`](tools/build_dossier.py). Edit the catalogue, not the
+tables; the build fails if a file is missing from it or the tables have drifted.
 
 ## Evidence classes
 
@@ -10,122 +14,219 @@ is its argument, and this is the table that states it.
 | **E1 — Medieval source** | Latin text descending from manuscript witnesses |
 | **E2 — Working edition** | A reading text derived from printed editions; not collated; not citable |
 | **E3 — Modern reconstruction** | Composed in the modern period from medieval material; labelled as such |
-| **E4 — Apparatus** | Notes, witness lists, edition lists, verification queues |
+| **E4 — Apparatus** | Notes, witness lists, edition lists, verification queues, the master data behind them |
 | **E5 — Secondary literature** | Research reports, reviews, bibliography |
 | **E6 — Genealogical record** | Family lines, graded documented / likely / speculative |
 | **E7 — Interpretation** | Not a historical claim |
 
----
-
-## Texts
-
-| File | Class | Status |
-|---|---|---|
-| `texts/passio-minor/reading-text-la-en.md` | **E2** | Abridged reading text. **Not collated against Levison.** Four marked defects. Cite Levison, not this. |
-| `texts/passio-minor/revised-reading-edition-notes-2026.md` | E4 | Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects). |
-| `texts/passio-minor/apparatus.md` | E4 | Eight notes; nn. 4, 6, 7, 8 flag defects |
-| `texts/passio-minor/witnesses.md` | E4 | Contains an unresolved disagreement, recorded not settled |
-| `texts/passio-minor/editions.md` | E4 | Two unresolved page ranges |
-| `texts/passio-minor/verification-queue.md` | E4 | Seven open items |
-| `texts/passio-maior/modern-conflated-recension-la-en.md` | **E3** | ⚠ **Modern conflation.** Not the medieval *maior*. Not citable as a tenth-century source. |
-| `texts/passio-maior/CONFLATION-NOTICE.md` | E4 | The diagnostic and the correct label |
-| `texts/passio-maior/witnesses.md` | E4 | Authentic witnesses, none inspected |
-| `texts/passio-maior/editions.md` | E4 | No modern critical edition exists |
+Files outside these classes are marked **site** (the published pages), **tool**
+(checks, builders, configuration) or **—** (front matter).
 
 **No file in this repository is class E1.** No manuscript has been transcribed
 and no witness has been inspected. Everything textual here descends from printed
 editions at one or more removes. That is the single most important line in this
 table.
 
-⚠ **And it is now known to have cost something.** The October 2026 research pass
+⚠ **And it is known to have cost something.** The October 2026 research pass
 established that the archive's closing sentence for the *Passio minor* is **not
 the genuine chapter 15** — it is a different sentence, missing the mediation of
 Boniface, missing *primus Wirziburegensium episcopus*, and reducing *Pippino
 primo orientalium Francorum rege* to a bare *Pippini regis*, which deletes the
-evidence for Levison's dating. See
+evidence for Levison's dating. Emmerich prints the genuine chapter in full; the
+reading text is rebased on Levison when queue item 1 is done. See
 [`texts/passio-minor/apparatus.md`](texts/passio-minor/apparatus.md) n. 8.
 
-## Saints and cult — new, October 2026
-
-| File | Class | Status |
-|---|---|---|
-| `saints/kilian-of-aubigny.md` | E5 | The second saint, d. c. 670, feast 13 Nov. Conflation risk stated; no medieval conflation found |
-| `saints/cilline-of-iona.md` | E5 | Two Iona abbots; the Ó Cillín clerics who are not saints; the Trithemius origin of the Iona claim |
-| `cult/relics-and-pilgrimage.md` | E5 | Busts melted 1794, relics hidden 1795, rediscovered 1849, returned 1949 |
-| `cult/kilian-gospels.md` | **E4/A** | Würzburg UB M.p.th.q.1a located, dated by the library, digitised |
-| `cult/worldwide.md` | E5 | Dedications, Ireland, the papal texts, and why no canonisation act exists |
-| `cult/modeled-vatican-reception.md` | E7 | Predictive institutional model for reception of the reading edition |
-| `cult/formal-submissions/miracle-submission-template.md` | E7 | Formal template for a contemporary-miracle submission; not a claim |
-| `cult/dicastery-miracle-evaluation-criteria.md` | E5 | Compiled criteria and procedure from 1983 Normae, 2016 Medical Board Regulations, and Benedict XIV |
-
-## Recensions
-
-| File | Class | Status |
-|---|---|---|
-| `recensions/01-source-plate.md` | **E3** | ⚠ Superseded first state, **errors intact by design** |
-| `recensions/CHANGES.md` | E4 | Complete change record with reasons |
-
-## Scholarship
-
-| File | Class | Status |
-|---|---|---|
-| `scholarship/research-report.md` | E5 | Current. The spine of the archive. |
-| `scholarship/multilingual-dossier.txt` | E5 | Current |
-| `scholarship/ecclesiastical-review.txt` | E5 | Kept as written. Contains three claims corrected elsewhere — see its README caution. |
-| `scholarship/modern-archive-monograph.txt` | E5 | **Superseded** in its translations and its genealogy; kept as written |
-| `scholarship/bibliography.md` | E4 | Current; expanded Oct 2026 with full citations and post-2015 work |
-| `scholarship/web-survey-2026-10.md` | E5 | Index of the October 2026 research pass: what it resolved, added, and could not do |
-
-## Family
-
-| File | Class | Status |
-|---|---|---|
-| `family/README.md` | E4 | **States the claim boundary.** Read before anything else in that directory. |
-| `family/maternal-killion-line.md` | **E6** | Graded. Generations 6–7 unresolved; one name uncorroborated |
-| `family/paternal-kouns-line.md` | **E6** | Graded. Generation 5 fully documented; generation 11 unresolved |
-| `family/augsburg-artistic-corpus.md` | E6 | Documented; accession numbers given |
-| `family/discrepancies.md` | E4 | Ten internal contradictions, recorded not reconciled |
-| `family/open-questions.md` | E4 | Prioritised archival checklist |
-| `family/reynolds-hill-branch.md` | **E6** | ⭐ The best-evidenced stretch. **Resolves discrepancy 1.** Cherokee tradition labelled [D] |
-| `family/surname.md` | E5 | Etymology, Griffith's distribution, bearers worldwide. **Polygenetic** |
-| `family/irish-leads.md` | **E6/C** | Five leads, all from one amateur page, three corrected, each with a record set |
-| `family/plates/` | **E3** | The family's own charts, kept as issued with their errors listed |
-| `family/iron-and-gold.txt` | E5 | Critical synthesis of both plates, as written |
-| `family/augsburg-artistic-corpus-source.txt` | **E7 / E5 mixed** | Documentary catalogue woven with interpretive framing; read with its register in mind |
-
-## Interpretive
-
-| File | Class | Status |
-|---|---|---|
-| `interpretive/README.md` | E4 | States that nothing in the directory is a historical claim |
-| `interpretive/kkp-factual-monograph.pdf` | **E7** | Mathematics. Not hagiography. Not evidence for anything in `texts/` or `family/`. |
+**Hands.** Who committed or co-authored each file, taken from the repository
+history including its `Co-Authored-By` trailers. Where the content was produced
+by someone other than the hands that deposited it, the *Content* note says so;
+where no author was recorded, it says that too.
 
 ---
 
-## The three standing labels
+<!-- BEGIN GENERATED: catalogue (tools/build_dossier.py) -->
+### Front matter
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `README.md` | — | Front page: what the collection asserts and does not, how it is arranged, how to cite it. | N. S. Kouns, Claude (Anthropic) | 2026-10-25 |
+| `STATUS.md` | — | Editorial status of every file. Its tables are generated from catalogue.toml. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `catalogue.toml` | — | The master list behind STATUS.md: class, status and responsibility for every file. The build fails if a file is missing from it. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `CITATION.cff` | — | Machine-readable citation for version 1.0.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `LICENSE` | — | All rights reserved for owned original material; earlier licences and third-party rights unaffected. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+
+### Volume I · Texts
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `texts/README.md` | E4 | The two works, their dates, and the incipit test that separates a medieval witness from a modern assembly. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/README.md` | E4 | Index of the Passio minor files. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/reading-text-la-en.md` | **E2** | Abridged reading text. **Not collated against Levison.** Four marked defects. Cite Levison, not this. Rebase on Levison is queue item 1. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/revised-reading-edition-notes-2026.md` | E4 | Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects). | N. S. Kouns | 2026-12-09 |
+| `texts/passio-minor/apparatus.md` | E4 | Eight notes; nn. 4, 6, 7, 8 flag defects. n. 8 now answered from Emmerich pp. 9–10; Levison still to read. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/witnesses.md` | E4 | Nineteen witnesses from the repertory with foliation; the earliest-witness question settled (Vienna 552). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/witness-concordance.json` | E4 | **Master data** for the witnesses: repertory entry, Emmerich's siglum and description, the differences, access links as recorded. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `texts/passio-minor/conspectus-siglorum.md` | E4 | Generated from witness-concordance.json: Emmerich's seven witnesses against the repertory; six differ in shelfmark, foliation or date. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `texts/passio-minor/editions.md` | E4 | Printed editions and translations; both page ranges resolved (Levison 711–728 / 722–728; Emmerich 3–10). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/verification-queue.md` | E4 | Open items; item 1 (read Levison against Emmerich, rebase the Latin) blocks the rest. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/collation/README.md` | E4 | Emmerich's apparatus made machine-readable: what it is, what it is not, the affinity signal and why it is not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-minor/collation/apparatus_verbatim.py` | E4 | **Primary datum**: 251 apparatus entries transcribed from the plates of Emmerich pp. 3–10. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-minor/collation/witnesses_data.py` | E4 | Emmerich's seven witnesses as he lists them, with the two IIIF manifests known so far. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-minor/collation/build_model.py` | tool | Parser; regenerates collation/data/ from the verbatim entries. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-minor/collation/make_plate.py` | tool | Regenerates the collation figure. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-minor/collation/passio_minor_collation.png` | E4 | The collation figure. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-minor/collation/emmerich-chapter-15.md` | E4 | The closing chapter as Emmerich prints it, with its apparatus; supplies what the archive's text lacked. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-maior/README.md` | E4 | The maior: date, attribution, what it adds to the minor. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-maior/modern-conflated-recension-la-en.md` | **E3** | ⚠ **Modern conflation.** Not the medieval *maior*. Not citable as a tenth-century source. | N. S. Kouns, Claude (Anthropic). *Content:* The compiler's bilingual maior PDF, kept with its label (see references.bib: kouns-maior-bilingual). | 2026-10-26 |
+| `texts/passio-maior/CONFLATION-NOTICE.md` | E4 | The diagnostic and the correct label. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-maior/witnesses.md` | E4 | Authentic witnesses, none inspected. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-maior/editions.md` | E4 | No modern critical edition exists. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-maior/verification-queue.md` | E4 | The route to a text of the authentic maior: Emmerich pp. 11–25 first, then Dublin NLI 19375. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `texts/passio-minor/collation/data/*` (8 files) | E4 | Generated by build_model.py from apparatus_verbatim.py — variants, witnesses, matrices, affinity signal, TEI. Do not edit by hand. | | |
+
+### Volume I · Recensions
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `recensions/README.md` | E4 | Why the first plate is kept unaltered; the three kinds of correction. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `recensions/01-source-plate.md` | **E3** | ⚠ Superseded first state, **errors intact by design**. | N. S. Kouns, Claude (Anthropic). *Content:* The compiler's private source plate (references.bib: kouns-plate-minor), kept verbatim. | 2026-10-26 |
+| `recensions/CHANGES.md` | E4 | Complete change record with reasons, including version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+
+### Volume I · Scholarship
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `scholarship/README.md` | E4 | Index of the secondary literature, with a responsibility line for each document. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `scholarship/research-report.md` | E5 | Current. The spine of the archive. Citations resolved to references.bib in version 1.0. | N. S. Kouns, Claude (Anthropic). *Content:* Research report prepared at the compiler's request; its original citation markers are ChatGPT's export format (OpenAI). No author line recorded. | 2026-10-26 |
+| `scholarship/multilingual-dossier.txt` | E5 | Current. Its endnotes carry the URLs that resolve the research report's markers. | N. S. Kouns, Claude (Anthropic). *Content:* Same research family as the report (ChatGPT export format, OpenAI); no author line recorded. | 2026-10-26 |
+| `scholarship/ecclesiastical-review.txt` | E5 | Kept as written. Contains two claims corrected elsewhere (Emmerich as the standard collation; the minor dated c. 730–752) — see the README caution. Not a published review; its 'Imprimatur recensionis' is the document's own colophon. | N. S. Kouns, Claude (Anthropic). *Content:* Review prepared for the compiler in the style of Analecta Bollandiana, for private circulation. Author not recorded. | 2026-10-26 |
+| `scholarship/modern-archive-monograph.txt` | E5 | **Superseded** in its translations and its genealogy; kept as written. | N. S. Kouns, Claude (Anthropic). *Content:* N. S. Kouns (title page). | 2026-10-26 |
+| `scholarship/bibliography.md` | E4 | Current; every work keyed to references.bib. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `scholarship/references.bib` | E4 | **Master data** for citations: every `[@key]` in the archive resolves here. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `scholarship/citation-concordance.csv` | E4 | **Master data**: how each of the report's 109 chat-export markers was resolved, with basis and confidence. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `scholarship/citation-concordance.md` | E4 | Generated from citation-concordance.csv. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `scholarship/web-survey-2026-10.md` | E5 | Index of the October 2026 research pass: what it resolved, added, and could not do. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+
+### Volume I · Saints
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `saints/README.md` | E5 | The three saints named Kilian, and one who is not a saint. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `saints/kilian-of-aubigny.md` | E5 | The second saint, d. c. 670, feast 13 Nov. Conflation risk stated; no medieval conflation found. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `saints/cilline-of-iona.md` | E5 | Two Iona abbots; the Ó Cillín clerics who are not saints; the Trithemius origin of the Iona claim. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+
+### Volume I · Cult
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `cult/README.md` | E5 | Relics, churches, feast, manuscripts, pilgrimage; the cult is pre-congregational. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `cult/relics-and-pilgrimage.md` | E5 | Busts melted 1794, relics hidden 1795, rediscovered 1849, returned 1949. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `cult/kilian-gospels.md` | **E4/A** | Würzburg UB M.p.th.q.1a located, dated by the library, digitised. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `cult/worldwide.md` | E5 | Dedications, Ireland, the papal texts, and why no canonisation act exists. The Erfurt homily entry was re-checked in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+
+### Volume II · Family (companion)
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `family/README.md` | E4 | **States the claim boundary** and the companion-volume status. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/CITATION.cff` | — | Machine-readable citation for the companion volume. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `family/maternal-killion-line.md` | **E6** | Graded. The Atlantic hinge closed under the FamilySearch stipulation; the link from the Augsburg family to Johannes Killian (1689–1742) unestablished. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/paternal-kouns-line.md` | **E6** | Graded. Generation 5 fully documented; the two-plates conflict and George W. Kouns settled under the FamilySearch stipulation. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/reynolds-hill-branch.md` | **E6** | ⭐ The best-evidenced stretch, from the family's own papers. Cherokee tradition labelled [D]. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/familysearch-ids.md` | E6 | FamilySearch identifiers for the direct line, captured November 2026. | Claude (Anthropic) | 2026-11-19 |
+| `family/lds-church-history.md` | E6 | Four records-based entries from the Church History Biographical Database; surname matches, none yet tied to the line. | Claude (Anthropic) | 2026-11-19 |
+| `family/augsburg-artistic-corpus.md` | E6 | Documented core of the Augsburg engravers' works, with accession numbers. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/discrepancies.md` | E4 | The archive's internal contradictions under permanent IDs (D-00 …), with status; scorecard generated. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/open-questions.md` | E4 | Prioritised archival checklist. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/surname.md` | E5 | Etymology, Griffith's distribution, bearers worldwide. **Polygenetic**. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/irish-leads.md` | **E6/C** | Five leads, all from one amateur page, three corrected, each with a record set. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/iron-and-gold.txt` | E5 | Critical synthesis of both plates, as written. | N. S. Kouns, Claude (Anthropic). *Content:* Deposited research synthesis; author not recorded. | 2026-10-26 |
+| `family/augsburg-artistic-corpus-source.txt` | **E7 / E5 mixed** | Documentary catalogue woven with interpretive framing; read with its register in mind. | N. S. Kouns, Claude (Anthropic). *Content:* Deposited monograph; author not recorded. | 2026-10-26 |
+| `family/plates/README.md` | E4 | The family's own charts and source webpages, kept as issued, with their errors listed. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/sources/three-uploaded-lineage-sources-2026-11-22.md` | E4 | Register of three supplied lineage documents with SHA-256 digests and claim boundaries. Moved from research/history/ in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-11-22 |
+| `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
+| `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
+
+### Interpretive layer
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `interpretive/README.md` | E4 | States that nothing in the directory is a historical claim; lists every path moved here in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `interpretive/kkp-factual-monograph.pdf` | **E7** | Mathematics. Not hagiography. Not evidence for anything in `texts/` or `family/`. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `interpretive/e47/**` (33 files) | **E7** | E₄₇ / KKP-R mathematics filed elsewhere between 6 and 29 Nov 2026, moved here in version 1.0 with relative paths unchanged. Not evidence for anything in the dossier. | | |
+
+### Devotional instruments
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `devotional/README.md` | E4 | States that the directory concerns the living cult and is not part of the dossier. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `devotional/modeled-vatican-reception.md` | E7 | Predictive institutional model for reception of the reading edition. | N. S. Kouns, Claude (Anthropic) | 2026-12-09 |
+| `devotional/miracle-submission-template.md` | E7 | Formal template for a contemporary-miracle submission; placeholders only, not a claim. | N. S. Kouns, Claude (Anthropic) | 2026-12-09 |
+| `devotional/dicastery-miracle-evaluation-criteria.md` | E5 | Compiled criteria and procedure from the 1983 Normae, the 2016 Medical Board regulations and Benedict XIV. | N. S. Kouns, Claude (Anthropic) | 2026-12-09 |
+
+### Site
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `docs/index.html` | site | Front door of the published site. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `docs/reader.html` | site | Searchable reader: the two Passiones, Emmerich's printed pages (OCR, unproofed) and the family chronology. | N. S. Kouns, Codex (OpenAI), Claude (Anthropic) | 2026-11-20 |
+| `docs/collation.html` | site | Apparatus browser over docs/data/. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `docs/family.html` | site | The companion volume as a page, under the FamilySearch stipulation. | Claude (Anthropic) | 2026-11-18 |
+| `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
+| `docs/assets/**` (18 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and the collation figure. | | |
+
+### Residency dossier
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `docs/vatican-study/**` (14 files) | E4/E5 · planning | Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning). No award or inspection asserted. | | |
+
+### Infrastructure
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `.gitignore` | tool | Ignored paths. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `docs/.nojekyll` | tool | Serves docs/ without Jekyll. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `tools/check_boundaries.py` | tool | The boundary check: the labels and walls the archive's argument depends on (CI). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `tools/build_dossier.py` | tool | Generates STATUS.md tables, the conspectus, the citation concordance and the discrepancy scorecard; `--check` fails on drift (CI). | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `tools/make_family_plate.py` | tool | Draws the whole family tree plate. | Claude (Anthropic) | 2026-11-19 |
+| `tools/make_share_cards.py` | tool | Draws the 1200×630 link-share cards. | Claude (Anthropic) | 2026-11-18 |
+| `.github/workflows/boundaries.yml` | tool | CI: runs the boundary check on every push. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `.github/workflows/site.yml` | tool | CI: validates the site served from docs/. | Claude (Anthropic) | 2026-11-18 |
+| `.github/workflows/dossier.yml` | tool | CI: fails if any generated table or copy has drifted from its master. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+
+*176 files; every one is listed above, individually or under a pattern.*
+<!-- END GENERATED: catalogue -->
+
+---
+
+## The standing labels and walls
 
 Carried on the files that need them, and enforced by
-[`tools/check_boundaries.py`](tools/check_boundaries.py):
+[`tools/check_boundaries.py`](tools/check_boundaries.py) on every push:
 
 1. The *maior* text is a modern conflation.
 2. The first source plate is superseded, with its errors intact.
 3. No descent from Saint Kilian is claimed or claimable.
+4. The E₄₇ / KKP-R mathematics stays inside [`interpretive/`](interpretive/).
+5. Every citation resolves to [`scholarship/references.bib`](scholarship/references.bib).
 
 ## What would change this table
 
 A single inspected manuscript would put the first E1 in it. A collation against
-Levison would move the *minor*'s reading text from E2 toward E1. Reading the
-Augsburg family chronicle would move several E6 rows toward **documented**.
+Levison would move the *minor*'s reading text from E2 toward E1. Transcribing
+Emmerich's apparatus to the *maior* (pp. 11–25) would give the archive its first
+text of the authentic *maior*. Reading the Augsburg family chronicle would move
+several E6 rows toward **documented**.
 
-Two more, cheaper than any of those and added in October 2026:
-
-- **Donald Ray Kouns's death certificate** settles which of two irreconcilable
-  paternal lines is real.
-- **Two Kentucky cemeteries and a handful of county death certificates** move the
-  whole Reynolds–Hill–Killion branch from *likely* to *documented*.
+Cheaper than any of those: **two Kentucky cemeteries and a handful of county
+death certificates** would confirm the Reynolds–Hill–Killion branch, and the
+readings settled under the FamilySearch stipulation, from records of the time.
 
 Queues:
 [`texts/passio-minor/verification-queue.md`](texts/passio-minor/verification-queue.md),
+[`texts/passio-maior/verification-queue.md`](texts/passio-maior/verification-queue.md),
 [`family/open-questions.md`](family/open-questions.md),
 [`family/irish-leads.md`](family/irish-leads.md),
 [`cult/relics-and-pilgrimage.md`](cult/relics-and-pilgrimage.md),
@@ -144,14 +245,28 @@ Queues:
 
 ## December 2026 additions
 
-Formal instruments added under explicit E7 / E4 / E5 labels:
+Formal instruments added on 9 December under explicit E7 / E4 / E5 labels — the
+modeled Vatican reception, the miracle-submission template and the compiled
+Dicastery criteria, now in [`devotional/`](devotional/), outside the dossier —
+and the notes registering the corrections in the 2026 revised reading edition.
 
-- Modeled Vatican reception of the abridged reading edition.
-- Template for a contemporary-miracle submission that would trigger Dicastery competence.
-- Notes registering the corrections present in the 2026 revised reading edition.
-- Compiled Dicastery miracle-evaluation criteria from primary norms and regulations.
+The proposed residency dossier, [docs/vatican-study/](docs/vatican-study/README.md):
+applicant-prepared research plan and institutional application drafts, source
+inventory (E4), bibliography/host context (E5), proposed methods and logistics
+(planning, not medieval evidence). No source inspection, award, admission,
+accommodation, or formal application asserted.
 
+## Version 1.0 — 10 December 2026
 
-## Proposed Vatican study dossier — 9 December 2026
+| | |
+|---|---|
+| Volumes | the dossier (I) and the family archive (II, companion) separated |
+| E₄₇ / KKP-R files moved into `interpretive/` | **33**, with seven front-page blocks |
+| Chat-export citation markers resolved | **109** of 109, into [references.bib](scholarship/references.bib) |
+| Corrections of this archive **reversed against it** | 1 more (the Erfurt homily; [D-13](family/discrepancies.md)) |
+| Witness descriptions reconciled | Emmerich's 7 against the repertory's 19; **6** differ ([conspectus](texts/passio-minor/conspectus-siglorum.md)) |
+| Family discrepancies under permanent IDs | **17** (D-00 – D-16), five settled under the FamilySearch stipulation |
+| Boundary checks | 14 → **17** |
 
-[docs/vatican-study/](docs/vatican-study/README.md): applicant-prepared research plan and institutional application drafts, source inventory (E4), bibliography/host context (E5), proposed methods and logistics (planning, not medieval evidence). No source inspection, award, admission, accommodation, or formal application asserted. Existing evidence classes and text statuses unchanged.
+The full record of what changed and why is in
+[recensions/CHANGES.md](recensions/CHANGES.md).

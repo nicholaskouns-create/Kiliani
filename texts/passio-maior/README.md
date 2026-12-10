@@ -12,6 +12,7 @@
 | [modern-conflated-recension-la-en.md](modern-conflated-recension-la-en.md) | The text itself, labelled |
 | [witnesses.md](witnesses.md) | Manuscripts of the authentic work, including the Vatican copy |
 | [editions.md](editions.md) | Printings; no modern critical edition exists |
+| [verification-queue.md](verification-queue.md) | The route to a text of the authentic *maior*, beginning with Emmerich's pp. 11–25 |
 
 ---
 

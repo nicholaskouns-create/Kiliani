@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Iron and Gold: the Killion-Kouns family archive"
+message: >-
+  Companion volume to Kiliani, not part of the critical dossier. Cite it for its
+  graded genealogical analysis. Nothing in it is evidence for descent from Saint
+  Kilian; see family/README.md for the boundary.
+type: dataset
+version: 1.0.0
+date-released: 2026-12-10
+authors:
+  - family-names: Kouns
+    given-names: Nicholas Shane
+    name-suffix: DO
+repository-code: "https://github.com/nicholaskouns-create/Kiliani/tree/main/family"
+license-url: "https://github.com/nicholaskouns-create/Kiliani/blob/main/LICENSE"
+keywords:
+  - Killion
+  - Kouns
+  - Augsburg engravers
+  - Germanna migration
+  - genealogy
+references:
+  - type: data
+    title: "Kiliani: a critical dossier of the Passiones of St Kilian and the Würzburg cult, with the Killion-Kouns family archive as a companion volume"
+    authors:
+      - family-names: Kouns
+        given-names: Nicholas Shane
+    version: 1.0.0
+    url: "https://github.com/nicholaskouns-create/Kiliani"

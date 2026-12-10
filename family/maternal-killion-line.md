@@ -8,6 +8,13 @@
 Labels: **documented** · **likely** · **speculative**. Defined in
 [README.md](README.md).
 
+> **Under the FamilySearch stipulation** (19 November 2026) the compiler takes the
+> FamilySearch Family Tree as primary source for the line it records, which begins at
+> Johannes Killian (1689–1742). Rows 6–11 below follow it where it disagrees with this
+> archive's earlier gradings, with the earlier reading kept as a superseded note. The
+> Augsburg generations rest on independent scholarly record and are unaffected. See
+> [discrepancies.md](discrepancies.md).
+
 ---
 
 ## The line as the plates print it
@@ -20,12 +27,12 @@ Labels: **documented** · **likely** · **speculative**. Defined in
 | **1** | **Bartholomäus Kilian I** | 1548–**1587/88** | Silesia → Augsburg | ⭐ **documented — the line starts here** | Goldsmith from Silesia, b. 1548, settled Augsburg c. 1575, master 1578. Father of Lucas and Wolfgang. **The plate's 1588 is closer to right than this archive's earlier correction to 1583** — see below. |
 | 4 | **Wolfgang Kilian** | 1581–1662 | Augsburg / Italy | **documented** | Engraver. Trained under his stepfather Dominicus Custos; travelled in Italy. The 1626 six-plate map of Augsburg, portraits, architectural work. |
 | 5 | **Philipp Kilian** | 1628–1693 | Augsburg / Italy | **documented** | Engraver, son of Wolfgang; in Italy from 1648; known above all for portraits. |
-| 6 | **Johannes Jacob Balthasar Kilian** | 1689–1742 | Augsburg / Königsberg | ⚠ **speculative / unresolved** | No secure match. The documented Johannes is the goldsmith **Johannes Kilian, 1623–1697**, son of Lucas — wrong generation. And the **Königsberg** connection belongs to **Wolfgang Philipp Kilian (1654–1732), who died at Königsberg** — a likely source of the conflation. |
-| 7 | **Johann / Andreas Killion** | 1732–1781 | Germany → North Carolina | ⚠ **unresolved** | The Atlantic crossing. No confident primary match isolated. **This is the transatlantic hinge and it is the weakest documented point in the American stretch.** |
+| 6 | **Johannes Jacob Balthasar Kilian** | 1689–1742 | Augsburg / Königsberg | **stands as the first FamilySearch generation; his link to the Augsburg family is unestablished** | FamilySearch records **Johannes Killian, 1689–1742**, and begins its line with him, so the stipulation covers him but not his parentage. *Superseded note:* no secure match had been found. The documented Johannes is the goldsmith **Johannes Kilian, 1623–1697**, son of Lucas — wrong generation. And the **Königsberg** connection belongs to **Wolfgang Philipp Kilian (1654–1732), who died at Königsberg** — a likely source of the conflation. |
+| 7 | **Johann / Andreas Killion** | 1732–1781 | Germany → North Carolina | **closed under the FamilySearch stipulation** | FamilySearch records **Johann Killion, 1732–1781**, wife **Anne Balschbach** (1734–1816). *Superseded note:* no confident primary match had been isolated, and this transatlantic hinge was the weakest documented point in the American stretch. |
 | 8 | **William Killion** | 1768–1850 | North Carolina → Tennessee | **likely** | Derivative FamilySearch evidence places him in Warren and Claiborne counties, Tennessee, died Claiborne 1850. Spouse Alley Coleman. Needs census, deed and probate inspection. |
-| 9 | **John J. Killion** | 1813–1890 | Tennessee → Laurel Co., Kentucky | **likely** | Son of William; born Claiborne Co., Tennessee; moved to Laurel Co., Kentucky after 1849. Spouses Matilda Lanham, later Sally Hodge. **FamilySearch gives the first wife as *Martha* Lanham (1817–1869, KPWC-VMS) and him as *John Jonas* Killion (L66J-QKB) — see [discrepancies.md](discrepancies.md).** Needs county marriage, deed and probate confirmation. |
-| 10 | **Arthur L. Killion** | 1848–1920 | Laurel Co., Kentucky | **likely → speculative** | Preserved as a son of John J. and Matilda Lanham. The full 1848–1920 lifespan is **not** confirmed in primary records. FamilySearch (9QYK-CY4) gives his wife as **Susan Goins (1855–1889, G5ZC-3JL)**, not otherwise named in this archive; note that *Patsy Goins* is already the wife of Henry A. Reynolds two generations up the Reynolds branch. |
-| 11 | **Alexander / Alex J. Killion** | 1885–1961 | Kentucky | **likely** | Identified as father of Anna Rose. Death certificate not inspected. **Spouse's name — re-opened November 2026.** FamilySearch (G86V-J98) gives his wife as **Edna Elizabeth Hill (1895–1973, G86V-5MT)**, a single name containing both disputed forms. See [discrepancies.md](discrepancies.md). |
+| 9 | **John J. Killion** | 1813–1890 | Tennessee → Laurel Co., Kentucky | **likely** | Son of William; born Claiborne Co., Tennessee; moved to Laurel Co., Kentucky after 1849. Spouses **Martha Lanham** (1817–1869, KPWC-VMS), later Sally Hodge; FamilySearch names him *John Jonas* Killion (L66J-QKB). Settled under the stipulation — see [discrepancies.md](discrepancies.md) D-14, where the earlier reading *Matilda* is kept. Needs county marriage, deed and probate confirmation. |
+| 10 | **Arthur L. Killion** | 1848–1920 | Laurel Co., Kentucky | **likely → speculative** | Preserved as a son of John J. and Martha Lanham. The full 1848–1920 lifespan is **not** confirmed in primary records. FamilySearch (9QYK-CY4) gives his wife as **Susan Goins (1855–1889, G5ZC-3JL)**, not otherwise named in this archive; note that *Patsy Goins* is already the wife of Henry A. Reynolds two generations up the Reynolds branch. |
+| 11 | **Alexander / Alex J. Killion** | 1885–1961 | Kentucky | **likely** | Identified as father of Anna Rose. Death certificate not inspected. Wife **Edna Elizabeth Hill (1895–1973, G86V-5MT)**, as FamilySearch (G86V-J98) records her — a single name containing both forms the documents disagreed on; settled under the stipulation. See [discrepancies.md](discrepancies.md) D-01 and D-11. |
 | 12 | **Anna Rose Killion Kouns** | 1931–2015 | Kentucky | **documented** | Born Lancaster, Kentucky; daughter of Alex and Elizabeth Hill Killion per obituary. Married Donald Ray Kouns. |
 | 13 | **Nicholas Shane Kouns** | 1965– | Danville, Kentucky | **documented** | |
 

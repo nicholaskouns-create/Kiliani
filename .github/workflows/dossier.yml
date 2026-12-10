@@ -1,0 +1,28 @@
+name: Dossier build is current
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  derived-files:
+    # Several files in this dossier are generated from a single master:
+    # STATUS.md from catalogue.toml, the conspectus siglorum from the witness
+    # concordance, the citation concordance from its CSV, the discrepancy
+    # scorecard from the discrepancy headings, docs/data from the collation data.
+    # This job fails if any of them has drifted from its master, or if a file
+    # has been added without a line in the catalogue.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Every derived file matches its master, and every file is catalogued
+        run: python3 -I tools/build_dossier.py --check
+      - name: The collation data regenerates from the verbatim apparatus
+        working-directory: texts/passio-minor/collation
+        run: |
+          python3 -I build_model.py > /dev/null
+          git diff --exit-code -- data

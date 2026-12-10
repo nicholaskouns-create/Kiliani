@@ -1,0 +1,300 @@
+#!/usr/bin/env python3
+"""Generate the dossier's derived files from their masters, or check them.
+
+    python3 tools/build_dossier.py           # write every derived file
+    python3 tools/build_dossier.py --check   # change nothing; exit 1 on drift (CI)
+
+Each derived file has exactly one master, so the copies cannot drift apart:
+
+    catalogue.toml                               -> STATUS.md (between markers)
+    texts/passio-minor/witness-concordance.json  -> texts/passio-minor/conspectus-siglorum.md
+    scholarship/citation-concordance.csv         -> scholarship/citation-concordance.md
+    family/discrepancies.md (its D-xx headings)  -> its own scorecard (between markers)
+    texts/passio-minor/collation/data/           -> docs/data/ (byte-identical copy)
+
+It also fails if any file in the repository is missing from catalogue.toml, or
+listed there without existing.
+"""
+from __future__ import annotations
+
+import csv
+import io
+import json
+import re
+import subprocess
+import sys
+import tomllib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CHECK = "--check" in sys.argv
+PROBLEMS: list[str] = []
+WRITTEN: list[str] = []
+
+
+def read(rel: str) -> str:
+    return (ROOT / rel).read_text(encoding="utf-8")
+
+
+def emit(rel: str, text: str) -> None:
+    """Write a derived file, or in --check mode record that it has drifted."""
+    path = ROOT / rel
+    current = path.read_text(encoding="utf-8") if path.exists() else None
+    if current == text:
+        return
+    if CHECK:
+        PROBLEMS.append(f"{rel} is out of date — run: python3 tools/build_dossier.py")
+    else:
+        path.write_text(text, encoding="utf-8")
+        WRITTEN.append(rel)
+
+
+def splice(rel: str, name: str, body: str) -> None:
+    """Replace the text between a file's BEGIN/END GENERATED markers."""
+    text = read(rel)
+    pat = re.compile(
+        rf"(<!-- BEGIN GENERATED: {name} \(tools/build_dossier.py\) -->\n)(.*?)(<!-- END GENERATED: {name} -->)",
+        re.S,
+    )
+    if not pat.search(text):
+        PROBLEMS.append(f"{rel}: the GENERATED: {name} markers are missing")
+        return
+    emit(rel, pat.sub(lambda m: m.group(1) + body + m.group(3), text, count=1))
+
+
+def cell(s: str) -> str:
+    return str(s).replace("|", "\\|").replace("\n", " ")
+
+
+# ---------------------------------------------------------------- the catalogue
+def repository_files() -> list[str]:
+    try:
+        out = subprocess.run(
+            ["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout
+        files = [f for f in out.splitlines() if f and (ROOT / f).is_file()]
+    except (OSError, subprocess.CalledProcessError):
+        files = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
+                 if p.is_file() and ".git" not in p.parts]
+    return sorted(set(files))
+
+
+def glob_re(pattern: str) -> re.Pattern:
+    out = ""
+    i = 0
+    while i < len(pattern):
+        if pattern.startswith("**", i):
+            out += ".*"
+            i += 2
+        elif pattern[i] == "*":
+            out += "[^/]*"
+            i += 1
+        else:
+            out += re.escape(pattern[i])
+            i += 1
+    return re.compile(rf"^{out}$")
+
+
+def build_status() -> None:
+    cat = tomllib.loads(read("catalogue.toml"))
+    files = repository_files()
+    entries = {e["path"]: e for e in cat.get("file", [])}
+    groups = [(g, glob_re(g["pattern"])) for g in cat.get("group", [])]
+    counts = {g["pattern"]: 0 for g, _ in groups}
+    for path in entries:
+        if not (ROOT / path).is_file():
+            PROBLEMS.append(f"catalogue.toml lists {path}, which does not exist")
+    for f in files:
+        if f in entries:
+            continue
+        for g, rx in groups:
+            if rx.match(f):
+                counts[g["pattern"]] += 1
+                break
+        else:
+            PROBLEMS.append(f"{f} is not in catalogue.toml")
+    for pattern, n in counts.items():
+        if n == 0:
+            PROBLEMS.append(f"catalogue.toml group {pattern} matches no file")
+
+    lines = []
+    for section in cat["catalogue"]["sections"]:
+        rows = [e for e in cat.get("file", []) if e["section"] == section]
+        grps = [g for g, _ in groups if g["section"] == section]
+        if not rows and not grps:
+            continue
+        lines += [f"### {section}", "", "| File | Class | Status | Hands | Added |", "|---|---|---|---|---|"]
+        for e in rows:
+            hands = e.get("hands", "")
+            if e.get("origin"):
+                hands += f". *Content:* {e['origin']}"
+            lines.append(f"| `{cell(e['path'])}` | {cell(e['class'])} | {cell(e['status'])} | "
+                         f"{cell(hands)} | {cell(e.get('added', ''))} |")
+        for g in grps:
+            n = counts[g["pattern"]]
+            lines.append(f"| `{cell(g['pattern'])}` ({n} file{'s' if n != 1 else ''}) | "
+                         f"{cell(g['class'])} | {cell(g['status'])} | | |")
+        lines.append("")
+    total = len(files)
+    lines.append(f"*{total} files; every one is listed above, individually or under a pattern.*")
+    lines.append("")
+    splice("STATUS.md", "catalogue", "\n".join(lines))
+
+
+# ---------------------------------------------------------- the witness tables
+def build_conspectus() -> None:
+    d = json.loads(read("texts/passio-minor/witness-concordance.json"))
+    W = d["witnesses"]
+    em = [w for w in W if w["emmerich"]]
+    order = ["Sg", "V", "M¹", "M²", "Ad", "W", "P"]
+    em.sort(key=lambda w: order.index(w["emmerich"]["siglum"]))
+    rep = d["repertory"]
+    out = [
+        "# Passio minor — conspectus siglorum",
+        "",
+        "<!-- Generated by tools/build_dossier.py from witness-concordance.json. Edit that file, not this one. -->",
+        "",
+        f"The witnesses of the *Passio minor* (BHL 4660) under every description this archive "
+        f"holds: Emmerich's apparatus (1896) [@emmerich1896, p. 2] and the current repertory "
+        f"[@{rep['key']}], checked {rep['checked']}.",
+        "",
+        "**Sigla.** " + d["sigla_policy"],
+        "",
+        "## The seven witnesses Emmerich collated",
+        "",
+        "| Emmerich | As Emmerich describes it | As the repertory lists it | Differences | What settles it |",
+        "|---|---|---|---|---|",
+    ]
+    for w in em:
+        e = w["emmerich"]
+        mine = f"{e['shelfmark']}, {e['locus']}, {e['date']}"
+        theirs = f"{w['repository']}, {w['shelfmark']}, {w['locus']}, {w['date']}"
+        diffs = "; ".join(w["differences"]) or "none"
+        if w.get("identification") and w["identification"] != "secure":
+            diffs += f" (identification {w['identification']})"
+        out.append(f"| **{e['siglum']}** | {cell(mine)} | {cell(theirs)} | {cell(diffs)} | {cell(w['settle'] or '—')} |")
+    n_diff = sum(1 for w in em if w["differences"])
+    out += [
+        "",
+        f"**{n_diff} of {len(em)}** of Emmerich's witnesses differ from the repertory in "
+        "shelfmark, foliation or date. None of the differences is resolved by preference here; "
+        "the last column names the record that settles each.",
+        "",
+        "## All nineteen, with the sigla in circulation",
+        "",
+        "| ID | Repository and shelfmark | Locus | Date | Emmerich | Multilingual dossier | Levison | Access |",
+        "|---|---|---|---|---|---|---|---|",
+    ]
+    for w in W:
+        acc = " · ".join(f"[{a['kind']}]({a['url']})" for a in w["access"]) or "—"
+        out.append(
+            f"| {w['id']} | {cell(w['repository'])}, **{cell(w['shelfmark'])}** | {cell(w['locus'])} | "
+            f"{cell(w['date'])} | {w['emmerich']['siglum'] if w['emmerich'] else '—'} | "
+            f"{w['multilingual_siglum'] or '—'} | {w['levison_siglum'] or '—'} | {acc} |"
+        )
+    out += ["", "**Access.** " + d["access_policy"], ""]
+    notes = [w for w in W if w.get("note")]
+    if notes:
+        out += ["**Notes.**", ""] + [f"- {w['id']} — {w['note']}" for w in notes] + [""]
+    emit("texts/passio-minor/conspectus-siglorum.md", "\n".join(out))
+
+
+# ---------------------------------------------------- the citation concordance
+def build_citation_concordance() -> None:
+    rows = list(csv.DictReader(io.StringIO(read("scholarship/citation-concordance.csv"))))
+    total = sum(int(r["uses_in_report"]) for r in rows)
+    by_conf: dict[str, int] = {}
+    for r in rows:
+        by_conf[r["confidence"]] = by_conf.get(r["confidence"], 0) + int(r["uses_in_report"])
+    summary = ", ".join(f"{n} {k}" for k, n in sorted(by_conf.items(), key=lambda kv: -kv[1]))
+    out = [
+        "# Citation concordance — the research report's chat-export markers",
+        "",
+        "<!-- Generated by tools/build_dossier.py from citation-concordance.csv. Edit that file, not this one. -->",
+        "",
+        "The [research report](research-report.md) was deposited with its citations in the "
+        "export format of the chat that produced it: markers that named pages by their place in "
+        "that session (\"turn 22, view 0\") and resolved nowhere outside it. On 10 December 2026 "
+        f"each of its {total} markers was replaced by a key in [references.bib](references.bib). "
+        "This table records how, so that every replacement can be checked.",
+        "",
+        f"By uses in the report: {summary}.",
+        "",
+        "- **verified** — the source was opened on 10 December 2026 and carries the claims cited to it.",
+        "- **by content** — the claims match the source, and the multilingual dossier cites the same "
+        "address for the same claims; the page itself was not re-read for every claim.",
+        "- **by description** — a private document of the compiler's, identified by the report's own "
+        "description of it.",
+        "- **unresolved** — the page was not recorded. Its claims are re-anchored to a source in hand "
+        "where one exists, and otherwise marked in the report as *source not recovered*.",
+        "",
+        "| Marker | Uses | Resolved to | Confidence | Basis |",
+        "|---|---|---|---|---|",
+    ]
+    for r in rows:
+        target = r["resolved_to"]
+        target = f"`{target}`" if re.fullmatch(r"[a-z][\w:-]*", target) else target
+        out.append(f"| `{r['handle']}` | {r['uses_in_report']} | {target} | {r['confidence']} | {cell(r['basis'])} |")
+    out.append("")
+    emit("scholarship/citation-concordance.md", "\n".join(out))
+
+
+# ------------------------------------------------------- the discrepancy ledger
+def build_scorecard() -> None:
+    text = read("family/discrepancies.md")
+    items = re.findall(r"^## (D-\d\d) · (.+?) — (.+)$", text, re.M)
+    if not items:
+        PROBLEMS.append("family/discrepancies.md: no D-xx headings found")
+        return
+    ids = [i for i, _, _ in items]
+    if len(ids) != len(set(ids)):
+        PROBLEMS.append("family/discrepancies.md: a D-xx ID is used twice")
+    order = ["open", "settled under the stipulation", "resolved", "partly resolved",
+             "reversed against this archive", "not an error"]
+    groups: dict[str, list[str]] = {}
+    for i, title, status in items:
+        groups.setdefault(status.strip(), []).append(i)
+    for status in groups:
+        if status not in order:
+            PROBLEMS.append(f"family/discrepancies.md: unknown status '{status}'")
+    lines = ["| Status | Items |", "|---|---|"]
+    for status in order:
+        if status in groups:
+            lines.append(f"| {status} | {', '.join(groups[status])} |")
+    lines.append("")
+    splice("family/discrepancies.md", "scorecard", "\n".join(lines))
+
+
+# ------------------------------------------------------------- the site's data
+def check_site_data() -> None:
+    src = ROOT / "texts/passio-minor/collation/data"
+    dst = ROOT / "docs/data"
+    names = sorted(p.name for p in src.iterdir() if p.is_file())
+    if sorted(p.name for p in dst.iterdir() if p.is_file()) != names:
+        PROBLEMS.append("docs/data/ and texts/passio-minor/collation/data/ hold different files")
+    for n in names:
+        a, b = (src / n).read_bytes(), (dst / n).read_bytes() if (dst / n).exists() else None
+        if a != b:
+            if CHECK:
+                PROBLEMS.append(f"docs/data/{n} differs from its master in collation/data/")
+            else:
+                (dst / n).write_bytes(a)
+                WRITTEN.append(f"docs/data/{n}")
+
+
+build_citation_concordance()
+build_conspectus()
+build_scorecard()
+check_site_data()
+build_status()
+
+if PROBLEMS:
+    print("DOSSIER BUILD: " + ("drift found" if CHECK else "problems found"))
+    for p in PROBLEMS:
+        print("  - " + p)
+    sys.exit(1)
+if CHECK:
+    print("DOSSIER BUILD: every derived file matches its master, and every file is catalogued.")
+else:
+    print("DOSSIER BUILD: wrote " + (", ".join(WRITTEN) if WRITTEN else "nothing (already current)"))

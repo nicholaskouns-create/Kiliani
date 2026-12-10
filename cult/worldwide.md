@@ -33,34 +33,35 @@ source in the research behind this file.
 
 ## Papal references
 
-### Benedict XVI, Erfurt, 24 September 2011 — read carefully
-
-Two different texts circulate and the archive's earlier bibliography conflated
-them.
+### Benedict XVI, Erfurt, 24 September 2011
 
 **The official vatican.va text** names Kilian among the Erfurt patrons: **[A]**
+[@benedictxvi2011]
 
 > the patron saints of the Diocese of Erfurt: Saint Elizabeth of Thuringia,
 > Saint Boniface and Saint Kilian
+
+and, in the next lines, as an itinerant missionary from Ireland who worked in
+Thuringia before the Anglo-Saxon missionaries and died a martyr at Würzburg with
+two companions, after criticising the moral misconduct of the duke who resided
+there. The German original calls him *ein Wandermissionar aus Irland*; the
+English, Italian, Spanish, Portuguese and Polish pages carry the same sentence,
+and so does the Holy See Press Office bulletin of the day **[A]**
+[@pressoffice2011-0553]. Checked 10 December 2026.
 
 and later:
 
 > Like Saints Kilian, Boniface, Adelar, Eoban and Elizabeth of Thuringia, we want
 > to engage with our fellow citizens…
 
-**The provisional text released through Vatican Radio** adds the fuller sentence:
+The substantive claims — Irish origin, Thuringia, two companions, martyrdom at
+Würzburg — can therefore be cited to the final homily itself. An October 2026
+entry here held that only Vatican Radio's provisional text [@radiovaticana2011]
+carried the fuller sentence and that the official text did not; the official
+pages show the sentence, and that entry is withdrawn. The change is recorded in
+[../recensions/CHANGES.md](../recensions/CHANGES.md).
 
-> Even before the Anglo-Saxon missionaries, Saint Kilian, an itinerant missionary
-> from Ireland, was at work in Thuringia. Together with two companions he died in
-> Würzburg as a martyr…
-
-**This archive previously attributed that fuller sentence to the official text in
-seven languages.** It belongs to the **provisional** text. The correction matters
-because the fuller sentence is the one that carries the substantive claims —
-Irish origin, Thuringia, two companions, martyrdom at Würzburg — and those should
-be cited to Vatican Radio's provisional release, not to the final homily.
-
-Either way, the homily **receives** the devotional tradition. It pronounces on
+Even so, the homily **receives** the devotional tradition. It pronounces on
 nothing: not the dating of the *Passiones*, not the Roman journey, not the year
 689, not Geilana's guilt.
 
