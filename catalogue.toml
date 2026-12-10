@@ -220,6 +220,15 @@ commit = "ca09683"
 sources = ["emmerich1896"]
 
 [[file]]
+path = "texts/passio-minor/collation/boniface-discovery-and-raising.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Working comparison of the Boniface mediation clause across the short Passion and Vatican abbreviations; image readings and apparatus evidence distinguished."
+hands = "N. S. Kouns (research programme) / ChatGPT (collation)"
+added = "2026-12-10"
+sources = ["levison1910"]
+
+[[file]]
 path = "texts/passio-maior/README.md"
 section = "Volume I · Texts"
 class = "E4"
@@ -803,10 +812,24 @@ commit = "—"
 path = "docs/vatican.html"
 section = "Site"
 class = "site"
-status = "Vatican manuscript gallery, seven original captures across four codices; offline reader and source registers."
+status = "Vatican manuscript gallery, seven original captures, offline reader, and 23 linked full-size folios across four codices."
 hands = "N. S. Kouns (archive) / ChatGPT (implementation)"
 added = "2026-12-10"
 commit = "—"
+
+[[file]]
+path = ".github/workflows/share-metadata-once.yml"
+section = "Infrastructure"
+class = "tool"
+status = "One-off workflow for page share metadata."
+added = "2026-12-10"
+
+[[file]]
+path = "scripts/share_metadata.py"
+section = "Infrastructure"
+class = "tool"
+status = "Helper for page share-card and favicon metadata."
+added = "2026-12-10"
 
 [[group]]
 pattern = "texts/passio-minor/collation/data/*"

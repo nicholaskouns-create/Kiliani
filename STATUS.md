@@ -72,6 +72,7 @@ where no author was recorded, it says that too.
 | `texts/passio-minor/collation/make_plate.py` | tool | Regenerates the collation figure. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/passio_minor_collation.png` | E4 | The collation figure. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/emmerich-chapter-15.md` | E4 | The closing chapter as Emmerich prints it, with its apparatus; supplies what the archive's text lacked. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
+| `texts/passio-minor/collation/boniface-discovery-and-raising.md` | E4 | Working comparison of the Boniface mediation clause across the short Passion and Vatican abbreviations; image readings and apparatus evidence distinguished. | N. S. Kouns (research programme) / ChatGPT (collation) | 2026-12-10 |
 | `texts/passio-maior/README.md` | E4 | The maior: date, attribution, what it adds to the minor. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-maior/modern-conflated-recension-la-en.md` | **E3** | ⚠ **Modern conflation.** Not the medieval *maior*. Not citable as a tenth-century source. | N. S. Kouns, Claude (Anthropic). *Content:* The compiler's bilingual maior PDF, kept with its label (see references.bib: kouns-maior-bilingual). | 2026-10-26 |
 | `texts/passio-maior/CONFLATION-NOTICE.md` | E4 | The diagnostic and the correct label. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
@@ -170,9 +171,9 @@ where no author was recorded, it says that too.
 | `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/family.html` | site | The companion volume as a page, under the FamilySearch stipulation. | Claude (Anthropic) | 2026-11-18 |
-| `docs/vatican.html` | site | Vatican manuscript gallery, seven original captures across four codices; offline reader and source registers. | N. S. Kouns (archive) / ChatGPT (implementation) | 2026-12-10 |
+| `docs/vatican.html` | site | Vatican manuscript gallery, seven original captures, offline reader, and 23 linked full-size folios across four codices. | N. S. Kouns (archive) / ChatGPT (implementation) | 2026-12-10 |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (31 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (34 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -193,8 +194,10 @@ where no author was recorded, it says that too.
 | `.github/workflows/boundaries.yml` | tool | CI: runs the boundary check on every push. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `.github/workflows/site.yml` | tool | CI: validates the site served from docs/. | Claude (Anthropic) | 2026-11-18 |
 | `.github/workflows/dossier.yml` | tool | CI: fails if any generated table or copy has drifted from its master. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `.github/workflows/share-metadata-once.yml` | tool | One-off workflow for page share metadata. |  | 2026-12-10 |
+| `scripts/share_metadata.py` | tool | Helper for page share-card and favicon metadata. |  | 2026-12-10 |
 
-*190 files; every one is listed above, individually or under a pattern.*
+*196 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
