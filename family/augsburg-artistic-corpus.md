@@ -146,3 +146,7 @@ register, and the monograph is kept here as written so the difference is visible
 ## New identification leads (22 November 2026)
 
 Fifteen candidate artwork/title and artist assignments are transcribed from the uploaded *Killion Lineage of Sacred Craft* monograph in [the November 2026 source register](sources/three-uploaded-lineage-sources-2026-11-22.md). They are catalog leads; existing documented institutional object records and accessions retain their prior standing. No new title is promoted without an independent object identifier.
+
+## Lateral workshop genealogy · December 2026
+
+The documented artist network branches from Bartholomäus I to Lucas and Wolfgang, then from Wolfgang to Johann Baptist, Philipp and Bartholomäus II. Philipp's sons include Wolfgang Philipp and Jeremias I. Bartholomäus II's daughter by Rosina Warnberger married Jacob Wilhelm Heckenauer in 1694; his second marriage to Elisabeth Müller produced a son. See the [lateral pedigree and four-branch audit](sources/genealogy-audit-2026-12-10.md#supplement--lateral-augsburg-workshop-and-four-grandparent-continuity) for sources, the Heckenauer–Ittlingen search lead, and the family chronicle retrieval plan. The workshop relationships and artistic output do not establish a specific connection to Johannes Kilian of Ittlingen.

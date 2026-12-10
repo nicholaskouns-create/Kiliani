@@ -127,3 +127,7 @@ from a saint, it is true.
 ## Incoming research narratives — November 2026
 
 Three supplied modern lineage/artistic-output narratives are indexed in [the source report](sources/three-uploaded-lineage-sources-2026-11-22.md). They include earlier saint-descent, Clegwallabog, famine-immigration and unverified ancestor-identification claims. Those assertions remain source readings, not changes to this archive's genealogical status.
+
+## Expanded family network — 10 December 2026
+
+The [lateral Augsburg workshop and four-grandparent continuity supplement](sources/genealogy-audit-2026-12-10.md#supplement--lateral-augsburg-workshop-and-four-grandparent-continuity) preserves the supplied Kouns, Unrue/Deboard, Killion and Hill/Reynolds branches, the documented engraver siblings and collateral marriages, the Heckenauer lead, competing dates and the archive retrieval targets. The existing FamilySearch stipulation remains distinct from independent documentary closure. The [family web page](../docs/family.html#lateral-workshop) presents the same expanded network.

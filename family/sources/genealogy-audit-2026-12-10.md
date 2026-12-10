@@ -71,3 +71,67 @@ The nearest high-value records are those Kentucky certificates and the two Virgi
 - The reported “Broedluce” hint is kept as a search variant to check against the source image. The family used Broadus; that does not by itself prove which characters appear in the indexed record.
 
 **Scope of this check.** Public obituaries, the archive’s family papers as summarized in its existing files, the church finding aid and contact notice, historical institutions’ records, the public FamilySearch summary, and selected private Drive and Gmail material were consulted where accessible. The underlying census, marriage, cemetery and church images listed only in the supplied summary were not treated as inspected. Google Photos and Google Keep were not inspected in this pass. Private correspondence and living relatives’ details are not part of this public file.
+
+## Supplement · lateral Augsburg workshop and four-grandparent continuity
+
+This supplement records the compiler's supplied pedigree and the December 10 comparative review. It retains the existing FamilySearch stipulation as the family's working pedigree while distinguishing independent evidence for individual parent–child links. Dates and associations supplied by the family are preserved as readings, not silently substituted into the earlier ledgers.
+
+### Augsburg: collateral relationships, not a single ancestral spine
+
+The [Lucas](https://www.deutsche-biographie.de/sfz40939.html), [Wolfgang](https://www.deutsche-biographie.de/sfz40945.html), [Philipp](https://www.deutsche-biographie.de/sfz40942.html) and [Bartholomäus II](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) entries in Neue Deutsche Biographie establish the core workshop pedigree.
+
+```text
+Hans Kilian (1516–1583), supplied candidate; identity unresolved
+  ? Bartholomäus I (1548–1587/88), goldsmith, × Maria Pfeyffelmann
+    ├─ Lucas (1579–1637), engraver; 13 children predeceased him
+    └─ Wolfgang (1581–1662), engraver, × Susanne Endres (1611)
+       ├─ Johann Baptist (1623–1697), goldsmith
+       ├─ Philipp (1628–1693), engraver, × Susanne Lotter (1651)
+       │  ├─ Wolfgang Philipp (1654–1732)
+       │  └─ Jeremias I (1665–1730)
+       └─ Bartholomäus II (1630–1696), engraver
+          ├─ daughter of Rosina Warnberger, married J. W. Heckenauer (1694)
+          └─ son of Elisabeth Müller (second marriage, 1679)
+
+  ? Augsburg / Ittlingen connection (no parent assigned)
+  Johannes Kilian (1689–1742) × Maria Regina Elizabeth Heckenenauer
+    └─ Johann Michael Kilian (reported baptism 12 Sep 1732, Ittlingen)
+       ? William Killion (c.1768–1850)
+          └─ John J. Killion (1813–1890)
+             └─ Arthur Killion (1848–1920)
+                └─ Alexander Killion (1885–1961)
+                   └─ Anna Rose Killion (1931–2015)
+                      └─ Nicholas Shane Kouns (b.1965)
+```
+
+The Augsburg tree is selective: Wolfgang reportedly had fifteen children, Philipp twelve, and Bartholomäus II two. The American chain is the family reconstruction; question marks flag the Augsburg–Ittlingen and Johann Michael–William links as independently unclosed. The other American edges have differing evidence grades described below. Lucas and Wolfgang were brothers; their children would be first cousins, but Lucas's children reportedly died before him. Do not restore the conflated Hans entry to the working pedigree: the [public FamilySearch Bartholomäus profile](https://ancestors.familysearch.org/en/L7F1-1VF/bartholomaus-kilian-the-elder-1548-1588) instead names Hans Johannes Klein and Margretha Beclereich. The prior review reported a 1952 transcription naming Hans and Ursula; its precise citation and original record have not been recovered in this supplement. The supplied 1583 death dates are not resolved.
+
+**Heckenauer.** NDB identifies an unnamed daughter of Bartholomäus II by his first wife Rosina Warnberger (married 30 July 1657); the daughter married Jacob Wilhelm Heckenauer in 1694. His second wife Elisabeth Müller married him 2 October 1679 and bore a son. The [Ittlingen family profile LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) reports Maria Regina Elizabeth Heckenenauer as Johann Michael's mother. This repeated pair of surnames is a targeted search lead, not a finding of kinship. The reported approximate 1693 birth of Maria Regina precedes the 1694 marriage; neither her parentage nor that date is established. Search baptism, marriage, burial, sponsors and collateral households. NDB's placement of Johann Baptist as Philipp's brother is retained even where other catalogues differ.
+
+**Migration.** A [passenger-name index](https://galliagenealogy.com/Immigration/passenger_karc-kim.htm) lists Michael Kilian with Dragon and 1749. The original oath or passenger-list image has not been inspected, and there were multiple Dragon voyages in that year; match the individual, voyage, age and later household before assigning an exact arrival date or an NC/PA route. Andreas Kilian is a separate identity. The [Pennsylvania State Archives guide](https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/ships-passenger-lists) identifies the available list classes. A competing Scalf narrative reported in the preceding discussion inserts John Killion (1758–1816) between Michel and William (1768): the proposed father would be approximately ten at William's birth. Locate the exact passage and pension record rather than adopting that sequence. The [Scalf chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm) does explicitly identify William as John J.'s father, Arthur as John J.'s son, the 29 May 1846 Claiborne County marriage to Matilda Lanham, and the 1849 migration to Laurel County. It does not settle Matilda versus Martha or Arthur-to-Alexander. It also identifies a separate Alexander born 1853, not the Alexander born circa 1885.
+
+### Four grandparent branches: supplied reconstruction
+
+| Branch | Generations or associated couples, newest to oldest | Evidence / next check |
+|---|---|---|
+| Kouns | Donald Ray (1932–2003); Edgar K. (1902–1967); George W. (1863–1939 in supplied narrative; 1952 under existing stipulation); Christian (1815–1870); John Lamp (1780–1851 proposed); Christian (1759–1837) × Anna Catherine Lamp; Balthasar Koontz (c.1732/35–1835) | [Christian Kouns family Bible discussion](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html) and [Lawrence Register](https://lawrencecountyohio.com/christian-kouns/) report Andrew P. Kouns's Bible and associated records. Check its original pages, George's death, John Lamp's 1850 household and burial, and Balthasar's parentage. |
+| Unrue / Deboard | Evelyn Alma Unrue (1907–1996); Edward E. Unrue (1872–1940) × Martha Ann Deboard (1878–1952); earlier candidates Joseph Deboard (c.1788–1866) × Martha Prince, and James DeBord (reported baptism 14 Oct 1666, Berwick-upon-Tweed) | Intermediate generations are not supplied in this summary; see the earlier audit above. [Berwick baptism derivative](https://www.toniasroots.net/genealogy/getperson.php?personID=I1743&tree=T1) names a father James, soldier, but has conflicting birth-year fields. [Another compiled entry](https://ancestryhouse.com/getperson.php?personID=I7672&tree=Tree1) indexes a 1685 London apprenticeship bound for Jamaica; it does not establish presence in Virginia by 1685. Confirm original parish and migration records, then connect colonial and Kentucky households. |
+| Killion | Anna Rose (1931–2015); Alexander (1885–1961); Arthur (1848–1920); John J. (1813–1890) × Matilda/Martha Lanham; William (c.1768–1850); Johann Michael (1732); Johannes (1689–1742) | [Anna's obituary](https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068) names Alex and Elizabeth Hill as parents and Donald as husband. Scalf corroborates William–John J.–Arthur as a published account. Obtain Arthur–Alexander parent-naming records and William's parentage; preserve the FamilySearch stipulation separately. |
+| Hill / Reynolds | Edna Elizabeth Hill (1895–1973); John Patterson Hill (1849–1923) × Ann Elizabeth Reynolds (1856–1944) | See [Reynolds–Hill family papers](../reynolds-hill-branch.md). Preserve Edna Elizabeth as the stipulated reading and check the underlying marriage, census and death record. |
+
+The modern endpoint supplied is Nicholas Shane Kouns (b. 1965, Danville, Kentucky), child of Donald Ray Kouns and Anna Rose Killion. The four grandparents in the family reconstruction are Edgar Kouns, Evelyn Alma Unrue, Alexander Killion and Edna Elizabeth Hill. The published obituary establishes the maternal grandparent names in short form. Living relatives' additional personal details are not duplicated in this public supplement.
+
+### Chronology and retrieval targets
+
+1666: reported Berwick baptism; 1732: reported Ittlingen baptism; 1749: indexed Dragon immigration lead; 1759: Christian Kouns's reported birth; 1846–49: Killion–Lanham marriage and migration; 1931–32: parental birth years; 1965: modern endpoint. These are dates of records or candidates, not a claim of an unbroken 299-year descent from the Berwick individual. The proposed Hans endpoint is 449 years before 1965.
+
+| Repository or work | Target |
+|---|---|
+| [Stadtarchiv Augsburg](https://www.augsburg.de/kultur/stadtarchiv-augsburg/) (stadtarchiv@augsburg.de) | Citizenship, guild, church, estate and departure records for Kilian and Heckenauer collateral families, especially 1650–1720. |
+| Staats- und Stadtbibliothek Augsburg; [Stadtlexikon Kilian](https://www.stadtlexikon-augsburg.de/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388) | Georg Christoph Kilian (1709–1781), manuscript *Kunst und Ehrengedächtnis des Kilian'schen Geschlechts*; Albert Hämmerle, *Die Augsburger Künstlerfamilie Kilian* (1922); Hämmerle's 1928 evangelical death-register publication. Request shelfmark, access and copies; the manuscript itself was not examined. |
+| [Ittlingen K 273](https://www.archion.de/de/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-baden/ittlingen/186190) | Baptism register spanning 1665–1811; baptism index 1665–1765. Inspect Johannes c.1689 and Johann Michael 1732, household names, origins and sponsors; seek marriage and burial records. |
+| Pennsylvania State Archives; [NARA](https://www.archives.gov/research) | Original Dragon oath lists; Revolutionary War pension and family declarations; Kentucky/Tennessee marriage, probate, household and death records. |
+| Berwick parish and Virginia archives | Original James DeBord baptism and independently connected immigration, probate and intermediate family records. |
+| [Killian/Killion Y-DNA project](https://www.familytreedna.com/groups/killian-killion/about/results) | Optional comparison of documented male-line Killion and German Kilian descendants. The compiler's own Y chromosome follows the paternal Kouns line, not the maternal Killion surname. Genetic evidence alone does not identify an exact historical parent. |
+
+No archive request was sent in this supplement. The original church images, passenger images, family chronicle and unresolved parentage certificates were not inspected. The cited biographical HTML and Scalf chapter were reopened for this upload; other references are retrieval leads or previously recorded sources.
