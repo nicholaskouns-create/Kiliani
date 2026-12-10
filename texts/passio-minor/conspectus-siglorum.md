@@ -4,7 +4,7 @@
 
 The witnesses of the *Passio minor* (BHL 4660) under every description this archive holds: Emmerich's apparatus (1896) [@emmerich1896, p. 2] and the current repertory [@gq-5445], checked 2026-12-10.
 
-**Sigla.** Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) are not yet recorded.
+**Sigla.** Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) were recorded on 10 December 2026 from the text layer of the archive.org scan of the 1910 volume: ten witnesses, 1a–1e and 2a–2c². He names further codices, an Admont copy among them, without sigla; their field stays empty.
 
 ## The seven witnesses Emmerich collated
 
@@ -24,20 +24,20 @@ The witnesses of the *Passio minor* (BHL 4660) under every description this arch
 
 | ID | Repository and shelfmark | Locus | Date | Emmerich | Multilingual dossier | Levison | Access |
 |---|---|---|---|---|---|---|---|
-| MS-01 | Wien, Österreichische Nationalbibliothek, **Cod. 552** | f. 107v–112r | s. ix med. | V | V² | — | [viewer](https://viewer.onb.ac.at/117986CF) |
-| MS-02 | St. Gallen, Stiftsbibliothek, **Cod. Sang. 566** | p. 212–219 | s. ix ex./x in. | Sg | S | — | [iiif](https://www.e-codices.unifr.ch/metadata/iiif/csg-0566/manifest.json) · [viewer](https://www.e-codices.ch/en/thumbs/csg/0566) |
-| MS-03 | Hannover, Gottfried Wilhelm Leibniz Bibliothek, **Ms I 189** | f. 1r–11r | s. x | — | H | — | [viewer](https://digitale-sammlungen.gwlb.de/resolve?id=1734041420) |
-| MS-04 | München, Bayerische Staatsbibliothek, **Clm 4585** | f. 115r–119r | s. x | M¹ | M² | — | [iiif](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00033096/manifest) · [viewer](https://daten.digitale-sammlungen.de/bsb00033096/image_237) |
-| MS-05 | Wien, Österreichische Nationalbibliothek, **Cod. 430** | f. 108r–111r | s. xi | — | V¹ | — | — |
+| MS-01 | Wien, Österreichische Nationalbibliothek, **Cod. 552** | f. 107v–112r | s. ix med. | V | V² | 1b | [viewer](https://viewer.onb.ac.at/117986CF) |
+| MS-02 | St. Gallen, Stiftsbibliothek, **Cod. Sang. 566** | p. 212–219 | s. ix ex./x in. | Sg | S | 2b | [iiif](https://www.e-codices.unifr.ch/metadata/iiif/csg-0566/manifest.json) · [viewer](https://www.e-codices.ch/en/thumbs/csg/0566) |
+| MS-03 | Hannover, Gottfried Wilhelm Leibniz Bibliothek, **Ms I 189** | f. 1r–11r | s. x | — | H | 1c | [viewer](https://digitale-sammlungen.gwlb.de/resolve?id=1734041420) |
+| MS-04 | München, Bayerische Staatsbibliothek, **Clm 4585** | f. 115r–119r | s. x | M¹ | M² | 1a | [iiif](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00033096/manifest) · [viewer](https://daten.digitale-sammlungen.de/bsb00033096/image_237) |
+| MS-05 | Wien, Österreichische Nationalbibliothek, **Cod. 430** | f. 108r–111r | s. xi | — | V¹ | 2c | — |
 | MS-06 | Würzburg, Universitätsbibliothek, **M.p.th.q. 64** | f. 304r–306v | s. xi | W | Wz | — | — |
 | MS-07 | Admont, Stiftsbibliothek, **Cod. 412** | f. 117v–120v | s. xii | Ad | A | — | [viewer](https://www.vhmml.org/readingRoom/view/10186) |
 | MS-08 | Bern, Burgerbibliothek, **Cod. 598** | f. 41v–42r | s. xii | — | Bn | — | — |
-| MS-09 | Einsiedeln, Stiftsbibliothek, **Codex 248** | p. 262–269 | s. xii | — | E | — | — |
-| MS-10 | München, Bayerische Staatsbibliothek, **Clm 332** | f. 67v–70r | s. xii | M² | M¹ | — | — |
-| MS-11 | St. Florian, Stiftsbibliothek, **Cod. XI 384** | f. 345v–346v | s. xii | — | Fl | — | — |
-| MS-12 | Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, **Ms. theol. lat. oct. 162** | f. 81v–84v | s. xiii | — | Be | — | — |
+| MS-09 | Einsiedeln, Stiftsbibliothek, **Codex 248** | p. 262–269 | s. xii | — | E | 2a | — |
+| MS-10 | München, Bayerische Staatsbibliothek, **Clm 332** | f. 67v–70r | s. xii | M² | M¹ | 2c¹ | — |
+| MS-11 | St. Florian, Stiftsbibliothek, **Cod. XI 384** | f. 345v–346v | s. xii | — | Fl | 2c² | — |
+| MS-12 | Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, **Ms. theol. lat. oct. 162** | f. 81v–84v | s. xiii | — | Be | 1d | — |
 | MS-13 | Pommersfelden, Graf von Schönborn'sche Schlossbibliothek, **Cod. 249 (2896)** | f. 36v (incomplete) | s. xiii | P | P | — | — |
-| MS-14 | Saint-Omer, Bibliothèque d'Agglomération, **ms. 716-7** | f. 34r–35r | s. xiii | — | O | — | [iiif](https://iiif.biblissima.fr/collections/manifest/bfe6dee4f7df3ce93bdd71ae0b68f4fafa0eede1) |
+| MS-14 | Saint-Omer, Bibliothèque d'Agglomération, **ms. 716-7** | f. 34r–35r | s. xiii | — | O | 1e | [iiif](https://iiif.biblissima.fr/collections/manifest/bfe6dee4f7df3ce93bdd71ae0b68f4fafa0eede1) |
 | MS-15 | Frankfurt am Main, Universitätsbibliothek, **Ms. Barth. 3** | f. 164r–166r | s. xiv | — | F | — | [viewer](https://sammlungen.ub.uni-frankfurt.de/msma/content/pageview/4478939) |
 | MS-16 | Lüneburg, Ratsbücherei, **Ms. Theol. 2° 36** | f. 96v–97v | s. xiv | — | L | — | — |
 | MS-17 | Trier, Stadtbibliothek, **HS 1161/463 4°** | f. 45r–47v | s. xiv | — | T² | — | — |
@@ -49,4 +49,6 @@ The witnesses of the *Passio minor* (BHL 4660) under every description this arch
 **Notes.**
 
 - MS-03 — Fulda, last quarter of the tenth century; the earliest surviving picture cycle of the legend; facsimile by Hahn (1988).
+- MS-09 — Levison (1910, p. 718, siglum 2a) gives p. 243–262, against the repertory's p. 262–269, as read from the scan's text layer; to be checked on the page image and against the Einsiedeln catalogue.
+- MS-10 — Levison (1910, p. 718, siglum 2c¹) prints Monacensis 332, s. XII, fol. 67v–70: the repertory's shelfmark and leaves, against Emmerich's Clm 4332. The BSB catalogue remains the record that settles it.
 - MS-18 — From St. Eucharius–St. Matthias, Trier.

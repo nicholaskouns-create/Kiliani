@@ -61,10 +61,10 @@ where no author was recorded, it says that too.
 | `texts/passio-minor/revised-reading-edition-notes-2026.md` | E4 | Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects). | N. S. Kouns | 2026-12-09 |
 | `texts/passio-minor/apparatus.md` | E4 | Eight notes; nn. 4, 6, 7, 8 flag defects. n. 8 now answered from Emmerich pp. 9–10; Levison still to read. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/witnesses.md` | E4 | Nineteen witnesses from the repertory with foliation; the earliest-witness question settled (Vienna 552). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-minor/witness-concordance.json` | E4 | **Master data** for the witnesses: repertory entry, Emmerich's siglum and description, the differences, access links as recorded. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `texts/passio-minor/witness-concordance.json` | E4 | **Master data** for the witnesses: repertory entry, Emmerich's siglum and description, Levison's sigla, the differences, access links as recorded. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/conspectus-siglorum.md` | E4 | Generated from witness-concordance.json: Emmerich's seven witnesses against the repertory; six differ in shelfmark, foliation or date. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/editions.md` | E4 | Printed editions and translations; both page ranges resolved (Levison 711–728 / 722–728; Emmerich 3–10). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-minor/verification-queue.md` | E4 | Open items; item 1 (read Levison against Emmerich, rebase the Latin) blocks the rest. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/verification-queue.md` | E4 | Open items; Levison's p. 728 readings recorded 10 December; the rebase of the Latin on Levison (item 1) still blocks the rest. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/collation/README.md` | E4 | Emmerich's apparatus made machine-readable: what it is, what it is not, the affinity signal and why it is not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/apparatus_verbatim.py` | E4 | **Primary datum**: 251 apparatus entries transcribed from the plates of Emmerich pp. 3–10. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/witnesses_data.py` | E4 | Emmerich's seven witnesses as he lists them, with the two IIIF manifests known so far. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
@@ -72,7 +72,7 @@ where no author was recorded, it says that too.
 | `texts/passio-minor/collation/make_plate.py` | tool | Regenerates the collation figure. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/passio_minor_collation.png` | E4 | The collation figure. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/emmerich-chapter-15.md` | E4 | The closing chapter as Emmerich prints it, with its apparatus; supplies what the archive's text lacked. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
-| `texts/passio-minor/collation/boniface-discovery-and-raising.md` | E4 | Working comparison of the Boniface mediation clause across the short Passion and Vatican abbreviations; image readings and apparatus evidence distinguished. | N. S. Kouns (research programme) / ChatGPT (collation) | 2026-12-10 |
+| `texts/passio-minor/collation/boniface-discovery-and-raising.md` | E4 | Working comparison of the Boniface mediation clause across the short Passion and Vatican abbreviations; image readings and apparatus evidence distinguished. | N. S. Kouns (research programme) / ChatGPT (collation); Claude (Anthropic) | 2026-12-10 |
 | `texts/passio-maior/README.md` | E4 | The maior: date, attribution, what it adds to the minor. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-maior/modern-conflated-recension-la-en.md` | **E3** | ⚠ **Modern conflation.** Not the medieval *maior*. Not citable as a tenth-century source. | N. S. Kouns, Claude (Anthropic). *Content:* The compiler's bilingual maior PDF, kept with its label (see references.bib: kouns-maior-bilingual). | 2026-10-26 |
 | `texts/passio-maior/CONFLATION-NOTICE.md` | E4 | The diagnostic and the correct label. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
@@ -125,7 +125,7 @@ where no author was recorded, it says that too.
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
-| `family/sources/genealogy-audit-2026-12-10.md` | E6 | Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records. | N. S. Kouns (research) / ChatGPT (audit) | 2026-12-10 |
+| `family/sources/genealogy-audit-2026-12-10.md` | E6 | Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records. | N. S. Kouns (research) / ChatGPT (audit); Claude (Anthropic) | 2026-12-10 |
 | `family/README.md` | E4 | **States the claim boundary** and the companion-volume status. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/CITATION.cff` | — | Machine-readable citation for the companion volume. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `family/maternal-killion-line.md` | **E6** | Graded. The Atlantic hinge closed under the FamilySearch stipulation; the link from the Augsburg family to Johannes Killian (1689–1742) unestablished. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |

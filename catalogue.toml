@@ -119,11 +119,11 @@ sources = ["gq-5445"]
 path = "texts/passio-minor/witness-concordance.json"
 section = "Volume I · Texts"
 class = "E4"
-status = "**Master data** for the witnesses: repertory entry, Emmerich's siglum and description, the differences, access links as recorded."
+status = "**Master data** for the witnesses: repertory entry, Emmerich's siglum and description, Levison's sigla, the differences, access links as recorded."
 hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-10"
 commit = "—"
-sources = ["gq-5445", "emmerich1896"]
+sources = ["gq-5445", "emmerich1896", "levison1910"]
 
 [[file]]
 path = "texts/passio-minor/conspectus-siglorum.md"
@@ -148,7 +148,7 @@ sources = ["levison1910", "emmerich1896"]
 path = "texts/passio-minor/verification-queue.md"
 section = "Volume I · Texts"
 class = "E4"
-status = "Open items; item 1 (read Levison against Emmerich, rebase the Latin) blocks the rest."
+status = "Open items; Levison's p. 728 readings recorded 10 December; the rebase of the Latin on Levison (item 1) still blocks the rest."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-10-26"
 commit = "3a446ed"
@@ -224,7 +224,7 @@ path = "texts/passio-minor/collation/boniface-discovery-and-raising.md"
 section = "Volume I · Texts"
 class = "E4"
 status = "Working comparison of the Boniface mediation clause across the short Passion and Vatican abbreviations; image readings and apparatus evidence distinguished."
-hands = "N. S. Kouns (research programme) / ChatGPT (collation)"
+hands = "N. S. Kouns (research programme) / ChatGPT (collation); Claude (Anthropic)"
 added = "2026-12-10"
 sources = ["levison1910"]
 
@@ -478,7 +478,7 @@ path = "family/sources/genealogy-audit-2026-12-10.md"
 section = "Volume II · Family (companion)"
 class = "E6"
 status = "Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records."
-hands = "N. S. Kouns (research) / ChatGPT (audit)"
+hands = "N. S. Kouns (research) / ChatGPT (audit); Claude (Anthropic)"
 added = "2026-12-10"
 
 [[file]]

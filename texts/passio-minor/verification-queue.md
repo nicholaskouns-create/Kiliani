@@ -20,12 +20,21 @@ everything this archive's sentence lacks: *mediante Bonifacio archiepiscopo*,
 *primo Wirciburgensium episcopo*, *de tumulo honorifice sublati sunt* and
 *regnante Pippino primo Orientalium Francorum rege*. What remains:
 
-- [ ] **Read Levison's p. 728 against Emmerich's pp. 9–10.** The secondhand
-      fragment of Levison already differs from Emmerich in *sublevati* /
-      *sublati*, *Bonifatio* / *Bonifacio* and *Wirziburegensium* /
-      *Wirciburgensium*. Record which readings Levison prints and whether he
-      prints a doxology; Emmerich's text ends at *feliciter*, with *Per Domin.
-      etc.* only in M².
+- [x] **Read Levison's p. 728 against Emmerich's pp. 9–10.** Read on
+      10 December 2026 from the text layer of the
+      [archive.org scan](https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up);
+      each reading is to be confirmed on the page image. Levison prints
+      *sublevati sunt* (Emmerich *sublati*); *mediante Bonifatio* (Emmerich
+      *Bonifacio*; note f gives *Bonifatio* to one codex and *Bonifacio* to the
+      rest, with 1b's phrase in a second hand over an erasure); and
+      *Wirziburcgensium* (Emmerich *Wirciburgensium*; note h follows 2b, with
+      *c* on an erasure). None of note h's variants has a *-bureg-* form, so
+      the secondhand *Wirziburegensium* was *c* misread as *e*. His text ends
+      *… rege feliciter* and the *Explicit passio sanctorum martyrum Kiliani et
+      sociorum eius*; the *Amen* doxology follows only as one codex's text in
+      place of *regnante — feliciter* (siglum 1c or 1e, to be read on the
+      image). Emmerich's text ends at *feliciter*, with *Per Domin. etc.* only
+      in M².
 - [ ] **Rebase the Latin of [reading-text-la-en.md](reading-text-la-en.md) on
       Levison's text**, keeping Emmerich's parsed apparatus beside it, and close
       the four marked defects in the course of it:
@@ -127,8 +136,12 @@ Kept so the corrections are not silently absorbed. Detail in
       M.p.th.f. 64 against M.p.th.q. 64, among them. Each difference and the
       record that settles it is in the
       [conspectus siglorum](conspectus-siglorum.md).
-- [ ] Record Levison's sigla (pp. 717–719) in
-      [witness-concordance.json](witness-concordance.json).
+- [x] Record Levison's sigla (pp. 717–719) in
+      [witness-concordance.json](witness-concordance.json). Done 10 December
+      2026 from the scan's text layer: ten witnesses, 1a–1e and 2a–2c²; further
+      codices, an Admont copy among them, are named without sigla. His 2c¹ is
+      Monacensis 332, fol. 67v–70, with the repertory's shelfmark and leaves
+      (MS-10).
 
 *Item 1 was rewritten in version 1.0 (10 December 2026) to state what remains
 after the 28 October evidence below; the earlier wording is in the repository
@@ -159,17 +172,23 @@ royal formula Levison's dating rests on, undivided.
 
 Three consequences, and one caution:
 
-- [ ] **Rewrite item 1 rather than ticking it.** What is needed from Levison is
+- [x] **Rewrite item 1 rather than ticking it.** What is needed from Levison is
       no longer *recover the sentence* but *check his readings against
       Emmerich's*. The two editions differ: *sublati* / *sublevati*, *Bonifacio*
-      / *Bonifatio*, *Wirciburgensium* / *Wirziburegensium*.
-- [ ] **The *Amen* doxology appears to be a witness-level variant.** Emmerich's
+      / *Bonifatio*, *Wirciburgensium* / *Wirziburegensium*. Item 1 was
+      rewritten in version 1.0; Levison's readings are recorded there
+      (10 December 2026), and his form is *Wirziburcgensium*.
+- [x] **The *Amen* doxology appears to be a witness-level variant.** Emmerich's
       text ends at *feliciter*; only **M²** carries a doxology, abbreviated *Per
-      Domin. etc.* On his evidence it is lectionary habit, not text. Confirm
-      against Levison.
-- [ ] **M² and Ad omit *a Burchardo — episcopo* entirely.** The clause making the
+      Domin. etc.* On his evidence it is lectionary habit, not text. Confirmed
+      against Levison on 10 December 2026: his text also ends at *feliciter*,
+      then the *Explicit*; the doxology he prints is one codex's replacement
+      ending (item 1).
+- [x] **M² and Ad omit *a Burchardo — episcopo* entirely.** The clause making the
       translation an act of diocesan foundation is absent from two witnesses.
-      That is worth a note in its own right.
+      That is worth a note in its own right. It now has one, with Levison's 2c
+      and 2c¹ beside Emmerich's M² and Ad:
+      [collation/boniface-discovery-and-raising.md](collation/boniface-discovery-and-raising.md).
 - ⚠ **Emmerich is not Levison.** Nothing here may be entered as a Levison
       reading. The 1910 edition remains the item.
 
