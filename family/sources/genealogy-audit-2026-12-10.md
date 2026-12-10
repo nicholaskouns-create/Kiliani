@@ -2,6 +2,17 @@
 
 This is an audited addendum to the family companion, not a new pedigree. It distinguishes (1) a source inspected for the particular claim, (2) a family or tree reconstruction backed by leads, and (3) a link still open. A hint, a tree entry, and a chart copying that tree are not three independent witnesses. The archive’s existing FamilySearch convention is retained, but a tree relationship does not by itself establish what an uninspected certificate or register says.
 
+## FamilySearch evidence supplied by the family
+
+The family reports reviewing original records in FamilySearch. The earlier audit grades what the reviewer inspected; it does not say the family only consulted online trees or that records it reviewed do not exist.
+
+The family’s saved FamilySearch views show Johannes Killian → Johann Killion → William Killion → John Killion → Arthur Killion → Alex Killion, and separately show the Augsburg sequence Bartholomäus → Wolfgang → Philipp. The two visible panels do not show a parent–child connector between Philipp and Johannes. The screenshots establish how the displayed pedigree was arranged, not what the underlying parish records say. They are not reproduced here.
+
+- **Johann Michael and William.** [LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) lists William among Johann Michael’s children and lists German baptism indexes plus a Pennsylvania baptism entry for **Maria Margaret**, not William. That Pennsylvania citation cannot itself establish who William’s father was.
+- **The Augsburg connection.** Ittlingen K 273 could identify Johannes’s household, occupation or origin. To test the specific claim that Philipp was his father, look for an Augsburg baptism around 1689 naming the parents and a later record tying that child to the adult in Ittlingen. [Augsburg St. Anna’s baptism register for 1651–1770](https://www.archion.de/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-augsburg/augsburg-st-anna/302165) is a concrete starting point, not evidence that this was the family’s parish.
+- **The Germanna connection.** The family’s supplied summary reports that [LTVT-7DS](https://www.familysearch.org/tree/person/details/LTVT-7DS) names Christoph rather than Georg Heinrich as Balthasar’s father. The current profile was not independently accessible in this review. Preserve both names as competing identifications pending a record, not as a resolved parentage.
+- **The medieval extension.** The older screenshot visibly marks the Clegwallabog generation as the end of that displayed line. It does not show descent from Saint Kilian, and an age or date inconsistency in a shared tree cannot on its own disprove a biological relationship.
+
 ## What can be anchored
 
 - **Recent maternal generation.** [Anna Rose Killion Kouns’s funeral-home obituary](https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068) names Alex and Elizabeth Hill Killion as her parents, gives Lancaster, Kentucky, as her birthplace and names Donald Ray Kouns as her husband. It gives Friday, June 19, 2015, as her death date. The family archive’s working form for Elizabeth is **Edna Elizabeth Hill** (FamilySearch G86V-5MT), not Edna Alice Reynolds. The obituary alone does not establish the full given name.
