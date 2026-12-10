@@ -1,12 +1,16 @@
 # Bibliography
 
+Every work below has a citation key in [references.bib](references.bib); the
+archive cites it as `[@key, locator]`.
+
 ---
 
 ## Editions of the Passio minor (BHL 4660)
 
 **Standard.** Wilhelm Levison, ed., *Passio Kiliani martyris Wirziburgensis*, in
 *Monumenta Germaniae Historica, Scriptores rerum Merovingicarum* 5 (Hannover,
-1910). Page range unresolved: 711–728 or 722–728. See
+1910) [@levison1910]: **711–728** for the whole section, including the
+introduction; **722–728** for the edited text. See
 [../texts/passio-minor/editions.md](../texts/passio-minor/editions.md).
 
 - Canisius, *Antiquae lectiones* 4/2 (Ingolstadt, 1603), 642–647.
@@ -14,8 +18,9 @@
 - *Acta Sanctorum*, Iulius, vol. 2 (Antwerp, 1721), 612–614. Whole dossier at
   Iulii II, 599–619.
 - Franz Emmerich, *Der heilige Kilian, Regionarbischof und Martyrer,
-  historisch-kritisch dargestellt* (Würzburg, 1896). Page range for the *minor*
-  unconfirmed.
+  historisch-kritisch dargestellt* (Würzburg, 1896) [@emmerich1896]: the *minor*
+  at **pp. 3–10**, confirmed; manuscripts at p. 2. The repertory spells the title
+  *Märtyrer*; confirm on the title page.
 - Corpus Corporum electronic text.
 
 ## Editions of the Passio maior (BHL 4661)
@@ -91,9 +96,17 @@ dedicated doctorate in the accessible international corpus.
   - "Die Reliquien der Heiligen Kilian, Kolonat und Totnan", *Mainfränkisches
     Jahrbuch* 73 (2021), 171–195. **Post-2015.** The authority on the relics; not
     yet read directly for this archive.
+- **L. K. Walter**, *St. Kilian: Schrifttumsverzeichnis zu Martyrium und Kult der
+  Frankenapostel und zur Gründung des Bistums Würzburg* (Würzburg, 1989;
+  supplement 1990) [@walter1989]. The bibliography of the subject.
+- **Dagmar Ó Riain-Raedel**, "St Kilian and the Irish Network in Early Carolingian
+  Europe", in *A Fantastic and Abstruse Latinity?* (2017), 31–53
+  [@oriainraedel2017]. **Post-2015.**
 - **Dorothea Klein**, "*Kiliani famina densare*. Literarisierung und
   Rehistorisierung eines Heiligenlebens", *Jahrbuch der Oswald von
-  Wolkenstein-Gesellschaft* 23 (2022), 240–261. **Post-2015.**
+  Wolkenstein-Gesellschaft* 23 (2022), 240–261. **Post-2015.** Cited in the
+  residency dossier as in *(V)erdichtete Leben* (Wiesbaden, 2022), same pages —
+  probably the same volume under its own title; confirm [@klein2022].
 - **A. Bigelmair**, *Die Gründung des Bistums Würzburg*, *Würzburger
   Diözesangeschichtsblätter* 2 (1934).
 - *Herbipolis Jubilans: 1200 Jahre Bistum Würzburg* (1952).
@@ -165,9 +178,10 @@ Liturgical offices, hymns and breviary lessons have not been catalogued.
 
 ## Holy See material
 
-**Benedict XVI**, homily at Erfurt, **24 September 2011**. Official Vatican text
-in German, English, Spanish, French, Italian, Polish and Portuguese. All seven
-versions carry the same substantive assertion:
+**Benedict XVI**, homily at Erfurt, **24 September 2011** [@benedictxvi2011].
+Official Vatican text in German, English, Spanish, French, Italian, Polish and
+Portuguese, and in the Press Office bulletin of the day
+[@pressoffice2011-0553]. The versions carry the same substantive assertion:
 
 > Before the Anglo-Saxon missionaries, Saint Kilian, an itinerant missionary from
 > Ireland, was active in Thuringia. Together with two companions, he died a
@@ -185,12 +199,13 @@ already established. Claims that a named pope canonised Kilian on a precise date
 should not be used without production of an authentic act, register entry or
 diplomatic edition.
 
-⚠ **Correction to an earlier state of this bibliography.** The sentence "Before
-the Anglo-Saxon missionaries, Saint Kilian, an itinerant missionary from
-Ireland…" was attributed here to the official vatican.va text in seven
-languages. It belongs to the **provisional text released through Vatican Radio**.
-The official text names Kilian among the Erfurt patrons but does not carry that
-sentence. See [../cult/worldwide.md](../cult/worldwide.md).
+The sentence stands in the **official** text: the German original on vatican.va
+calls Kilian *ein Wandermissionar aus Irland*, and the English, Italian, Spanish,
+Portuguese and Polish pages carry the same sentence (checked 10 December 2026).
+An October 2026 note here had assigned it to Vatican Radio's provisional text
+alone; that note is withdrawn, and the change is recorded in
+[../recensions/CHANGES.md](../recensions/CHANGES.md). See also
+[../cult/worldwide.md](../cult/worldwide.md).
 
 For the distinction between a manuscript held in the Vatican Library and a
 document issued by the Holy See, see

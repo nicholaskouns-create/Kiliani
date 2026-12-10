@@ -1,0 +1,842 @@
+# catalogue.toml — the master list behind STATUS.md.
+#
+# Every file in the repository is listed here, either by its own [[file]]
+# entry or by a [[group]] pattern. tools/build_dossier.py regenerates the
+# tables in STATUS.md from this file and fails if any file is missing.
+#
+# hands  — who committed or co-authored the file, from the repository history
+#          (Co-Authored-By trailers included), as of version 1.0
+# origin — who produced the content, where that differs from who deposited it
+# added  — date of the commit that first added the file (old path, if moved)
+
+[catalogue]
+version = "1.0.0"
+date = "2026-12-10"
+sections = ["Front matter", "Volume I · Texts", "Volume I · Recensions", "Volume I · Scholarship", "Volume I · Saints", "Volume I · Cult", "Volume II · Family (companion)", "Interpretive layer", "Devotional instruments", "Site", "Residency dossier", "Infrastructure"]
+
+[[file]]
+path = "README.md"
+section = "Front matter"
+class = "—"
+status = "Front page: what the collection asserts and does not, how it is arranged, how to cite it."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-25"
+commit = "ffc5106"
+
+[[file]]
+path = "STATUS.md"
+section = "Front matter"
+class = "—"
+status = "Editorial status of every file. Its tables are generated from catalogue.toml."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "catalogue.toml"
+section = "Front matter"
+class = "—"
+status = "The master list behind STATUS.md: class, status and responsibility for every file. The build fails if a file is missing from it."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "CITATION.cff"
+section = "Front matter"
+class = "—"
+status = "Machine-readable citation for version 1.0.0."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "LICENSE"
+section = "Front matter"
+class = "—"
+status = "All rights reserved for owned original material; earlier licences and third-party rights unaffected."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "texts/README.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "The two works, their dates, and the incipit test that separates a medieval witness from a modern assembly."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "texts/passio-minor/README.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Index of the Passio minor files."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "texts/passio-minor/reading-text-la-en.md"
+section = "Volume I · Texts"
+class = "**E2**"
+status = "Abridged reading text. **Not collated against Levison.** Four marked defects. Cite Levison, not this. Rebase on Levison is queue item 1."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+sources = ["levison1910"]
+
+[[file]]
+path = "texts/passio-minor/revised-reading-edition-notes-2026.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects)."
+hands = "N. S. Kouns"
+added = "2026-12-09"
+commit = "cd31b17"
+
+[[file]]
+path = "texts/passio-minor/apparatus.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Eight notes; nn. 4, 6, 7, 8 flag defects. n. 8 now answered from Emmerich pp. 9–10; Levison still to read."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "texts/passio-minor/witnesses.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Nineteen witnesses from the repertory with foliation; the earliest-witness question settled (Vienna 552)."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+sources = ["gq-5445"]
+
+[[file]]
+path = "texts/passio-minor/witness-concordance.json"
+section = "Volume I · Texts"
+class = "E4"
+status = "**Master data** for the witnesses: repertory entry, Emmerich's siglum and description, the differences, access links as recorded."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+sources = ["gq-5445", "emmerich1896"]
+
+[[file]]
+path = "texts/passio-minor/conspectus-siglorum.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Generated from witness-concordance.json: Emmerich's seven witnesses against the repertory; six differ in shelfmark, foliation or date."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "texts/passio-minor/editions.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Printed editions and translations; both page ranges resolved (Levison 711–728 / 722–728; Emmerich 3–10)."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+sources = ["levison1910", "emmerich1896"]
+
+[[file]]
+path = "texts/passio-minor/verification-queue.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Open items; item 1 (read Levison against Emmerich, rebase the Latin) blocks the rest."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "texts/passio-minor/collation/README.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Emmerich's apparatus made machine-readable: what it is, what it is not, the affinity signal and why it is not a stemma."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "ca09683"
+sources = ["emmerich1896"]
+
+[[file]]
+path = "texts/passio-minor/collation/apparatus_verbatim.py"
+section = "Volume I · Texts"
+class = "E4"
+status = "**Primary datum**: 251 apparatus entries transcribed from the plates of Emmerich pp. 3–10."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "ca09683"
+sources = ["emmerich1896"]
+
+[[file]]
+path = "texts/passio-minor/collation/witnesses_data.py"
+section = "Volume I · Texts"
+class = "E4"
+status = "Emmerich's seven witnesses as he lists them, with the two IIIF manifests known so far."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "ca09683"
+
+[[file]]
+path = "texts/passio-minor/collation/build_model.py"
+section = "Volume I · Texts"
+class = "tool"
+status = "Parser; regenerates collation/data/ from the verbatim entries."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "ca09683"
+
+[[file]]
+path = "texts/passio-minor/collation/make_plate.py"
+section = "Volume I · Texts"
+class = "tool"
+status = "Regenerates the collation figure."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "ca09683"
+
+[[file]]
+path = "texts/passio-minor/collation/passio_minor_collation.png"
+section = "Volume I · Texts"
+class = "E4"
+status = "The collation figure."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "ca09683"
+
+[[file]]
+path = "texts/passio-minor/collation/emmerich-chapter-15.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "The closing chapter as Emmerich prints it, with its apparatus; supplies what the archive's text lacked."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "ca09683"
+sources = ["emmerich1896"]
+
+[[file]]
+path = "texts/passio-maior/README.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "The maior: date, attribution, what it adds to the minor."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "texts/passio-maior/modern-conflated-recension-la-en.md"
+section = "Volume I · Texts"
+class = "**E3**"
+status = "⚠ **Modern conflation.** Not the medieval *maior*. Not citable as a tenth-century source."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "The compiler's bilingual maior PDF, kept with its label (see references.bib: kouns-maior-bilingual)."
+
+[[file]]
+path = "texts/passio-maior/CONFLATION-NOTICE.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "The diagnostic and the correct label."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "texts/passio-maior/witnesses.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "Authentic witnesses, none inspected."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+sources = ["gq-5446"]
+
+[[file]]
+path = "texts/passio-maior/editions.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "No modern critical edition exists."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+sources = ["gq-5446"]
+
+[[file]]
+path = "texts/passio-maior/verification-queue.md"
+section = "Volume I · Texts"
+class = "E4"
+status = "The route to a text of the authentic maior: Emmerich pp. 11–25 first, then Dublin NLI 19375."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "recensions/README.md"
+section = "Volume I · Recensions"
+class = "E4"
+status = "Why the first plate is kept unaltered; the three kinds of correction."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "recensions/01-source-plate.md"
+section = "Volume I · Recensions"
+class = "**E3**"
+status = "⚠ Superseded first state, **errors intact by design**."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "The compiler's private source plate (references.bib: kouns-plate-minor), kept verbatim."
+
+[[file]]
+path = "recensions/CHANGES.md"
+section = "Volume I · Recensions"
+class = "E4"
+status = "Complete change record with reasons, including version 1.0."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "scholarship/README.md"
+section = "Volume I · Scholarship"
+class = "E4"
+status = "Index of the secondary literature, with a responsibility line for each document."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "scholarship/research-report.md"
+section = "Volume I · Scholarship"
+class = "E5"
+status = "Current. The spine of the archive. Citations resolved to references.bib in version 1.0."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "Research report prepared at the compiler's request; its original citation markers are ChatGPT's export format (OpenAI). No author line recorded."
+sources = ["gq-5445", "gq-5446", "thornborough2015", "wendehorst1977", "benedictxvi2011"]
+
+[[file]]
+path = "scholarship/multilingual-dossier.txt"
+section = "Volume I · Scholarship"
+class = "E5"
+status = "Current. Its endnotes carry the URLs that resolve the research report's markers."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "Same research family as the report (ChatGPT export format, OpenAI); no author line recorded."
+
+[[file]]
+path = "scholarship/ecclesiastical-review.txt"
+section = "Volume I · Scholarship"
+class = "E5"
+status = "Kept as written. Contains two claims corrected elsewhere (Emmerich as the standard collation; the minor dated c. 730–752) — see the README caution. Not a published review; its 'Imprimatur recensionis' is the document's own colophon."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "Review prepared for the compiler in the style of Analecta Bollandiana, for private circulation. Author not recorded."
+
+[[file]]
+path = "scholarship/modern-archive-monograph.txt"
+section = "Volume I · Scholarship"
+class = "E5"
+status = "**Superseded** in its translations and its genealogy; kept as written."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "N. S. Kouns (title page)."
+
+[[file]]
+path = "scholarship/bibliography.md"
+section = "Volume I · Scholarship"
+class = "E4"
+status = "Current; every work keyed to references.bib."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "scholarship/references.bib"
+section = "Volume I · Scholarship"
+class = "E4"
+status = "**Master data** for citations: every `[@key]` in the archive resolves here."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "scholarship/citation-concordance.csv"
+section = "Volume I · Scholarship"
+class = "E4"
+status = "**Master data**: how each of the report's 109 chat-export markers was resolved, with basis and confidence."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "scholarship/citation-concordance.md"
+section = "Volume I · Scholarship"
+class = "E4"
+status = "Generated from citation-concordance.csv."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "scholarship/web-survey-2026-10.md"
+section = "Volume I · Scholarship"
+class = "E5"
+status = "Index of the October 2026 research pass: what it resolved, added, and could not do."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "saints/README.md"
+section = "Volume I · Saints"
+class = "E5"
+status = "The three saints named Kilian, and one who is not a saint."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "saints/kilian-of-aubigny.md"
+section = "Volume I · Saints"
+class = "E5"
+status = "The second saint, d. c. 670, feast 13 Nov. Conflation risk stated; no medieval conflation found."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "saints/cilline-of-iona.md"
+section = "Volume I · Saints"
+class = "E5"
+status = "Two Iona abbots; the Ó Cillín clerics who are not saints; the Trithemius origin of the Iona claim."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "cult/README.md"
+section = "Volume I · Cult"
+class = "E5"
+status = "Relics, churches, feast, manuscripts, pilgrimage; the cult is pre-congregational."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "cult/relics-and-pilgrimage.md"
+section = "Volume I · Cult"
+class = "E5"
+status = "Busts melted 1794, relics hidden 1795, rediscovered 1849, returned 1949."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+sources = ["ruf2021"]
+
+[[file]]
+path = "cult/kilian-gospels.md"
+section = "Volume I · Cult"
+class = "**E4/A**"
+status = "Würzburg UB M.p.th.q.1a located, dated by the library, digitised."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "cult/worldwide.md"
+section = "Volume I · Cult"
+class = "E5"
+status = "Dedications, Ireland, the papal texts, and why no canonisation act exists. The Erfurt homily entry was re-checked in version 1.0."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+sources = ["benedictxvi2011", "pressoffice2011-0553"]
+
+[[file]]
+path = "family/README.md"
+section = "Volume II · Family (companion)"
+class = "E4"
+status = "**States the claim boundary** and the companion-volume status. Read before anything else in that directory."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "family/CITATION.cff"
+section = "Volume II · Family (companion)"
+class = "—"
+status = "Machine-readable citation for the companion volume."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "family/maternal-killion-line.md"
+section = "Volume II · Family (companion)"
+class = "**E6**"
+status = "Graded. The Atlantic hinge closed under the FamilySearch stipulation; the link from the Augsburg family to Johannes Killian (1689–1742) unestablished."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "family/paternal-kouns-line.md"
+section = "Volume II · Family (companion)"
+class = "**E6**"
+status = "Graded. Generation 5 fully documented; the two-plates conflict and George W. Kouns settled under the FamilySearch stipulation."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "family/reynolds-hill-branch.md"
+section = "Volume II · Family (companion)"
+class = "**E6**"
+status = "⭐ The best-evidenced stretch, from the family's own papers. Cherokee tradition labelled [D]."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "family/familysearch-ids.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "FamilySearch identifiers for the direct line, captured November 2026."
+hands = "Claude (Anthropic)"
+added = "2026-11-19"
+commit = "d14b144"
+
+[[file]]
+path = "family/lds-church-history.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Four records-based entries from the Church History Biographical Database; surname matches, none yet tied to the line."
+hands = "Claude (Anthropic)"
+added = "2026-11-19"
+commit = "b374682"
+
+[[file]]
+path = "family/augsburg-artistic-corpus.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Documented core of the Augsburg engravers' works, with accession numbers."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "family/discrepancies.md"
+section = "Volume II · Family (companion)"
+class = "E4"
+status = "The archive's internal contradictions under permanent IDs (D-00 …), with status; scorecard generated."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "family/open-questions.md"
+section = "Volume II · Family (companion)"
+class = "E4"
+status = "Prioritised archival checklist."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "family/surname.md"
+section = "Volume II · Family (companion)"
+class = "E5"
+status = "Etymology, Griffith's distribution, bearers worldwide. **Polygenetic**."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "family/irish-leads.md"
+section = "Volume II · Family (companion)"
+class = "**E6/C**"
+status = "Five leads, all from one amateur page, three corrected, each with a record set."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "family/iron-and-gold.txt"
+section = "Volume II · Family (companion)"
+class = "E5"
+status = "Critical synthesis of both plates, as written."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "Deposited research synthesis; author not recorded."
+
+[[file]]
+path = "family/augsburg-artistic-corpus-source.txt"
+section = "Volume II · Family (companion)"
+class = "**E7 / E5 mixed**"
+status = "Documentary catalogue woven with interpretive framing; read with its register in mind."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+origin = "Deposited monograph; author not recorded."
+
+[[file]]
+path = "family/plates/README.md"
+section = "Volume II · Family (companion)"
+class = "E4"
+status = "The family's own charts and source webpages, kept as issued, with their errors listed."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "family/sources/three-uploaded-lineage-sources-2026-11-22.md"
+section = "Volume II · Family (companion)"
+class = "E4"
+status = "Register of three supplied lineage documents with SHA-256 digests and claim boundaries. Moved from research/history/ in version 1.0."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-11-22"
+commit = "755c410"
+
+[[file]]
+path = "interpretive/README.md"
+section = "Interpretive layer"
+class = "E4"
+status = "States that nothing in the directory is a historical claim; lists every path moved here in version 1.0."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "interpretive/kkp-factual-monograph.pdf"
+section = "Interpretive layer"
+class = "**E7**"
+status = "Mathematics. Not hagiography. Not evidence for anything in `texts/` or `family/`."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "devotional/README.md"
+section = "Devotional instruments"
+class = "E4"
+status = "States that the directory concerns the living cult and is not part of the dossier."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "563dc72"
+
+[[file]]
+path = "devotional/modeled-vatican-reception.md"
+section = "Devotional instruments"
+class = "E7"
+status = "Predictive institutional model for reception of the reading edition."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-09"
+commit = "cd31b17"
+
+[[file]]
+path = "devotional/miracle-submission-template.md"
+section = "Devotional instruments"
+class = "E7"
+status = "Formal template for a contemporary-miracle submission; placeholders only, not a claim."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-09"
+commit = "cd31b17"
+
+[[file]]
+path = "devotional/dicastery-miracle-evaluation-criteria.md"
+section = "Devotional instruments"
+class = "E5"
+status = "Compiled criteria and procedure from the 1983 Normae, the 2016 Medical Board regulations and Benedict XIV."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-09"
+commit = "953f2c7"
+
+[[file]]
+path = "docs/index.html"
+section = "Site"
+class = "site"
+status = "Front door of the published site."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "cd892b1"
+
+[[file]]
+path = "docs/reader.html"
+section = "Site"
+class = "site"
+status = "Searchable reader: the two Passiones, Emmerich's printed pages (OCR, unproofed) and the family chronology."
+hands = "N. S. Kouns, Codex (OpenAI), Claude (Anthropic)"
+added = "2026-11-20"
+commit = "8e77edc"
+
+[[file]]
+path = "docs/collation.html"
+section = "Site"
+class = "site"
+status = "Apparatus browser over docs/data/."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "cd892b1"
+
+[[file]]
+path = "docs/witnesses.html"
+section = "Site"
+class = "site"
+status = "The seven witnesses Emmerich collated, with IIIF where the library serves it."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "cd892b1"
+
+[[file]]
+path = "docs/verification.html"
+section = "Site"
+class = "site"
+status = "What was read and from what; the counts; why the affinity figures are not a stemma."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "cd892b1"
+
+[[file]]
+path = "docs/family.html"
+section = "Site"
+class = "site"
+status = "The companion volume as a page, under the FamilySearch stipulation."
+hands = "Claude (Anthropic)"
+added = "2026-11-18"
+commit = "c8ed0a5"
+
+[[file]]
+path = ".gitignore"
+section = "Infrastructure"
+class = "tool"
+status = "Ignored paths."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "docs/.nojekyll"
+section = "Infrastructure"
+class = "tool"
+status = "Serves docs/ without Jekyll."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-28"
+commit = "cd892b1"
+
+[[file]]
+path = "tools/check_boundaries.py"
+section = "Infrastructure"
+class = "tool"
+status = "The boundary check: the labels and walls the archive's argument depends on (CI)."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = "tools/build_dossier.py"
+section = "Infrastructure"
+class = "tool"
+status = "Generates STATUS.md tables, the conspectus, the citation concordance and the discrepancy scorecard; `--check` fails on drift (CI)."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[file]]
+path = "tools/make_family_plate.py"
+section = "Infrastructure"
+class = "tool"
+status = "Draws the whole family tree plate."
+hands = "Claude (Anthropic)"
+added = "2026-11-19"
+commit = "d14b144"
+
+[[file]]
+path = "tools/make_share_cards.py"
+section = "Infrastructure"
+class = "tool"
+status = "Draws the 1200×630 link-share cards."
+hands = "Claude (Anthropic)"
+added = "2026-11-18"
+commit = "33153bb"
+
+[[file]]
+path = ".github/workflows/boundaries.yml"
+section = "Infrastructure"
+class = "tool"
+status = "CI: runs the boundary check on every push."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-10-26"
+commit = "3a446ed"
+
+[[file]]
+path = ".github/workflows/site.yml"
+section = "Infrastructure"
+class = "tool"
+status = "CI: validates the site served from docs/."
+hands = "Claude (Anthropic)"
+added = "2026-11-18"
+commit = "f009995"
+
+[[file]]
+path = ".github/workflows/dossier.yml"
+section = "Infrastructure"
+class = "tool"
+status = "CI: fails if any generated table or copy has drifted from its master."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-10"
+commit = "—"
+
+[[group]]
+pattern = "texts/passio-minor/collation/data/*"
+section = "Volume I · Texts"
+class = "E4"
+status = "Generated by build_model.py from apparatus_verbatim.py — variants, witnesses, matrices, affinity signal, TEI. Do not edit by hand."
+
+[[group]]
+pattern = "docs/data/*"
+section = "Site"
+class = "site"
+status = "Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ."
+
+[[group]]
+pattern = "docs/assets/**"
+section = "Site"
+class = "site"
+status = "Site assets: style sheet, link-share cards, web copies of the family plates and the collation figure."
+
+[[group]]
+pattern = "family/plates/*.png"
+section = "Volume II · Family (companion)"
+class = "**E3**"
+status = "The family's own charts, kept as issued with their errors listed."
+
+[[group]]
+pattern = "family/plates/*.jpg"
+section = "Volume II · Family (companion)"
+class = "**E3**"
+status = "The family's own charts, kept as issued with their errors listed."
+
+[[group]]
+pattern = "interpretive/e47/**"
+section = "Interpretive layer"
+class = "**E7**"
+status = "E₄₇ / KKP-R mathematics filed elsewhere between 6 and 29 Nov 2026, moved here in version 1.0 with relative paths unchanged. Not evidence for anything in the dossier."
+
+[[group]]
+pattern = "docs/vatican-study/**"
+section = "Residency dossier"
+class = "E4/E5 · planning"
+status = "Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning). No award or inspection asserted."

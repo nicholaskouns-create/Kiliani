@@ -1,13 +1,13 @@
-> ⚛️ **[NEW · Φ₄ QUANTUM CIRCUIT THEATER](https://nicholaskouns-create.github.io/qsvt-phi4/)** — Full 125D Clebsch–Gordan → 250D QSP → 500D two-ancilla LCU circuit · [Interactive instrument](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/) · [Exact derivation + executable 14-check certificate](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47/qsp_phi4). E0 algebra / E1 NumPy; hardware not asserted.
-
 # Kiliani
 
-> **Current license:** [All Rights Reserved](LICENSE) for owned original material. No new reuse permission. Earlier licenses and third-party/public-domain rights remain unaffected.
-
+> **Version 1.0.0** · 10 December 2026 · [How to cite](#how-to-cite) ·
+> **Licence:** [All rights reserved](LICENSE) for owned original material. No new
+> reuse permission. Earlier licences and third-party/public-domain rights remain
+> unaffected.
 
 A critical dossier of the two medieval *Passiones* of St Kilian of Würzburg, the
-history of their transmission, and the Killion–Kouns family archive that grew up
-around them.
+history of their transmission, and the Würzburg cult — with the Killion–Kouns
+family archive that grew up around them kept beside it as a companion volume.
 
 Assembled by Nicholas Shane Kouns. The paradigm this work sits beside carries his
 mother's name, Anna Rose Killion Kouns (1931–2015), and so does this archive.
@@ -55,7 +55,8 @@ papal canonisation.
 **No mathematical claim.** The Kouns–Killion Paradigm is a separate body of work
 and lives in separate repositories. Where it appears here it is confined to
 [`interpretive/`](interpretive/) and labelled as interpretation, never as a
-finding of the medieval sources.
+finding of the medieval sources. Since version 1.0 a boundary check enforces
+this.
 
 ---
 
@@ -64,17 +65,34 @@ finding of the medieval sources.
 The arrangement is the argument. Each directory is a different evidence class,
 and nothing crosses the walls between them without saying so.
 
+**Volume I — the critical dossier**
+
 | Directory | Holds | Evidence class |
 |---|---|---|
-| [`texts/`](texts/) | The Latin texts and facing translations, with apparatus, witnesses and editions | Medieval sources and working editions of them |
+| [`texts/`](texts/) | The Latin texts and facing translations, with apparatus, witnesses, the [conspectus siglorum](texts/passio-minor/conspectus-siglorum.md) and editions | Medieval sources and working editions of them |
 | [`recensions/`](recensions/) | The history of this archive's own editions — what was printed, what was wrong, what was corrected | Editorial history |
-| [`scholarship/`](scholarship/) | Research reports, the ecclesiastical review, bibliography | Secondary literature |
-| [`family/`](family/) | The maternal Killion and paternal Kouns lines, graded by confidence; the Augsburg artistic corpus | Genealogical record, mixed confidence, explicitly labelled |
+| [`scholarship/`](scholarship/) | Research reports, the review of the working edition, bibliography and [`references.bib`](scholarship/references.bib) | Secondary literature |
 | [`saints/`](saints/) | The **other** saints named Kilian — Aubigny, Iona | Medieval sources and scholarship |
 | [`cult/`](cult/) | Relics, pilgrimage, the Kilian Gospels, dedications worldwide | Institutional and material record |
-| [`interpretive/`](interpretive/) | The KKP-R layer | Interpretation, not historical claim |
 
-[`STATUS.md`](STATUS.md) gives the editorial status of every file in one table.
+**Volume II — companion, not part of the dossier**
+
+| Directory | Holds | Evidence class |
+|---|---|---|
+| [`family/`](family/) | *Iron and Gold*: the maternal Killion and paternal Kouns lines, graded by confidence; the Augsburg artistic corpus | Genealogical record, mixed confidence, explicitly labelled |
+
+**Beside both volumes**
+
+| Directory | Holds | Evidence class |
+|---|---|---|
+| [`interpretive/`](interpretive/) | The KKP-R layer and the E₄₇ mathematics that shares the Killion name | Interpretation, not historical claim |
+| [`devotional/`](devotional/) | Modern devotional and canonical-procedure instruments concerning the living cult | Models, templates and compiled norms; not historical claims |
+| [`docs/`](docs/) | The published site, and the [proposed 2027 residency dossier](docs/vatican-study/README.md) | Presentation of the volumes above |
+| [`tools/`](tools/) | The boundary check and the build that generates the derived tables | Infrastructure |
+
+[`STATUS.md`](STATUS.md) gives the editorial status of every file. Its tables are
+generated from [`catalogue.toml`](catalogue.toml), which also records who produced
+each document; the build fails if any file is left out of it.
 
 ## The surname
 
@@ -89,12 +107,14 @@ centuries without a chain of bodies. See [family/surname.md](family/surname.md).
 
 - **[*Passio minor*](texts/passio-minor/)** — BHL 4660. The earlier continuous
   narrative. Latin and English in parallel, with eight textual notes, a witness
-  list, an edition list and an open verification queue.
+  list, a conspectus siglorum, an edition list, Emmerich's apparatus as data and
+  an open verification queue.
 - **[*Passio maior*](texts/passio-maior/)** — BHL 4661. The tenth-century
   expansion. The bilingual text in this archive is **a modern conflation, not the
   medieval work**; the reason is set out in
   [CONFLATION-NOTICE.md](texts/passio-maior/CONFLATION-NOTICE.md) and the file is
-  labelled accordingly.
+  labelled accordingly. Its own [verification queue](texts/passio-maior/verification-queue.md)
+  sets out the route to a text of the authentic work.
 
 Cite the *Passio minor* from Levison, *MGH Scriptores rerum Merovingicarum* 5
 (Hannover, 1910). Nothing in this repository is a substitute for that edition.
@@ -116,40 +136,52 @@ which is the Aubigny saint's own name. See [`saints/`](saints/).
 ## Open questions
 
 This archive keeps its unresolved problems in the open rather than tidying them
-away. After the October 2026 research pass, five earlier questions are closed and
-the standing ones are:
+away. The standing ones are:
 
-- ⚠⚠ **Two irreconcilable paternal lines.** The *Documented Family Tree* plate
-  gives a completely different Kouns ancestry, with different dates for Nick's
-  father. **Donald Ray Kouns's death certificate settles it.**
-  See [family/paternal-kouns-line.md](family/paternal-kouns-line.md).
-- ⚠ **The closing chapter of the *Passio minor*.** This archive's text is not an
-  abridgement of the genuine c. 15 — it is a different sentence, missing Boniface,
-  "first bishop", and the royal title that carries the dating evidence.
-  **Read p. 728 of Levison in dMGH.** See
+- ⚠ **The closing chapter of the *Passio minor*.** This archive's reading text
+  does not carry the genuine c. 15 — it is a different sentence, missing
+  Boniface, "first bishop", and the royal title that carries the dating evidence.
+  Emmerich prints the chapter in full (pp. 9–10; see
+  [emmerich-chapter-15.md](texts/passio-minor/collation/emmerich-chapter-15.md)),
+  so what remains is to read Levison's p. 728 against Emmerich's wording and
+  doxology, then rebase the reading text on Levison. See
   [texts/passio-minor/apparatus.md](texts/passio-minor/apparatus.md) n. 8.
+- **The witnesses under two descriptions.** Emmerich's seven witnesses and the
+  current repertory disagree for six of the seven, in shelfmark, foliation or
+  date. The [conspectus siglorum](texts/passio-minor/conspectus-siglorum.md) sets
+  them side by side and names what settles each.
 - The dating of the *Passio minor*: c. 752, c. 788, c. 840, or the repertory's
   750–850 — and the lead that the text may be **modelled on Arbeo's *Vita
   Corbiniani***, which would constrain it better than the royal title does.
 - **Georg Christoph Kilian's family chronicle** in the Staats- und Stadtbibliothek
   Augsburg, which has no known shelfmark and has never been read for this project.
   The family wrote its own archive once already.
-- George W. Kouns (1863–1939), where same-name confusion is already visible.
 
 **Closed in October 2026:** Levison's page range (both figures were right);
 Emmerich's page range (confirmed); the earliest witness (Vienna ÖNB 552);
 "St Clegwallabog Killian" (fiction); "Hans Kilian 1516" (a conflation of two
 other men).
 
-Queues: [family/open-questions.md](family/open-questions.md),
-[texts/passio-minor/verification-queue.md](texts/passio-minor/verification-queue.md),
-and [scholarship/web-survey-2026-10.md](scholarship/web-survey-2026-10.md).
+**Settled in November 2026 under the compiler's FamilySearch stipulation:** the
+paternal line (Edgar Kouns → Donald Ray Kouns, 1932–2003), George W. Kouns
+(1863–1952), Martha Lanham, Edna Elizabeth Hill and the Atlantic hinge. The
+earlier readings are kept as superseded notes in
+[family/discrepancies.md](family/discrepancies.md).
+
+Queues: [texts/passio-minor/verification-queue.md](texts/passio-minor/verification-queue.md),
+[texts/passio-maior/verification-queue.md](texts/passio-maior/verification-queue.md),
+[family/open-questions.md](family/open-questions.md), and
+[scholarship/web-survey-2026-10.md](scholarship/web-survey-2026-10.md).
 
 ## Conventions
 
 ⟨angle brackets⟩ enclose editorial supplements. […] marks a lacuna. Italics in
 the English mark words with no Latin equivalent. Numbered notes in the
 translations refer to [the apparatus](texts/passio-minor/apparatus.md).
+
+Citations take the form `[@key, locator]`; every key resolves in
+[`scholarship/references.bib`](scholarship/references.bib), and the boundary
+check fails on any that does not.
 
 Three confidence labels are used throughout the family material, and they mean
 the same thing everywhere:
@@ -160,77 +192,39 @@ the same thing everywhere:
   inspected
 - **speculative** — uncorroborated, or in tension with stronger evidence
 
+## How to cite
+
+Cite this dossier for its editorial apparatus, its recension history and its
+analyses. Do not cite it for the Latin text of either *Passio*: for the *minor*
+cite Levison (1910); for the *maior* no modern critical edition exists.
+
+> Kouns, Nicholas Shane. *Kiliani: a critical dossier of the Passiones of St
+> Kilian and the Würzburg cult, with the Killion–Kouns family archive as a
+> companion volume.* Version 1.0.0. 2026.
+> https://github.com/nicholaskouns-create/Kiliani
+
+Machine-readable metadata: [`CITATION.cff`](CITATION.cff). The companion volume
+has its own citation in [`family/CITATION.cff`](family/CITATION.cff).
+
+## Beside the dossier
+
+**Mathematics.** The E₄₇ and KKP-R material once linked from this page lives in
+[`interpretive/`](interpretive/README.md), with every former path listed there.
+
+**Proposed 2027 Vatican research residency.**
+[*From Mission to Manuscript* — full research and application dossier](docs/vatican-study/README.md) ·
+[Reviewer overview](docs/vatican-study/index.html). Applicant-prepared plan for
+RIGG visiting researcher consideration, including the Campo Santo Kilian
+Brotherhood register, primary witnesses, methods, budget and draft
+correspondence. No award or institutional endorsement implied.
+
+**Supplied lineage and artistic-output sources (22 November 2026).** Three
+documents indexed with SHA-256 digests, claim-level differences and fifteen
+artwork identification leads, without superseding the standing family evidence
+boundaries: [the source register](family/sources/three-uploaded-lineage-sources-2026-11-22.md).
+
 ## Feast
 
 8 July. Kilian, Colonatus, Totnan. Patron of the Diocese of Würzburg.
 
 *Ad maiorem Dei gloriam et ad memoriam Sancti Kiliani, Apostoli Franconiae.*
-
-[The E₄₇ spectral kernel · formalism and verification](docs/e47-spectral-kernel/README.md)
-
-
-### New supplied lineage and artistic-output sources (22 November 2026)
-
-Three newly supplied PDF/DOCX documents have been added to the indexed source register with SHA-256 digests, claim-level differences, and fifteen artwork identification leads. The documents' *claims* are preserved without superseding the standing family evidence boundaries; original binary attachments remain with the submitted conversation, not in GitHub.
-
-See [the November 2026 three-source register](research/history/three_uploaded_lineage_sources_2026-11-22.md).
-
-
-<!-- FUN-WITH-EINSTEIN-2026 -->
-### 🪐 Fun With Einstein — mathematical research lab
-[Live interactive lab](https://nicholaskouns-create.github.io/fun-with-einstein/) · [Python, Lean, Coq certificate sources](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/docs/fun-with-einstein) · [Continuous integration](https://github.com/nicholaskouns-create/E47-Kartekeya/actions/workflows/fun-with-einstein.yml)
-
-Exact C₅ ratio φ⁻², E₄₇ rank-47 projector, 250D ancilla measurement and separately scoped stationary Einstein recovery.
-<!-- /FUN-WITH-EINSTEIN-2026 -->
-
-
----
-
-### E₄₇ · Computed spectral geometry
-
-[Open the interactive E₄₇ visualizer](./e47-geometry/index.html) · [GitHub Pages instrument](https://nicholaskouns-create.github.io/Kiliani/e47-geometry/)
-
-Additive, mobile-friendly 125-site 3D projector-density lattice, five exact rational density slices, seven SU(2) spectral sectors, minimax contraction and five-stage polynomial projection. The 3D embedding is a coordinate visualization of the invariant spectral subspace, not a physical solid.
-
-
-<!-- ΩBA-PROOF-LINK-20261124 -->
-### ΩBA · First-Principles Triadic Contraction and E₄₇ Continuity
-
-[**Open the light-mode interactive ΩBA proof plate**](https://nicholaskouns-create.github.io/omega-ba/) · [Local Unicode derivation](omega-ba/README.md) · [Executable NumPy validation](omega-ba/omega_ba_validation.py) · [Local interactive page](omega-ba/index.html).
-
-A mathematical three-stage alignment → binding → commitment map (𝒪=A∘B∘Ω), Banach strict-contraction proof with explicit assumptions, and a distinct E₄₇ spectral complement contraction (125→47, rate 15/17). Python tests and evidence boundaries are supplied; acoustic, biological and retrocausal effects are not asserted.
-<!-- /ΩBA-PROOF-LINK-20261124 -->
-
-<!-- E47-RELATED-REPOS:BEGIN -->
-## Related E47 repositories
-
-**Hub:** [E47-Kartekeya](https://github.com/nicholaskouns-create/E47-Kartekeya) holds the canonical E47 kernel, certificates and tests; start there for authority on definitions. Its [Repository constellation](https://github.com/nicholaskouns-create/E47-Kartekeya#repository-constellation) table is the master index of this family.
-
-- [E47-Kartekeya](https://github.com/nicholaskouns-create/E47-Kartekeya) — Hub: finite E47 kernel, certificates, tests, City runtime, Q5 packing ledger
-- [Identity](https://github.com/nicholaskouns-create/Identity) — Research laboratory: Lean 4 / Coq proof certificates, LERI, Mnemosyne
-- [nicholaskouns-create.github.io](https://github.com/nicholaskouns-create/nicholaskouns-create.github.io) — Root GitHub Pages site, README router and cross-repository vestibule
-- [tower](https://github.com/nicholaskouns-create/tower) — Fibonacci–Lucas tower research environment (in-browser runner and receipts)
-- [Time](https://github.com/nicholaskouns-create/Time) — E47 Quantum Clock: phase readout, protected clock memory, networked dynamics
-- [Radar](https://github.com/nicholaskouns-create/Radar) — Grid × Radar multimodal live observatory and optical–radar atlas
-- [E47-Electroweak-Identities](https://github.com/nicholaskouns-create/E47-Electroweak-Identities) — Frozen E47 electroweak identities and mass-ladder recovery
-- [E47-Foundry-Lifetime-Intersection](https://github.com/nicholaskouns-create/E47-Foundry-Lifetime-Intersection) — Foundry Data Lifetime algebra run through the locked E47 kernel
-- [auth-kernel](https://github.com/nicholaskouns-create/auth-kernel) — Authorization separation kernel (White Hats)
-- [bi-a7-semimetal-proofs](https://github.com/nicholaskouns-create/bi-a7-semimetal-proofs) — Bismuth A7 cell certificates and semimetal edge proof (Python-validated)
-- [Genesis](https://github.com/nicholaskouns-create/Genesis) — Open EEG intent-decoder benchmark
-
-Root site: [nicholaskouns-create.github.io](https://nicholaskouns-create.github.io/).
-
-Catalogues: [Public App Index](https://gem-sunny-beacon-mountain.grok.me/) · [Instruments](https://nicholaskouns-create.github.io/instruments/) · [E47 Identity bulletin](https://nicholaskouns-create.github.io/e47-identity/).
-<!-- E47-RELATED-REPOS:END -->
-
-
-<!-- E47-QEC-LINK-20261129 -->
-### E₄₇ quantum error correction · linked research
-
-[Canonical QEC proof and Python validator](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/e47-qec/) · [Repository evidence](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47-qec) · [Identity mirror](https://nicholaskouns-create.github.io/Identity/research/e47-qec/). Exact 47-dimensional spectral sector, an explicitly correctable isometric error family, and deterministic CPTP recovery for that specified channel. Numerical simulation, not hardware evidence; this reference is additive and independent.
-<!-- /E47-QEC-LINK-20261129 -->
-
-
-## Proposed 2027 Vatican research residency
-
-[**From Mission to Manuscript — full research and application dossier**](docs/vatican-study/README.md) · [Reviewer overview](docs/vatican-study/index.html). Applicant-prepared plan for RIGG visiting researcher consideration, including the Campo Santo Kilian Brotherhood register, primary witnesses, methods, budget and draft correspondence. No award or institutional endorsement implied.

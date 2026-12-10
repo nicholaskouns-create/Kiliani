@@ -19,7 +19,7 @@ family photographs.
 | Generation | Person | Dates | Spouse |
 |---|---|---|---|
 | 1 | **Henry Reynolds** | 1737–1824 | Elizabeth McClain (d. 1826) |
-| 2 | **Henry Reynolds Jr.** | 1774–1856 *(typescript: b. 1771)* | Elizabeth Willis |
+| 2 | **Henry Reynolds Jr.** | 1771–1856 *(earlier reading here: 1774)* | Elizabeth Willis |
 | 3 | **Henry A. Reynolds** | 1801–1865 | Patsy Goins Reynolds |
 | 4 | **John Wesley "Creek John" Reynolds** | 1833–1921 | Francena Baker Reynolds (1834–1899) |
 
@@ -32,9 +32,9 @@ A photographed page of the family's own papers (November 2026) adds detail to
 generations 1 and 2 that no plate carries:
 
 - **Henry Reynolds Jr.** was born **1771 in North Carolina** and died **1856 in
-  Jessamine County, Kentucky**. The 1771 disagrees with the 1774 above by three
-  years; both are recorded, neither is preferred — see
-  [discrepancies.md](discrepancies.md) item 11.
+  Jessamine County, Kentucky**. This archive had given 1774; the family's own
+  typescript is the better source and 1771 stands — see
+  [discrepancies.md](discrepancies.md) D-16.
 - He married **Elizabeth Willis**, daughter of **Sherod and Mary Ann Willis**, on
   **25 November 1797 in Madison County, Kentucky**. Elizabeth was born at Abilene,
   Virginia, near Charlottesville.
@@ -79,13 +79,16 @@ Two children:
   (21 Nov 1879 – 16 Oct 1959) on 31 Oct 1898. **No children.**
 - **Elizabeth "Lizzie" Hill** (17 Aug 1895 – 20 Dec 1973) — the direct line.
 
-## ⭐ The resolution
+## The October 2026 reasoning (superseded)
 
 **Elizabeth "Lizzie" Hill (1895–1973) married Alexander "Alex" Killion on
 8 June 1910.** She is the grandmother.
 
-This settles [discrepancy 1](discrepancies.md), which had stood since the archive
-was built. Two documents disagreed on Alex Killion's wife:
+*Superseded note.* This section settled [D-01](discrepancies.md) in October 2026, and
+the November FamilySearch capture re-opened it: FamilySearch records her as
+**Edna Elizabeth Hill** (1895–1973, G86V-5MT), one name holding both forms, and the
+compiler's stipulation of 19 November 2026 adopts that reading. The account below is
+kept as the October reasoning. Two documents disagreed on Alex Killion's wife:
 
 | Source | Name |
 |---|---|
@@ -107,15 +110,18 @@ Hill's position**. An aunt's name migrated one generation down and across a
 marriage. That is an ordinary and very human transcription slip, and it is now
 traceable rather than merely contradictory.
 
-**Remaining check:** Lizzie's death certificate or the Lancaster Cemetery record,
-to confirm 17 Aug 1895 – 20 Dec 1973 against a primary record. The 17 August
+**Remaining check:** her death certificate or the Lancaster Cemetery record, to
+confirm the name as recorded at the time and 17 Aug 1895 – 20 Dec 1973 against a
+primary record. The 17 August
 birthday is shared with her brother George Thomas Hill, which is unusual enough
 to be worth verifying rather than assuming.
 
 ## The Killion generation
 
-**Alexander "Alex" Killion** (27 Sept 1884 – 5 Jan 1961) and **Elizabeth
-"Lizzie" Hill** (1895–1973), married 8 June 1910.
+**Alexander "Alex" Killion** (1885–1961 as FamilySearch records him; the plates
+give 27 Sept 1884 – 5 Jan 1961 — see [discrepancies.md](discrepancies.md) D-11)
+and **Edna Elizabeth Hill**, "Elizabeth" or "Lizzie" in the family papers
+(1895–1973), married 8 June 1910.
 
 Two daughters recorded:
 

@@ -8,32 +8,35 @@ Items are ordered by how much depends on them.
 
 ---
 
-### 1. Collate the Latin against Levison ⚠ blocks everything
+### 1. Read Levison against Emmerich, then rebase the Latin ⚠ blocks everything
 
-*MGH Scriptores rerum Merovingicarum* 5 (Hannover, 1910).
+*MGH Scriptores rerum Merovingicarum* 5 (Hannover, 1910), pp. 722–728
+[@levison1910], online in dMGH [@dmgh].
 
-Four specific defects, in priority order:
+The closing chapter is no longer missing: Emmerich prints c. 15 in full, with an
+apparatus, across pp. 9–10 [@emmerich1896, pp. 9–10] — see
+[collation/emmerich-chapter-15.md](collation/emmerich-chapter-15.md). It carries
+everything this archive's sentence lacks: *mediante Bonifacio archiepiscopo*,
+*primo Wirciburgensium episcopo*, *de tumulo honorifice sublati sunt* and
+*regnante Pippino primo Orientalium Francorum rege*. What remains:
 
-- [ ] **n. 8** — restore the full royal title behind *Pippini regis*. This is the
-      evidence for Levison's c. 840 dating and the archive has abridged it away.
-- [ ] **n. 4** — supply the missing sentence in which Kilian resolves to go to
-      Rome. Without it the text implies they sought the pope at Würzburg.
-- [ ] **n. 6** — resolve *Cui dux promittens*, which has no finite verb.
-- [ ] **n. 7** — confirm the conjunction supplied as ⟨dum⟩.
+- [ ] **Read Levison's p. 728 against Emmerich's pp. 9–10.** The secondhand
+      fragment of Levison already differs from Emmerich in *sublevati* /
+      *sublati*, *Bonifatio* / *Bonifacio* and *Wirziburegensium* /
+      *Wirciburgensium*. Record which readings Levison prints and whether he
+      prints a doxology; Emmerich's text ends at *feliciter*, with *Per Domin.
+      etc.* only in M².
+- [ ] **Rebase the Latin of [reading-text-la-en.md](reading-text-la-en.md) on
+      Levison's text**, keeping Emmerich's parsed apparatus beside it, and close
+      the four marked defects in the course of it:
+  - **n. 8** — the closing chapter and the royal title behind *Pippini regis*,
+    the evidence for Levison's c. 840 dating
+  - **n. 4** — the missing sentence in which Kilian resolves to go to Rome;
+    without it the text implies they sought the pope at Würzburg
+  - **n. 6** — *Cui dux promittens*, which has no finite verb
+  - **n. 7** — the conjunction supplied as ⟨dum⟩
 
-⚠ **And the closing chapter, which is worse than an abridgement.** Partly
-recovered: c. 15 begins
-
-> *Inlustrante autem Domino merita eorum, cum consilio et praecepto Zachariae
-> papae **mediante Bonifatio archiepiscopo**, a Burchardo **primo
-> Wirziburegensium episcopo** de tumulo honorifice sublevati sunt…*
-
-**This archive's closing sentence is a different sentence**, missing Boniface,
-missing "first bishop", and reducing *Pippino primo orientalium Francorum rege*
-to a bare *Pippini regis*.
-
-- [ ] Recover the **full** closing sentence and its *Amen* doxology from p. 728.
-      Only the fragment above is in hand, and at second hand.
+Until the rebase is done the reading text stays class E2 and says so.
 
 ### ✅ 2. Which witness is earliest — RESOLVED
 
@@ -117,12 +120,26 @@ Kept so the corrections are not silently absorbed. Detail in
 
 - [ ] The *Index scriptorum* cites "BHL 4660-4660a". What is the sub-variant?
 
+### 10. Settle the six differences between Emmerich's witnesses and the repertory
+
+- [ ] Six of Emmerich's seven witnesses disagree with the repertory in
+      shelfmark, foliation or date — M² as Clm 4332 against Clm 332, W as
+      M.p.th.f. 64 against M.p.th.q. 64, among them. Each difference and the
+      record that settles it is in the
+      [conspectus siglorum](conspectus-siglorum.md).
+- [ ] Record Levison's sigla (pp. 717–719) in
+      [witness-concordance.json](witness-concordance.json).
+
+*Item 1 was rewritten in version 1.0 (10 December 2026) to state what remains
+after the 28 October evidence below; the earlier wording is in the repository
+history.*
+
 ---
 
 ## New evidence, 28 October 2026 — Emmerich's apparatus as data
 
 Added by Claude (Anthropic) at the request of Nicholas Shane Kouns. **Nothing
-above this line has been altered**, including the items this evidence bears on;
+above this line was altered on 28 October**, including the items this evidence bears on;
 they are left as written so the record of what was unknown survives.
 
 Emmerich's apparatus criticus, pp. 3–10, is now transcribed from the plates and

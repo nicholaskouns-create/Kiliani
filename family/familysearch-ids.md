@@ -57,10 +57,14 @@ rather than only here.
 
 | Finding | Effect | Where |
 |---|---|---|
-| `Edna Elizabeth Hill` is one name holding both disputed forms | **re-opens** a discrepancy this archive had closed | [discrepancies.md](discrepancies.md) item 1 |
-| Martha Lanham, not Matilda | new conflict, both sources derivative | item 9 |
-| George W. Kouns 1863–**1952**, wife Lucy | new conflict on the most urgent paternal generation | item 10 |
+| `Edna Elizabeth Hill` is one name holding both disputed forms | **re-opens** a discrepancy this archive had closed | [discrepancies.md](discrepancies.md) D-01 |
+| Martha Lanham, not Matilda | new conflict, both sources derivative | D-14 |
+| George W. Kouns 1863–**1952**, wife Lucy | new conflict on the most urgent paternal generation | D-15 |
 | Evelyn Alma Unrue is one woman, with parents | **resolves** the plate's "Evelyn Alma / Ann Unrue" | [paternal-kouns-line.md](paternal-kouns-line.md) |
+
+The first three were then settled in FamilySearch's favour by the compiler's
+stipulation of 19 November 2026; the earlier readings are kept as superseded notes
+under the same IDs.
 
 Four people appear here who are named nowhere else in the archive: **Susan Goins**,
 **Lucy Kouns**, **Alley Coleman** and **Anne Balschbach**. *Goins* is worth a note —

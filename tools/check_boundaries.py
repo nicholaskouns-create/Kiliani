@@ -16,6 +16,8 @@ if any of the following stops being true:
   6. Nothing claims to be a "citable edition".
   7. Internal cross-links resolve.
   8. The corrected translations have not regressed.
+  9. The E47 / KKP-R mathematics stays inside interpretive/ (version 1.0).
+ 10. Every citation resolves: no chat-export markers, no unknown keys (1.0).
 
 Run: python3 tools/check_boundaries.py
 Exit: 0 if every boundary holds, 1 otherwise.
@@ -206,6 +208,9 @@ REGRESSIONS = {
 # source material, annotated in place, never edited to suit this check.
 CURRENT = [
     ROOT / "texts" / "passio-minor" / "reading-text-la-en.md",
+    # the research report is the archive's spine; since version 1.0 its English
+    # commentary uses the corrected companion names too
+    ROOT / "scholarship" / "research-report.md",
 ]
 regressed = []
 for p in CURRENT:
@@ -222,6 +227,75 @@ check(
     bool(re.search(r"Scottish land", pt)) and bool(re.search(r"southern region", pt)),
     "superseded plate still preserves its original errors",
     "the plate is evidence; cleaning it destroys the record of the correction",
+)
+
+# 9. the mathematics stays in interpretive/
+#    The README says the Kouns-Killion Paradigm "is confined to interpretive/".
+#    Between 6 and 29 November 2026 thirty-three E47 / KKP-R files and seven
+#    front-page blocks were filed elsewhere; version 1.0 moved them, and this
+#    check keeps the sentence true. A file outside interpretive/ fails if its
+#    path names the mathematics or it is a proof-assistant source; the front
+#    page fails if it carries one of the cross-repository mathematics blocks.
+MATH_PATH = re.compile(
+    r"(?i)(^|/)[^/]*(e47|e₄₇|kkp|omega-ba|ωba|heron|monorail|qsp|lcu)[^/]*(/|$)"
+)
+PROOF_SOURCE = {".lean", ".v"}
+ALLOWED_OUTSIDE = ("interpretive/", ".github/", "tools/check_boundaries.py")
+stray = []
+for p in sorted(ROOT.rglob("*")):
+    if not p.is_file() or ".git" in p.parts:
+        continue
+    rel = p.relative_to(ROOT).as_posix()
+    if rel.startswith(ALLOWED_OUTSIDE):
+        continue
+    if MATH_PATH.search(rel) or p.suffix in PROOF_SOURCE:
+        stray.append(rel)
+FRONT_PAGE_MATH = re.compile(
+    r"<!--\s*(E47|ΩBA|FUN-WITH-EINSTEIN|LRCR)|Φ₄|E₄₇\s*·|E47 repositories"
+)
+front = ROOT / "README.md"
+front_hits = [
+    f"README.md:{i + 1}"
+    for i, line in enumerate(read(front).splitlines() if front.exists() else [])
+    if FRONT_PAGE_MATH.search(line)
+]
+check(
+    not stray and not front_hits,
+    "E47 / KKP-R material is confined to interpretive/",
+    ("move to interpretive/: " + ", ".join(stray + front_hits)) if stray or front_hits else "",
+)
+
+# 10. every citation resolves
+#     Chat-export citation markers (U+E200..U+E202, "citeturn22view0") point at
+#     pages that only existed inside the session that wrote them. Version 1.0
+#     replaced the research report's 109 of them with keys in references.bib;
+#     none may come back, and every [@key] must name an entry that exists.
+BIB = ROOT / "scholarship" / "references.bib"
+bib_keys = set(re.findall(r"^@\w+\{([^,\s]+),", read(BIB), re.M)) if BIB.exists() else set()
+text_files = sorted(
+    p for p in ROOT.rglob("*")
+    if p.is_file() and ".git" not in p.parts and p.suffix in {".md", ".txt", ".html"}
+)
+CHAT_MARKER = re.compile(r"[-]|\b(?:cite|filecite)?turn\d+(?:view|search|file)\d+")
+CONCORDANCE = {ROOT / "scholarship" / "citation-concordance.md"}
+markers = [
+    p.relative_to(ROOT).as_posix()
+    for p in text_files
+    if p not in CONCORDANCE and CHAT_MARKER.search(read(p))
+]
+check(not markers, "no chat-export citation markers remain", ", ".join(markers))
+CITE_KEY = re.compile(r"(?<![\w.])@([A-Za-z][\w:-]*[A-Za-z0-9])")
+unknown = []
+for p in md_files():
+    prose = re.sub(r"`[^`\n]*`", "", read(p))  # inline code shows the syntax, it does not cite
+    for block in re.findall(r"\[[^\[\]]*@[^\[\]]*\]", prose):
+        for key in CITE_KEY.findall(block):
+            if key not in bib_keys:
+                unknown.append(f"{p.relative_to(ROOT)}: @{key}")
+check(
+    bool(bib_keys) and not unknown,
+    "every cited key resolves in scholarship/references.bib",
+    ", ".join(sorted(set(unknown))[:8]) if unknown else ("" if bib_keys else "references.bib missing or empty"),
 )
 
 # --------------------------------------------------------------------------

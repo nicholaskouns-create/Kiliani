@@ -5,10 +5,15 @@ Ordered by how much depends on them. Drawn from the prioritised research plan in
 
 ---
 
-## 0. ⚠⚠ Settle which paternal line is real — NEW, outranks everything
+## ✅ 0. Which paternal line is real — settled under the FamilySearch stipulation
 
-Two irreconcilable reconstructions of the Kouns ancestry circulate in this
-archive, with different dates for Donald Ray Kouns himself.
+FamilySearch records Donald Ray Kouns, 1932–2003, son of Edgar Kouns; under the
+compiler's stipulation of 19 November 2026 that line governs, and the *Documented
+Family Tree* plate's line is superseded ([discrepancies.md](discrepancies.md) D-00).
+What follows is kept as the record that would confirm it independently.
+
+*October 2026:* two irreconcilable reconstructions of the Kouns ancestry circulated
+in this archive, with different dates for Donald Ray Kouns himself.
 
 **The discriminating record: Donald Ray Kouns's death certificate**, which names
 his father. Kentucky death certificates are held by the Office of Vital
@@ -115,8 +120,9 @@ counties, Kentucky.
 
 **Pull:** marriage books for John J. Killion; deed indexes for the 1849 move to
 Kentucky; probate and cemetery records for Arthur Killion; the death certificate
-or death register entry for Alex J. Killion — which also settles
-[discrepancy 1](discrepancies.md).
+or death register entry for Alex J. Killion — which would also confirm, from a
+record of the time, the reading of [D-01](discrepancies.md) adopted under the
+FamilySearch stipulation.
 
 **Search variants:** Kilian · Killian · Killion, and phonetic neighbours where
 handwriting is poor.
@@ -125,9 +131,15 @@ The Irish end of this is now scoped separately in
 [irish-leads.md](irish-leads.md), with three corrections to how the plate
 transmits the leads.
 
-## 7. Resolve George W. Kouns (1863–1939)
+## ✅ 7. George W. Kouns — settled under the FamilySearch stipulation
 
-The most urgent unresolved paternal row; same-name confusion already visible.
+**1863–1952**, wife Lucy, as FamilySearch records him
+([discrepancies.md](discrepancies.md) D-15). The plates' 1939 is kept as a
+superseded note. The records below would confirm the generation from documents of
+the time.
+
+*Earlier:* the most urgent unresolved paternal row; same-name confusion already
+visible.
 
 Work outward from Edgar Kouns (1902–1967) and Donald Ray Kouns (1932–2003) using
 death certificates, obituaries, census households, probate and cemetery records

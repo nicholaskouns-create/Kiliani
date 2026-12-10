@@ -7,9 +7,10 @@ Relics, churches, feast, manuscripts and pilgrimage — Würzburg and beyond.
 | [relics-and-pilgrimage.md](relics-and-pilgrimage.md) | The translations, the reliquaries, the 1849 rediscovery, where the bones are now |
 | [kilian-gospels.md](kilian-gospels.md) | Würzburg UB M.p.th.q.1a, the *Kilians-Evangeliar* |
 | [worldwide.md](worldwide.md) | Dedications, Ireland, the papal references, canonisation |
-| [modeled-vatican-reception.md](modeled-vatican-reception.md) | Predictive institutional model for reception of the reading edition |
-| [formal-submissions/miracle-schultheiss-template.md](formal-submissions/miracle-schultheiss-template.md) | Formal template for a contemporary-miracle submission (E7; not a claim) |
-| [dicastery-miracle-evaluation-criteria.md](dicastery-miracle-evaluation-criteria.md) | Compiled evaluation criteria and procedure of the Dicastery for the Causes of Saints (E5) |
+
+The modeled Vatican reception, the miracle-submission template and the compiled
+Dicastery criteria concern the living cult rather than its history, and are kept
+in [`devotional/`](../devotional/), outside the dossier.
 
 ---
 

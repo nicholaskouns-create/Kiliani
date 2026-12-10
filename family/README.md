@@ -2,6 +2,17 @@
 
 Two lines, iron and gold. Both real. Neither descends from a saint.
 
+> **Volume II — companion to the dossier, not part of it.** *Iron and Gold* has
+> its own subject (genealogy), its own evidence grades (documented / likely /
+> speculative) and its own citation. Nothing in it is evidence for anything in
+> the critical dossier of the *Passiones* (Volume I), and nothing in Volume I is
+> evidence for descent.
+>
+> Cite as: Kouns, Nicholas Shane. *Iron and Gold: the Killion–Kouns family
+> archive.* Companion volume to *Kiliani*, version 1.0.0. 2026.
+> https://github.com/nicholaskouns-create/Kiliani/tree/main/family —
+> machine-readable in [CITATION.cff](CITATION.cff).
+
 ---
 
 ## The boundary, stated first
@@ -114,4 +125,4 @@ from a saint, it is true.
 
 ## Incoming research narratives — November 2026
 
-Three supplied modern lineage/artistic-output narratives are indexed in [the source report](../research/history/three_uploaded_lineage_sources_2026-11-22.md). They include earlier saint-descent, Clegwallabog, famine-immigration and unverified ancestor-identification claims. Those assertions remain source readings, not changes to this archive's genealogical status.
+Three supplied modern lineage/artistic-output narratives are indexed in [the source report](sources/three-uploaded-lineage-sources-2026-11-22.md). They include earlier saint-descent, Clegwallabog, famine-immigration and unverified ancestor-identification claims. Those assertions remain source readings, not changes to this archive's genealogical status.

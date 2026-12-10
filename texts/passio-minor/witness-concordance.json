@@ -1,0 +1,405 @@
+{
+  "title": "Passio minor Kiliani (BHL 4660): concordance of witnesses",
+  "repertory": {
+    "key": "gq-5445",
+    "url": "https://geschichtsquellen.de/werk/5445",
+    "checked": "2026-12-10"
+  },
+  "sigla_policy": "Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) are not yet recorded.",
+  "access_policy": "Links are carried as recorded in the named file; none was opened for this release.",
+  "witnesses": [
+    {
+      "id": "MS-01",
+      "repository": "Wien, Österreichische Nationalbibliothek",
+      "shelfmark": "Cod. 552",
+      "locus": "f. 107v–112r",
+      "date": "s. ix med.",
+      "emmerich": {
+        "siglum": "V",
+        "shelfmark": "Cod. 552",
+        "locus": "f. 107v–112r",
+        "date": "s. X in."
+      },
+      "multilingual_siglum": "V²",
+      "differences": [
+        "date: Emmerich s. X in. against the repertory's s. ix med."
+      ],
+      "settle": "The ÖNB catalogue entry for Cod. 552 (the repertory is at one remove).",
+      "access": [
+        {
+          "kind": "viewer",
+          "url": "https://viewer.onb.ac.at/117986CF",
+          "source": "as recorded in docs/vatican-study/03-sources.md (supplied in correspondence; not opened)"
+        }
+      ],
+      "note": null,
+      "identification": "secure",
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-02",
+      "repository": "St. Gallen, Stiftsbibliothek",
+      "shelfmark": "Cod. Sang. 566",
+      "locus": "p. 212–219",
+      "date": "s. ix ex./x in.",
+      "emmerich": {
+        "siglum": "Sg",
+        "shelfmark": "Cod. Sang. 566",
+        "locus": "pp. 212–219",
+        "date": "s. IX"
+      },
+      "multilingual_siglum": "S",
+      "differences": [],
+      "settle": null,
+      "access": [
+        {
+          "kind": "iiif",
+          "url": "https://www.e-codices.unifr.ch/metadata/iiif/csg-0566/manifest.json",
+          "source": "as recorded in docs/witnesses.html"
+        },
+        {
+          "kind": "viewer",
+          "url": "https://www.e-codices.ch/en/thumbs/csg/0566",
+          "source": "as recorded in docs/vatican-study/03-sources.md"
+        }
+      ],
+      "note": null,
+      "identification": "secure",
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-03",
+      "repository": "Hannover, Gottfried Wilhelm Leibniz Bibliothek",
+      "shelfmark": "Ms I 189",
+      "locus": "f. 1r–11r",
+      "date": "s. x",
+      "emmerich": null,
+      "multilingual_siglum": "H",
+      "differences": [],
+      "settle": null,
+      "note": "Fulda, last quarter of the tenth century; the earliest surviving picture cycle of the legend; facsimile by Hahn (1988).",
+      "access": [
+        {
+          "kind": "viewer",
+          "url": "https://digitale-sammlungen.gwlb.de/resolve?id=1734041420",
+          "source": "as recorded in scholarship/multilingual-dossier.txt"
+        }
+      ],
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-04",
+      "repository": "München, Bayerische Staatsbibliothek",
+      "shelfmark": "Clm 4585",
+      "locus": "f. 115r–119r",
+      "date": "s. x",
+      "emmerich": {
+        "siglum": "M¹",
+        "shelfmark": "Clm 4585",
+        "locus": "f. 115r–119v",
+        "date": "s. IX–XI"
+      },
+      "multilingual_siglum": "M²",
+      "differences": [
+        "foliation: Emmerich ends at f. 119v, the repertory at f. 119r",
+        "date: Emmerich s. IX–XI (the Passio itself s. XI), the repertory s. x"
+      ],
+      "settle": "The BSB catalogue and the digitised codex (f. 119r/v).",
+      "access": [
+        {
+          "kind": "iiif",
+          "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00033096/manifest",
+          "source": "as recorded in docs/witnesses.html"
+        },
+        {
+          "kind": "viewer",
+          "url": "https://daten.digitale-sammlungen.de/bsb00033096/image_237",
+          "source": "as recorded in scholarship/multilingual-dossier.txt"
+        }
+      ],
+      "note": null,
+      "identification": "secure",
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-05",
+      "repository": "Wien, Österreichische Nationalbibliothek",
+      "shelfmark": "Cod. 430",
+      "locus": "f. 108r–111r",
+      "date": "s. xi",
+      "emmerich": null,
+      "multilingual_siglum": "V¹",
+      "differences": [],
+      "settle": null,
+      "access": [],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-06",
+      "repository": "Würzburg, Universitätsbibliothek",
+      "shelfmark": "M.p.th.q. 64",
+      "locus": "f. 304r–306v",
+      "date": "s. xi",
+      "emmerich": {
+        "siglum": "W",
+        "shelfmark": "M.p.th.f. 64",
+        "locus": "f. 304r–307",
+        "date": "s. XI"
+      },
+      "multilingual_siglum": "Wz",
+      "differences": [
+        "shelfmark: Emmerich's M.p.th.f. (folio series) against the repertory's M.p.th.q. (quarto series), same number",
+        "foliation: Emmerich f. 304r–307, the repertory f. 304r–306v"
+      ],
+      "settle": "The Würzburg University Library catalogue (Emmerich gives 26 × 23 cm, two columns, 320 ff.).",
+      "access": [],
+      "note": null,
+      "identification": "secure",
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-07",
+      "repository": "Admont, Stiftsbibliothek",
+      "shelfmark": "Cod. 412",
+      "locus": "f. 117v–120v",
+      "date": "s. xii",
+      "emmerich": {
+        "siglum": "Ad",
+        "shelfmark": "Cod. 412",
+        "locus": "f. 118r–120v",
+        "date": "s. XII"
+      },
+      "multilingual_siglum": "A",
+      "differences": [
+        "foliation: Emmerich begins at f. 118r, the repertory at f. 117v"
+      ],
+      "settle": "The Admont catalogue or the HMML microfilm.",
+      "access": [
+        {
+          "kind": "viewer",
+          "url": "https://www.vhmml.org/readingRoom/view/10186",
+          "source": "as recorded in docs/vatican-study/03-sources.md (catalogue record; images not inspected)"
+        }
+      ],
+      "note": null,
+      "identification": "secure",
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-08",
+      "repository": "Bern, Burgerbibliothek",
+      "shelfmark": "Cod. 598",
+      "locus": "f. 41v–42r",
+      "date": "s. xii",
+      "emmerich": null,
+      "multilingual_siglum": "Bn",
+      "differences": [],
+      "settle": null,
+      "access": [],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-09",
+      "repository": "Einsiedeln, Stiftsbibliothek",
+      "shelfmark": "Codex 248",
+      "locus": "p. 262–269",
+      "date": "s. xii",
+      "emmerich": null,
+      "multilingual_siglum": "E",
+      "differences": [],
+      "settle": null,
+      "access": [],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-10",
+      "repository": "München, Bayerische Staatsbibliothek",
+      "shelfmark": "Clm 332",
+      "locus": "f. 67v–70r",
+      "date": "s. xii",
+      "emmerich": {
+        "siglum": "M²",
+        "shelfmark": "Clm 4332",
+        "locus": "f. 68r–70v",
+        "date": "s. XII"
+      },
+      "multilingual_siglum": "M¹",
+      "differences": [
+        "shelfmark: Emmerich's Clm 4332 against the repertory's Clm 332; the repertory lists no Clm 4332",
+        "foliation: Emmerich f. 68r–70v, the repertory f. 67v–70r"
+      ],
+      "settle": "The BSB catalogue: whether Clm 332 and Clm 4332 are one codex under two numbers or two codices.",
+      "identification": "probable — same century and nearly the same leaves",
+      "access": [],
+      "note": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-11",
+      "repository": "St. Florian, Stiftsbibliothek",
+      "shelfmark": "Cod. XI 384",
+      "locus": "f. 345v–346v",
+      "date": "s. xii",
+      "emmerich": null,
+      "multilingual_siglum": "Fl",
+      "differences": [],
+      "settle": null,
+      "access": [],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-12",
+      "repository": "Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz",
+      "shelfmark": "Ms. theol. lat. oct. 162",
+      "locus": "f. 81v–84v",
+      "date": "s. xiii",
+      "emmerich": null,
+      "multilingual_siglum": "Be",
+      "differences": [],
+      "settle": null,
+      "access": [],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-13",
+      "repository": "Pommersfelden, Graf von Schönborn'sche Schlossbibliothek",
+      "shelfmark": "Cod. 249 (2896)",
+      "locus": "f. 36v (incomplete)",
+      "date": "s. xiii",
+      "emmerich": {
+        "siglum": "P",
+        "shelfmark": "Cod. 2896",
+        "locus": "f. 182v–183v",
+        "date": "s. XIII–XIV"
+      },
+      "multilingual_siglum": "P",
+      "differences": [
+        "foliation: Emmerich f. 182v–183v against the repertory's f. 36v; the shelfmark agrees once the old number 2896 is read beside the new 249"
+      ],
+      "settle": "The Pommersfelden catalogue: old and new foliation of Cod. 249 (2896). Emmerich notes chapters 7 and 8 are missing.",
+      "access": [],
+      "note": null,
+      "identification": "secure",
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-14",
+      "repository": "Saint-Omer, Bibliothèque d'Agglomération",
+      "shelfmark": "ms. 716-7",
+      "locus": "f. 34r–35r",
+      "date": "s. xiii",
+      "emmerich": null,
+      "multilingual_siglum": "O",
+      "differences": [],
+      "settle": null,
+      "access": [
+        {
+          "kind": "iiif",
+          "url": "https://iiif.biblissima.fr/collections/manifest/bfe6dee4f7df3ce93bdd71ae0b68f4fafa0eede1",
+          "source": "as recorded in scholarship/multilingual-dossier.txt"
+        }
+      ],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-15",
+      "repository": "Frankfurt am Main, Universitätsbibliothek",
+      "shelfmark": "Ms. Barth. 3",
+      "locus": "f. 164r–166r",
+      "date": "s. xiv",
+      "emmerich": null,
+      "multilingual_siglum": "F",
+      "differences": [],
+      "settle": null,
+      "access": [
+        {
+          "kind": "viewer",
+          "url": "https://sammlungen.ub.uni-frankfurt.de/msma/content/pageview/4478939",
+          "source": "as recorded in scholarship/multilingual-dossier.txt"
+        }
+      ],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-16",
+      "repository": "Lüneburg, Ratsbücherei",
+      "shelfmark": "Ms. Theol. 2° 36",
+      "locus": "f. 96v–97v",
+      "date": "s. xiv",
+      "emmerich": null,
+      "multilingual_siglum": "L",
+      "differences": [],
+      "settle": null,
+      "access": [],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-17",
+      "repository": "Trier, Stadtbibliothek",
+      "shelfmark": "HS 1161/463 4°",
+      "locus": "f. 45r–47v",
+      "date": "s. xiv",
+      "emmerich": null,
+      "multilingual_siglum": "T²",
+      "differences": [],
+      "settle": null,
+      "access": [],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-18",
+      "repository": "Trier, Stadtbibliothek",
+      "shelfmark": "HS 689/251 8°",
+      "locus": "f. 141r–142v",
+      "date": "s. xv",
+      "emmerich": null,
+      "multilingual_siglum": "T¹",
+      "differences": [],
+      "settle": null,
+      "note": "From St. Eucharius–St. Matthias, Trier.",
+      "access": [],
+      "identification": null,
+      "levison_siglum": null
+    },
+    {
+      "id": "MS-19",
+      "repository": "Wolfenbüttel, Herzog August Bibliothek",
+      "shelfmark": "Cod. Guelf. 38 Weiss.",
+      "locus": "f. 112r–113r",
+      "date": "s. xv",
+      "emmerich": null,
+      "multilingual_siglum": "W",
+      "differences": [],
+      "settle": null,
+      "access": [
+        {
+          "kind": "viewer",
+          "url": "https://diglib.hab.de/mss/38-weiss/start.htm?image=00231",
+          "source": "as recorded in scholarship/multilingual-dossier.txt"
+        }
+      ],
+      "note": null,
+      "identification": null,
+      "levison_siglum": null
+    }
+  ]
+}

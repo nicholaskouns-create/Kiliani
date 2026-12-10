@@ -4,83 +4,87 @@ Places where the documents inside this archive contradict each other. Recorded
 rather than reconciled, because picking a winner without a source would be
 inventing the answer.
 
-**Updated after the October 2026 research pass.** Four are now resolved, one is
-reversed against this archive, and three new ones have appeared — including one
-that outranks everything else here.
+Each discrepancy has a **permanent ID** (D-00 …) that does not change when items
+are resolved, added or reordered; cite them by ID. The status after each heading
+is the current one; where an item was settled, the earlier reading follows it as
+a superseded note rather than being deleted. The scorecard at the end is
+generated from the headings by `tools/build_dossier.py`.
+
+**The FamilySearch stipulation.** On 19 November 2026 the compiler, a member of
+The Church of Jesus Christ of Latter-day Saints, stipulated the FamilySearch
+Family Tree as primary source for this family's line as it stands: where this
+archive's earlier working gradings disagree with it, the FamilySearch line
+governs. It covers the line FamilySearch records, which begins at Johannes
+Killian (1689–1742); the Augsburg generations rest on independent scholarly
+record, the two removed entries stay removed, and the boundary on Saint Kilian is
+untouched. Items settled under it say so.
 
 ---
 
-## ⚠⚠ 0. Two incompatible paternal lines — NEW, and the most serious
+## D-00 · Two incompatible paternal lines — settled under the stipulation
 
-The *Documented Family Tree* plate gives an entirely different paternal
-ancestry from every other plate: Johann Conrad Cuntze (1710) → … → Raymond Earl
-Koontz (1900–1985) → **Donald Ray Kouns 1935–2011**, with **no Joseph Jost
-Cuntze and no Germanna migration at all**. Every other plate gives Henchin
-Cuntze (c. 1500) → … → Edgar Kouns (1902–1967) → **Donald Ray Kouns
-1932–2003**.
+FamilySearch records **Donald Ray Kouns, 1932–2003** (`LH8V-CLD`), son of
+**Edgar Kouns** (`LCT2-XN4`) — the line every plate but one gives. Under the
+stipulation that line governs. The *Documented Family Tree* plate stays in
+[plates/](plates/) as issued, its line superseded. Donald Ray Kouns's death
+certificate remains the document that would confirm the point independently of
+FamilySearch.
 
-Nothing overlaps but the surname and the endpoint. **Donald Ray Kouns has two
-different sets of dates and two different fathers.**
-
-**To settle:** Donald Ray Kouns's **death certificate**, which names his father.
-One document eliminates one line.
+*Superseded note, October 2026.* The *Documented Family Tree* plate gives an
+entirely different paternal ancestry from every other plate: Johann Conrad
+Cuntze (1710) → … → Raymond Earl Koontz (1900–1985) → **Donald Ray Kouns
+1935–2011**, with **no Joseph Jost Cuntze and no Germanna migration at all**.
+Every other plate gives Henchin Cuntze (c. 1500) → … → Edgar Kouns (1902–1967) →
+**Donald Ray Kouns 1932–2003**. Nothing overlaps but the surname and the
+endpoint.
 
 Full treatment: [paternal-kouns-line.md](paternal-kouns-line.md).
 
----
+## D-01 · Alexander Killion's wife — settled under the stipulation
 
-## ⚠ 1. Alexander Killion's wife — RESOLVED, THEN RE-OPENED (Nov 2026)
+**Edna Elizabeth Hill, 1895–1973** (`G86V-5MT`), married to Alex Killion
+(`G86V-J98`): one name that holds both forms the documents disagreed on. The
+plate reading "Edna E. Hill" and the obituary's "Elizabeth Hill" are then a full
+form and a short form of the same woman.
 
-**The resolution stood for a month and a new source has unsettled it.**
-
-This archive concluded: she was **Elizabeth "Lizzie" Hill (17 Aug 1895 – 20 Dec
-1973)**, married 8 June 1910, and the competing form "Edna E. Hill" was a
-transcription slip — *Edna Alice Reynolds* (1861–1956), Lizzie's great-aunt, whose
-given name had migrated one generation down and across a marriage onto Lizzie's
-position in one plate.
-
-**FamilySearch (G86V-5MT) gives her as `Edna Elizabeth Hill`, 1895–1973** — one
-woman whose name contains *both* disputed forms, married to Alex Killion
-(G86V-J98).
-
-If that is right, then the plate reading "Edna E. Hill" was never an error, the
-obituary's "Elizabeth Hill" was a short form, and this archive's explanation —
-elegant, specific, and apparently confirmed — identified a contamination that did
-not occur. The coincidence of a great-aunt named *Edna Alice* standing exactly one
-generation up remains striking, and could still be the true explanation with
-FamilySearch carrying the slip rather than the plate.
-
-**Both readings are now on the table and neither is preferred here.**
-
-**To settle:** her death certificate, the Lancaster Cemetery record, or the 1910
-marriage return — any one of which gives her name as recorded at the time.
+*Superseded note, October–November 2026.* This archive had concluded that she
+was Elizabeth "Lizzie" Hill (17 Aug 1895 – 20 Dec 1973), married 8 June 1910,
+and that "Edna E. Hill" was a transcription slip — the given name of *Edna Alice
+Reynolds* (1861–1956), Lizzie's great-aunt, migrating one generation down onto
+Lizzie's box in one plate. The November FamilySearch capture re-opened that
+explanation, and the stipulation closed the question in FamilySearch's favour.
+Her death certificate, the Lancaster Cemetery record or the 1910 marriage return
+would still confirm it from a record of the time.
 
 Detail: [reynolds-hill-branch.md](reynolds-hill-branch.md).
 
-## 2. John Lamp Kouns's death year — still open
+## D-02 · John Lamp Kouns's death year — open
 
 | Source | Dates |
 |---|---|
 | *Iron and Gold*, plate sequence | c. 1780–**1826** |
 | FamilySearch profile cited in the same document | 1780–**1851** |
 
-A twenty-five-year gap. **To settle:** probate or cemetery record.
+A twenty-five-year gap. The November 2026 capture of the FamilySearch tree did
+not reach this generation, so the stipulation has no captured reading to apply.
+**To settle:** probate or cemetery record, or a capture of the FamilySearch
+profile itself.
 
-Note that this generation is **absent entirely** from the *Documented Family
-Tree* plate — see item 0.
+This generation is absent entirely from the *Documented Family Tree* plate — see
+D-00.
 
-## ✅ 3. Which Passio minor manuscript is earliest — RESOLVED
+## D-03 · Which Passio minor manuscript is earliest — resolved
 
-**Vienna, ÖNB, Cod. 552, s. IX med.**, per the Bavarian Academy repertory. St
-Gallen 566 is s. ix ex./x in.; e-codices dates it "around 900". German
-Wikipedia's c. 870 has no cited basis.
+**Vienna, ÖNB, Cod. 552, s. IX med.**, per the Bavarian Academy repertory
+[@gq-5445]. St Gallen 566 is s. ix ex./x in.; e-codices dates it "around 900".
+German Wikipedia's c. 870 has no cited basis.
 
 The reading text had declined to assert the Vienna date because it could not
 check it. The answer was the date it set aside.
 
 Detail: [../texts/passio-minor/witnesses.md](../texts/passio-minor/witnesses.md).
 
-## ✅ 4. Levison's page range — RESOLVED, and both were right
+## D-04 · Levison's page range — resolved
 
 | Cite | For |
 |---|---|
@@ -88,16 +92,17 @@ Detail: [../texts/passio-minor/witnesses.md](../texts/passio-minor/witnesses.md)
 | **722–728** | the edited Latin text |
 
 Not a contradiction. Two descriptions of different things, each correct, neither
-previously labelled.
+previously labelled [@levison1910].
 
-## ✅ 5. Emmerich's page range for the minor — RESOLVED
+## D-05 · Emmerich's page range for the minor — resolved
 
-**pp. 3–10** is correct. Manuscripts discussed at p. 2; the *maior* at pp. 11–25.
+**pp. 3–10** is correct [@emmerich1896]. Manuscripts discussed at p. 2; the
+*maior* at pp. 11–25.
 
 The figure that propagated through three documents while marked "unconfirmed" was
 right all along.
 
-## ⚠ 6. Bartholomäus Kilian I's death year — REVERSED AGAINST THIS ARCHIVE
+## D-06 · Bartholomäus Kilian I's death year — reversed against this archive
 
 | Year | Source | Standing |
 |---|---|---|
@@ -113,29 +118,32 @@ Dominicus Custos's 1588 marriage to the widow Maria Pfeyffelmann and gives
 **The plate was closer to right than the correction applied to it.** Cite
 **d. 1587/88**.
 
-## 7. Dating of the Passio maior — a field in motion, not an error
+## D-07 · Dating of the Passio maior — not an error
 
 | Source | Date |
 |---|---|
-| *Geschichtsquellen* repertory (current) | **950–970**, possibly Stephen of Novara |
+| *Geschichtsquellen* repertory (current) | **950–970**, possibly Stephen of Novara [@gq-5446] |
 | Ecclesiastical review | "9th–10th century" |
 | Some twentieth-century scholarship | later ninth century |
 
-Cite the repertory figure, with the attribution qualified as probable.
+A field in motion, not an error. Cite the repertory figure, with the attribution
+qualified as probable.
 
-## ✅ 8. BHL numbers — PARTLY RESOLVED
+## D-08 · BHL numbers — partly resolved
 
 **BHL 4660** and **BHL 4661** are confirmed through the Bavarian Academy
 repertory and the *Index scriptorum novus Mediae Latinitatis*.
 
-**New:** the *Index scriptorum* cites "BHL 4660-4660a", which indicates a
-**sub-variant 4660a** this archive had not recorded.
+The *Index scriptorum* cites "BHL 4660-4660a", which indicates a **sub-variant
+4660a** this archive had not recorded.
 
 **BHL 4662–4664**, which the ecclesiastical review attaches to the *maior*,
-remain **unverified**. The *BHL* itself was not consulted. Do not cite the wider
-range.
+remain **unverified**; the multilingual dossier assigns 4662 to the *Vita
+metrica* instead. The *BHL* itself was not consulted. Do not cite the wider
+range. See [../texts/passio-maior/verification-queue.md](../texts/passio-maior/verification-queue.md)
+item 5.
 
-## 9. "Standard critical collation" — resolved, and the error is in a kept file
+## D-09 · "Standard critical collation" — resolved
 
 The ecclesiastical review and the earlier plates call **Emmerich (1896)** the
 standard critical collation. **Levison (1910)** is. Emmerich prints the texts.
@@ -144,97 +152,99 @@ Corrected throughout the archive; listed here because a reader will meet the
 error in [scholarship/ecclesiastical-review.txt](../scholarship/ecclesiastical-review.txt),
 which is kept as written.
 
-## 10. Which name the living endpoint carries
+## D-10 · Which name the living endpoint carries — not an error
 
 The maternal plate terminates in **Nicholas "Nick" Kouns**, the paternal in
 **Nicholas Shane Kouns**. The same person, named differently on the two charts.
 
-Not an error. Kept because it is a small instance of what the archive is about:
-one person held by two lines, under two versions of a name.
+Kept because it is a small instance of what the archive is about: one person held
+by two lines, under two versions of a name.
 
-## ⚠ 11. Alex Killion's dates — NEW
+## D-11 · Alex Killion's dates — settled under the stipulation
 
-Four plates, four readings: 1885–1961, **27 Sept 1848** – 5 Jan 1961,
-1884–1961, 1884–1961.
+**1885–1961**, as FamilySearch records him (`G86V-J98`). The plates' readings
+divide as 1885–1961, **27 Sept 1848** – 5 Jan 1961, 1884–1961 and 1884–1961. The
+1848 would make him 112 and is almost certainly picked up from **Arthur Killion
+(1848–1920)**, directly adjacent on the same plate.
 
-The 1848 would make him **112**. It is almost certainly picked up from **Arthur
-Killion (1848–1920)**, directly adjacent on the same plate. **1884** is the
-better reading.
+*Superseded note, October 2026.* This archive had judged **1884** the better
+reading; the family plates give the day as 27 September. Only a birth or death
+record would fix the day and month.
 
-Same plate, same class of error: **George Thomas Hill as 17 Aug 1828 –
+Same plate, same class of slip: **George Thomas Hill as 17 Aug 1828 –
 11 Jan 1943**, which would be 115 years. Three other plates give **1878**.
 
 Detail: [reynolds-hill-branch.md](reynolds-hill-branch.md).
 
-## ⚠ 12. Bigelmair's translation — NEW
+## D-12 · Bigelmair's translation — open
 
 | Source | Citation |
 |---|---|
 | *Geschichtsquellen* | *Würzburger Diözesangeschichtsblätter* **14/15 (1952)**, 1–25; the *minor* at 1–4 |
 | Würzburg University Library | WDGB **16/17 (1954/55)** |
 
-**Check the volume in hand before citing.**
+**Check the volume in hand before citing** [@bigelmair1952].
 
-## ⚠ 13. Benedict XVI's Erfurt homily — NEW, and a correction to this archive
+## D-13 · Benedict XVI's Erfurt homily — reversed against this archive
 
-This archive's bibliography attributed the fuller sentence — "Even before the
-Anglo-Saxon missionaries, Saint Kilian, an itinerant missionary from Ireland…" —
-to the **official** vatican.va text in seven languages.
+The fuller sentence — Kilian as an itinerant missionary from Ireland, active in
+Thuringia before the Anglo-Saxon missionaries, martyred at Würzburg with two
+companions — stands in the **official** vatican.va text: in the German original
+(*ein Wandermissionar aus Irland*) and in the English, Italian, Spanish,
+Portuguese and Polish versions, and in the Press Office bulletin of the day
+[@benedictxvi2011; @pressoffice2011-0553]. Checked 10 December 2026.
 
-It belongs to the **provisional text released through Vatican Radio**. The
-official text names Kilian among the Erfurt patrons but does not carry that
-sentence.
+*Superseded note, October 2026.* This archive had held that the sentence belonged
+only to the provisional text released through Vatican Radio, and that the
+official text named Kilian among the Erfurt patrons without it. That was wrong,
+and the original attribution in the research report was right.
 
 Detail: [../cult/worldwide.md](../cult/worldwide.md).
+
+## D-14 · Matilda or Martha Lanham — settled under the stipulation
+
+**Martha Lanham, 1817–1869** (`KPWC-VMS`), wife of John Jonas Killion
+(`L66J-QKB`, 1813–1890) and mother of Arthur L. Killion.
+
+*Superseded note, November 2026.* The Scalf family reconstruction, via *Iron and
+Gold*, gives **Matilda** Lanham. Both sources are derivative; the Claiborne or
+Laurel County marriage record would confirm the name from a record of the time.
+
+## D-15 · George W. Kouns's death year — settled under the stipulation
+
+**1863–1952** (`L615-BHK`), with wife **Lucy Kouns** (1868–, `LYR8-FLT`), whom no
+plate here names.
+
+*Superseded note, November 2026.* This archive's plates give 1863–**1939**,
+thirteen years apart, on the generation already named as the most urgent
+paternal problem — the predicted same-name confusion arriving with a date
+attached. The Kentucky death certificate would confirm it — see
+[open-questions.md](open-questions.md) item 7.
+
+## D-16 · Henry Reynolds Jr.'s birth year — resolved
+
+**1771, in North Carolina**, as the family's own Reynolds typescript gives it.
+The family's papers are this archive's own record rather than a derivative tree,
+and are the better source where the two disagree; FamilySearch is not involved
+in this generation.
+
+*Superseded note, November 2026.* [reynolds-hill-branch.md](reynolds-hill-branch.md)
+had given **1774**. Three years, recorded so it is not silently smoothed.
 
 ---
 
 ## Scorecard
 
+<!-- BEGIN GENERATED: scorecard (tools/build_dossier.py) -->
 | Status | Items |
 |---|---|
-| ✅ Resolved | 1, 3, 4, 5, 8 (partly) |
-| ⚠ Reversed against this archive | 6 |
-| Open, with a named discriminating record | **0**, 2, 11, 12, 13 |
-| Not an error | 7, 9, 10 |
+| open | D-02, D-12 |
+| settled under the stipulation | D-00, D-01, D-11, D-14, D-15 |
+| resolved | D-03, D-04, D-05, D-09, D-16 |
+| partly resolved | D-08 |
+| reversed against this archive | D-06, D-13 |
+| not an error | D-07, D-10 |
+<!-- END GENERATED: scorecard -->
 
-The archive found five of its own errors and had one of its corrections
-overturned. That ratio is what a working ledger looks like.
-
----
-
-## ⚠ 9. Matilda or Martha Lanham — NEW (Nov 2026)
-
-| Source | Name | Dates |
-|---|---|---|
-| Scalf family reconstruction, via *Iron and Gold* | **Matilda** Lanham | — |
-| FamilySearch KPWC-VMS | **Martha** Lanham | 1817–1869 |
-
-Wife of John J. Killion (FamilySearch: *John Jonas* Killion, L66J-QKB, 1813–1890)
-and mother of Arthur L. Killion. Both sources are derivative.
-
-**To settle:** the Claiborne or Laurel County marriage record.
-
-## ⚠ 10. George W. Kouns's death year — NEW (Nov 2026)
-
-| Source | Dates |
-|---|---|
-| This archive's plates | 1863–**1939** |
-| FamilySearch L615-BHK | 1863–**1952** |
-
-Thirteen years apart, on the generation already named as the most urgent paternal
-problem. FamilySearch adds a wife, **Lucy Kouns** (1868–, LYR8-FLT), whom no plate
-here names. This is the predicted same-name confusion arriving with a date attached.
-
-**To settle:** the Kentucky death certificate — see
-[open-questions.md](open-questions.md) item 7.
-
-## ⚠ 11. Henry Reynolds Jr.'s birth year — NEW (Nov 2026)
-
-| Source | Born |
-|---|---|
-| [reynolds-hill-branch.md](reynolds-hill-branch.md) | **1774** |
-| Reynolds family-papers typescript | **1771**, in North Carolina |
-
-Three years, from a page of the family's own papers. Minor, and recorded so it is
-not silently smoothed.
+The archive has found its own errors and had two of its own corrections overturned
+(D-06, D-13). That is what a working ledger looks like.

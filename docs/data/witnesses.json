@@ -15,8 +15,8 @@
     "incipit": "Incipit vita scorum martyrum Chiliani et sociorum eius, quorum solemnitas colitur VIII. Id. Julii",
     "explicit": "Expl. Passio Sti Chiliani et Sociorum eius",
     "recension": "Passio minor (BHL 4660)",
-    "iiif": null,
-    "notes": "Oldest witness collated by Emmerich."
+    "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/csg-0566/manifest.json",
+    "notes": "Oldest witness collated by Emmerich. IIIF manifest as used on docs/witnesses.html."
   },
   {
     "id": "V",
@@ -53,8 +53,8 @@
     "incipit": "Incipit passio scorum martyrum Kiliani et sociorum eius",
     "explicit": "Pro cunctis sane rogita martir Kiliane / Qui contempsisti mundum pro nomine Christi / Gaudens in caelis cum quo per saecula degis / Nec non Totnanus socii simul et Colonatus",
     "recension": "Passio minor (BHL 4660)",
-    "iiif": null,
-    "notes": "Closes with a four-line leonine verse not in the other witnesses."
+    "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00033096/manifest",
+    "notes": "Closes with a four-line leonine verse not in the other witnesses. IIIF manifest as used on docs/witnesses.html."
   },
   {
     "id": "M2",
