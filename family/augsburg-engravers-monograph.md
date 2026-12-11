@@ -281,3 +281,25 @@ An eighteenth-century example of the continued reproduction and preservation of 
 ## Rome documentary supplement
 
 [The Kilian Engravers and the Roman Church](kiliani-rome-witness-dossier.md) · [Web edition](../docs/rome-engravers.html). Twenty numbered witness entries and eight Roman archival letter locators, with attribution and reception history.
+
+## Author's artefact · Ophiuchus — 8 December 1965
+
+**Nicholas Shane Kouns, DO · Born 8 December 1965 (1965-12-08).**  
+Personal association recorded 11 December 2026, at the compiler's request.
+
+The apparent annual solar path crosses the modern astronomical constellation Ophiuchus (the Serpent Bearer) in early December. The compiler's birthday falls within that interval. The traditional association of Ophiuchus with Asclepius, the figure of healing, and its Christian reinterpretation as Saint Benedict among the thorns in Julius Schiller's 1627 atlas give the image particular personal meaning for a physician and researcher of Christian history, geometry and the Augsburg engraving tradition.
+
+### Object record · Ophiuchus and Serpens
+
+- **Work:** Julius Schiller, *Coelum stellatum Christianum*, Augsburg: Andreas Aperger, 1627; plates XIII–XIV (Ophiuchus and Serpens).
+- **Iconography:** Saint Benedict among the thorns; the thorn bush replaces the serpent.
+- **Credits:** the title-page attribution distinguishes the figures engraved by Lucas Kilian from the stars engraved by Kaspar Schecks; Johann Matthias Kager contributed the designs and Johann Bayer the astronomical work.
+- **Institutional copy:** ETH-Bibliothek Zürich, Rar 1504:1; VD17 39:125208K; DOI 10.3931/e-rara-8720; Public Domain Mark. [Digitized atlas](https://doi.org/10.3931/e-rara-8720).
+- **Recent market witness:** Trillium Rare Prints, auction 378, lot 5801, November 2026. Published sold price USD 160; estimate USD 1,000–2,000; stated buyer's premium 7%. The cataloguer describes an engraving mounted on a larger sheet, image approximately 13 × 11 inches. [Lot record](https://auctions.trilliumrareprints.com/auction/378-antique-maps-prints/lot-5801-schiller-christianized/) · [Published sale result](https://auctions.trilliumrareprints.com/auction/378-antique-maps-prints/).
+- **Acquisition status:** priority research and collecting target; no purchase or possession of the original impression is asserted.
+
+### Source concordance
+
+[ETH-Bibliothek title-page credits and catalogue](https://www.e-rara.ch/doi/10.3931/e-rara-8720?lang=en) · [Library of Congress atlas record](https://www.loc.gov/item/65059218/) · [Linda Hall Library, engraving technique and celestial cartography](https://www.lindahall.org/experience/digital-exhibitions/out-of-this-world/09-bayer-s-uranometria-and-its-legacy-1603-1705/12-schiller-julius-coelum-stellatum-christianum/) · [Plate index XIII–XIV](https://www.meteo-maarssen.nl/lib_schiller_1627.html) · [Astronomical solar transit of Ophiuchus](https://earthsky.org/astronomy-essentials/sun-in-ophiuchus-november-30-to-december-18/).
+
+The personal association is a modern authorial artefact, distinct from the historical object and the question of biological ancestry. The date of birth is supplied by the compiler; the solar-constellation association uses the modern astronomical boundaries and is not an astrological prediction.
