@@ -578,6 +578,14 @@ hands = "Prepared for N. S. Kouns"
 added = "2026-12-11"
 
 [[file]]
+path = "family/kiliani-rome-witness-dossier.md"
+section = "Volume II · Family (companion)"
+class = "E6 / E7"
+status = "Rome documentary witness dossier, with historical object records, archival locators and reception history."
+hands = "Prepared for N. S. Kouns"
+added = "2026-12-11"
+
+[[file]]
 path = "family/discrepancies.md"
 section = "Volume II · Family (companion)"
 class = "E4"
@@ -764,6 +772,14 @@ path = "docs/engravers.html"
 section = "Site"
 class = "site"
 status = "Annotated monograph reader with institutional catalogue links and print layout."
+hands = "Prepared for N. S. Kouns"
+added = "2026-12-11"
+
+[[file]]
+path = "docs/rome-engravers.html"
+section = "Site"
+class = "site"
+status = "Web edition of the Rome documentary witness dossier."
 hands = "Prepared for N. S. Kouns"
 added = "2026-12-11"
 

@@ -277,3 +277,7 @@ An eighteenth-century example of the continued reproduction and preservation of 
 ## Related Kiliani material
 
 [Artistic corpus](augsburg-artistic-corpus.md) · [Maternal pedigree](maternal-killion-line.md) · [Family archive](README.md)
+
+## Rome documentary supplement
+
+[The Kilian Engravers and the Roman Church](kiliani-rome-witness-dossier.md) · [Web edition](../docs/rome-engravers.html). Eighteen object/publication witnesses and eight Roman archival letter locators, with attribution and reception history.
