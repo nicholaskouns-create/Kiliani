@@ -165,3 +165,7 @@ both line files carrying either **documented** or a named record series still to
 inspect.
 
 That is achievable. It is also, unlike descent from a saint, worth having.
+
+## Dahn–Alsace joins
+
+See [alternate paternal path](paternal-kouns-line.md#dahnalsace-paternal-reconstruction--11-december-2026) and [A1–A7](hinges.md#a1): identify the Lampertsloch child in America, identify the 1753 Vogler cooper and his European family, locate parent-naming records for Christian, reconcile the participant-reported 1765 death with the compiled 1761 death, and identify the common ancestor of the Conrad collateral line. Original records: 3 E 379/5, 2 G 379/2–4, 160 N (reported locators).

@@ -184,3 +184,7 @@ The existing pedigree graphic is a historical snapshot. The [hinge ledger](../hi
 ### Updated reach (compiler included)
 
 DeBoard: Nicholas → Donald → Evelyn → Martha → Stephen → Jacob → Joseph, seven generations in the expanded record-supported reconstruction. Hatfield: Nicholas → Donald → Evelyn → Martha → Augusta → Owen → Samuel, seven generations with the Samuel link still likely and Mary unresolved. Reynolds: eight generations to Henry; a ninth to Thomas is proposed only. Kouns and Killion remain eight-generation working pedigrees with the German joins open. No unjoined medieval or colonial candidates are promoted by these additions.
+
+## Dahn–Alsace genetic and collateral update — 11 December 2026
+
+The [paternal ledger](../paternal-kouns-line.md#dahnalsace-paternal-reconstruction--11-december-2026) records the fourteen-position reconstruction, public kit comparisons (37/37; 66/67), named European families, the 1753 Cedar Creek and 1782–83 Rockingham transcriptions and archival targets. The [hinge ledger](../hinges.md#a1) enumerates the alternate European path. Exact public allele comparisons were recalculated from the live table. Original parish and transatlantic identity documents remain unacquired. Conrad is collateral; the Germanna alternative remains preserved.

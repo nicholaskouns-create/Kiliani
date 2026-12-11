@@ -4,9 +4,9 @@
 
 A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.
 
-Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update. It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
+Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
 
-**31 links:** 3 documented · 24 likely · 0 speculative · 4 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
+**38 links:** 3 documented · 30 likely · 0 speculative · 5 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
 **Grades** — the family README's, applied to links, with *open* added for joins the audit holds open: **documented**, anchored in a primary record, or an authoritative museum, library or biographical reference · **likely**, consistent derivative reconstruction; the underlying record has not been inspected · **speculative**, uncorroborated, or in tension with stronger evidence · **open**, proposed, but no record yet bears on the join.
 
@@ -42,11 +42,11 @@ Open or speculative: K9. No primary record yet in hand: K3, K4, K8, K9.
 | [P4](#p4) | George W. Kouns (b. 1863) | Christian Kouns (1815–1870), with Elizabeth Salmon a possible mother | **likely** | 0 | 1 | George W. Kouns's death certificate (1939 or 1952), which names his parents. |
 | [P5](#p5) | Christian Kouns (b. 10 April 1815) | John Lamp Kouns (1780–1851) and Eleanor Miller | **likely** | 1 | 1 | John L. Kouns's Boone County, Indiana, probate file (1851): its list of heirs is the parent-naming record for this link. |
 | [P6](#p6) | John Lamp Kouns (b. 29 May 1780, Greenbrier County, Virginia) | Christian Kouns (1759–1837) and Anna Catherine Lamp (1760–1824) | **likely** | 3 | 1 | Original Deed Book 5 pp. 104–107 (25 October 1827), compare both instruments and named beneficiaries. |
-| [P7](#p7) | Christian Kouns (1759–1837) | Balthasar Koontz (c. 1732/35–1835) | **likely** | 0 | 2 | Augusta and Rockingham County records of the 1750s–1780s naming Balthasar Koontz with a son Christian: deeds, tithables, wills, church registers. |
+| [P7](#p7) | Christian Kouns (1759–1837) | Balthasar Koontz (c. 1732/35–1835) | **likely** | 2 | 2 | Augusta and Rockingham County records of the 1750s–1780s naming Balthasar Koontz with a son Christian: deeds, tithables, wills, church registers. |
 | [P8](#p8) | Balthasar Koontz (c. 1732/35–1835) | Georg Heinrich Koontz (1708–1796), or Christoph, per the family's summary of LTVT-7DS | **open** | 0 | 1 | The proposed 1766 Fairfax grant, with a baptism, deed or probate naming Balthasar's parent or children. |
 | [P9](#p9) | Georg Heinrich Koontz (1708–1796) | Joseph Jost Cuntze (1674–1731), the 1714 Germanna immigrant | **likely** | 0 | 2 | Stafford County Liber M (1729–1748), p. 22, will dated 18 October 1730, probate 10 February 1731; LVA reel 6, FamilySearch DGS 7646081 (locators reported, original not acquired). |
 
-Open or speculative: P8. No primary record yet in hand: P2, P3, P4, P7, P8, P9.
+Open or speculative: P8. No primary record yet in hand: P2, P3, P4, P8, P9.
 
 ### Unrue and DeBoard (paternal grandmother)
 
@@ -74,6 +74,20 @@ Open or speculative: U7. No primary record yet in hand: U6.
 | [H6](#h6) | Henry Reynolds (c. 1737–1824), Kentucky | Thomas Reynolds Sr. (candidate c. 1695–1703) and Margaret (proposed) | **open** | 1 | 1 | Original Mecklenburg Deed Book 4 pp. 367–368; compare pp. 303–304 and 374–375, trace Henry's land sale and Kentucky arrival. |
 
 Open or speculative: H6. No primary record yet in hand: H1, H2, H3, H4, H5.
+
+### Dahn–Alsace Kuntz (alternative paternal path; follows P7)
+
+| Link | Child | Parents | Grade | Primary | Derivative | First record to seek |
+|---|---|---|---|---|---|---|
+| [A1](#a1) | American Baltzer Cuntz (1753 witness) | identity with Johannes Balthasar Kuntz (b. 15 Nov 1724, Lampertsloch) | **open** | 2 | 1 | Original Lampertsloch register 3 E 379/5, followed by parish council and Goersdorf notarial records; original 1753 deed and immigrant identity. |
+| [A2](#a2) | Johannes Balthasar Kuntz (b. 1724) | Johannes Balthasar Kuntz (1684–1761) and Suzanne Motz | **likely** | 0 | 2 | Original 1724 baptism and parents' marriage/burial records. |
+| [A3](#a3) | Johannes Balthasar Kuntz (1684–1761) | Johannes Theobald Kuntz (1659–1740) and Anna Catharina Reinbold | **likely** | 0 | 1 | Original 1684 Preuschdorf baptism and parental marriage. |
+| [A4](#a4) | Johannes Theobald Kuntz (1659–1740) | Johannes Balthasar Kuntz (1628–1710) and Margaretha Krämer | **likely** | 0 | 2 | Kastens book pages and original church records for Krämer household. |
+| [A5](#a5) | Johannes Balthasar Kuntz (1628–1710) | Balthazar Kuntz (b. 1606; reported d. 1674) | **likely** | 0 | 1 | Original Rumbach baptism; establish Balthazar's death date. |
+| [A6](#a6) | Balthazar Kuntz (b. 1606) | Valentin Kuntz (c. 1560–c. 1630) | **likely** | 0 | 1 | Original Bruchweiler records and Kastens pages. |
+| [A7](#a7) | Valentin Kuntz (c. 1560–c. 1630) | Jean (Johann) Kuntz (reported c. 1530–1603) | **likely** | 0 | 1 | Original Bruchweiler records; verify Jean's dates. |
+
+Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 
 ## The links
 
@@ -377,11 +391,14 @@ Open or speculative: H6. No primary record yet in hand: H1, H2, H3, H4, H5.
 
 - *compiled genealogy* · read — [Paul Rhetts, documentary timeline of Christian Koontz (Tangled Branches, nmsantos.com)](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html). "s/o Balthasar Koontz 1735-18?? m. 1756/1784 Catherine ? 1738-1821"
 - *family papers* · archive — The family's plates, as the paternal ledger prints them. Balthasar Koontz / Balser Counts (1735–1835) as Christian's father.
+- *DNA project* · read — [FamilyTreeDNA public project, kits 197840 and 124858](https://www.familytreedna.com/public/Coon?iframe=ydna-results-overview). Reported Christian and Balthasar descendant lines match at all 37 STR allele positions; shared paternal ancestry supported, exact father–son link not established.
+- *military or tax record* · read — [Rockingham County 1782–83 tax list, published transcription](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html). Christian, Balser and Henry Kunse are listed in sequence; no explicit kinship.
 
 **In tension.**
 
 - Birthplace: by the Lawrence County genealogy, Andrew P. Kouns's Bible gives Christian's birth as 1759 in Rockingham (Augusta) County, but its entry for his grandson George Lamp Kouns calls Christian "born in Germany". If Christian was born in Germany, he cannot be the Virginia-born son of Balthasar that this link supposes.
 - Neither the Lawrence County genealogy nor its Christian Kouns page names Christian's father.
+- DNA project labels Balthasar d. c. 1800, unlike family plate's 1835; tester pedigrees need documentary comparison.
 
 **Leads.**
 
@@ -406,6 +423,7 @@ Open or speculative: H6. No primary record yet in hand: H1, H2, H3, H4, H5.
 **Leads.**
 
 - Search Jost's 1714 household separately from his nephew's 1737 household and the Weissgerber migration of 1750; Historic Germanna: https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/
+- Alternative Dahn–Alsace pathway: A1–A7; exact STR affinities constrain the candidate family, not a father assignment. Preserve the Germanna alternative independently.
 
 **Next records.**
 
@@ -623,3 +641,104 @@ Open or speculative: H6. No primary record yet in hand: H1, H2, H3, H4, H5.
 **Next records.**
 
 - Original Mecklenburg Deed Book 4 pp. 367–368; compare pp. 303–304 and 374–375, trace Henry's land sale and Kentucky arrival.
+
+<a id="a1"></a>
+### A1 · American Baltzer Cuntz (1753 witness) ← identity with Johannes Balthasar Kuntz (b. 15 Nov 1724, Lampertsloch)
+
+**open**
+
+- *compiled genealogy* · read — [OTT–MASSON, child of Jean Balthasar and Suzanne Motz](https://genealogie.ott-masson.fr/ged2web/p00000oc.htm). Birth 15 Nov 1724; no later event given in this profile.
+- *court or deed* · read — [29 October 1753 Cedar Creek transaction, published transcription](https://nmsantos.com/Tangled-Branches/Bathasar%20Koontz/Bathasar-Koontz.html). Baltzer Cuntz witnesses Vogler's payment to Funk Jr.; age 28 if same man.
+- *DNA project* · read — [FamilyTreeDNA kits 124858, 202946](https://www.familytreedna.com/public/Coon?iframe=ydna-results-overview). 37/37 agreement and 66/67 at extended panel; reported ancestral identities remain to be linked.
+
+**In tension.**
+
+- No record names the European birthplace of the Virginia witness; American Balthasar death dates differ.
+
+**Leads.**
+
+- 1719 Preuschdorf Kuntz–Vogle marriage; 1731 Hans Vogler candidate; collateral Pfeiffer/Clauss households.
+
+**Next records.**
+
+- Original Lampertsloch register 3 E 379/5, followed by parish council and Goersdorf notarial records; original 1753 deed and immigrant identity.
+
+<a id="a2"></a>
+### A2 · Johannes Balthasar Kuntz (b. 1724) ← Johannes Balthasar Kuntz (1684–1761) and Suzanne Motz
+
+**likely**
+
+- *compiled genealogy* · read — [OTT–MASSON father and child profiles](https://genealogie.ott-masson.fr/ged2web/p00000oc.htm). Names both parents; father born 14 June 1684 and died 13 May 1761; parents married Nov 1714.
+- *compiled genealogy* · read — [Suzanne Motz profile](https://genealogie.ott-masson.fr/ged2web/p00000u0.htm). Lists the 1724 child and death of Suzanne 26 Oct 1768.
+
+**In tension.**
+
+- DNA-project ancestor of same name born 1684 is reported to have died 1765; identity not yet closed.
+
+**Next records.**
+
+- Original 1724 baptism and parents' marriage/burial records.
+
+<a id="a3"></a>
+### A3 · Johannes Balthasar Kuntz (1684–1761) ← Johannes Theobald Kuntz (1659–1740) and Anna Catharina Reinbold
+
+**likely**
+
+- *compiled genealogy* · read — [OTT–MASSON father and son profiles](https://genealogie.ott-masson.fr/ged2web/p00000oc.htm). Names parents; 1659 Theobald described as hunter and forest guard.
+
+**Leads.**
+
+- Brother Jean Henri and Anne Catherine Vogle, marriage 24 Jan 1719.
+
+**Next records.**
+
+- Original 1684 Preuschdorf baptism and parental marriage.
+
+<a id="a4"></a>
+### A4 · Johannes Theobald Kuntz (1659–1740) ← Johannes Balthasar Kuntz (1628–1710) and Margaretha Krämer
+
+**likely**
+
+- *compiled genealogy* · read — [OTT–MASSON father and son profiles](https://genealogie.ott-masson.fr/ged2web/p00000oc.htm). Names parents; father born Rumbach, died Obersteinbach.
+- *compiled genealogy* · archive — [Kastens 1998, Jenkins source S170 household index](https://www.jenkins-family.de/showsource.php?sitever=standard&sourceID=S170&tree=1). Supplied printout identifies Johannes Balthasar Kuntz and Margaretha Krämer as a family; source index alone does not name their children.
+
+**Next records.**
+
+- Kastens book pages and original church records for Krämer household.
+
+<a id="a5"></a>
+### A5 · Johannes Balthasar Kuntz (1628–1710) ← Balthazar Kuntz (b. 1606; reported d. 1674)
+
+**likely**
+
+- *compiled genealogy* · read — [OTT–MASSON ancestor list and 1628 profile](https://genealogie.ott-masson.fr/ged2web/p00000oc.htm). Names Balthazar as father; 1606 birth in Valentin household.
+
+**Next records.**
+
+- Original Rumbach baptism; establish Balthazar's death date.
+
+<a id="a6"></a>
+### A6 · Balthazar Kuntz (b. 1606) ← Valentin Kuntz (c. 1560–c. 1630)
+
+**likely**
+
+- *compiled genealogy* · read — [OTT–MASSON Valentin profile](https://genealogie.ott-masson.fr/ged2web/p00000oe.htm). Valentin's child Balthazar born 1606, Bruchweiler.
+
+**Next records.**
+
+- Original Bruchweiler records and Kastens pages.
+
+<a id="a7"></a>
+### A7 · Valentin Kuntz (c. 1560–c. 1630) ← Jean (Johann) Kuntz (reported c. 1530–1603)
+
+**likely**
+
+- *compiled genealogy* · read — [OTT–MASSON Valentin profile](https://genealogie.ott-masson.fr/ged2web/p00000oe.htm). Jean named as father; Valentin dates given.
+
+**Leads.**
+
+- Conrad Cuntz c.1430–1500: public collateral DNA kit E18750 differs by one repeat at DYS449; no named intersection with Jean.
+
+**Next records.**
+
+- Original Bruchweiler records; verify Jean's dates.

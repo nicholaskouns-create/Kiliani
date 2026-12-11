@@ -1,7 +1,7 @@
 {
   "title": "Hinge ledger: every parent–child link, with the independent records behind it",
   "compiled": "2026-12-11",
-  "hands": "Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update",
+  "hands": "Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026)",
   "purpose": "A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.",
   "grades": {
     "documented": "anchored in a primary record, or an authoritative museum, library or biographical reference",
@@ -597,11 +597,26 @@
               "record": "The family's plates, as the paternal ledger prints them",
               "says": "Balthasar Koontz / Balser Counts (1735–1835) as Christian's father.",
               "seen": "archive"
+            },
+            {
+              "class": "DNA project",
+              "record": "FamilyTreeDNA public project, kits 197840 and 124858",
+              "says": "Reported Christian and Balthasar descendant lines match at all 37 STR allele positions; shared paternal ancestry supported, exact father–son link not established.",
+              "seen": "read",
+              "url": "https://www.familytreedna.com/public/Coon?iframe=ydna-results-overview"
+            },
+            {
+              "class": "military or tax record",
+              "record": "Rockingham County 1782–83 tax list, published transcription",
+              "says": "Christian, Balser and Henry Kunse are listed in sequence; no explicit kinship.",
+              "seen": "read",
+              "url": "https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html"
             }
           ],
           "conflicts": [
             "Birthplace: by the Lawrence County genealogy, Andrew P. Kouns's Bible gives Christian's birth as 1759 in Rockingham (Augusta) County, but its entry for his grandson George Lamp Kouns calls Christian \"born in Germany\". If Christian was born in Germany, he cannot be the Virginia-born son of Balthasar that this link supposes.",
-            "Neither the Lawrence County genealogy nor its Christian Kouns page names Christian's father."
+            "Neither the Lawrence County genealogy nor its Christian Kouns page names Christian's father.",
+            "DNA project labels Balthasar d. c. 1800, unlike family plate's 1835; tester pedigrees need documentary comparison."
           ],
           "next": [
             "Augusta and Rockingham County records of the 1750s–1780s naming Balthasar Koontz with a son Christian: deeds, tithables, wills, church registers."
@@ -637,7 +652,8 @@
             "The estate of Georg Heinrich Koontz (d. 1796), if one was proved, for its list of heirs."
           ],
           "leads": [
-            "Search Jost's 1714 household separately from his nephew's 1737 household and the Weissgerber migration of 1750; Historic Germanna: https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/"
+            "Search Jost's 1714 household separately from his nephew's 1737 household and the Weissgerber migration of 1750; Historic Germanna: https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/",
+            "Alternative Dahn–Alsace pathway: A1–A7; exact STR affinities constrain the candidate family, not a father assignment. Preserve the Germanna alternative independently."
           ]
         },
         {
@@ -1025,6 +1041,189 @@
           ],
           "leads": [
             "Reynolds family compilation https://www.reynoldspatova.org/getperson.php?personID=I3812&tree=reynolds1 ; reported St Stephen's Cecil County parish image https://www.reynoldspatova.org/showmedia.php?mediaID=6593 (not accessible on recheck). Thomas Reynolds (1678–1719) and Sarah MacCubbin (1671–1716) are further unjoined candidates, not added as ancestors."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dahn–Alsace Kuntz (alternative paternal path; follows P7)",
+      "hinges": [
+        {
+          "id": "A1",
+          "child": "American Baltzer Cuntz (1753 witness)",
+          "parents": "identity with Johannes Balthasar Kuntz (b. 15 Nov 1724, Lampertsloch)",
+          "grade": "open",
+          "evidence": [
+            {
+              "class": "compiled genealogy",
+              "record": "OTT–MASSON, child of Jean Balthasar and Suzanne Motz",
+              "says": "Birth 15 Nov 1724; no later event given in this profile.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000oc.htm"
+            },
+            {
+              "class": "court or deed",
+              "record": "29 October 1753 Cedar Creek transaction, published transcription",
+              "says": "Baltzer Cuntz witnesses Vogler's payment to Funk Jr.; age 28 if same man.",
+              "seen": "read",
+              "url": "https://nmsantos.com/Tangled-Branches/Bathasar%20Koontz/Bathasar-Koontz.html"
+            },
+            {
+              "class": "DNA project",
+              "record": "FamilyTreeDNA kits 124858, 202946",
+              "says": "37/37 agreement and 66/67 at extended panel; reported ancestral identities remain to be linked.",
+              "seen": "read",
+              "url": "https://www.familytreedna.com/public/Coon?iframe=ydna-results-overview"
+            }
+          ],
+          "next": [
+            "Original Lampertsloch register 3 E 379/5, followed by parish council and Goersdorf notarial records; original 1753 deed and immigrant identity."
+          ],
+          "conflicts": [
+            "No record names the European birthplace of the Virginia witness; American Balthasar death dates differ."
+          ],
+          "leads": [
+            "1719 Preuschdorf Kuntz–Vogle marriage; 1731 Hans Vogler candidate; collateral Pfeiffer/Clauss households."
+          ]
+        },
+        {
+          "id": "A2",
+          "child": "Johannes Balthasar Kuntz (b. 1724)",
+          "parents": "Johannes Balthasar Kuntz (1684–1761) and Suzanne Motz",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "compiled genealogy",
+              "record": "OTT–MASSON father and child profiles",
+              "says": "Names both parents; father born 14 June 1684 and died 13 May 1761; parents married Nov 1714.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000oc.htm"
+            },
+            {
+              "class": "compiled genealogy",
+              "record": "Suzanne Motz profile",
+              "says": "Lists the 1724 child and death of Suzanne 26 Oct 1768.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000u0.htm"
+            }
+          ],
+          "next": [
+            "Original 1724 baptism and parents' marriage/burial records."
+          ],
+          "conflicts": [
+            "DNA-project ancestor of same name born 1684 is reported to have died 1765; identity not yet closed."
+          ],
+          "leads": []
+        },
+        {
+          "id": "A3",
+          "child": "Johannes Balthasar Kuntz (1684–1761)",
+          "parents": "Johannes Theobald Kuntz (1659–1740) and Anna Catharina Reinbold",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "compiled genealogy",
+              "record": "OTT–MASSON father and son profiles",
+              "says": "Names parents; 1659 Theobald described as hunter and forest guard.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000oc.htm"
+            }
+          ],
+          "next": [
+            "Original 1684 Preuschdorf baptism and parental marriage."
+          ],
+          "conflicts": [],
+          "leads": [
+            "Brother Jean Henri and Anne Catherine Vogle, marriage 24 Jan 1719."
+          ]
+        },
+        {
+          "id": "A4",
+          "child": "Johannes Theobald Kuntz (1659–1740)",
+          "parents": "Johannes Balthasar Kuntz (1628–1710) and Margaretha Krämer",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "compiled genealogy",
+              "record": "OTT–MASSON father and son profiles",
+              "says": "Names parents; father born Rumbach, died Obersteinbach.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000oc.htm"
+            },
+            {
+              "class": "compiled genealogy",
+              "record": "Kastens 1998, Jenkins source S170 household index",
+              "says": "Supplied printout identifies Johannes Balthasar Kuntz and Margaretha Krämer as a family; source index alone does not name their children.",
+              "seen": "archive",
+              "url": "https://www.jenkins-family.de/showsource.php?sitever=standard&sourceID=S170&tree=1"
+            }
+          ],
+          "next": [
+            "Kastens book pages and original church records for Krämer household."
+          ],
+          "conflicts": [],
+          "leads": []
+        },
+        {
+          "id": "A5",
+          "child": "Johannes Balthasar Kuntz (1628–1710)",
+          "parents": "Balthazar Kuntz (b. 1606; reported d. 1674)",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "compiled genealogy",
+              "record": "OTT–MASSON ancestor list and 1628 profile",
+              "says": "Names Balthazar as father; 1606 birth in Valentin household.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000oc.htm"
+            }
+          ],
+          "next": [
+            "Original Rumbach baptism; establish Balthazar's death date."
+          ],
+          "conflicts": [],
+          "leads": []
+        },
+        {
+          "id": "A6",
+          "child": "Balthazar Kuntz (b. 1606)",
+          "parents": "Valentin Kuntz (c. 1560–c. 1630)",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "compiled genealogy",
+              "record": "OTT–MASSON Valentin profile",
+              "says": "Valentin's child Balthazar born 1606, Bruchweiler.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000oe.htm"
+            }
+          ],
+          "next": [
+            "Original Bruchweiler records and Kastens pages."
+          ],
+          "conflicts": [],
+          "leads": []
+        },
+        {
+          "id": "A7",
+          "child": "Valentin Kuntz (c. 1560–c. 1630)",
+          "parents": "Jean (Johann) Kuntz (reported c. 1530–1603)",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "compiled genealogy",
+              "record": "OTT–MASSON Valentin profile",
+              "says": "Jean named as father; Valentin dates given.",
+              "seen": "read",
+              "url": "https://genealogie.ott-masson.fr/ged2web/p00000oe.htm"
+            }
+          ],
+          "next": [
+            "Original Bruchweiler records; verify Jean's dates."
+          ],
+          "conflicts": [],
+          "leads": [
+            "Conrad Cuntz c.1430–1500: public collateral DNA kit E18750 differs by one repeat at DYS449; no named intersection with Jean."
           ]
         }
       ]

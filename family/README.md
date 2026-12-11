@@ -132,3 +132,7 @@ Three supplied modern lineage/artistic-output narratives are indexed in [the sou
 ## Expanded family network — 10 December 2026
 
 The [lateral Augsburg workshop and four-grandparent continuity supplement](sources/genealogy-audit-2026-12-10.md#supplement--lateral-augsburg-workshop-and-four-grandparent-continuity) preserves the supplied Kouns, Unrue/Deboard, Killion and Hill/Reynolds branches, the documented engraver siblings and collateral marriages, the Heckenauer lead, competing dates and the archive retrieval targets. The existing FamilySearch stipulation remains distinct from independent documentary closure. The [family web page](../docs/family.html#lateral-workshop) presents the same expanded network.
+
+## Dahn–Alsace genetic reconstruction
+
+[Fourteen generations, 1530–1965](paternal-kouns-line.md#dahnalsace-paternal-reconstruction--11-december-2026) · [web lineage](../docs/family.html#dahn-alsace) · [individual hinges](hinges.md#a1). The public descendant STR comparisons add an independent evidence type to the historic American working pedigree; the two transatlantic/paternity inferences are distinguished from the European compiled family and the earlier Germanna route.

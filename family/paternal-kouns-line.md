@@ -152,3 +152,77 @@ reminder that the clerk's ear, not the family, produced most of these forms.
 ## Collateral update
 
 The 1827 Christian–Andrew inheritance instruments (Lawrence County Ohio Deed Book 5 pp. 104–107) name John L. among the other beneficiaries; John Lamp's estate extraction reports Christian among heirs. See [P5–P9](hinges.md#p5). The 1776 Strasburg confirmation names Christian, Heinrich and Ana Maria without stating kinship. Jost's reported under-sixteen son Henry conflicts with the 1708 Georg Heinrich identification. The 1714, 1737 and 1750 migration households are distinct search paths. Balthasar's parentage remains open.
+
+## Dahn–Alsace paternal reconstruction · 11 December 2026
+
+Fourteen named positions from Jean (c. 1530) to the compiler (1965), a 435-year span if the Lampertsloch and Virginia Balthasars are the same man. The reconstruction is a distinct alternative to the Niederndorf–Germanna path, not a replacement of its historical records. European entries are compiled genealogy; the two American joins (identity and paternity) are inferred, not original-record closure. Conrad is a collateral genetic association, not an inserted father.
+
+| Generation (oldest first) | Name | Dates | Life and evidence |
+|---|---|---|---|
+| 1 | Jean (Johann) Kuntz | c. 1530–1603 | Bruchweiler; named father of Valentin in the compilation. Dates carried forward from earlier research, not independently re-read in this update. |
+| 2 | Valentin Kuntz | c. 1560–c. 1630 | Bruchweiler; father of Marc and Balthazar in OTT–MASSON. |
+| 3 | Balthazar Kuntz | 1606–1674 | Born in Bruchweiler in the compilation; death date carried forward from earlier research. |
+| 4 | Johannes Balthasar Kuntz | 1628–1710 | Born Rumbach; died Obersteinbach; spouse Margaretha Krämer. |
+| 5 | Johannes Theobald Kuntz | 1659–1740 | Hunter and seigneurial forest guard in the compilation; married Anna Catharina Reinbold; died at Preuschdorf. |
+| 6 | Johannes Balthasar Kuntz | 1684–1761 | Born 14 June 1684, Preuschdorf; married Suzanne Motz in November 1714; died 13 May 1761, Lampertsloch. |
+| 7 | Johannes Balthasar Kuntz / American Baltzer candidate | 15 Nov 1724–unknown | Lampertsloch birth in OTT–MASSON; American Baltzer witnessed the 1753 Cedar Creek transaction. Identity is the transatlantic inference. |
+| 8 | Christian Kouns | 1759–1837 | Married Anna Catherine Lamp; Virginia and Ohio River corridor; paternity supported by tax association and Y-STR affinity of reported descendant lines. |
+| 9 | John Lamp Kouns | 1780–1851 | Married Eleanor Miller; named in the 1827 inheritance agreement; estate dates follow the working family ledger. |
+| 10 | Christian Kouns | 1815–1870 | Greenup County, Kentucky; American working pedigree. |
+| 11 | George W. Kouns | 1863–1952 | Kentucky; dates under the family stipulation (1939 alternative retained in ledger). |
+| 12 | Edgar Kouns | 1902–1967 | Married Evelyn Alma Unrue; Kentucky. |
+| 13 | Donald Ray Kouns | 1932–2003 | Married Anna Rose Killion; Kentucky. |
+| 14 | Nicholas Shane Kouns | 8 Dec 1965 | Physician and independent researcher; compiler of Kiliani. |
+
+Sources: [OTT–MASSON Kuntz households](https://genealogie.ott-masson.fr/ged2web/p00000oc.htm); [Valentin profile](https://genealogie.ott-masson.fr/ged2web/p00000oe.htm); [Suzanne Motz profile](https://genealogie.ott-masson.fr/ged2web/p00000u0.htm); [Dahn Families 1500–1725 source index](https://www.jenkins-family.de/showsource.php?sitever=standard&sourceID=S170&tree=1) (Dennis Allen Kastens, 1998, source S170; supplied three-page index names the Krämer household, not the original book's pages); [German bibliographic entry](https://rpb.lobid.org/107t223460) (holding as supplied; access denied on this recheck).
+
+### Public genetic measurements
+
+[FamilyTreeDNA Coon/Koontz/Kuhn project](https://www.familytreedna.com/public/Coon?iframe=ydna-results-overview), rows re-read 11 December 2026. Ancestral names and dates are participant reports; the STR results belong to tested descendants, not the named historical people. No test of the compiler is asserted.
+
+| Public kit | Reported paternal ancestor | Reported haplogroup | Agreement with 197840 (37 alleles) | Step distance |
+|---|---|---|---|---|
+| 197840 | Christian Kouns b. 1759 | R-M269 | 37/37 | 0 |
+| 124858 | Balthasar Kunz c. 1723–34, d. c. 1800 | R-M269 | 37/37 | 0 |
+| 202946 | Johannes Balthasar Kuntz 1684–1765 | R-Z18 | 37/37 | 0 |
+| 200452 | John Kountz/Kouns | R-M269 | 37/37 | 0 |
+| E18750 | Conrad Cuntz c. 1430–1500 | R-Z18 | 36/37 | 1 |
+
+Balthasar kit 124858 and Johannes kit 202946 agree at 66/67 allele positions, step distance 1 (DYS534); Conrad differs at DYS449. The following public allele transcription is supplied to make the arithmetic reproducible. Multi-copy marker fields are expanded in their displayed order. Distance is the sum of absolute repeat differences, not a probability of direct descent.
+
+```python
+from re import split
+expand = lambda s: list(map(int, split(r"[\s-]+", s.strip())))
+ref = "13 24 14 11 11-15 12 12 12 13 13 28 17 9-10 11 11 25 15 19 32 15-15-17-18 12 11 19-23 15 15 17 17 36-37 12 12"
+conrad = ref.replace("19 32", "19 33")
+balthasar = ref + " 11 9 15-16 8 10 10 8 10 10 12 23-23 17 10 12 12 15 8 12 22 20 13 12 11 13 11 11 13 12"
+johannes = ref + " 11 9 15-16 8 10 10 8 10 10 12 23-23 17 10 12 12 16 8 12 22 20 13 12 11 13 11 11 13 12"
+def compare(x, y):
+    x, y = expand(x), expand(y)
+    assert len(x) == len(y)
+    return sum(a == b for a,b in zip(x,y)), sum(abs(a-b) for a,b in zip(x,y))
+assert len(expand(ref)) == 37
+assert len(expand(balthasar)) == 67
+assert compare(ref, conrad) == (36, 1)
+assert compare(balthasar, johannes) == (66, 1)
+assert expand(balthasar)[:37] == expand(johannes)[:37] == expand(ref)
+```
+
+Arithmetic was executed in JavaScript against these transcribed arrays in the update. A matching Y-STR signature supports paternal relatedness, but cannot independently identify which ancestor was whose father. The DNA-project death dates (Johannes 1765, Balthasar c. 1800) differ from 1761 and the earlier American 1835 tradition.
+
+### Collateral intersections and original-record targets
+
+| Event or collection | Evidence and boundary |
+|---|---|
+| 24 Jan 1719, Preuschdorf | OTT–MASSON names Jean Henri Kuntz and Anne Catherine Vogle as spouses; children connect to Pfeiffer and Clauss households. The American Vogler's kinship to her is not established. |
+| 21 Sep 1731, Philadelphia | Hans Vogler appears on the Britannia list (Strassburger and Hinke, p.54, reported prior inspection). [Scan locator](https://www.bergergirls.com/Immigration/Britannia.1731.pdf#page=8); identity with the cooper unproved. |
+| 1732–33 | Previously identified Preuschdorf Cuntz migration leads: Hans Georg, Loyal Judith; Peter, Samuel. Neither named household establishes Balthasar's migration. |
+| 29 Oct 1753, Frederick County VA | [Tangled Branches transcription](https://nmsantos.com/Tangled-Branches/Bathasar%20Koontz/Bathasar-Koontz.html) places Baltzer Cuntz as witness in the Cedar Creek payment by cooper Joannes Vogler to John Funk Jr. If the 1724 child, age 28. Original deed not inspected. |
+| 22 Sep 1776, Strasburg | [Lutheran register transcription](https://www.csonner.net/luth55.html), p.227: Heinrich and Christian Kunz confirmed together; no father named. |
+| 1782–83, Rockingham County VA | [Tax-list transcription](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html) has Christn, Balser and Henry Kunse in sequence; co-occurrence supports association, not explicit parentage. |
+| 1761/1768, Lampertsloch | Reported deaths of candidate's parents. Estate, guardianship and notarial records might name an absent son. |
+| 3 E 379/5 | [Protestant register 1715–1736](https://archives67.alsace.eu/ark:/78665/2050287), reported catalogue locator; original images not acquired. |
+| 2 G 379/2–4; 160 N | Reported parish-council, communion and Goersdorf notarial series; verify finding-aid coverage and inspect originals. |
+| 379 RPPM | Reported Lampertsloch marriage transcription (1660–1792), Wissembourg genealogical association; not retrieved. |
+
+The earlier Germanna and Dahn hypotheses remain separate; the fifteen-century Conrad lineage has no named intersection with Jean yet. This update adds source links and numerical comparisons, not a newly acquired original manuscript.

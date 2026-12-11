@@ -223,6 +223,8 @@ documents indexed with SHA-256 digests, claim-level differences and fifteen
 artwork identification leads, without superseding the standing family evidence
 boundaries: [the source register](family/sources/three-uploaded-lineage-sources-2026-11-22.md).
 
+**Dahn–Alsace paternal reconstruction (11 December 2026).** [Fourteen named generations, 1530–1965](docs/family.html#dahn-alsace) · [source ledger and reproducible genetic comparisons](family/paternal-kouns-line.md#dahnalsace-paternal-reconstruction--11-december-2026). The alternative European pathway is preserved alongside the earlier Germanna line, within the family companion volume.
+
 ## Feast
 
 8 July. Kilian, Colonatus, Totnan. Patron of the Diocese of Würzburg.
