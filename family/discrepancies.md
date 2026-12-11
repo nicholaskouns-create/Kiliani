@@ -263,3 +263,8 @@ Susan Tipton's [2023 study](https://www.academia.edu/109345600/Lucas_Kilian_der_
 The same DFA transcription, pp. 104–105, entries 88/89 and 176/177, names Johann Balthasar Kilian (17 Jan 1689–17 Apr 1770, Augsburg), merchant and property owner, as son of Bartholomäus II and Elisabeth Miller/Müller. [Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) independently records one son without naming him. DFA names Maria Jakobina Gullmann (1691–1772) as his wife, married 27 Jan 1716, and Johann Friedrich (baptised 1728) as his son. Elisabeth reportedly remarried Johann Georg Knauß on 11 Nov 1697: search the 1720 estate under Knauß as well. The competing 1716 name and 1742 marriage reports require original-register comparison.
 
 Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The Augsburg–Ittlingen bridge remains open. Historical plates and the FamilySearch stipulation remain intact.
+
+
+## December 11 capture readings
+
+The saved March 2025 view gives Johannes's wife as Elisabetha Kilian (1712–1777); Maria Regina Elizabeth Heckenenauer is a competing profile reading, not a silently substituted identity. The detailed graph names Martha Lanham and her parents August Abel Lanham and Sarah Nunn. Matilda remains the historical Scalf/plate reading. The extended chart's conflicting dates are preserved in the [capture audit](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).

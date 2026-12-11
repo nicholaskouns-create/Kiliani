@@ -4,9 +4,9 @@
 
 A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.
 
-Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
+Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
 
-**38 links:** 3 documented · 30 likely · 0 speculative · 5 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
+**41 links:** 3 documented · 33 likely · 0 speculative · 5 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
 **Grades** — the family README's, applied to links, with *open* added for joins the audit holds open: **documented**, anchored in a primary record, or an authoritative museum, library or biographical reference · **likely**, consistent derivative reconstruction; the underlying record has not been inspected · **speculative**, uncorroborated, or in tension with stronger evidence · **open**, proposed, but no record yet bears on the join.
 
@@ -22,13 +22,13 @@ Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), col
 |---|---|---|---|---|---|---|
 | [K1](#k1) | Nicholas Shane Kouns (b. 1965, Danville, Kentucky) | Anna Rose Killion (1931–2015) and Donald Ray Kouns (1932–2003) | **documented** | 1 | 1 | The compiler's birth certificate is the record of the time; as a living person's record it is not reproduced in this public archive. |
 | [K2](#k2) | Anna Rose Killion (25 May 1931 – 2015) | Alex Killion (1885–1961) and Edna Elizabeth "Lizzie" Hill (1895–1973) | **documented** | 1 | 1 | Anna Rose Kouns's death certificate (2015), which names her parents and settles 18 or 19 June. |
-| [K3](#k3) | Alex J. Killion (1885–1961) | Arthur L. Killion (1848–1920) and Susan Goins (1855–1889) | **likely** | 0 | 1 | Alex Killion's death certificate (1961), which names his parents. |
-| [K4](#k4) | Arthur L. Killion (1848–1920) | John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham | **likely** | 0 | 2 | Arthur L. Killion's death certificate (1920), which would name both parents and so settle Matilda or Martha. |
-| [K5](#k5) | John J. Killion (1813–1890) | William Killion (c. 1768–1850) | **likely** | 1 | 2 | William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs. |
-| [K6](#k6) | William Killion (c. 1768–1850) | Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816) | **likely** | 2 | 3 | Moravian Archives, Winston-Salem: the Friedland congregation's records for Anna Gertraut Fockel, formerly Kilian, née Balspach (d. 1816): her burial entry and any memoir (Lebenslauf), which may name her children. |
+| [K3](#k3) | Alex J. Killion (1885–1961) | Arthur L. Killion (1848–1920) and Susan Goins (1855–1889) | **likely** | 0 | 2 | Alex Killion's death certificate (1961), which names his parents. |
+| [K4](#k4) | Arthur L. Killion (1848–1920) | John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham | **likely** | 0 | 3 | Arthur L. Killion's death certificate (1920), which would name both parents and so settle Matilda or Martha. |
+| [K5](#k5) | John J. Killion (1813–1890) | William Killion (1768–1850) and Alley Coleman (b. 1789) | **likely** | 1 | 3 | William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs. |
+| [K6](#k6) | William Killion (c. 1768–1850) | Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816) | **likely** | 2 | 4 | Moravian Archives, Winston-Salem: the Friedland congregation's records for Anna Gertraut Fockel, formerly Kilian, née Balspach (d. 1816): her burial entry and any memoir (Lebenslauf), which may name her children. |
 | [K7](#k7) | Michael Kilian of Pennsylvania and North Carolina | identity with Johann Michael Kilian, baptised at Ittlingen on 12 September 1732 | **likely** | 1 | 2 | EABW Stuttgart (requested 10 December): the 1732 baptism in K 273 with the father's origin and the sponsors, and, if Ittlingen kept one, the 1749 communicants list said to record his departure. |
-| [K8](#k8) | Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) | Johannes Kilian (1689–1742) and Maria (Regina) Elizabetha | **likely** | 0 | 1 | The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written. |
-| [K9](#k9) | Johannes Kilian (1689–1742) | a father in the Augsburg Kilian workshop family (none assigned) | **open** | 0 | 0 | Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732. |
+| [K8](#k8) | Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) | Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer) | **likely** | 0 | 2 | The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written. |
+| [K9](#k9) | Johannes Kilian (1689–1742) | a father in the Augsburg Kilian workshop family (none assigned) | **open** | 0 | 1 | Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732. |
 
 Open or speculative: K9. No primary record yet in hand: K3, K4, K8, K9.
 
@@ -89,6 +89,23 @@ Open or speculative: H6. No primary record yet in hand: H1, H2, H3, H4, H5.
 
 Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 
+### Lanham and Nunn (maternal ancestry)
+
+| Link | Child | Parents | Grade | Primary | Derivative | First record to seek |
+|---|---|---|---|---|---|---|
+| [L1](#l1) | Martha Lanham (1817–1869; KPWC-VMS) | August Abel Lanham (1762–1838; LHLM-7B9) and Sarah Nunn (1784–1860; LCDB-HP1) | **likely** | 0 | 1 | Inspect Martha's attached records, 1846 Claiborne marriage return and Abel's estate. |
+
+Open or speculative: none. No primary record yet in hand: L1.
+
+### Augsburg workshop (separate candidate branch)
+
+| Link | Child | Parents | Grade | Primary | Derivative | First record to seek |
+|---|---|---|---|---|---|---|
+| [G1](#g1) | Bartholomäus Kilian I (1548–1587/88) | Hans Kilian (b. 1516) and Ursula (b. c. 1534) | **likely** | 0 | 2 | Acquire printed DFA pages, Augsburg 1577 marriage protocol and printer's 1596 funeral sermon. |
+| [G2](#g2) | Johann Balthasar Kilian (1689–1770; merchant) | Bartholomäus Kilian II (1630–1696) and Elisabeth Müller | **likely** | 1 | 1 | Augsburg guardianship 1696–1697, Elisabeth's 1720 estate under Knauß, baptism and marriage entries. |
+
+Open or speculative: none. No primary record yet in hand: G1.
+
 ## The links
 
 <a id="k1"></a>
@@ -123,9 +140,10 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 <a id="k3"></a>
 ### K3 · Alex J. Killion (1885–1961) ← Arthur L. Killion (1848–1920) and Susan Goins (1855–1889)
 
-**likely**
+**likely** · *Under the FamilySearch stipulation:* Arthur and Susan → Alex is displayed in the adopted FamilySearch line (March 2025 capture).
 
 - *family tree* · archive — FamilySearch G86V-J98, 9QYK-CY4, G5ZC-3JL. Arthur and Susan as Alex's parents; Susan is not otherwise named in this archive.
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch My Family Lines, saved 30 March 2025](https://ancestors.familysearch.org/en/9QYK-CY4). Arthur Killion and Susan Goins followed by Alex Killion.
 
 **Leads.**
 
@@ -144,6 +162,7 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 
 - *published family history* · read — [E. D. Scalf, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). John J. Killion married Matilda Lanham in Claiborne County, Tennessee, on 29 May 1846; they were already the parents of two sons, Walter and Arthur, when they arrived in Laurel County, Kentucky, in 1849. The family list gives Arthur L. Killion, born 1848.
 - *family tree* · archive — FamilySearch 9QYK-CY4, L66J-QKB, KPWC-VMS. John Jonas Killion and Martha Lanham as Arthur's parents.
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch My Family Lines, saved 30 March 2025](https://ancestors.familysearch.org/en/L66J-QKB). John Killion and Martha Lanham followed by Arthur.
 
 **In tension.**
 
@@ -156,13 +175,14 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 - The Claiborne County marriage record of 29 May 1846.
 
 <a id="k5"></a>
-### K5 · John J. Killion (1813–1890) ← William Killion (c. 1768–1850)
+### K5 · John J. Killion (1813–1890) ← William Killion (1768–1850) and Alley Coleman (b. 1789)
 
-**likely**
+**likely** · *Under the FamilySearch stipulation:* Explicit parent–child connector to John Jonas in the supplied pedigree graph.
 
 - *published family history* · read — [E. D. Scalf, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). One of William's sons was John J. Killion, born 1813 in North Carolina. William went to Warren County, Tennessee, shortly before 1820 and appears in its 1820 census, then moved to Claiborne County, where his daughter Nancy is in the 1850 census. John sold out in Claiborne County to W. R. Recktor and went to Laurel County, Kentucky; his brother Andrew went with him and settled in Whitley County.
 - *census* · read — [1820 census of Warren County, Tennessee: surname list compiled by Wanda Muncey Gant (TNGenWeb)](https://tngenweb.org/warren/?p=55). William Killian and David Killian are heads of household on page 2. The 1820 schedule names only heads of household, so it places William in Warren County, as Scalf does, but cannot name John J.
 - *family tree* · archive — FamilySearch L66J-QKB. William as John Jonas's father.
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch pedigree graph, supplied 11 December 2026](https://ancestors.familysearch.org/en/LC7J-1S7). William LC7J-1S7 and Alley KJC2-1PB connected to John Jonas L66J-QKB.
 
 **In tension.**
 
@@ -195,6 +215,7 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 - *DNA project* · read — [Killian Family Newsletter (Andreas Killian Descendants Historical Association), August 2008: DNA project report](https://fairfieldgenealogysociety.org/Family-Associations/AKDHA/PDF/Newsletters/2008%20V4%20N2.pdf). States that DNA had proved William and Jacob Killion (b. 1755) unrelated, and proposes testing a descendant of John Killion and Rebecca Wilborn to tell the North Carolina families apart.
 - *DNA project* · read — [Killian Family Newsletter, 2009: DNA project correction](https://fairfieldgenealogysociety.org/Family-Associations/AKDHA/PDF/Newsletters/2009%20V5%20N2.pdf). Withdraws the 2006 identification of a project member as a descendant of Jacob Killion of Orange County: the project has no descendant of Jacob, so the 2008 statement that Jacob and William were unrelated has no tested basis. Places William's descendants apart from the Andreas Killian lines and calls William a possible son of Revolutionary soldier Michael Killion.
 - *family tree* · archive — FamilySearch (November 2026 capture). Johann Killion (1732–1781), wife Anne Balschbach (1734–1816), son William (1768–1850).
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch pedigree graph, supplied 11 December 2026](https://ancestors.familysearch.org/en/LHBT-FFM). Johann Michael LHBT-FFM and Anne Maria El… Balschbach LHBT-F6D connected to William LC7J-1S7.
 
 **In tension.**
 
@@ -242,16 +263,18 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 - The Dragon oath lists in Strassburger and Hinke, for the signature.
 
 <a id="k8"></a>
-### K8 · Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) ← Johannes Kilian (1689–1742) and Maria (Regina) Elizabetha
+### K8 · Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) ← Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer)
 
 **likely** · *Under the FamilySearch stipulation:* Johannes stands as the first FamilySearch generation; the maternal ledger notes that the stipulation covers him but not his own parentage.
 
 - *family tree* · archive — [FamilySearch LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781). Johannes Killian and Maria Regina Elizabeth Heckenenauer as the parents.
 - *church register* · cited — Two baptism index entries cited on LHBT-FFM. One indexes the child as Joh Michael Kolan; the entries were not read.
+- *family tree* · read (supplied FamilySearch screenshot) — FamilySearch My Family Lines, saved 30 March 2025. Johannes and Elisabetha followed by Johann Killion (1732–1781). Maiden name not shown.
 
 **In tension.**
 
 - The mother's name has three readings; see K7.
+- March 2025 capture reads Elisabetha Kilian, 1712–1777; alternate profile reading Maria Regina Elizabeth Heckenenauer, reportedly c.1693, is retained.
 
 **Leads.**
 
@@ -267,10 +290,11 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 
 **open**
 
-- No record in hand bears on this link.
+- *family tree* · read (supplied FamilySearch screenshot) — FamilySearch comparison screenshot, supplied 11 December 2026. Hans → Bartholomäus → Wolfgang → Philipp shown separately from Johannes → Johann → William; connector between Philipp and Johannes not visible.
 
 **Leads.**
 
+- DFA 1952/53 identifies Bartholomäus II's son Johann Balthasar (1689–1770), not automatically Ittlingen Johannes (1689–1742).
 - NDB's article on Bartholomäus II records his second marriage, at Augsburg on 2 October 1679, to Elisabeth Müller (d. 1720), and one son of it whom it does not name ([NDB](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent)). A son of that marriage is of an age with Johannes (b. 1689), and Bartholomäus's death in 1696 would have left him a minor under guardianship, which the 10 December request to Augsburg already asks about. A candidate to test, not a link.
 - The same article records a daughter of the first marriage, also unnamed, who married the engraver Jacob Wilhelm Heckenauer (d. 1738) in 1694. LHBT-FFM gives Johannes's wife as Maria Regina Elizabeth Heckenenauer, reported born about 1693, before that marriage; if she belongs to that house she would be Heckenauer's child by an earlier wife, or of another branch. Were she the 1694 couple's daughter and Johannes Bartholomäus's son, the two would be half-uncle and half-niece, so each lead is a check on the other.
 - The family's summary proposed Philipp (d. 1693) as the father; the audit does not accept it without a record. The Augsburg request covers the minors of both Philipp and Bartholomäus II.
@@ -742,3 +766,50 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 **Next records.**
 
 - Original Bruchweiler records; verify Jean's dates.
+
+<a id="l1"></a>
+### L1 · Martha Lanham (1817–1869; KPWC-VMS) ← August Abel Lanham (1762–1838; LHLM-7B9) and Sarah Nunn (1784–1860; LCDB-HP1)
+
+**likely** · *Under the FamilySearch stipulation:* The supplied FamilySearch pedigree explicitly connects this couple to Martha.
+
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch pedigree graph, supplied 11 December 2026](https://ancestors.familysearch.org/en/LHLM-7B9). Visible connector from August Abel and Sarah to Martha; parental cards contain grave-marker thumbnails.
+
+**In tension.**
+
+- Expanded chart uses Matilda; deeper Lanham ancestry and underlying documents remain to be examined.
+
+**Next records.**
+
+- Inspect Martha's attached records, 1846 Claiborne marriage return and Abel's estate.
+
+<a id="g1"></a>
+### G1 · Bartholomäus Kilian I (1548–1587/88) ← Hans Kilian (b. 1516) and Ursula (b. c. 1534)
+
+**likely**
+
+- *family tree* · read (supplied FamilySearch screenshot) — FamilySearch comparison screenshot, supplied 11 December 2026. Hans above Bartholomäus in Augsburg panel.
+- *published family history* · archive — M. von Kilian-Philipp, Deutsches Familienarchiv 1 (1952/53), p. 109, entries 1408/1409. Prior transcription review identifies Hans and Ursula as parents.
+
+**In tension.**
+
+- Hans's plate death date 1583 and printer candidate's death 1595 differ.
+
+**Next records.**
+
+- Acquire printed DFA pages, Augsburg 1577 marriage protocol and printer's 1596 funeral sermon.
+
+<a id="g2"></a>
+### G2 · Johann Balthasar Kilian (1689–1770; merchant) ← Bartholomäus Kilian II (1630–1696) and Elisabeth Müller
+
+**likely**
+
+- *published family history* · archive — M. von Kilian-Philipp, Deutsches Familienarchiv 1 (1952/53), pp. 104–105. Prior transcription review names Johann Balthasar as their son.
+- *biographical reference* · archive — [Neue Deutsche Biographie, Bartholomäus II](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent). Records one son by Elisabeth Müller.
+
+**In tension.**
+
+- Do not equate with Ittlingen Johannes (1689–1742); marriage reports need reconciliation.
+
+**Next records.**
+
+- Augsburg guardianship 1696–1697, Elisabeth's 1720 estate under Knauß, baptism and marriage entries.

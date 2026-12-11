@@ -139,3 +139,6 @@ The [lateral Augsburg workshop and four-grandparent continuity supplement](sourc
 
 
 See the [Augsburg pedigree reopening](maternal-killion-line.md#augsburg-pedigree-reopened--11-december-2026): Hans and Ursula are reinstated as published ancestral candidates; Johann Balthasar is the named son in DFA. The Ittlingen join remains open.
+
+
+[FamilySearch capture supplement](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026): maternal continuity, six additional identifiers, Lanham–Nunn ancestry and Reynolds p. 74; [updated ledger](hinges.md#l1).

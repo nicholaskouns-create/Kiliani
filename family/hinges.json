@@ -1,7 +1,7 @@
 {
   "title": "Hinge ledger: every parent–child link, with the independent records behind it",
   "compiled": "2026-12-11",
-  "hands": "Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026)",
+  "hands": "Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026)",
   "purpose": "A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.",
   "grades": {
     "documented": "anchored in a primary record, or an authoritative museum, library or biographical reference",
@@ -106,6 +106,13 @@
               "record": "FamilySearch G86V-J98, 9QYK-CY4, G5ZC-3JL",
               "says": "Arthur and Susan as Alex's parents; Susan is not otherwise named in this archive.",
               "seen": "archive"
+            },
+            {
+              "class": "family tree",
+              "record": "FamilySearch My Family Lines, saved 30 March 2025",
+              "says": "Arthur Killion and Susan Goins followed by Alex Killion.",
+              "seen": "read (supplied FamilySearch screenshot)",
+              "url": "https://ancestors.familysearch.org/en/9QYK-CY4"
             }
           ],
           "conflicts": [],
@@ -116,7 +123,8 @@
           "next": [
             "Alex Killion's death certificate (1961), which names his parents.",
             "The 1900 census household of Arthur Killion, with Alex about fifteen."
-          ]
+          ],
+          "stipulation": "Arthur and Susan → Alex is displayed in the adopted FamilySearch line (March 2025 capture)."
         },
         {
           "id": "K4",
@@ -137,6 +145,13 @@
               "record": "FamilySearch 9QYK-CY4, L66J-QKB, KPWC-VMS",
               "says": "John Jonas Killion and Martha Lanham as Arthur's parents.",
               "seen": "archive"
+            },
+            {
+              "class": "family tree",
+              "record": "FamilySearch My Family Lines, saved 30 March 2025",
+              "says": "John Killion and Martha Lanham followed by Arthur.",
+              "seen": "read (supplied FamilySearch screenshot)",
+              "url": "https://ancestors.familysearch.org/en/L66J-QKB"
             }
           ],
           "conflicts": [
@@ -151,7 +166,7 @@
         {
           "id": "K5",
           "child": "John J. Killion (1813–1890)",
-          "parents": "William Killion (c. 1768–1850)",
+          "parents": "William Killion (1768–1850) and Alley Coleman (b. 1789)",
           "grade": "likely",
           "evidence": [
             {
@@ -173,6 +188,13 @@
               "record": "FamilySearch L66J-QKB",
               "says": "William as John Jonas's father.",
               "seen": "archive"
+            },
+            {
+              "class": "family tree",
+              "record": "FamilySearch pedigree graph, supplied 11 December 2026",
+              "says": "William LC7J-1S7 and Alley KJC2-1PB connected to John Jonas L66J-QKB.",
+              "seen": "read (supplied FamilySearch screenshot)",
+              "url": "https://ancestors.familysearch.org/en/LC7J-1S7"
             }
           ],
           "conflicts": [
@@ -188,7 +210,8 @@
             "Claiborne County deeds: John's 1849 sale to W. R. Recktor, and any deed between William and John.",
             "William's 1850 household in Claiborne County.",
             "Y-DNA: a male-line descendant of John J. (through Walter or another son) compared with the project's William baseline (K6)."
-          ]
+          ],
+          "stipulation": "Explicit parent–child connector to John Jonas in the supplied pedigree graph."
         },
         {
           "id": "K6",
@@ -257,6 +280,13 @@
               "record": "FamilySearch (November 2026 capture)",
               "says": "Johann Killion (1732–1781), wife Anne Balschbach (1734–1816), son William (1768–1850).",
               "seen": "archive"
+            },
+            {
+              "class": "family tree",
+              "record": "FamilySearch pedigree graph, supplied 11 December 2026",
+              "says": "Johann Michael LHBT-FFM and Anne Maria El… Balschbach LHBT-F6D connected to William LC7J-1S7.",
+              "seen": "read (supplied FamilySearch screenshot)",
+              "url": "https://ancestors.familysearch.org/en/LHBT-FFM"
             }
           ],
           "conflicts": [
@@ -328,7 +358,7 @@
         {
           "id": "K8",
           "child": "Johann Michael Kilian (bapt. 12 September 1732, Ittlingen)",
-          "parents": "Johannes Kilian (1689–1742) and Maria (Regina) Elizabetha",
+          "parents": "Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer)",
           "grade": "likely",
           "stipulation": "Johannes stands as the first FamilySearch generation; the maternal ledger notes that the stipulation covers him but not his own parentage.",
           "evidence": [
@@ -344,10 +374,17 @@
               "record": "Two baptism index entries cited on LHBT-FFM",
               "says": "One indexes the child as Joh Michael Kolan; the entries were not read.",
               "seen": "cited"
+            },
+            {
+              "class": "family tree",
+              "record": "FamilySearch My Family Lines, saved 30 March 2025",
+              "says": "Johannes and Elisabetha followed by Johann Killion (1732–1781). Maiden name not shown.",
+              "seen": "read (supplied FamilySearch screenshot)"
             }
           ],
           "conflicts": [
-            "The mother's name has three readings; see K7."
+            "The mother's name has three readings; see K7.",
+            "March 2025 capture reads Elisabetha Kilian, 1712–1777; alternate profile reading Maria Regina Elizabeth Heckenenauer, reportedly c.1693, is retained."
           ],
           "next": [
             "The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written.",
@@ -362,9 +399,17 @@
           "child": "Johannes Kilian (1689–1742)",
           "parents": "a father in the Augsburg Kilian workshop family (none assigned)",
           "grade": "open",
-          "evidence": [],
+          "evidence": [
+            {
+              "class": "family tree",
+              "record": "FamilySearch comparison screenshot, supplied 11 December 2026",
+              "says": "Hans → Bartholomäus → Wolfgang → Philipp shown separately from Johannes → Johann → William; connector between Philipp and Johannes not visible.",
+              "seen": "read (supplied FamilySearch screenshot)"
+            }
+          ],
           "conflicts": [],
           "leads": [
+            "DFA 1952/53 identifies Bartholomäus II's son Johann Balthasar (1689–1770), not automatically Ittlingen Johannes (1689–1742).",
             "NDB's article on Bartholomäus II records his second marriage, at Augsburg on 2 October 1679, to Elisabeth Müller (d. 1720), and one son of it whom it does not name ([NDB](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent)). A son of that marriage is of an age with Johannes (b. 1689), and Bartholomäus's death in 1696 would have left him a minor under guardianship, which the 10 December request to Augsburg already asks about. A candidate to test, not a link.",
             "The same article records a daughter of the first marriage, also unnamed, who married the engraver Jacob Wilhelm Heckenauer (d. 1738) in 1694. LHBT-FFM gives Johannes's wife as Maria Regina Elizabeth Heckenenauer, reported born about 1693, before that marriage; if she belongs to that house she would be Heckenauer's child by an earlier wife, or of another branch. Were she the 1694 couple's daughter and Johannes Bartholomäus's son, the two would be half-uncle and half-niece, so each lead is a check on the other.",
             "The family's summary proposed Philipp (d. 1693) as the father; the audit does not accept it without a record. The Augsburg request covers the minors of both Philipp and Bartholomäus II.",
@@ -1224,6 +1269,91 @@
           "conflicts": [],
           "leads": [
             "Conrad Cuntz c.1430–1500: public collateral DNA kit E18750 differs by one repeat at DYS449; no named intersection with Jean."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lanham and Nunn (maternal ancestry)",
+      "hinges": [
+        {
+          "id": "L1",
+          "child": "Martha Lanham (1817–1869; KPWC-VMS)",
+          "parents": "August Abel Lanham (1762–1838; LHLM-7B9) and Sarah Nunn (1784–1860; LCDB-HP1)",
+          "grade": "likely",
+          "stipulation": "The supplied FamilySearch pedigree explicitly connects this couple to Martha.",
+          "evidence": [
+            {
+              "class": "family tree",
+              "record": "FamilySearch pedigree graph, supplied 11 December 2026",
+              "says": "Visible connector from August Abel and Sarah to Martha; parental cards contain grave-marker thumbnails.",
+              "seen": "read (supplied FamilySearch screenshot)",
+              "url": "https://ancestors.familysearch.org/en/LHLM-7B9"
+            }
+          ],
+          "conflicts": [
+            "Expanded chart uses Matilda; deeper Lanham ancestry and underlying documents remain to be examined."
+          ],
+          "next": [
+            "Inspect Martha's attached records, 1846 Claiborne marriage return and Abel's estate."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Augsburg workshop (separate candidate branch)",
+      "hinges": [
+        {
+          "id": "G1",
+          "child": "Bartholomäus Kilian I (1548–1587/88)",
+          "parents": "Hans Kilian (b. 1516) and Ursula (b. c. 1534)",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "family tree",
+              "record": "FamilySearch comparison screenshot, supplied 11 December 2026",
+              "says": "Hans above Bartholomäus in Augsburg panel.",
+              "seen": "read (supplied FamilySearch screenshot)"
+            },
+            {
+              "class": "published family history",
+              "record": "M. von Kilian-Philipp, Deutsches Familienarchiv 1 (1952/53), p. 109, entries 1408/1409",
+              "says": "Prior transcription review identifies Hans and Ursula as parents.",
+              "seen": "archive"
+            }
+          ],
+          "conflicts": [
+            "Hans's plate death date 1583 and printer candidate's death 1595 differ."
+          ],
+          "next": [
+            "Acquire printed DFA pages, Augsburg 1577 marriage protocol and printer's 1596 funeral sermon."
+          ]
+        },
+        {
+          "id": "G2",
+          "child": "Johann Balthasar Kilian (1689–1770; merchant)",
+          "parents": "Bartholomäus Kilian II (1630–1696) and Elisabeth Müller",
+          "grade": "likely",
+          "evidence": [
+            {
+              "class": "published family history",
+              "record": "M. von Kilian-Philipp, Deutsches Familienarchiv 1 (1952/53), pp. 104–105",
+              "says": "Prior transcription review names Johann Balthasar as their son.",
+              "seen": "archive"
+            },
+            {
+              "class": "biographical reference",
+              "record": "Neue Deutsche Biographie, Bartholomäus II",
+              "says": "Records one son by Elisabeth Müller.",
+              "seen": "archive",
+              "url": "https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent"
+            }
+          ],
+          "conflicts": [
+            "Do not equate with Ittlingen Johannes (1689–1742); marriage reports need reconciliation."
+          ],
+          "next": [
+            "Augsburg guardianship 1696–1697, Elisabeth's 1720 estate under Knauß, baptism and marriage entries."
           ]
         }
       ]
