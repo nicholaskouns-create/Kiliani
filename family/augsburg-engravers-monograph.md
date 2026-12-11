@@ -280,4 +280,4 @@ An eighteenth-century example of the continued reproduction and preservation of 
 
 ## Rome documentary supplement
 
-[The Kilian Engravers and the Roman Church](kiliani-rome-witness-dossier.md) · [Web edition](../docs/rome-engravers.html). Eighteen object/publication witnesses and eight Roman archival letter locators, with attribution and reception history.
+[The Kilian Engravers and the Roman Church](kiliani-rome-witness-dossier.md) · [Web edition](../docs/rome-engravers.html). Twenty numbered witness entries and eight Roman archival letter locators, with attribution and reception history.

@@ -157,3 +157,17 @@ Next retrieval targets are the individual early atlas plates, the eight ARSI fol
 ### Publication note
 
 Sections 1–8 preserve the supplied witness dossier as a historical research record. This section records the subsequent investigation; the earlier statement that no repository changes had been made applies to the original iteration only. Family placement and existing pedigree files are unchanged.
+
+## 10. Further institutional witnesses · same research pass
+
+### R19 — The Dukes of Parma's liturgical library
+
+The Braidense catalogue confirms two physical early Atlas Marianus volumes with provenance in the liturgical library of the Dukes of Parma. Book I: GERLI. 2481, MILE041094, inventory 6 060009107; Munich, Jäcklin, 1657, 25 numbered plates and an unnumbered engraved title. Book II: GERLI. 2482, MILE041095; Ingolstadt, Haenlin, 1657, 25 numbered plates and an unnumbered engraved title. Both carry the ex libris of Jean-Baptiste Marduel. The catalogue dates and bibliographical fingerprints should be collated before assigning exact edition states. These are concrete illustrated early-volume holdings, not yet individual signed plate identifications.
+
+Source: https://opac.bibliotecabraidense.org/opac_braidense/opaclib?db=solr_braidense&do_cmd=search_show_cmd&from=1&item%3A1003%3ANomi%3A%3A%40frase%40=+Biblioteca+liturgica+dei+duchi+di+Parma&refine=55%21%3A%21de%21%3A%21germania+repubblica+federale%21%3A%21Paese&resultForward=opac%2Fbraidense%2Fbrief.jsp&searchForm=opac%2Fbraidense%2Ferror.jsp
+
+### R20 — Wolfgang and the Jesuit Americas narrative, 1647
+
+The National Library of Peru records a signed Wolfgang Kilian engraved title in Johann Bissel SJ's Argonauticon Americanorum (Munich, Lukas Straub and Johann Wagner, 1647), a literary account based on Pedro de Victoria's travels. Its catalogue transcribes the signature 'Wolfg. Kilian. 1647 scul.' and records the copy as Peruvian national patrimony (RD 041-2005-BNP), with identifiers X910/V62/1647 and MFN 506652. The object is held in Lima. A separate Braidense copy is OO. 06. 0071, BVEE046051. This is an additional independently catalogued Jesuit collaboration predating Atlas Marianus by a decade; authorship of the accompanying map is not inferred from the signed title.
+
+Source: https://catalogocolectivo.bnp.gob.pe/catologo-colectivo/argonauticon-americanorum-sive-historia-periculorum-petri-de-victoria-ac-sociorum-eius-libri-xv-11276
