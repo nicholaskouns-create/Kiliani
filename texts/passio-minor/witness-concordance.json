@@ -5,7 +5,7 @@
     "url": "https://geschichtsquellen.de/werk/5445",
     "checked": "2026-12-10"
   },
-  "sigla_policy": "Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) are not yet recorded.",
+  "sigla_policy": "Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) were recorded on 10 December 2026 from the text layer of the archive.org scan of the 1910 volume: ten witnesses, 1a–1e and 2a–2c². He names further codices, an Admont copy among them, without sigla; their field stays empty.",
   "access_policy": "Links are carried as recorded in the named file; none was opened for this release.",
   "witnesses": [
     {
@@ -34,7 +34,7 @@
       ],
       "note": null,
       "identification": "secure",
-      "levison_siglum": null
+      "levison_siglum": "1b"
     },
     {
       "id": "MS-02",
@@ -65,7 +65,7 @@
       ],
       "note": null,
       "identification": "secure",
-      "levison_siglum": null
+      "levison_siglum": "2b"
     },
     {
       "id": "MS-03",
@@ -86,7 +86,7 @@
         }
       ],
       "identification": null,
-      "levison_siglum": null
+      "levison_siglum": "1c"
     },
     {
       "id": "MS-04",
@@ -120,7 +120,7 @@
       ],
       "note": null,
       "identification": "secure",
-      "levison_siglum": null
+      "levison_siglum": "1a"
     },
     {
       "id": "MS-05",
@@ -135,7 +135,7 @@
       "access": [],
       "note": null,
       "identification": null,
-      "levison_siglum": null
+      "levison_siglum": "2c"
     },
     {
       "id": "MS-06",
@@ -214,9 +214,9 @@
       "differences": [],
       "settle": null,
       "access": [],
-      "note": null,
+      "note": "Levison (1910, p. 718, siglum 2a) gives p. 243–262, against the repertory's p. 262–269, as read from the scan's text layer; to be checked on the page image and against the Einsiedeln catalogue.",
       "identification": null,
-      "levison_siglum": null
+      "levison_siglum": "2a"
     },
     {
       "id": "MS-10",
@@ -238,8 +238,8 @@
       "settle": "The BSB catalogue: whether Clm 332 and Clm 4332 are one codex under two numbers or two codices.",
       "identification": "probable — same century and nearly the same leaves",
       "access": [],
-      "note": null,
-      "levison_siglum": null
+      "note": "Levison (1910, p. 718, siglum 2c¹) prints Monacensis 332, s. XII, fol. 67v–70: the repertory's shelfmark and leaves, against Emmerich's Clm 4332. The BSB catalogue remains the record that settles it.",
+      "levison_siglum": "2c¹"
     },
     {
       "id": "MS-11",
@@ -254,7 +254,7 @@
       "access": [],
       "note": null,
       "identification": null,
-      "levison_siglum": null
+      "levison_siglum": "2c²"
     },
     {
       "id": "MS-12",
@@ -269,7 +269,7 @@
       "access": [],
       "note": null,
       "identification": null,
-      "levison_siglum": null
+      "levison_siglum": "1d"
     },
     {
       "id": "MS-13",
@@ -312,7 +312,7 @@
       ],
       "note": null,
       "identification": null,
-      "levison_siglum": null
+      "levison_siglum": "1e"
     },
     {
       "id": "MS-15",
