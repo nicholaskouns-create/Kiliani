@@ -230,3 +230,8 @@ table above.
 ## Collateral update
 
 Mecklenburg County NC Deed Book 4 p. 367 indexes a 24 February 1767 transfer of 247 acres from Thomas to Henry Reynolds; the Reynolds Family Association describes Henry as a son. The Kentucky Henry's identity and the original deed wording remain to be checked. The St Stephen's parish and MacCubbin routes are unjoined candidates. See [H3–H6](hinges.md#h3).
+
+
+## Supplied Reynolds typescript, p. 74
+
+Melvin Reynolds (1882–1954) married Pearl Walker (1892–1976) on 30 August 1908. Their daughter Helen Reynolds (1909–1990) married Frank Curry Teater on 3 October 1925. This is a collateral family-paper transcription; the page alone does not identify Melvin's parents. See [capture audit](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).

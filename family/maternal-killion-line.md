@@ -138,3 +138,8 @@ See [augsburg-artistic-corpus.md](augsburg-artistic-corpus.md).
 ## Collateral update
 
 The 1890 A. L. Killion–Pattie Goens marriage index, Moravian memoir target, immigration publication locators, Ittlingen municipal property records and Kilian–Heckenauer workshop/marriage network are recorded in [K3–K9](hinges.md#k3). Neither the Augsburg join nor the William-to-Michael link is independently closed by these leads.
+
+
+## FamilySearch continuity · supplied captures
+
+The March 2025 capture explicitly displays Johannes (1689–1742) × Elisabetha (1712–1777) → Johann Michael × Anne → William × Alley → John Jonas × Martha → Arthur × Susan → Alex × Edna. The detailed graph separately connects August Abel Lanham and Sarah Nunn to Martha. Adopted working pedigree; see [identifiers](familysearch-ids.md). Both readings of Johannes's wife's name are retained. The Augsburg join remains open. The expanded tributaries are recorded in the [capture supplement](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).

@@ -199,3 +199,25 @@ Susan Tipton's [2023 study](https://www.academia.edu/109345600/Lucas_Kilian_der_
 The same DFA transcription, pp. 104–105, entries 88/89 and 176/177, names Johann Balthasar Kilian (17 Jan 1689–17 Apr 1770, Augsburg), merchant and property owner, as son of Bartholomäus II and Elisabeth Miller/Müller. [Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) independently records one son without naming him. DFA names Maria Jakobina Gullmann (1691–1772) as his wife, married 27 Jan 1716, and Johann Friedrich (baptised 1728) as his son. Elisabeth reportedly remarried Johann Georg Knauß on 11 Nov 1697: search the 1720 estate under Knauß as well. The competing 1716 name and 1742 marriage reports require original-register comparison.
 
 Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The Augsburg–Ittlingen bridge remains open. Historical plates and the FamilySearch stipulation remain intact.
+
+
+## FamilySearch capture supplement · 11 December 2026
+
+Ten supplied images include the March 30, 2025 My Family Lines capture (two copies), a side-by-side comparison, a detailed pedigree graph, historical lineage charts and Reynolds family typescript p. 74. The screenshots directly attest the displayed pedigree; the compiler adopts that pedigree as the working lineage. Original historical records are a separate evidence layer.
+
+| Person | Dates | Displayed spouse |
+|---|---|---|
+| Johannes Killian | 1689–1742 | Elisabetha Kilian (1712–1777) |
+| Johann Michael Killion | 1732–1781 | Anne Balschbach (1734–1816) |
+| William Killion | 1768–1850 | Alley Coleman (b. 1789) |
+| John Jonas Killion | 1813–1890 | Martha Lanham (1817–1869) |
+| Arthur Killion | 1848–1920 | Susan Goins (1855–1889) |
+| Alex Killion | 1885–1961 | Edna Hill (1895–1973) |
+
+Continuation: Anna Rose Killion → Nicholas Shane Kouns. The detailed graph explicitly connects Johann Michael + Anne → William; William + Alley → John Jonas; and August Abel Lanham (1762–1838) + Sarah Nunn (1784–1860) → Martha Lanham. Six additional IDs are recorded in [FamilySearch identifiers](../familysearch-ids.md). Grave-marker thumbnails are displayed for Abel and Sarah; military service is suggested by Abel's marker.
+
+Elisabetha's alternate name Maria Regina Elizabeth Heckenenauer and conflicting birth year remain separate readings. The side-by-side Augsburg panel displays Hans → Bartholomäus → Wolfgang → Philipp. The connector to Johannes is not visible in the supplied panels. Hans is reinstated with the 1952/53 pedigree; Clegwallabog remains an unsupported older tree entry. The 1689 Augsburg merchant is not merged with the Ittlingen man.
+
+The expanded chart proposes Abel → John Lanham (1723–1769) × Barbara Comfort Browne → William Lanham (1695–1746) × Alice Talbot, with Lanham/Fulcher, Talbot/Goodricke/Wren, Browne/Cheney/Cockey and Balschbach/Ludwig extensions. It names Roger Lanham and Bridget Fulcher (before 1560), Thomas Goodricke and Alice Hutton (1510), Richard Cheney Sr. and Abell Browne (c. 1621), and Peter Balschbach Sr. and Anna Maria Ludwig (1673–1674) as earliest candidates for those tributaries. These are indexed as research leads, not newly inspected original records. It also names Henry Baker and Susan Warren as Francena Baker's proposed parents. Its competing George W. Kouns, Edward Unrue and Stephen DeBoard dates are retained as chart readings, not replacements for the adopted ledger.
+
+The photographed Reynolds typescript p. 74 records Melvin Reynolds (4 Nov 1882–24 Feb 1954) × Pearl Walker (6 Sep 1892–24 Apr 1976), married 30 Aug 1908; their daughter Helen Reynolds (6 May 1909–30 Aug 1990) married Frank Curry Teater (b. 17 Feb 1904) on 3 Oct 1925. Later descendants appear on the page; living-person details are not reproduced here. No connector to the direct Reynolds line is visible on p. 74 alone.

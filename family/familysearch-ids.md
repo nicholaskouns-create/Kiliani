@@ -18,10 +18,10 @@ Open a profile at `https://ancestors.familysearch.org/en/<ID>` (sign-in required
 |---|---|---|
 | Johannes Killian | 1689–1742 | — |
 | Elisabetha Kilian *(wife)* | 1712–1777 | — |
-| Johann Killion | 1732–1781 | — |
-| Anne Balschbach *(wife)* | 1734–1816 | — |
-| William Killion | 1768–1850 | — |
-| Alley Coleman *(wife)* | b. 1789 | — |
+| Johann Michael Killion | 1732–1781 | `LHBT-FFM` |
+| Anne Balschbach *(wife)* | 1734–1816 | `LHBT-F6D` |
+| William Killion | 1768–1850 | `LC7J-1S7` |
+| Alley Coleman *(wife)* | b. 1789 | `KJC2-1PB` |
 | **John Jonas Killion** | 1813–1890 | `L66J-QKB` |
 | **Martha Lanham** *(wife)* | 1817–1869 | `KPWC-VMS` |
 | **Arthur L. Killion** | 1848–1920 | `9QYK-CY4` |
@@ -70,3 +70,14 @@ Four people appear here who are named nowhere else in the archive: **Susan Goins
 **Lucy Kouns**, **Alley Coleman** and **Anne Balschbach**. *Goins* is worth a note —
 **Patsy Goins** is already the wife of Henry A. Reynolds, two generations up the
 Reynolds branch, so the surname enters this family twice.
+
+
+## Lanham–Nunn · supplied pedigree graph
+
+| Person | Dates | ID |
+|---|---|---|
+| August Abel Lanham | 1762–1838 | `LHLM-7B9` |
+| Sarah Nunn | 1784–1860 | `LCDB-HP1` |
+| Martha Lanham (displayed daughter) | 1817–1869 | `KPWC-VMS` |
+
+The graph explicitly connects Johann Michael and Anne to William, William and Alley to John Jonas, and Abel and Sarah to Martha. Six new IDs transcribed from the supplied graph on 11 December 2026.
