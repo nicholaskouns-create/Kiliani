@@ -64,11 +64,15 @@ Detail: [reynolds-hill-branch.md](reynolds-hill-branch.md).
 |---|---|
 | *Iron and Gold*, plate sequence | c. 1780–**1826** |
 | FamilySearch profile cited in the same document | 1780–**1851** |
+| [Kouns family genealogy of Lawrence County, Ohio](https://lawrencecountyohio.com/pioneers/kouns-family/) (S. M. Kouns, M. Hostetler and others) | aged 70 in the 1850 Boone County, Indiana, census as it transcribes it; d. **10 June 1851** by a probate voucher, 18 June 1851 by a Rosston Cemetery entry, both cited |
 
 A twenty-five-year gap. The November 2026 capture of the FamilySearch tree did
 not reach this generation, so the stipulation has no captured reading to apply.
-**To settle:** probate or cemetery record, or a capture of the FamilySearch
-profile itself.
+The Lawrence County transcription of the 1850 household would rule out 1826
+once the image is seen; it does not fix the day in June 1851. **To settle:** the
+1850 census image and the Boone County probate file, whose list of heirs also
+serves the next link down ([hinge ledger, P5](hinges.md#p5)), or a capture of the
+FamilySearch profile itself.
 
 This generation is absent entirely from the *Documented Family Tree* plate — see
 D-00.
