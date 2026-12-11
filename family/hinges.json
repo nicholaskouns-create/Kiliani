@@ -1,0 +1,423 @@
+{
+  "title": "Hinge ledger: every parent–child link, with the independent records behind it",
+  "compiled": "2026-12-11",
+  "hands": "Claude (Anthropic) for N. S. Kouns",
+  "purpose": "A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.",
+  "grades": {
+    "documented": "anchored in a primary record, or an authoritative museum, library or biographical reference",
+    "likely": "consistent derivative reconstruction; the underlying record has not been inspected",
+    "speculative": "uncorroborated, or in tension with stronger evidence",
+    "open": "proposed, but no record yet bears on the join"
+  },
+  "classes": {
+    "primary": ["pension file", "census", "church register", "passenger list", "court or deed", "probate", "military or tax record", "newspaper", "vital record", "family Bible", "DNA project", "biographical reference"],
+    "derivative": ["published family history", "compiled genealogy", "family tree", "family papers"]
+  },
+  "seen": {
+    "read": "read on 11 December 2026 in a transcription, index or page of the record",
+    "excerpt": "read on 11 December 2026 only in search-engine excerpts; the page itself did not load",
+    "archive": "as recorded elsewhere in this archive; not re-read for this ledger",
+    "cited": "known only from a citation in another work; the record itself not read",
+    "not seen": "a retrieval target"
+  },
+  "lines": [
+    {
+      "name": "Killion (maternal)",
+      "hinges": [
+        {
+          "id": "K1",
+          "child": "Nicholas Shane Kouns (b. 1965, Danville, Kentucky)",
+          "parents": "Anna Rose Killion (1931–2015) and Donald Ray Kouns (1932–2003)",
+          "grade": "documented",
+          "evidence": [
+            {"class": "family papers", "record": "The family's own account, in both family ledgers and the 10 December audit", "says": "The compiler, born 1965 at Danville, Kentucky, to Donald Ray Kouns and Anna Rose Killion; both ledgers grade this generation documented.", "seen": "archive"},
+            {"class": "newspaper", "record": "Caniff Funeral Home obituary of Anna Kouns", "says": "Names Donald Ray Kouns as her husband (as read in the 10 December audit).", "seen": "archive", "url": "https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068"}
+          ],
+          "conflicts": [],
+          "next": ["The compiler's birth certificate is the record of the time; as a living person's record it is not reproduced in this public archive."]
+        },
+        {
+          "id": "K2",
+          "child": "Anna Rose Killion (25 May 1931 – 2015)",
+          "parents": "Alex Killion (1885–1961) and Edna Elizabeth \"Lizzie\" Hill (1895–1973)",
+          "grade": "documented",
+          "evidence": [
+            {"class": "newspaper", "record": "Caniff Funeral Home obituary of Anna Kouns", "says": "Names Alex and Elizabeth Hill Killion as her parents and Lancaster, Kentucky, as her birthplace (as read in the 10 December audit).", "seen": "read (header); archive (text)", "url": "https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068"},
+            {"class": "family tree", "record": "FamilySearch G86H-5RY, G86V-J98, G86V-5MT", "says": "The same parents, with Lizzie as Edna Elizabeth Hill.", "seen": "archive"}
+          ],
+          "conflicts": ["Death date. On 11 December the funeral home's page header reads 25 May 1931 – 18 June 2015. The 10 December audit read the obituary text as giving Friday, 19 June 2015; that text no longer displays. Her death certificate settles it."],
+          "next": [
+            "Anna Rose Kouns's death certificate (2015), which names her parents and settles 18 or 19 June.",
+            "The 1940 census household of Alex Killion, which states each member's relationship to the head."
+          ]
+        },
+        {
+          "id": "K3",
+          "child": "Alex J. Killion (1885–1961)",
+          "parents": "Arthur L. Killion (1848–1920) and Susan Goins (1855–1889)",
+          "grade": "likely",
+          "evidence": [
+            {"class": "family tree", "record": "FamilySearch G86V-J98, 9QYK-CY4, G5ZC-3JL", "says": "Arthur and Susan as Alex's parents; Susan is not otherwise named in this archive.", "seen": "archive"}
+          ],
+          "conflicts": [],
+          "leads": ["A namesake. Lincoln County, Kentucky, newspaper items of January 1881, compiled on [papershake.blogspot.com](https://papershake.blogspot.com/2020/02/john-wesley-gooch-kills-constable-alex.html), report that Constable A. J. Killion was shot by John Wesley Gooch at King's Mountain; the compiler's heading names him Alex J. Killion. Scalf lists an Alexander Killion (1853–1881), son of John J., married to Sarah Cagle in Campbell County, Tennessee, in 1870. If the constable is Arthur's brother, Alex, born four years later, carries his name. The identification is not established."],
+          "next": [
+            "Alex Killion's death certificate (1961), which names his parents.",
+            "The 1900 census household of Arthur Killion, with Alex about fifteen."
+          ]
+        },
+        {
+          "id": "K4",
+          "child": "Arthur L. Killion (1848–1920)",
+          "parents": "John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham",
+          "grade": "likely",
+          "stipulation": "D-14 is settled for Martha Lanham; Scalf's Matilda is kept as a reading.",
+          "evidence": [
+            {"class": "published family history", "record": "E. D. Scalf, chapter XVIII", "says": "John J. Killion married Matilda Lanham in Claiborne County, Tennessee, on 29 May 1846; they were already the parents of two sons, Walter and Arthur, when they arrived in Laurel County, Kentucky, in 1849. The family list gives Arthur L. Killion, born 1848.", "seen": "read", "url": "https://scalf-family.com/EDScalf/Chapter_XVIII.htm"},
+            {"class": "family tree", "record": "FamilySearch 9QYK-CY4, L66J-QKB, KPWC-VMS", "says": "John Jonas Killion and Martha Lanham as Arthur's parents.", "seen": "archive"}
+          ],
+          "conflicts": ["Matilda (Scalf) or Martha (FamilySearch): D-14."],
+          "next": [
+            "Arthur L. Killion's death certificate (1920), which would name both parents and so settle Matilda or Martha.",
+            "The 1850 and 1860 census households of John J. Killion in Laurel County, which list each member by name.",
+            "The Claiborne County marriage record of 29 May 1846."
+          ]
+        },
+        {
+          "id": "K5",
+          "child": "John J. Killion (1813–1890)",
+          "parents": "William Killion (c. 1768–1850)",
+          "grade": "likely",
+          "evidence": [
+            {"class": "published family history", "record": "E. D. Scalf, chapter XVIII", "says": "One of William's sons was John J. Killion, born 1813 in North Carolina. William went to Warren County, Tennessee, shortly before 1820 and appears in its 1820 census, then moved to Claiborne County, where his daughter Nancy is in the 1850 census. John sold out in Claiborne County to W. R. Recktor and went to Laurel County, Kentucky; his brother Andrew went with him and settled in Whitley County.", "seen": "read", "url": "https://scalf-family.com/EDScalf/Chapter_XVIII.htm"},
+            {"class": "census", "record": "1820 census of Warren County, Tennessee: surname list compiled by Wanda Muncey Gant (TNGenWeb)", "says": "William Killian and David Killian are heads of household on page 2. The 1820 schedule names only heads of household, so it places William in Warren County, as Scalf does, but cannot name John J.", "seen": "read", "url": "https://tngenweb.org/warren/?p=55"},
+            {"class": "family tree", "record": "FamilySearch L66J-QKB", "says": "William as John Jonas's father.", "seen": "archive"}
+          ],
+          "conflicts": [
+            "Birthplace: Scalf has North Carolina, 1813; the maternal ledger has Claiborne County, Tennessee. The 1850 census, which records birthplaces, would settle it.",
+            "Same name, same year: [Goodspeed's 1887 history of Obion County, Tennessee](https://tngenweb.org/obion/?p=407) gives the merchant Henry Killion's parents as John and Christinia (Snider) Killion, the father born in 1813 in Tennessee and dead in February 1886; Henry was born in Missouri in 1841. He is not John J. of Laurel County, who died in 1890, and records for the two must be kept apart."
+          ],
+          "leads": [
+            "The same compiler lists a William Killian among the names found in both the 1810 Rutherford County, Tennessee, census and the 1820 Warren list ([USGenWeb Archives](https://files.usgwarchives.us/tn/warren/census/1820/1820cens.txt)). A William in Tennessee by 1810 would bear on where John J. was born; a shared name does not make him the same man.",
+            "Scalf's Andrew, John J.'s brother, of Whitley County, Kentucky: his records may name their father."
+          ],
+          "next": [
+            "William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs.",
+            "Claiborne County deeds: John's 1849 sale to W. R. Recktor, and any deed between William and John.",
+            "William's 1850 household in Claiborne County.",
+            "Y-DNA: a male-line descendant of John J. (through Walter or another son) compared with the project's William baseline (K6)."
+          ]
+        },
+        {
+          "id": "K6",
+          "child": "William Killion (c. 1768–1850)",
+          "parents": "Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816)",
+          "grade": "likely",
+          "stipulation": "The stipulated tree gives this link (Johann Killion, 1732–1781, and Anne Balschbach, 1734–1816, as William's parents), and the maternal ledger holds that generation closed under the stipulation.",
+          "evidence": [
+            {"class": "pension file", "record": "Revolutionary War pension file R5918: declaration of Becky Killion, widow of John, 29 September 1858, Scott County, Virginia", "says": "Aged 90. Her husband John Killion \"was drafted from Stokes County North Carolina\" and served with his father: \"his father Michel Killion was killed, both served together\". John died in Surry County in February 1816; they were married by William Dobson of Stokes County. The transcriber's note cites a 1781 pay record published in Clark's *Loyalists in the Southern Campaign of the Revolution* (1981): Michael Killion, North Carolina militia, Colonel Fields's company, pay stopped 24 June to 24 August at His Majesty's Hospital, Wilmington.", "seen": "read", "url": "https://revwarapps.org/r5918.pdf"},
+            {"class": "pension file", "record": "Revolutionary War pension file R5916: declarations of John (Johann) Killion, 1833 and 1835, Orange County, Indiana", "says": "Born June 1758 (1759 in the 1835 declaration) in Lincoln County, North Carolina, by his father's Bible kept in German; lived in North Carolina until 1820 or 1821, eight years in Warren County, Tennessee, then in Orange County, Indiana. A different man from Becky's husband, who died in 1816.", "seen": "read", "url": "https://revwarapps.org/r5916.pdf"},
+            {"class": "pension file", "record": "Revolutionary War pension file S32362: declaration of Jacob Killion, 6 November 1832, Scott County, Indiana", "says": "Born in Orange County, North Carolina, 16 March 1755, by his best information; aged 77; names no relatives.", "seen": "read", "url": "https://revwarapps.org/s32362.pdf"},
+            {"class": "compiled genealogy", "record": "Fockel/Fogle family page, Jarvis family site (fmoran.com)", "says": "Samuel Fockel (1719–1799) came from Lititz, Pennsylvania, to the Friedland area in 1776; his first wife died in 1789, and he married the widow Anna Gertraut (Balspach) Kilian (1734–1816).", "seen": "read", "url": "https://fmoran.com/fogle.html"},
+            {"class": "compiled genealogy", "record": "W. Milam, Killian compilation on RootsWeb (the page did not load; its address is not recorded here)", "says": "Michael and Anna's children Ann Elizabeth (b. 16 February 1756), Maria Margaret (b. 10 January 1758) and Johann Dieterich (b. 7 December 1759) in Pennsylvania; Michael in the 1772 estate sale of Alexander Russell and constable for Chatham District, Orange County, in 1777; on 2 August 1789 in Surry County, Anna Kilian, 55, widow of Michael, married Samuel Fockel, 70; William, son of Michael and Anna, born about 1768, in the 1790 Orange County list as Killin, witness to an Orange County deed of 17 October 1795, buyer of 100 acres on Jourdan Creek from Solomon Love on 1 April 1805.", "seen": "excerpt"},
+            {"class": "DNA project", "record": "Killian/Killion Y-DNA project (FamilyTreeDNA), results notes", "says": "A baseline of markers is established for descendants of William Killion, born about 1768 in Orange County, North Carolina, \"confirmed by the DNA of a descendant of John H. Killian born ca. 1850 MO\"; descendants of Andreas Killian have a separate baseline.", "seen": "read", "url": "https://www.familytreedna.com/groups/killian-killion/about/results"},
+            {"class": "DNA project", "record": "Killian Family Newsletter (Andreas Killian Descendants Historical Association), August 2008: DNA project report", "says": "States that DNA had proved William and Jacob Killion (b. 1755) unrelated, and proposes testing a descendant of John Killion and Rebecca Wilborn to tell the North Carolina families apart.", "seen": "read", "url": "https://fairfieldgenealogysociety.org/Family-Associations/AKDHA/PDF/Newsletters/2008%20V4%20N2.pdf"},
+            {"class": "DNA project", "record": "Killian Family Newsletter, 2009: DNA project correction", "says": "Withdraws the 2006 identification of a project member as a descendant of Jacob Killion of Orange County: the project has no descendant of Jacob, so the 2008 statement that Jacob and William were unrelated has no tested basis. Places William's descendants apart from the Andreas Killian lines and calls William a possible son of Revolutionary soldier Michael Killion.", "seen": "read", "url": "https://fairfieldgenealogysociety.org/Family-Associations/AKDHA/PDF/Newsletters/2009%20V5%20N2.pdf"},
+            {"class": "family tree", "record": "FamilySearch (November 2026 capture)", "says": "Johann Killion (1732–1781), wife Anne Balschbach (1734–1816), son William (1768–1850).", "seen": "archive"}
+          ],
+          "conflicts": [
+            "Scalf places a John Killion (1758–1816) between Michel and William and names John's wife Becky as William's mother. R5918 gives Becky's age as 90 in 1858, so she was born about 1768, the year Scalf gives for William; she cannot be his mother. Scalf's John carries the birth that R5916 gives a man still living in Indiana in 1835, and the death and wife that R5918 gives a man who died in 1816: two documented men in one entry. Becky's husband, a son of Michel, is more plausibly William's brother; no record yet says so.",
+            "Michael's side in 1781: the pay record in R5918's note comes from a published collection of Loyalist service, while the widow's claim rests on John's service beside his father. Which side Michael served in 1781 is open.",
+            "Jacob (b. 1755, S32362), long taken for William's brother: the 2008 DNA statement against kinship lost its basis in 2009, so the question is open."
+          ],
+          "leads": ["The project's goals page (October 2011) counts a \"Soldier\" John Killion, born about 1758, among Andreas Killian's grandsons whose descendants it seeks ([FamilyTreeDNA](https://www.familytreedna.com/groups/killian-killion/about/goals)). R5916's John was born in 1758; on the project's reading he belongs to the Andreas family, apart from Michel's."],
+          "next": [
+            "Moravian Archives, Winston-Salem: the Friedland congregation's records for Anna Gertraut Fockel, formerly Kilian, née Balspach (d. 1816): her burial entry and any memoir (Lebenslauf), which may name her children.",
+            "Surry and Stokes County estate or guardianship papers for Michael Kilian, c. 1781–1789.",
+            "Orange County deeds of 17 October 1795 and 1 April 1805 (William from Solomon Love).",
+            "Clark, *Loyalists in the Southern Campaign of the Revolution* (1981), for the Colonel Fields company entry naming Michael Killion; North Carolina Revolutionary Army Accounts for John Killion.",
+            "Y-DNA: a descendant of John Killion and Becky Wilborn, as the 2008 report proposes, and a male-line descendant of John J. Killion (K5), each against the William baseline."
+          ]
+        },
+        {
+          "id": "K7",
+          "child": "Michael Kilian of Pennsylvania and North Carolina",
+          "parents": "identity with Johann Michael Kilian, baptised at Ittlingen on 12 September 1732",
+          "grade": "likely",
+          "stipulation": "The stipulated tree treats them as one man, Johann Killion (1732–1781).",
+          "evidence": [
+            {"class": "passenger list", "record": "Passenger-name index (galliagenealogy.com) and the Strassburger–Hinke voyage index, as recorded in the 10 December audit", "says": "Michael Kilian with the Dragon, 1749. The voyage index identifies the Dragon of 26 September 1749 as list 137 (vol. I p. 413, vol. II p. 465), and a secondary transcription names Michael Kilian for that voyage. The oath list and signature have not been seen, and the October 1749 Dragon voyage is distinct.", "seen": "archive", "url": "https://galliagenealogy.com/Immigration/passenger_karc-kim.htm"},
+            {"class": "compiled genealogy", "record": "W. Milam, Killian compilation on RootsWeb", "says": "Johann Michael Kilian, son of Johannes and Maria Elizabetha Kilian, born 12 September 1732; on the 1749 communicants list at seventeen, leaving on the Dragon; married Anna Gertraut (Balspach), possibly in Lancaster County, Pennsylvania; their first three children born 1756–1759 in Pennsylvania. The compilation writes the town as Ettlingen.", "seen": "excerpt"},
+            {"class": "church register", "record": "Pennsylvania baptism of Maria Margaret, cited on FamilySearch LHBT-FFM", "says": "A Pennsylvania baptism entry for Maria Margaret attached to Johann Michael's profile; the compilation gives her birth as 10 January 1758.", "seen": "cited", "url": "https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781"},
+            {"class": "family tree", "record": "FamilySearch LHBT-FFM", "says": "Born 1732 at Ittlingen to Johannes Killian and Maria Regina Elizabeth Heckenenauer; William among his children.", "seen": "archive", "url": "https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781"}
+          ],
+          "conflicts": [
+            "Place: the compilation writes Ettlingen, a different town; the register this archive tracks is Ittlingen, K 273.",
+            "Mother: Maria Elizabetha (compilation), Maria Regina Elizabeth Heckenenauer (LHBT-FFM), or Elisabetha Kilian, 1712–1777 (November capture)."
+          ],
+          "next": [
+            "EABW Stuttgart (requested 10 December): the 1732 baptism in K 273 with the father's origin and the sponsors, and, if Ittlingen kept one, the 1749 communicants list said to record his departure.",
+            "The Pennsylvania baptism of Maria Margaret (1758): its congregation is the place to look for the 1756 and 1759 baptisms and a marriage.",
+            "Burgert, *Eighteenth Century Emigrants from German-Speaking Lands to North America*, vol. 1: *The Northern Kraichgau* (Pennsylvania German Society, 1983): whether it has a Kilian entry for Ittlingen.",
+            "The Dragon oath lists in Strassburger and Hinke, for the signature."
+          ]
+        },
+        {
+          "id": "K8",
+          "child": "Johann Michael Kilian (bapt. 12 September 1732, Ittlingen)",
+          "parents": "Johannes Kilian (1689–1742) and Maria (Regina) Elizabetha",
+          "grade": "likely",
+          "stipulation": "Johannes stands as the first FamilySearch generation; the maternal ledger notes that the stipulation covers him but not his own parentage.",
+          "evidence": [
+            {"class": "family tree", "record": "FamilySearch LHBT-FFM", "says": "Johannes Killian and Maria Regina Elizabeth Heckenenauer as the parents.", "seen": "archive", "url": "https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781"},
+            {"class": "church register", "record": "Two baptism index entries cited on LHBT-FFM", "says": "One indexes the child as Joh Michael Kolan; the entries were not read.", "seen": "cited"}
+          ],
+          "conflicts": ["The mother's name has three readings; see K7."],
+          "next": [
+            "The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written.",
+            "The marriage of Johannes Kilian before 1732, which the same request asks for, and his burial in 1742."
+          ]
+        },
+        {
+          "id": "K9",
+          "child": "Johannes Kilian (1689–1742)",
+          "parents": "a father in the Augsburg Kilian workshop family (none assigned)",
+          "grade": "open",
+          "evidence": [],
+          "conflicts": [],
+          "leads": [
+            "NDB's article on Bartholomäus II records his second marriage, at Augsburg on 2 October 1679, to Elisabeth Müller (d. 1720), and one son of it whom it does not name ([NDB](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent)). A son of that marriage is of an age with Johannes (b. 1689), and Bartholomäus's death in 1696 would have left him a minor under guardianship, which the 10 December request to Augsburg already asks about. A candidate to test, not a link.",
+            "The same article records a daughter of the first marriage, also unnamed, who married the engraver Jacob Wilhelm Heckenauer (d. 1738) in 1694. LHBT-FFM gives Johannes's wife as Maria Regina Elizabeth Heckenenauer, reported born about 1693, before that marriage; if she belongs to that house she would be Heckenauer's child by an earlier wife, or of another branch. Were she the 1694 couple's daughter and Johannes Bartholomäus's son, the two would be half-uncle and half-niece, so each lead is a check on the other.",
+            "The family's summary proposed Philipp (d. 1693) as the father; the audit does not accept it without a record. The Augsburg request covers the minors of both Philipp and Bartholomäus II."
+          ],
+          "next": [
+            "Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732.",
+            "The burial of Elisabeth Kilian, née Müller (1720), and any inventory of her estate naming her son; Hämmerle's 1928 edition of the evangelical death register may hold the burial.",
+            "Georg Christoph Kilian's family chronicle, *Kunst und Ehrengedächtnis des Kilian'schen Geschlechts*, Staats- und Stadtbibliothek Augsburg.",
+            "Jacob Wilhelm Heckenauer's marriages and his children's baptisms, c. 1685–1700, to place Maria Regina."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kouns (paternal)",
+      "hinges": [
+        {
+          "id": "P1",
+          "child": "Nicholas Shane Kouns (b. 1965)",
+          "parents": "Donald Ray Kouns (1932–2003)",
+          "grade": "documented",
+          "evidence": [
+            {"class": "family papers", "record": "The family's own account, in both family ledgers", "says": "The compiler's father; both ledgers grade this generation documented.", "seen": "archive"},
+            {"class": "newspaper", "record": "Caniff Funeral Home obituary of Anna Kouns", "says": "Names Donald Ray Kouns as Anna Rose's husband.", "seen": "archive", "url": "https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068"}
+          ],
+          "conflicts": [],
+          "next": ["The compiler's birth certificate, as at K1."]
+        },
+        {
+          "id": "P2",
+          "child": "Donald Ray Kouns (1932–2003)",
+          "parents": "Edgar Kouns (1902–1967) and Evelyn Alma Unrue (1907–1996)",
+          "grade": "likely",
+          "stipulation": "D-00 is settled for Edgar Kouns.",
+          "evidence": [
+            {"class": "family tree", "record": "FamilySearch LH8V-CLD, LCT2-XN4, MYPR-BVT", "says": "Edgar and Evelyn as Donald Ray's parents; the paternal ledger calls Edgar's profile derivative but record-linked.", "seen": "archive"},
+            {"class": "family papers", "record": "The family's plates, every one but the Documented Family Tree", "says": "Edgar Kouns (1902–1967) as Donald Ray's father.", "seen": "archive"}
+          ],
+          "conflicts": ["D-00: the Documented Family Tree plate makes Donald Ray (1935–2011) the son of Raymond Earl Koontz (1900–1985)."],
+          "next": [
+            "Donald Ray Kouns's death certificate (2003), which D-00 names as the record that would confirm his parentage independently of FamilySearch.",
+            "The 1940 census household of Edgar Kouns, with Donald aged seven or eight."
+          ]
+        },
+        {
+          "id": "P3",
+          "child": "Edgar Kouns (1902–1967)",
+          "parents": "George W. Kouns (1863–1952; the plates give 1939) and Lucy",
+          "grade": "likely",
+          "stipulation": "D-15 is settled for 1952.",
+          "evidence": [
+            {"class": "family tree", "record": "FamilySearch LCT2-XN4, L615-BHK, LYR8-FLT", "says": "George W. and Lucy as Edgar's parents.", "seen": "archive"},
+            {"class": "family papers", "record": "The family's plates", "says": "George W. Kouns (1863–1939) as Edgar's father.", "seen": "archive"}
+          ],
+          "conflicts": ["George W.'s death year, 1952 or 1939: D-15."],
+          "next": [
+            "Edgar Kouns's death certificate (1967), which names his parents.",
+            "The 1910 and 1920 census households of George W. Kouns.",
+            "George W. Kouns's death certificate, which would also settle D-15."
+          ]
+        },
+        {
+          "id": "P4",
+          "child": "George W. Kouns (b. 1863)",
+          "parents": "Christian Kouns (1815–1870), with Elizabeth Salmon a possible mother",
+          "grade": "likely",
+          "evidence": [
+            {"class": "family papers", "record": "The family's chart, as the 10 December audit reads it", "says": "Proposes George W. Kouns as a son of Christian Kouns; Elizabeth Salmon is a possible mother if the proposed household and remarriage chronology are right.", "seen": "archive"}
+          ],
+          "conflicts": [],
+          "leads": ["A Christian Kouns household stands in the 1850 census of Greenup County, Kentucky, with an Abraham Kouns in it (FamilySearch record M65Q-NC8, cited on [WikiTree Kouns-91](https://www.wikitree.com/wiki/Kouns-91)). Whether this is the Christian born in 1815 is not established; George was born thirteen years later."],
+          "next": [
+            "George W. Kouns's death certificate (1939 or 1952), which names his parents.",
+            "The 1870 census household of Christian Kouns, with George about seven; if Christian died in 1870 as proposed, the 1880 census of the surviving family."
+          ]
+        },
+        {
+          "id": "P5",
+          "child": "Christian Kouns (b. 10 April 1815)",
+          "parents": "John Lamp Kouns (1780–1851) and Eleanor Miller",
+          "grade": "likely",
+          "evidence": [
+            {"class": "compiled genealogy", "record": "Genealogy of the Kouns family of Lawrence County, Ohio, researched by Sharon M. Kouns, Margaret Hostetler and others", "says": "Lists Christian Kouns, born 10 April 1815, among John L. Kouns's children, and names John L.'s wives as Eleanor Miller and, later, the widow Elizabeth.", "seen": "read", "url": "https://lawrencecountyohio.com/pioneers/kouns-family/"},
+            {"class": "census", "record": "1850 census, Boone County, Indiana, as transcribed in the same genealogy", "says": "John L. Kouns, 70, born Virginia; Elizabeth Kouns, 64, born Maryland; James Spencer, 16, and Philip Spencer. It shows John L. alive in 1850, which rules out the plates' c. 1826 death once the image is seen (D-02).", "seen": "read", "url": "https://lawrencecountyohio.com/pioneers/kouns-family/"},
+            {"class": "probate", "record": "Probate voucher and a Rosston Cemetery entry, cited in the same genealogy", "says": "Death on 10 June 1851 (voucher) or 18 June 1851 (cemetery entry).", "seen": "cited"}
+          ],
+          "conflicts": ["D-02: c. 1826 on the plates against 1851; open pending the images."],
+          "next": [
+            "John L. Kouns's Boone County, Indiana, probate file (1851): its list of heirs is the parent-naming record for this link.",
+            "The 1850 Boone County census image.",
+            "The marriage of John L. Kouns and Eleanor Miller, which the audit seeks with probate or land evidence naming her."
+          ]
+        },
+        {
+          "id": "P6",
+          "child": "John Lamp Kouns (b. 29 May 1780, Greenbrier County, Virginia)",
+          "parents": "Christian Kouns (1759–1837) and Anna Catherine Lamp (1760–1824)",
+          "grade": "likely",
+          "evidence": [
+            {"class": "compiled genealogy", "record": "Genealogy of the Kouns family of Lawrence County, Ohio", "says": "John L., born 29 May 1780 in Greenbrier County, is the first of the eleven children of Christian and Anna Lamp Kouns listed; Christian's 1759 birth and 1777 marriage are cited to the family Bible of Andrew P. Kouns; Christian died 5 December 1837 in Lawrence County, Ohio, and Anna Lamp, born 1760, on 22 October 1824.", "seen": "read", "url": "https://lawrencecountyohio.com/pioneers/kouns-family/"},
+            {"class": "family Bible", "record": "Family Bible of Andrew P. Kouns, youngest son of Christian and Anna", "says": "Andrew's handwritten entries for the birth, marriage and death of his parents, as Paul Rhetts's timeline describes them; reported in the possession of a co-compiler of the Lawrence County genealogy.", "seen": "cited", "url": "https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html"},
+            {"class": "military or tax record", "record": "Revolutionary service and Rockingham County tithables of Christian Kouns, compiled by Sharon M. Kouns", "says": "Enlisted 14 June 1782 as a resident of Frederick County; Captain Robert George's company, 1 September 1782 – 31 January 1783, and Captain George's artillery in the Illinois Department, 1783, under the names Christopher or Christian Coontz and C. Coons; Rockingham County tithables 1787–1790 as Christian Koontz. The compiler notes that two men of similar name served, so these records are hard to separate.", "seen": "read", "url": "https://lawrencecountyohio.com/christian-kouns/"},
+            {"class": "census", "record": "A Virginia enumeration that the same page dates 1790", "says": "Christian Kunse, Rockingham County, six persons; the compiler reads them as Christian, Anna and four sons, John L. among them.", "seen": "read", "url": "https://lawrencecountyohio.com/christian-kouns/"}
+          ],
+          "conflicts": [],
+          "next": [
+            "Christian Kouns's estate in Lawrence County, Ohio (d. 1837), which would name his heirs.",
+            "Images of the Andrew P. Kouns Bible pages.",
+            "Greenbrier County land records: Christian and Ann bought land in 1806 and sold it in 1808, per the Lawrence County genealogy."
+          ]
+        },
+        {
+          "id": "P7",
+          "child": "Christian Kouns (1759–1837)",
+          "parents": "Balthasar Koontz (c. 1732/35–1835)",
+          "grade": "likely",
+          "evidence": [
+            {"class": "compiled genealogy", "record": "Paul Rhetts, documentary timeline of Christian Koontz (Tangled Branches, nmsantos.com)", "says": "\"s/o Balthasar Koontz 1735-18?? m. 1756/1784 Catherine ? 1738-1821\"", "seen": "read", "url": "https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html"},
+            {"class": "family papers", "record": "The family's plates, as the paternal ledger prints them", "says": "Balthasar Koontz / Balser Counts (1735–1835) as Christian's father.", "seen": "archive"}
+          ],
+          "conflicts": [
+            "Birthplace: by the Lawrence County genealogy, Andrew P. Kouns's Bible gives Christian's birth as 1759 in Rockingham (Augusta) County, but its entry for his grandson George Lamp Kouns calls Christian \"born in Germany\". If Christian was born in Germany, he cannot be the Virginia-born son of Balthasar that this link supposes.",
+            "Neither the Lawrence County genealogy nor its Christian Kouns page names Christian's father."
+          ],
+          "next": ["Augusta and Rockingham County records of the 1750s–1780s naming Balthasar Koontz with a son Christian: deeds, tithables, wills, church registers."]
+        },
+        {
+          "id": "P8",
+          "child": "Balthasar Koontz (c. 1732/35–1835)",
+          "parents": "Georg Heinrich Koontz (1708–1796), or Christoph, per the family's summary of LTVT-7DS",
+          "grade": "open",
+          "evidence": [
+            {"class": "family papers", "record": "The family's plates, as the paternal ledger prints them", "says": "Georg Heinrich Koontz (1708–1796) as Balthasar's father.", "seen": "archive"},
+            {"class": "family tree", "record": "FamilySearch LTVT-7DS, as the family's summary reports it", "says": "Names Christoph, not Georg Heinrich, as Balthasar's father; the profile was not independently accessible to the audit.", "seen": "cited"}
+          ],
+          "conflicts": ["Georg Heinrich (plates) or Christoph (LTVT-7DS, as reported): kept as competing identifications."],
+          "next": [
+            "The proposed 1766 Fairfax grant, with a baptism, deed or probate naming Balthasar's parent or children.",
+            "The estate of Georg Heinrich Koontz (d. 1796), if one was proved, for its list of heirs."
+          ]
+        },
+        {
+          "id": "P9",
+          "child": "Georg Heinrich Koontz (1708–1796)",
+          "parents": "Joseph Jost Cuntze (1674–1731), the 1714 Germanna immigrant",
+          "grade": "likely",
+          "evidence": [
+            {"class": "family papers", "record": "The family's plates, as the paternal ledger prints them", "says": "Georg Heinrich as Jost's son.", "seen": "archive"}
+          ],
+          "conflicts": ["Jost's 1724 proof of importation, as the paternal ledger records it, names his wife Katherina, a son John and a daughter Kathrina. Whether \"John\" is Georg Heinrich under a first given name, or another son, the will should show."],
+          "leads": ["[Historic Germanna](https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/) records Jost Cuntze and Anna Gertrud Reinschmidt and places them with the 1714 settlers; its Little Fork history distinguishes the 1714 immigrant from a similarly named nephew of 1737. It documents the immigrant household, not this link."],
+          "next": [
+            "Jost Cuntze's will of 1730, probated 10 February 1731 in Stafford County (per Historic Germanna, as the paternal ledger records it), which would name his children.",
+            "Spotsylvania and Orange County, Virginia, records naming Georg Heinrich with Jost."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Unrue and DeBoard (paternal grandmother)",
+      "hinges": [
+        {
+          "id": "U1",
+          "child": "Evelyn Alma Unrue (1907–1996)",
+          "parents": "Edward Enoch Unrue (1872–1940) and Martha Ann DeBoard (1878–1952)",
+          "grade": "likely",
+          "evidence": [
+            {"class": "family papers", "record": "The family's file, as the 10 December audit reads it", "says": "Identifies Evelyn's parents as Edward Enoch Unrue and Martha Ann Deboard.", "seen": "archive"},
+            {"class": "family tree", "record": "FamilySearch MYPR-BVT, LWW8-276, K8Q1-DBS", "says": "The same parents.", "seen": "archive"},
+            {"class": "newspaper", "record": "Big Sandy News, 19 February 1937, obituary of Dr. William W. DeBord (transcription, Lawrence County Kentucky Genealogical and Historical Society)", "says": "Names \"Mrs. Martha Unrue\" of Westwood, near Ashland, as a surviving sister of Dr. DeBord: a DeBord daughter was Mrs. Unrue in 1937. It does not name her children.", "seen": "read", "url": "https://www.lckghs.com/index.php/en/obituaries/2-uncategorised/381-obit-1937"}
+          ],
+          "conflicts": [],
+          "next": [
+            "Evelyn Alma Kouns's death certificate (1996), which names her parents.",
+            "The marriage return of Edward Unrue and Martha DeBoard, cited as January 1895.",
+            "The 1910 census household of Edward Unrue, with Evelyn about three."
+          ]
+        },
+        {
+          "id": "U2",
+          "child": "Martha Ann DeBoard (1878–1952)",
+          "parents": "Stephen DeBord and Augusta Hatfield",
+          "grade": "likely",
+          "evidence": [
+            {"class": "newspaper", "record": "Big Sandy News, 19 February 1937, obituary of Dr. William W. DeBord (transcription)", "says": "Dr. DeBord, born 25 August 1873 at Georges Creek, was \"the son of the late Stephen and Augusta Hatfield DeBord\"; his surviving sisters were Mrs. Martha Unrue and Mrs. Samantha Creech, both of Westwood, near Ashland.", "seen": "read", "url": "https://www.lckghs.com/index.php/en/obituaries/2-uncategorised/381-obit-1937"},
+            {"class": "census", "record": "1880 census extraction, Louisa, Lawrence County, Kentucky", "says": "Stephen (indexed as Stepen) and Augusta in one household (p. 452A, NARA T9 roll 427).", "seen": "archive", "url": "https://www.theheritagelady.com/jerry-hatfields-compiled-genealogy/n00687.htm"}
+          ],
+          "conflicts": [],
+          "next": [
+            "Martha Ann Unrue's death certificate (1952), which would name her parents.",
+            "The 1880 census image, for Martha in Stephen and Augusta's household.",
+            "The newspaper image of the 1937 obituary."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hill and Reynolds (maternal grandmother)",
+      "hinges": [
+        {
+          "id": "H1",
+          "child": "Edna Elizabeth \"Lizzie\" Hill (1895–1973)",
+          "parents": "John Patterson Hill (1849–1923) and Ann Elizabeth \"Eliza\" Reynolds (1856–1944)",
+          "grade": "likely",
+          "stipulation": "D-01 is settled for Edna Elizabeth Hill.",
+          "evidence": [
+            {"class": "family papers", "record": "The Reynolds–Hill family papers: the plates and Our Family Story", "says": "Eliza Reynolds (7 September 1856 – 11 October 1944) married John Patterson Hill (12 September 1849 – 18 April 1923); two children, George Thomas Hill (1878–1943) and Elizabeth \"Lizzie\" Hill (1895–1973), the direct line.", "seen": "archive"},
+            {"class": "family tree", "record": "FamilySearch G86V-5MT", "says": "Edna Elizabeth Hill, 1895–1973.", "seen": "archive"}
+          ],
+          "conflicts": ["Her name: Edna Elizabeth (FamilySearch, adopted), Elizabeth (obituary), Edna E. (one plate): D-01."],
+          "next": [
+            "Lizzie Killion's death certificate (1973), which would name her parents.",
+            "The 1900 census household of John P. Hill, with Lizzie about four.",
+            "The return for her marriage to Alex Killion, 8 June 1910, and the Lancaster Cemetery record, both of which D-01 names."
+          ]
+        },
+        {
+          "id": "H2",
+          "child": "Ann Elizabeth \"Eliza\" Reynolds (1856–1944)",
+          "parents": "John Wesley \"Creek John\" Reynolds (1833–1921) and Francena Baker (1834–1899)",
+          "grade": "likely",
+          "evidence": [
+            {"class": "family papers", "record": "The Reynolds–Hill family papers", "says": "Eliza is the first of the ten children of Creek John and Francena, who farmed at Pollard, Jessamine County, Kentucky.", "seen": "archive"}
+          ],
+          "conflicts": [],
+          "next": [
+            "Ann Elizabeth Hill's death certificate (1944), which would name her parents.",
+            "The 1860 and 1870 census households of John W. Reynolds in Jessamine County.",
+            "The Hill–Reynolds marriage return, which the audit names."
+          ]
+        }
+      ]
+    }
+  ]
+}

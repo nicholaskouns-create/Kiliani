@@ -75,6 +75,7 @@ Used identically everywhere in this directory.
 | [discrepancies.md](discrepancies.md) | Where the archive's own documents contradict each other |
 | [open-questions.md](open-questions.md) | The prioritised archival checklist |
 | [10 December genealogy audit](sources/genealogy-audit-2026-12-10.md) | Checked anchors, evidence limits and the records that would close the open links |
+| [hinges.md](hinges.md) | Every parent–child link, traversed one at a time: the records behind it, who made them, and the next record to seek. Generated from [hinges.json](hinges.json) |
 | [iron-and-gold.txt](iron-and-gold.txt) | The full critical synthesis of both plates, as written |
 | [augsburg-artistic-corpus-source.txt](augsburg-artistic-corpus-source.txt) | The artistic monograph as written; note its interpretive register |
 
