@@ -479,7 +479,7 @@ section = "Volume II · Family (companion)"
 class = "E6"
 status = "**Master data** for the hinge ledger: each parent–child link, the records bearing on it with their makers and how far each was seen, the conflicts, and the record that would close it."
 hands = "Claude (Anthropic) for N. S. Kouns"
-added = "2026-12-11"
+added = "2026-12-10"
 
 [[file]]
 path = "family/hinges.md"
@@ -487,7 +487,7 @@ section = "Volume II · Family (companion)"
 class = "E6"
 status = "Generated from hinges.json: the pedigree traversed link by link, with independent record classes counted at each hinge."
 hands = "Claude (Anthropic) for N. S. Kouns"
-added = "2026-12-11"
+added = "2026-12-10"
 
 [[file]]
 path = "family/sources/genealogy-audit-2026-12-10.md"

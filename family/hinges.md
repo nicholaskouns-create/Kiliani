@@ -4,13 +4,13 @@
 
 A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.
 
-Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns. It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
+Compiled 2026-12-10 · Claude (Anthropic) for N. S. Kouns. It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
 
 **22 links:** 3 documented · 17 likely · 0 speculative · 2 open. For 10 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2), the first record to seek is the child's death certificate.
 
 **Grades** — the family README's, applied to links, with *open* added for joins the audit holds open: **documented**, anchored in a primary record, or an authoritative museum, library or biographical reference · **likely**, consistent derivative reconstruction; the underlying record has not been inspected · **speculative**, uncorroborated, or in tension with stronger evidence · **open**, proposed, but no record yet bears on the join.
 
-**Seen:** **read**, read on 11 December 2026 in a transcription, index or page of the record · **excerpt**, read on 11 December 2026 only in search-engine excerpts; the page itself did not load · **archive**, as recorded elsewhere in this archive; not re-read for this ledger · **cited**, known only from a citation in another work; the record itself not read · **not seen**, a retrieval target.
+**Seen:** **read**, read on 10 December 2026 in a transcription, index or page of the record · **excerpt**, read on 10 December 2026 only in search-engine excerpts; the page itself did not load · **archive**, as recorded elsewhere in this archive; not re-read for this ledger · **cited**, known only from a citation in another work; the record itself not read · **not seen**, a retrieval target.
 
 **Counting.** *Primary* is the number of distinct kinds of primary record in hand at a link (pension file, census, church register, passenger list, court or deed, probate, military or tax record, newspaper, vital record, family Bible, DNA project, biographical reference). *Derivative* is the number of accounts built from other sources (published family history, compiled genealogy, family tree, family papers); they can agree without being independent. Records known only from a citation, and retrieval targets, are not counted.
 
@@ -90,7 +90,7 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 
 **In tension.**
 
-- Death date. On 11 December the funeral home's page header reads 25 May 1931 – 18 June 2015. The 10 December audit read the obituary text as giving Friday, 19 June 2015; that text no longer displays. Her death certificate settles it.
+- Death date. The funeral home's page header reads 25 May 1931 – 18 June 2015. The 10 December audit read the obituary text as giving Friday, 19 June 2015; later the same day that text no longer displayed. Her death certificate settles it.
 
 **Next records.**
 
