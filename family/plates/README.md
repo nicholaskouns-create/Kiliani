@@ -45,7 +45,7 @@ Recorded here so a reader meets them at the door. Detail in
 | two-column | **"Edna E. Hill"** in Elizabeth "Lizzie" Hill's position. Edna Alice Reynolds was Lizzie's great-aunt. |
 | two-column | **Francena Baker as 1840–1899**; other plates give 1834–1899. |
 | all maternal charts | **"St Clegwallabog Killian (1490–1555)"** — no such person. [Verdict](../maternal-killion-line.md). |
-| all maternal charts | **"Hans Kilian (1516–1583)"** — two men fused. [Verdict](../maternal-killion-line.md). |
+| all maternal charts | **"Hans Kilian (1516–1583)"** — candidate reinstated; death year and identity unresolved. [Updated evidence](../maternal-killion-line.md#augsburg-pedigree-reopened--11-december-2026). |
 | *Documented Family Tree* | A paternal line irreconcilable with every other plate, including different dates for Donald Ray Kouns. |
 
 None of these diminishes the plates. They are handsome, detailed, and they

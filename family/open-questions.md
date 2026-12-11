@@ -51,8 +51,7 @@ engraver. **This is the single most important unexamined document for the
 maternal line** — the family already wrote its own archive once, and nobody in
 this project has read it.
 
-**✅ The immediate aim is already answered.** "Hans Kilian (1516–1583)" is a
-conflation: the printer's birth year welded to Bartholomäus I's *ADB* death year.
+**Reopened 11 December 2026.** DFA 1 (1952/53), p. 109, names Hans and Ursula as candidate parents. Seek the printed pages, 1577 protocol and 1596 funeral sermon. [Evidence](maternal-killion-line.md#augsburg-pedigree-reopened--11-december-2026).
 Bartholomäus came from Silesia, which rules out an Augsburg-born father. See
 [maternal-killion-line.md](maternal-killion-line.md).
 

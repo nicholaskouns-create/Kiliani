@@ -159,8 +159,7 @@ away. The standing ones are:
 
 **Closed in October 2026:** Levison's page range (both figures were right);
 Emmerich's page range (confirmed); the earliest witness (Vienna ÖNB 552);
-"St Clegwallabog Killian" (fiction); "Hans Kilian 1516" (a conflation of two
-other men).
+"St Clegwallabog Killian" (fiction). Hans Kilian was reinstated as a published candidate on 11 December 2026; see [Augsburg pedigree](family/maternal-killion-line.md#augsburg-pedigree-reopened--11-december-2026).
 
 **Settled in November 2026 under the compiler's FamilySearch stipulation:** the
 paternal line (Edgar Kouns → Donald Ray Kouns, 1932–2003), George W. Kouns

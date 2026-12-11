@@ -23,8 +23,8 @@ Labels: **documented** · **likely** · **speculative**. Defined in
 |---|---|---|---|---|---|
 | 1 | **St Kilian** (Ceallach) | c. 640–689 | Ireland / Würzburg | **documented as a figure; not an ancestor** | Real seventh-century missionary saint. No genealogical bridge to the Augsburg Kilians exists in any reviewed source. |
 | — | *"St Clegwallabog Killian"* | 1490–1555 | — | ❌ **FICTION — remove** | Exists only in user-generated trees. See the verdict below. |
-| 2 | **Hans Kilian** | 1516–1583 | Augsburg | ❌ **CONFLATION — remove** | Two different men fused, and the mechanism is now visible. See below. |
-| **1** | **Bartholomäus Kilian I** | 1548–**1587/88** | Silesia → Augsburg | ⭐ **documented — the line starts here** | Goldsmith from Silesia, b. 1548, settled Augsburg c. 1575, master 1578. Father of Lucas and Wolfgang. **The plate's 1588 is closer to right than this archive's earlier correction to 1583** — see below. |
+| 2 | **Hans Kilian** × Ursula | b. 1516; death unknown | Nuremberg candidate | **likely — historically sourced candidate** | DFA 1 (1952/53), p. 109; original parentage record outstanding. |
+| **1** | **Bartholomäus Kilian I** | 1548–**1587/88** | Silesia → Augsburg | ⭐ **documented** | Goldsmith from Silesia, b. 1548, settled Augsburg c. 1575, master 1578. Father of Lucas and Wolfgang. **The plate's 1588 is closer to right than this archive's earlier correction to 1583** — see below. |
 | 4 | **Wolfgang Kilian** | 1581–1662 | Augsburg / Italy | **documented** | Engraver. Trained under his stepfather Dominicus Custos; travelled in Italy. The 1626 six-plate map of Augsburg, portraits, architectural work. |
 | 5 | **Philipp Kilian** | 1628–1693 | Augsburg / Italy | **documented** | Engraver, son of Wolfgang; in Italy from 1648; known above all for portraits. |
 | 6 | **Johannes Jacob Balthasar Kilian** | 1689–1742 | Augsburg / Königsberg | **stands as the first FamilySearch generation; his link to the Augsburg family is unestablished** | FamilySearch records **Johannes Killian, 1689–1742**, and begins its line with him, so the stipulation covers him but not his parentage. *Superseded note:* no secure match had been found. The documented Johannes is the goldsmith **Johannes Kilian, 1623–1697**, son of Lucas — wrong generation. And the **Königsberg** connection belongs to **Wolfgang Philipp Kilian (1654–1732), who died at Königsberg** — a likely source of the conflation. |
@@ -69,32 +69,15 @@ generation, or a garble of a Welsh hagiographic name such as Clydog or Cledwyn.
 plates are published and anyone who has seen them deserves to find the
 correction.
 
-## ❌ "Hans Kilian (1516–1583)" — the conflation is now traceable
+## Augsburg pedigree reopened · 11 December 2026
 
-**No authoritative Augsburg reference names a Hans as Bartholomäus's father.**
+Hans Kilian (born 1516; death unknown) and Ursula (born 1534) are reinstated as **historically sourced candidate parents** of Bartholomäus I. M. von Kilian-Philipp, *Deutsches Familienarchiv* 1 (1952/53), pp. 108–109, Ahnentafel entries 704/705 and 1408/1409, explicitly assigns these parental positions. The [published genealogy transcription](https://forum.ahnenforschung.net/forum/thread/5731-deutsches-familienarchiv/?postID=308734) was re-read; the original printed pages remain unacquired. This attribution predates modern online trees. Neither identification with the printer who died in 1595 nor the plate's 1583 death date is established.
 
-The mechanism: the FamilySearch and Geni "Hans Killian, c. 1516–1582/83,
-Augsburg" appears to **fuse two separate facts**:
+Susan Tipton's [2023 study](https://www.academia.edu/109345600/Lucas_Kilian_der_Augsburger_Kupferstecher_und_Portr%C3%A4tist_als_Chronist_seiner_Zeit), notes 10–11, cites the Augsburg marriage protocol of 23 June 1577 (18 XII 1575–30 VII 1581, fol. 78b), identifying Bartholomäus as coming from Nuremberg. His reported Silesian origin is compatible with an intervening residence there. The original protocol was not inspected. Seek the printed DFA, Nuremberg records and the [1596 funeral sermon for Hans the printer](https://digital.wlb-stuttgart.de/purl/bsz42932667X), VD16 B 7226.
 
-| Element | Actually belongs to |
-|---|---|
-| birth c. 1516 | **Hans Kilian the printer** (c. 1515 Neuburg an der Donau – 29 Dec 1595 Passau) |
-| death 1583 | **Bartholomäus Kilian I**, per the *ADB*'s death year |
+The same DFA transcription, pp. 104–105, entries 88/89 and 176/177, names Johann Balthasar Kilian (17 Jan 1689–17 Apr 1770, Augsburg), merchant and property owner, as son of Bartholomäus II and Elisabeth Miller/Müller. [Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) independently records one son without naming him. DFA names Maria Jakobina Gullmann (1691–1772) as his wife, married 27 Jan 1716, and Johann Friedrich (baptised 1728) as his son. Elisabeth reportedly remarried Johann Georg Knauß on 11 Nov 1697: search the 1720 estate under Knauß as well. The competing 1716 name and 1742 marriage reports require original-register comparison.
 
-So the "progenitor" is one real man's birth year welded to another real man's
-death year.
-
-**And a decisive objection:** Bartholomäus came **from Silesia**. A Silesian
-immigrant cannot have an Augsburg-born father in Augsburg.
-
-Hans Kilian the printer is a genuinely interesting figure in his own right —
-Ottheinrich's printer, later his secretary, keeper of his Paracelsica; his
-drawings survive in Heidelberg, Cod. Pal. germ. 302; see J. Telle, "Kilian,
-Ottheinrich und Paracelsus", *Heidelberger Jahrbücher* 18 (1974). **[A]** He is
-simply not an ancestor of the engravers.
-
-**Disposition:** remove from the lineage. **Begin the Augsburg line with
-Bartholomäus I.**
+Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The Augsburg–Ittlingen bridge remains open. Historical plates and the FamilySearch stipulation remain intact.
 
 ## ⚠ Bartholomäus I's death year — this archive's earlier correction was wrong
 
@@ -123,9 +106,7 @@ Best practice: cite **d. 1587/88**.
 The pattern is worth naming because it is the honest shape of almost every long
 family line, and seeing it clearly is more use than wishing it away.
 
-- **Generations 1 and 2 as the plates print them do not exist.** Clegwallabog is
-  fiction; Hans is a conflation of two other men. The line starts with
-  Bartholomäus I.
+- Clegwallabog remains excluded. Hans is reinstated as a published ancestral candidate; Bartholomäus I remains the earliest independently documented member.
 - **Bartholomäus I through Philipp are the strongest in the whole archive.**
   Augsburg Stadtlexikon, Neue Deutsche Biographie, British Museum, RKD. Not
   family tradition — catalogued.

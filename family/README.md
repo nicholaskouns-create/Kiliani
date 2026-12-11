@@ -136,3 +136,6 @@ The [lateral Augsburg workshop and four-grandparent continuity supplement](sourc
 ## Dahn–Alsace genetic reconstruction
 
 [Fourteen generations, 1530–1965](paternal-kouns-line.md#dahnalsace-paternal-reconstruction--11-december-2026) · [web lineage](../docs/family.html#dahn-alsace) · [individual hinges](hinges.md#a1). The public descendant STR comparisons add an independent evidence type to the historic American working pedigree; the two transatlantic/paternity inferences are distinguished from the European compiled family and the earlier Germanna route.
+
+
+See the [Augsburg pedigree reopening](maternal-killion-line.md#augsburg-pedigree-reopened--11-december-2026): Hans and Ursula are reinstated as published ancestral candidates; Johann Balthasar is the named son in DFA. The Ittlingen join remains open.

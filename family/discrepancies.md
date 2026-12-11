@@ -252,3 +252,14 @@ had given **1774**. Three years, recorded so it is not silently smoothed.
 
 The archive has found its own errors and had two of its own corrections overturned
 (D-06, D-13). That is what a working ledger looks like.
+
+
+## Augsburg pedigree reopened · 11 December 2026
+
+Hans Kilian (born 1516; death unknown) and Ursula (born 1534) are reinstated as **historically sourced candidate parents** of Bartholomäus I. M. von Kilian-Philipp, *Deutsches Familienarchiv* 1 (1952/53), pp. 108–109, Ahnentafel entries 704/705 and 1408/1409, explicitly assigns these parental positions. The [published genealogy transcription](https://forum.ahnenforschung.net/forum/thread/5731-deutsches-familienarchiv/?postID=308734) was re-read; the original printed pages remain unacquired. This attribution predates modern online trees. Neither identification with the printer who died in 1595 nor the plate's 1583 death date is established.
+
+Susan Tipton's [2023 study](https://www.academia.edu/109345600/Lucas_Kilian_der_Augsburger_Kupferstecher_und_Portr%C3%A4tist_als_Chronist_seiner_Zeit), notes 10–11, cites the Augsburg marriage protocol of 23 June 1577 (18 XII 1575–30 VII 1581, fol. 78b), identifying Bartholomäus as coming from Nuremberg. His reported Silesian origin is compatible with an intervening residence there. The original protocol was not inspected. Seek the printed DFA, Nuremberg records and the [1596 funeral sermon for Hans the printer](https://digital.wlb-stuttgart.de/purl/bsz42932667X), VD16 B 7226.
+
+The same DFA transcription, pp. 104–105, entries 88/89 and 176/177, names Johann Balthasar Kilian (17 Jan 1689–17 Apr 1770, Augsburg), merchant and property owner, as son of Bartholomäus II and Elisabeth Miller/Müller. [Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) independently records one son without naming him. DFA names Maria Jakobina Gullmann (1691–1772) as his wife, married 27 Jan 1716, and Johann Friedrich (baptised 1728) as his son. Elisabeth reportedly remarried Johann Georg Knauß on 11 Nov 1697: search the 1720 estate under Knauß as well. The competing 1716 name and 1742 marriage reports require original-register comparison.
+
+Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The Augsburg–Ittlingen bridge remains open. Historical plates and the FamilySearch stipulation remain intact.
