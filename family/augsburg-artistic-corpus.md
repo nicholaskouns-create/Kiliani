@@ -46,7 +46,7 @@ Italy. A career spanning eight decades.
 
 | Work | Date | Medium | Repository | ID |
 |---|---|---|---|---|
-| **Large Map of Augsburg** | 1626 | Six-plate etched bird's-eye city view | Augsburg collections | reference pending |
+| **Large Map of Augsburg** | 1626 | Eight-plate engraved and etched bird's-eye city view | Albertina, Vienna | DG2017/68 |
 | *Fuggerorum et Fuggerarum Imagines* (with Lucas) | 1620 | Engravings | British Museum and others | multiple |
 | Discovery of the New World | 1621 context | Engraved copper plate | Smithsonian NMAH | **nmah_819205** |
 | Alchemical Tree of Life | 17th c. | Engraving | — | reference pending |
@@ -55,7 +55,7 @@ Italy. A career spanning eight decades.
 
 Biography: Deutsche Biographie **gnd118822748**.
 
-The 1626 map required holding a coherent representation across six physical
+The 1626 map required holding a coherent representation across eight physical
 plates — a single system rendered in parts that must agree.
 
 ## Bartholomäus Kilian II (1630–1696)
@@ -111,7 +111,7 @@ Augsburg's copper engraving tradition grew directly out of goldsmith engraving
 technique; the city lexicon places the first Augsburg copper engravings around
 1570.
 
-**Bartholomäus Kilian I** (1548–1583, *not* 1588) came from Silesia as a
+**Bartholomäus Kilian I** (1548–1587/88) came from Silesia as a
 goldsmith, settled at Augsburg around 1575 and attained master status in 1578.
 After his death his widow **Maria Pfeiffelmann** married **Dominicus Custos**, a
 Netherlandish engraver with a significant Augsburg workshop. That marriage
@@ -150,3 +150,8 @@ Fifteen candidate artwork/title and artist assignments are transcribed from the 
 ## Lateral workshop genealogy · December 2026
 
 The documented artist network branches from Bartholomäus I to Lucas and Wolfgang, then from Wolfgang to Johann Baptist, Philipp and Bartholomäus II. Philipp's sons include Wolfgang Philipp and Jeremias I. Bartholomäus II's daughter by Rosina Warnberger married Jacob Wilhelm Heckenauer in 1694; his second marriage to Elisabeth Müller produced a son. See the [lateral pedigree and four-branch audit](sources/genealogy-audit-2026-12-10.md#supplement--lateral-augsburg-workshop-and-four-grandparent-continuity) for sources, the Heckenauer–Ittlingen search lead, and the family chronicle retrieval plan. The workshop relationships and artistic output do not establish a specific connection to Johannes Kilian of Ittlingen.
+
+
+## Annotated monograph · December 2026
+
+[The Kilian Workshop: Copper, Anatomy and the Architecture of Knowledge](augsburg-engravers-monograph.md) · [web edition](../docs/engravers.html). Eight chapters and 19 catalogue entries. The Albertina's record DG2017/68 identifies eight map plates and four legend plates in the 1626 first edition; the former six-plate count is superseded. See the monograph for the Remmelin edition history and attribution distinctions.

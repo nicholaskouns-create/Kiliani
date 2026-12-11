@@ -570,6 +570,14 @@ added = "2026-10-26"
 commit = "3a446ed"
 
 [[file]]
+path = "family/augsburg-engravers-monograph.md"
+section = "Volume II · Family (companion)"
+class = "E6 / E7"
+status = "Annotated art-historical monograph: eight chapters, 19 catalogue entries and 20 sources; stipulated family context and interpretive comparison distinguished."
+hands = "Prepared for N. S. Kouns"
+added = "2026-12-11"
+
+[[file]]
 path = "family/discrepancies.md"
 section = "Volume II · Family (companion)"
 class = "E4"
@@ -750,6 +758,14 @@ status = "The companion volume as a page, under the FamilySearch stipulation."
 hands = "Claude (Anthropic)"
 added = "2026-11-18"
 commit = "c8ed0a5"
+
+[[file]]
+path = "docs/engravers.html"
+section = "Site"
+class = "site"
+status = "Annotated monograph reader with institutional catalogue links and print layout."
+hands = "Prepared for N. S. Kouns"
+added = "2026-12-11"
 
 [[file]]
 path = ".gitignore"

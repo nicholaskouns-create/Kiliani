@@ -142,3 +142,6 @@ See the [Augsburg pedigree reopening](maternal-killion-line.md#augsburg-pedigree
 
 
 [FamilySearch capture supplement](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026): maternal continuity, six additional identifiers, Lanham–Nunn ancestry and Reynolds p. 74; [updated ledger](hinges.md#l1).
+
+
+[The Kilian Workshop — annotated monograph](augsburg-engravers-monograph.md) · [Web reader](../docs/engravers.html). Eight chapters, 19 annotated works, 20 source references.

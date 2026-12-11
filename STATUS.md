@@ -136,6 +136,7 @@ where no author was recorded, it says that too.
 | `family/familysearch-ids.md` | E6 | FamilySearch identifiers for the direct line, captured November 2026. | Claude (Anthropic) | 2026-11-19 |
 | `family/lds-church-history.md` | E6 | Four records-based entries from the Church History Biographical Database; surname matches, none yet tied to the line. | Claude (Anthropic) | 2026-11-19 |
 | `family/augsburg-artistic-corpus.md` | E6 | Documented core of the Augsburg engravers' works, with accession numbers. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/augsburg-engravers-monograph.md` | E6 / E7 | Annotated art-historical monograph: eight chapters, 19 catalogue entries and 20 sources; stipulated family context and interpretive comparison distinguished. | Prepared for N. S. Kouns | 2026-12-11 |
 | `family/discrepancies.md` | E4 | The archive's internal contradictions under permanent IDs (D-00 …), with status; scorecard generated. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/open-questions.md` | E4 | Prioritised archival checklist. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/surname.md` | E5 | Etymology, Griffith's distribution, bearers worldwide. **Polygenetic**. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
@@ -174,6 +175,7 @@ where no author was recorded, it says that too.
 | `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/family.html` | site | The companion volume as a page, under the FamilySearch stipulation. | Claude (Anthropic) | 2026-11-18 |
+| `docs/engravers.html` | site | Annotated monograph reader with institutional catalogue links and print layout. | Prepared for N. S. Kouns | 2026-12-11 |
 | `docs/vatican.html` | site | Vatican manuscript gallery, seven original captures, offline reader, and 23 linked full-size folios across four codices. | N. S. Kouns (archive) / ChatGPT (implementation) | 2026-12-10 |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
 | `docs/assets/**` (34 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
@@ -200,7 +202,7 @@ where no author was recorded, it says that too.
 | `.github/workflows/share-metadata-once.yml` | tool | One-off workflow for page share metadata. |  | 2026-12-10 |
 | `scripts/share_metadata.py` | tool | Helper for page share-card and favicon metadata. |  | 2026-12-10 |
 
-*199 files; every one is listed above, individually or under a pattern.*
+*201 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
