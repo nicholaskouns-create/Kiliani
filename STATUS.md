@@ -125,8 +125,8 @@ where no author was recorded, it says that too.
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
-| `family/hinges.json` | E6 | **Master data** for the hinge ledger: each parent–child link, the records bearing on it with their makers and how far each was seen, the conflicts, and the record that would close it. | Claude (Anthropic) for N. S. Kouns | 2026-12-11 |
-| `family/hinges.md` | E6 | Generated from hinges.json: the pedigree traversed link by link, with independent record classes counted at each hinge. | Claude (Anthropic) for N. S. Kouns | 2026-12-11 |
+| `family/hinges.json` | E6 | **Master data** for the hinge ledger: each parent–child link, the records bearing on it with their makers and how far each was seen, the conflicts, and the record that would close it. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
+| `family/hinges.md` | E6 | Generated from hinges.json: the pedigree traversed link by link, with independent record classes counted at each hinge. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `family/sources/genealogy-audit-2026-12-10.md` | E6 | Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records. | N. S. Kouns (research) / ChatGPT (audit); Claude (Anthropic) | 2026-12-10 |
 | `family/README.md` | E4 | **States the claim boundary** and the companion-volume status. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/CITATION.cff` | — | Machine-readable citation for the companion volume. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |

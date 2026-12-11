@@ -1,6 +1,6 @@
 {
   "title": "Hinge ledger: every parent–child link, with the independent records behind it",
-  "compiled": "2026-12-11",
+  "compiled": "2026-12-10",
   "hands": "Claude (Anthropic) for N. S. Kouns",
   "purpose": "A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.",
   "grades": {
@@ -14,8 +14,8 @@
     "derivative": ["published family history", "compiled genealogy", "family tree", "family papers"]
   },
   "seen": {
-    "read": "read on 11 December 2026 in a transcription, index or page of the record",
-    "excerpt": "read on 11 December 2026 only in search-engine excerpts; the page itself did not load",
+    "read": "read on 10 December 2026 in a transcription, index or page of the record",
+    "excerpt": "read on 10 December 2026 only in search-engine excerpts; the page itself did not load",
     "archive": "as recorded elsewhere in this archive; not re-read for this ledger",
     "cited": "known only from a citation in another work; the record itself not read",
     "not seen": "a retrieval target"
@@ -45,7 +45,7 @@
             {"class": "newspaper", "record": "Caniff Funeral Home obituary of Anna Kouns", "says": "Names Alex and Elizabeth Hill Killion as her parents and Lancaster, Kentucky, as her birthplace (as read in the 10 December audit).", "seen": "read (header); archive (text)", "url": "https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068"},
             {"class": "family tree", "record": "FamilySearch G86H-5RY, G86V-J98, G86V-5MT", "says": "The same parents, with Lizzie as Edna Elizabeth Hill.", "seen": "archive"}
           ],
-          "conflicts": ["Death date. On 11 December the funeral home's page header reads 25 May 1931 – 18 June 2015. The 10 December audit read the obituary text as giving Friday, 19 June 2015; that text no longer displays. Her death certificate settles it."],
+          "conflicts": ["Death date. The funeral home's page header reads 25 May 1931 – 18 June 2015. The 10 December audit read the obituary text as giving Friday, 19 June 2015; later the same day that text no longer displayed. Her death certificate settles it."],
           "next": [
             "Anna Rose Kouns's death certificate (2015), which names her parents and settles 18 or 19 June.",
             "The 1940 census household of Alex Killion, which states each member's relationship to the head."
