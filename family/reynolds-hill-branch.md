@@ -226,3 +226,7 @@ named people, one date, one place. Several of the surnames in the caption —
 Fain, Wylie, Ware, Brumfield, Sewell — are the married names of Creek John's
 daughters, which means the photograph independently corroborates the sibling
 table above.
+
+## Collateral update
+
+Mecklenburg County NC Deed Book 4 p. 367 indexes a 24 February 1767 transfer of 247 acres from Thomas to Henry Reynolds; the Reynolds Family Association describes Henry as a son. The Kentucky Henry's identity and the original deed wording remain to be checked. The St Stephen's parish and MacCubbin routes are unjoined candidates. See [H3–H6](hinges.md#h3).

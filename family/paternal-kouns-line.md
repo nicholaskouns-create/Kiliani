@@ -148,3 +148,7 @@ Cuntze · Kuntze · Kuntz · Kunz · Koontz · Coons · Counts · Coontz · Koun
 All of these must be searched together. The 1724 Virginia court record writes him
 as **Guntz** and glosses him as **Coons** in the same entry, which is a useful
 reminder that the clerk's ear, not the family, produced most of these forms.
+
+## Collateral update
+
+The 1827 Christian–Andrew inheritance instruments (Lawrence County Ohio Deed Book 5 pp. 104–107) name John L. among the other beneficiaries; John Lamp's estate extraction reports Christian among heirs. See [P5–P9](hinges.md#p5). The 1776 Strasburg confirmation names Christian, Heinrich and Ana Maria without stating kinship. Jost's reported under-sixteen son Henry conflicts with the 1708 Georg Heinrich identification. The 1714, 1737 and 1750 migration households are distinct search paths. Balthasar's parentage remains open.

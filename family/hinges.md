@@ -4,13 +4,13 @@
 
 A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.
 
-Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns. It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
+Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update. It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
 
-**22 links:** 3 documented · 17 likely · 0 speculative · 2 open. For 10 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2), the first record to seek is the child's death certificate.
+**31 links:** 3 documented · 24 likely · 0 speculative · 4 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
 **Grades** — the family README's, applied to links, with *open* added for joins the audit holds open: **documented**, anchored in a primary record, or an authoritative museum, library or biographical reference · **likely**, consistent derivative reconstruction; the underlying record has not been inspected · **speculative**, uncorroborated, or in tension with stronger evidence · **open**, proposed, but no record yet bears on the join.
 
-**Seen:** **read**, read on 11 December 2026 in a transcription, index or page of the record · **excerpt**, read on 11 December 2026 only in search-engine excerpts; the page itself did not load · **archive**, as recorded elsewhere in this archive; not re-read for this ledger · **cited**, known only from a citation in another work; the record itself not read · **not seen**, a retrieval target.
+**Seen:** **read**, read in a transcription, index or page of the record, with later rechecks identified per entry · **excerpt**, search-engine excerpt only; full page or original not inspected · **archive**, as recorded elsewhere in this archive; not re-read for this ledger · **cited**, known only from a citation in another work; the record itself not read · **not seen**, a retrieval target.
 
 **Counting.** *Primary* is the number of distinct kinds of primary record in hand at a link (pension file, census, church register, passenger list, court or deed, probate, military or tax record, newspaper, vital record, family Bible, DNA project, biographical reference). *Derivative* is the number of accounts built from other sources (published family history, compiled genealogy, family tree, family papers); they can agree without being independent. Records known only from a citation, and retrieval targets, are not counted.
 
@@ -41,10 +41,10 @@ Open or speculative: K9. No primary record yet in hand: K3, K4, K8, K9.
 | [P3](#p3) | Edgar Kouns (1902–1967) | George W. Kouns (1863–1952; the plates give 1939) and Lucy | **likely** | 0 | 2 | Edgar Kouns's death certificate (1967), which names his parents. |
 | [P4](#p4) | George W. Kouns (b. 1863) | Christian Kouns (1815–1870), with Elizabeth Salmon a possible mother | **likely** | 0 | 1 | George W. Kouns's death certificate (1939 or 1952), which names his parents. |
 | [P5](#p5) | Christian Kouns (b. 10 April 1815) | John Lamp Kouns (1780–1851) and Eleanor Miller | **likely** | 1 | 1 | John L. Kouns's Boone County, Indiana, probate file (1851): its list of heirs is the parent-naming record for this link. |
-| [P6](#p6) | John Lamp Kouns (b. 29 May 1780, Greenbrier County, Virginia) | Christian Kouns (1759–1837) and Anna Catherine Lamp (1760–1824) | **likely** | 2 | 1 | Christian Kouns's estate in Lawrence County, Ohio (d. 1837), which would name his heirs. |
+| [P6](#p6) | John Lamp Kouns (b. 29 May 1780, Greenbrier County, Virginia) | Christian Kouns (1759–1837) and Anna Catherine Lamp (1760–1824) | **likely** | 3 | 1 | Original Deed Book 5 pp. 104–107 (25 October 1827), compare both instruments and named beneficiaries. |
 | [P7](#p7) | Christian Kouns (1759–1837) | Balthasar Koontz (c. 1732/35–1835) | **likely** | 0 | 2 | Augusta and Rockingham County records of the 1750s–1780s naming Balthasar Koontz with a son Christian: deeds, tithables, wills, church registers. |
 | [P8](#p8) | Balthasar Koontz (c. 1732/35–1835) | Georg Heinrich Koontz (1708–1796), or Christoph, per the family's summary of LTVT-7DS | **open** | 0 | 1 | The proposed 1766 Fairfax grant, with a baptism, deed or probate naming Balthasar's parent or children. |
-| [P9](#p9) | Georg Heinrich Koontz (1708–1796) | Joseph Jost Cuntze (1674–1731), the 1714 Germanna immigrant | **likely** | 0 | 1 | Jost Cuntze's will of 1730, probated 10 February 1731 in Stafford County (per Historic Germanna, as the paternal ledger records it), which would name his children. |
+| [P9](#p9) | Georg Heinrich Koontz (1708–1796) | Joseph Jost Cuntze (1674–1731), the 1714 Germanna immigrant | **likely** | 0 | 2 | Stafford County Liber M (1729–1748), p. 22, will dated 18 October 1730, probate 10 February 1731; LVA reel 6, FamilySearch DGS 7646081 (locators reported, original not acquired). |
 
 Open or speculative: P8. No primary record yet in hand: P2, P3, P4, P7, P8, P9.
 
@@ -53,9 +53,14 @@ Open or speculative: P8. No primary record yet in hand: P2, P3, P4, P7, P8, P9.
 | Link | Child | Parents | Grade | Primary | Derivative | First record to seek |
 |---|---|---|---|---|---|---|
 | [U1](#u1) | Evelyn Alma Unrue (1907–1996) | Edward Enoch Unrue (1872–1940) and Martha Ann DeBoard (1878–1952) | **likely** | 1 | 2 | Evelyn Alma Kouns's death certificate (1996), which names her parents. |
-| [U2](#u2) | Martha Ann DeBoard (1878–1952) | Stephen DeBord and Augusta Hatfield | **likely** | 2 | 0 | Martha Ann Unrue's death certificate (1952), which would name her parents. |
+| [U2](#u2) | Martha Ann DeBoard (1878–1952) | Stephen DeBord and Augusta Hatfield | **likely** | 3 | 0 | Martha Ann Unrue's death certificate (1952), which would name her parents. |
+| [U3](#u3) | Stephen DeBord (d. 1909) | Jacob DeBord and Clara Wheeler | **likely** | 2 | 0 | Original Lawrence County marriage return and Stephen's census or parent-naming record. |
+| [U4](#u4) | Jacob DeBord | Joseph DeBord (c. 1788, proposed) | **likely** | 1 | 0 | Joseph DeBord estate and heirs' deeds in Johnson/Lawrence County; original 1850 household. |
+| [U5](#u5) | Augusta (Melvina Augusta) Hatfield | Owen Hatfield and Alta Westcole (birth index: Alla West) | **likely** | 1 | 1 | Original Floyd County birth register, film 216823, and 1846 marriage return. |
+| [U6](#u6) | Owen Hatfield | Samuel Hatfield; Mary Franklin proposed | **likely** | 0 | 0 | Samuel Hatfield probate, marriage and land records naming Owen; inspect original census. |
+| [U7](#u7) | Clara Wheeler | William Wheeler and Elizabeth Prince (proposed) | **open** | 1 | 0 | Wheeler probate, consent or heirs' deed expressly naming Clara DeBord. |
 
-Open or speculative: none. No primary record yet in hand: none.
+Open or speculative: U7. No primary record yet in hand: U6.
 
 ### Hill and Reynolds (maternal grandmother)
 
@@ -63,8 +68,12 @@ Open or speculative: none. No primary record yet in hand: none.
 |---|---|---|---|---|---|---|
 | [H1](#h1) | Edna Elizabeth "Lizzie" Hill (1895–1973) | John Patterson Hill (1849–1923) and Ann Elizabeth "Eliza" Reynolds (1856–1944) | **likely** | 0 | 2 | Lizzie Killion's death certificate (1973), which would name her parents. |
 | [H2](#h2) | Ann Elizabeth "Eliza" Reynolds (1856–1944) | John Wesley "Creek John" Reynolds (1833–1921) and Francena Baker (1834–1899) | **likely** | 0 | 1 | Ann Elizabeth Hill's death certificate (1944), which would name her parents. |
+| [H3](#h3) | John Wesley Reynolds (1833–1921) | Henry A. Reynolds and Patsy Goins | **likely** | 0 | 1 | John Wesley Reynolds death certificate and Henry A. Reynolds probate. |
+| [H4](#h4) | Henry A. Reynolds (1801–1865) | Henry Reynolds Jr. and Elizabeth Willis | **likely** | 0 | 1 | Henry Jr. probate and 1797 marriage record. |
+| [H5](#h5) | Henry Reynolds Jr. (1771–1856) | Henry Reynolds and Elizabeth McClain | **likely** | 0 | 1 | Henry Reynolds estate and original family Bible; identify the separately listed 1826 Henry L. Reynolds will before associating it. |
+| [H6](#h6) | Henry Reynolds (c. 1737–1824), Kentucky | Thomas Reynolds Sr. (candidate c. 1695–1703) and Margaret (proposed) | **open** | 1 | 1 | Original Mecklenburg Deed Book 4 pp. 367–368; compare pp. 303–304 and 374–375, trace Henry's land sale and Kentucky arrival. |
 
-Open or speculative: none. No primary record yet in hand: H1, H2.
+Open or speculative: H6. No primary record yet in hand: H1, H2, H3, H4, H5.
 
 ## The links
 
@@ -107,6 +116,7 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 **Leads.**
 
 - A namesake. Lincoln County, Kentucky, newspaper items of January 1881, compiled on [papershake.blogspot.com](https://papershake.blogspot.com/2020/02/john-wesley-gooch-kills-constable-alex.html), report that Constable A. J. Killion was shot by John Wesley Gooch at King's Mountain; the compiler's heading names him Alex J. Killion. Scalf lists an Alexander Killion (1853–1881), son of John J., married to Sarah Cagle in Campbell County, Tennessee, in 1870. If the constable is Arthur's brother, Alex, born four years later, carries his name. The identification is not established.
+- Lincoln County marriage index: A. L. Killion married Pattie Goens 18 March 1890. Identity with Arthur and kinship to Susan Goins remain to be proved: https://kygenweb.net/lincoln/records/marriages/k_grooms.html
 
 **Next records.**
 
@@ -181,6 +191,7 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 **Leads.**
 
 - The project's goals page (October 2011) counts a "Soldier" John Killion, born about 1758, among Andreas Killian's grandsons whose descendants it seeks ([FamilyTreeDNA](https://www.familytreedna.com/groups/killian-killion/about/goals)). R5916's John was born in 1758; on the project's reading he belongs to the Andreas family, apart from Michel's.
+- Moravian Archives digital collections: https://moravianarchivesdigital.quartexcollections.com/ ; seek Anna Gertraut Fockel's 1816 burial entry or Lebenslauf naming children. Inquiry already reported sent.
 
 **Next records.**
 
@@ -205,6 +216,10 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 - Place: the compilation writes Ettlingen, a different town; the register this archive tracks is Ittlingen, K 273.
 - Mother: Maria Elizabetha (compilation), Maria Regina Elizabeth Heckenenauer (LHBT-FFM), or Elisabetha Kilian, 1712–1777 (November capture).
 
+**Leads.**
+
+- Historical immigration publication leads: Rupp, Collection of Upwards of Thirty Thousand Names, pp. 211–212; Names of Foreigners Who Took the Oath of Allegiance, p. 297. Reported Michael Kilian on Dragon, 26 September 1749; original list 137 signature still uninspected. Do not conflate 17 October voyage.
+
 **Next records.**
 
 - EABW Stuttgart (requested 10 December): the 1732 baptism in K 273 with the father's origin and the sponsors, and, if Ittlingen kept one, the 1749 communicants list said to record his departure.
@@ -224,6 +239,10 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 
 - The mother's name has three readings; see K7.
 
+**Leads.**
+
+- Roeber, Palatines, Liberty, and Property (1998), cites Ittlingen Village Archive, Schatzungs Renovation and Bürgerbuch 2; search estate/guardianship and property assessments between reported death of Johannes (1742) and Michael's emigration (1749). https://www.press.jhu.edu/books/title/2102/palatines-liberty-and-property
+
 **Next records.**
 
 - The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written.
@@ -241,6 +260,7 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 - NDB's article on Bartholomäus II records his second marriage, at Augsburg on 2 October 1679, to Elisabeth Müller (d. 1720), and one son of it whom it does not name ([NDB](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent)). A son of that marriage is of an age with Johannes (b. 1689), and Bartholomäus's death in 1696 would have left him a minor under guardianship, which the 10 December request to Augsburg already asks about. A candidate to test, not a link.
 - The same article records a daughter of the first marriage, also unnamed, who married the engraver Jacob Wilhelm Heckenauer (d. 1738) in 1694. LHBT-FFM gives Johannes's wife as Maria Regina Elizabeth Heckenenauer, reported born about 1693, before that marriage; if she belongs to that house she would be Heckenauer's child by an earlier wife, or of another branch. Were she the 1694 couple's daughter and Johannes Bartholomäus's son, the two would be half-uncle and half-niece, so each lead is a check on the other.
 - The family's summary proposed Philipp (d. 1693) as the father; the audit does not accept it without a record. The Augsburg request covers the minors of both Philipp and Bartholomäus II.
+- Deutsche Biographie, Bartholomäus II, https://www.deutsche-biographie.de/gnd11885500X.html ; Jakob Wilhelm Heckenauer as son-in-law is a collateral research lead. Portrait catalogue https://www.portraitindex.de/documents/obj/33813957 identifies the engraver and sitter. Neither source connects Maria Regina Elizabeth to that family. Hämmerle 1922 (reported Ulm shelfmark 43 083 4°) and Georg Christoph's family chronicle remain retrieval targets.
 
 **Next records.**
 
@@ -320,6 +340,7 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 - *compiled genealogy* · read — [Genealogy of the Kouns family of Lawrence County, Ohio, researched by Sharon M. Kouns, Margaret Hostetler and others](https://lawrencecountyohio.com/pioneers/kouns-family/). Lists Christian Kouns, born 10 April 1815, among John L. Kouns's children, and names John L.'s wives as Eleanor Miller and, later, the widow Elizabeth.
 - *census* · read — [1850 census, Boone County, Indiana, as transcribed in the same genealogy](https://lawrencecountyohio.com/pioneers/kouns-family/). John L. Kouns, 70, born Virginia; Elizabeth Kouns, 64, born Maryland; James Spencer, 16, and Philip Spencer. It shows John L. alive in 1850, which rules out the plates' c. 1826 death once the image is seen (D-02).
 - *probate* · cited — Probate voucher and a Rosston Cemetery entry, cited in the same genealogy. Death on 10 June 1851 (voucher) or 18 June 1851 (cemetery entry).
+- *probate* · cited — [John L. Kouns estate, Boone County, Indiana, 1851–1863, published extraction](https://lawrencecountyohio.com/kouns-family/). Reported heirs include Christian, David M., A. S. and John M. Kouns; original estate file not inspected.
 
 **In tension.**
 
@@ -340,9 +361,11 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 - *family Bible* · cited — [Family Bible of Andrew P. Kouns, youngest son of Christian and Anna](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html). Andrew's handwritten entries for the birth, marriage and death of his parents, as Paul Rhetts's timeline describes them; reported in the possession of a co-compiler of the Lawrence County genealogy.
 - *military or tax record* · read — [Revolutionary service and Rockingham County tithables of Christian Kouns, compiled by Sharon M. Kouns](https://lawrencecountyohio.com/christian-kouns/). Enlisted 14 June 1782 as a resident of Frederick County; Captain Robert George's company, 1 September 1782 – 31 January 1783, and Captain George's artillery in the Illinois Department, 1783, under the names Christopher or Christian Coontz and C. Coons; Rockingham County tithables 1787–1790 as Christian Koontz. The compiler notes that two men of similar name served, so these records are hard to separate.
 - *census* · read — [A Virginia enumeration that the same page dates 1790](https://lawrencecountyohio.com/christian-kouns/). Christian Kunse, Rockingham County, six persons; the compiler reads them as Christian, Anna and four sons, John L. among them.
+- *court or deed* · excerpt (rechecked 10 December 2026) — [Lawrence County, Ohio Deed Book 5 pp. 104–107, 25 October 1827; published transcription](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html). Christian conveyed 165 acres to son Andrew P. with payment obligations to other children including John L.; collateral siblings and granddaughter provide additional routes.
 
 **Next records.**
 
+- Original Deed Book 5 pp. 104–107 (25 October 1827), compare both instruments and named beneficiaries.
 - Christian Kouns's estate in Lawrence County, Ohio (d. 1837), which would name his heirs.
 - Images of the Andrew P. Kouns Bible pages.
 - Greenbrier County land records: Christian and Ann bought land in 1806 and sold it in 1808, per the Lawrence County genealogy.
@@ -360,6 +383,10 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 - Birthplace: by the Lawrence County genealogy, Andrew P. Kouns's Bible gives Christian's birth as 1759 in Rockingham (Augusta) County, but its entry for his grandson George Lamp Kouns calls Christian "born in Germany". If Christian was born in Germany, he cannot be the Virginia-born son of Balthasar that this link supposes.
 - Neither the Lawrence County genealogy nor its Christian Kouns page names Christian's father.
 
+**Leads.**
+
+- St Paul's Lutheran Church, Strasburg, p. 227, 22 September 1776: Heinrich Kunz (18y3m), Christian Kunz (16y6m) and Ana Maria Kunzin (approaching 18) confirmed together. Neither sibling relationship nor father is stated; candidate Christian's birth would be c. March 1760. Transcription rechecked: https://www.csonner.net/luth55.html
+
 **Next records.**
 
 - Augusta and Rockingham County records of the 1750s–1780s naming Balthasar Koontz with a son Christian: deeds, tithables, wills, church registers.
@@ -376,6 +403,10 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 
 - Georg Heinrich (plates) or Christoph (LTVT-7DS, as reported): kept as competing identifications.
 
+**Leads.**
+
+- Search Jost's 1714 household separately from his nephew's 1737 household and the Weissgerber migration of 1750; Historic Germanna: https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/
+
 **Next records.**
 
 - The proposed 1766 Fairfax grant, with a baptism, deed or probate naming Balthasar's parent or children.
@@ -387,10 +418,12 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 **likely**
 
 - *family papers* · archive — The family's plates, as the paternal ledger prints them. Georg Heinrich as Jost's son.
+- *published family history* · read (page rechecked 10 December 2026) — [Historic Germanna, Cuntze Family of Niederndorf and Oberfischbach](https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/). Documents the historical Jost family and its migrations; not a record identifying Georg Heinrich as his child.
 
 **In tension.**
 
 - Jost's 1724 proof of importation, as the paternal ledger records it, names his wife Katherina, a son John and a daughter Kathrina. Whether "John" is Georg Heinrich under a first given name, or another son, the will should show.
+- Published account reports Henry under sixteen in the 1730 will, inconsistent with the proposed 1708 birth if they are the same man; compare original text: https://nmsantos.com/Tangled-Branches/JohnMichaelKOONTZ/JohnMichaelKOONTZ.html
 
 **Leads.**
 
@@ -398,6 +431,7 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 
 **Next records.**
 
+- Stafford County Liber M (1729–1748), p. 22, will dated 18 October 1730, probate 10 February 1731; LVA reel 6, FamilySearch DGS 7646081 (locators reported, original not acquired).
 - Jost Cuntze's will of 1730, probated 10 February 1731 in Stafford County (per Historic Germanna, as the paternal ledger records it), which would name his children.
 - Spotsylvania and Orange County, Virginia, records naming Georg Heinrich with Jost.
 
@@ -423,12 +457,92 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 
 - *newspaper* · read — [Big Sandy News, 19 February 1937, obituary of Dr. William W. DeBord (transcription)](https://www.lckghs.com/index.php/en/obituaries/2-uncategorised/381-obit-1937). Dr. DeBord, born 25 August 1873 at Georges Creek, was "the son of the late Stephen and Augusta Hatfield DeBord"; his surviving sisters were Mrs. Martha Unrue and Mrs. Samantha Creech, both of Westwood, near Ashland.
 - *census* · archive — [1880 census extraction, Louisa, Lawrence County, Kentucky](https://www.theheritagelady.com/jerry-hatfields-compiled-genealogy/n00687.htm). Stephen (indexed as Stepen) and Augusta in one household (p. 452A, NARA T9 roll 427).
+- *biographical reference* · excerpt (rechecked 10 December 2026) — [A History of Kentucky and Kentuckians, vol. III (1911), Samuel J. DeBord, part 74](https://ldsgenealogy.com/KY/books/A-history-of-Kentucky-and-Kentuckians-the-leaders-and-representative-men-in-commerce-industry-and-modern-activities-Volume-III-part-74.htm). Identifies Samuel as a son of Stephen and Augusta (Hatfield) DeBord. The 1937 obituary independently names Martha Unrue as William's sister; the two reports support the same household.
+- *newspaper* · read (transcription rechecked 10 December 2026) — [Big Sandy News, 19 February 1937, William DeBord obituary](https://www.lckghs.com/index.php/en/obituaries/2-uncategorised/381-obit-1937). Identifies Stephen and Augusta as William's parents and names Martha Unrue as his sister.
 
 **Next records.**
 
 - Martha Ann Unrue's death certificate (1952), which would name her parents.
 - The 1880 census image, for Martha in Stephen and Augusta's household.
 - The newspaper image of the 1937 obituary.
+
+<a id="u3"></a>
+### U3 · Stephen DeBord (d. 1909) ← Jacob DeBord and Clara Wheeler
+
+**likely**
+
+- *biographical reference* · excerpt (rechecked 10 December 2026) — [1911 Samuel J. DeBord biography, vol. III, part 74](https://ldsgenealogy.com/KY/books/A-history-of-Kentucky-and-Kentuckians-the-leaders-and-representative-men-in-commerce-industry-and-modern-activities-Volume-III-part-74.htm). Traces Samuel through his father Stephen and grandfather Jacob; names Jacob's wife Clara Wheeler.
+- *church register* · read (transcription rechecked 10 December 2026) — [Lawrence County marriages, handwritten ledger transcription, 23 November 1837](https://www.genealogybuff.com/ky/ky-lawrence-marr1.htm). Names Jacob DeBord and Clara Wheeler as spouses, not their parents.
+
+**Next records.**
+
+- Original Lawrence County marriage return and Stephen's census or parent-naming record.
+
+<a id="u4"></a>
+### U4 · Jacob DeBord ← Joseph DeBord (c. 1788, proposed)
+
+**likely**
+
+- *biographical reference* · excerpt (rechecked 10 December 2026) — [1911 Samuel J. DeBord biography, part 74](https://ldsgenealogy.com/KY/books/A-history-of-Kentucky-and-Kentuckians-the-leaders-and-representative-men-in-commerce-industry-and-modern-activities-Volume-III-part-74.htm). Names Joseph as Samuel's great-grandfather and Jacob as Joseph's youngest child and only son; describes migration from North Carolina in the early 1830s.
+
+**In tension.**
+
+- Joseph's precise dates and proposed wife Martha Prince are not established by this biography.
+
+**Leads.**
+
+- Collateral McDowell branch: Mahala/Aley DeBord and Joseph McDowell, reported 1840 marriage; proposed daughter, not proved.
+
+**Next records.**
+
+- Joseph DeBord estate and heirs' deeds in Johnson/Lawrence County; original 1850 household.
+
+<a id="u5"></a>
+### U5 · Augusta (Melvina Augusta) Hatfield ← Owen Hatfield and Alta Westcole (birth index: Alla West)
+
+**likely**
+
+- *biographical reference* · excerpt (rechecked 10 December 2026) — [1911 Samuel J. DeBord biography, part 75](https://ldsgenealogy.com/KY/books/A-history-of-Kentucky-and-Kentuckians-the-leaders-and-representative-men-in-commerce-industry-and-modern-activities-Volume-III-part-75.htm). Names Owen Hatfield as Augusta's father.
+- *vital record* · cited — [Kentucky Births and Christenings, 25 September 1852, Floyd County; film 216823, batch C51733-1, FWJ7-41M](https://familysearch.org/pal:/MM9.1.1/FWJ7-41M). Reported index names Owen Hatfield and Alla West; direct index page and original image not inspected in this update.
+- *compiled genealogy* · excerpt (rechecked 10 December 2026) — [Hatfield extracted records and master index](https://www.theheritagelady.com/jerry-hatfields-compiled-genealogy/hatfmid2.htm). Lists Augusta, born 25 September 1852, as child of Owen and Alta; lists 12 November 1846 marriage of Owen to Alta Westcole.
+
+**In tension.**
+
+- Alla West versus Alta Westcole: retain both readings pending register image.
+
+**Next records.**
+
+- Original Floyd County birth register, film 216823, and 1846 marriage return.
+
+<a id="u6"></a>
+### U6 · Owen Hatfield ← Samuel Hatfield; Mary Franklin proposed
+
+**likely**
+
+- *census* · cited — [1850 Floyd County, dwelling/family 823, NARA M432 roll 200, DGS 004192490 image 135](https://www.theheritagelady.com/jerry-hatfields-compiled-genealogy/n04852.htm). Reported household contains Samuel, Mary, John, Owen and Alta; 1850 census does not state relationships.
+
+**In tension.**
+
+- Mary's reported age of 42 in 1850 is incompatible with maternity of Owen aged 31 if correct; the 1815 Samuel–Mary marriage identification and census ages require reconciliation.
+
+**Leads.**
+
+- Reported Samuel Hatfield–Mary Franklin marriage 26 April 1815 is a retrieval lead, not proof of maternity.
+
+**Next records.**
+
+- Samuel Hatfield probate, marriage and land records naming Owen; inspect original census.
+
+<a id="u7"></a>
+### U7 · Clara Wheeler ← William Wheeler and Elizabeth Prince (proposed)
+
+**open**
+
+- *church register* · read (transcription rechecked 10 December 2026) — [Lawrence County marriage ledger transcription, 23 November 1837](https://www.genealogybuff.com/ky/ky-lawrence-marr1.htm). Clara married Jacob DeBord; the entry does not name parents.
+
+**Next records.**
+
+- Wheeler probate, consent or heirs' deed expressly naming Clara DeBord.
 
 <a id="h1"></a>
 ### H1 · Edna Elizabeth "Lizzie" Hill (1895–1973) ← John Patterson Hill (1849–1923) and Ann Elizabeth "Eliza" Reynolds (1856–1944)
@@ -460,3 +574,52 @@ Open or speculative: none. No primary record yet in hand: H1, H2.
 - Ann Elizabeth Hill's death certificate (1944), which would name her parents.
 - The 1860 and 1870 census households of John W. Reynolds in Jessamine County.
 - The Hill–Reynolds marriage return, which the audit names.
+
+<a id="h3"></a>
+### H3 · John Wesley Reynolds (1833–1921) ← Henry A. Reynolds and Patsy Goins
+
+**likely**
+
+- *family papers* · archive — [Reynolds–Hill family papers](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/reynolds-hill-branch.md). Family genealogy records this relationship.
+
+**Next records.**
+
+- John Wesley Reynolds death certificate and Henry A. Reynolds probate.
+
+<a id="h4"></a>
+### H4 · Henry A. Reynolds (1801–1865) ← Henry Reynolds Jr. and Elizabeth Willis
+
+**likely**
+
+- *family papers* · archive — [Reynolds–Hill typescript](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/reynolds-hill-branch.md). Lists Henry A. among the children of Henry Jr. and Elizabeth Willis.
+
+**Next records.**
+
+- Henry Jr. probate and 1797 marriage record.
+
+<a id="h5"></a>
+### H5 · Henry Reynolds Jr. (1771–1856) ← Henry Reynolds and Elizabeth McClain
+
+**likely**
+
+- *family papers* · archive — [Reynolds–Hill typescript](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/reynolds-hill-branch.md). Names grandparents of John Wesley Reynolds and gives Henry Jr. marriage 25 November 1797.
+
+**Next records.**
+
+- Henry Reynolds estate and original family Bible; identify the separately listed 1826 Henry L. Reynolds will before associating it.
+
+<a id="h6"></a>
+### H6 · Henry Reynolds (c. 1737–1824), Kentucky ← Thomas Reynolds Sr. (candidate c. 1695–1703) and Margaret (proposed)
+
+**open**
+
+- *court or deed* · excerpt (rechecked 10 December 2026) — [Mecklenburg County NC deed index, book 4 p. 367, 24 February 1767](https://bmgen.com/document/pdf/Deed_NC_Mecklenburg_Index_1763_1840.pdf#page=20). Indexes Thomas Reynolds conveyance of 247 acres on Indian Creek to Henry Reynolds. Does not itself state kinship or identify Kentucky Henry.
+- *published family history* · excerpt (rechecked 10 December 2026) — [Reynolds Recollections, vol. 24 no. 1, Jan–Feb 2006](https://occgs.com/projects/rescue/family_files/files/REYNOLDS%20Family.pdf#page=75). Describes Henry, John and Thomas Jr. as sons receiving land from Thomas; deed text and identity of recipient still need verification.
+
+**Leads.**
+
+- Reynolds family compilation https://www.reynoldspatova.org/getperson.php?personID=I3812&tree=reynolds1 ; reported St Stephen's Cecil County parish image https://www.reynoldspatova.org/showmedia.php?mediaID=6593 (not accessible on recheck). Thomas Reynolds (1678–1719) and Sarah MacCubbin (1671–1716) are further unjoined candidates, not added as ancestors.
+
+**Next records.**
+
+- Original Mecklenburg Deed Book 4 pp. 367–368; compare pp. 303–304 and 374–375, trace Henry's land sale and Kentucky arrival.

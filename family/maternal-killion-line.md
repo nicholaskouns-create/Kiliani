@@ -153,3 +153,7 @@ Named outside the numbered centre line, and all documented:
   important unexamined document for this line**.
 
 See [augsburg-artistic-corpus.md](augsburg-artistic-corpus.md).
+
+## Collateral update
+
+The 1890 A. L. Killion–Pattie Goens marriage index, Moravian memoir target, immigration publication locators, Ittlingen municipal property records and Kilian–Heckenauer workshop/marriage network are recorded in [K3–K9](hinges.md#k3). Neither the Augsburg join nor the William-to-Michael link is independently closed by these leads.
