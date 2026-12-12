@@ -245,4 +245,9 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 
 ## Linea Familiae
 
-[Direct Kilian–Killion–Kouns family pedigree transcription](family/maternal-killion-line.md#linea-familiae) · [Illustrated family edition](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). In memory of Anna Rose Killion Kouns, 1931–2015. The later Klein pedigree and earlier source readings are retained separately.
+[Direct Kilian–Killion–Kouns family pedigree transcription](family/maternal-killion-line.md#linea-familiae) · [Illustrated family edition](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). In memory of Anna Rose Killion Kouns, 1931–2015. The active presentation is the shared 1548–1965 spine (eleven recorded generations). The two incompatible upstream readings and conflicting co-parent readings are retained separately. See [source concordance](family/maternal-killion-line.md#source-concordance).
+
+
+## Scope of the historical collection
+
+**Scope.** Maintain the medieval Passiones and Würzburg cult, the Augsburg artistic and Roman documentary record, and the narrow Killion–Kouns family companion rooted in Anna Rose's papers. Retain existing collateral research as source material; do not add unrelated pedigrees, mathematical instruments, or new research portals to Kiliani. The saint's devotional name continuity is distinct from lineal descent.
