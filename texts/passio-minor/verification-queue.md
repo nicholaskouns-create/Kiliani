@@ -219,3 +219,11 @@ It does not collate a manuscript. Not one was consulted. Every attribution is
 Emmerich's, made in the 1890s, and carries his errors forward.
 [reading-text-la-en.md](reading-text-la-en.md) remains uncollated in exactly the
 sense it states.
+
+
+## 12 December 2026 — repository images and catalogue verification
+
+- [x] Confirm St. Gallen 566, pp. 212–219 in the [institutional e-codices description](https://www.e-codices.unifr.ch/de/description/csg/0566).
+- [x] Record the [IRHT description of Clm 4585](https://legendiers-latins.irht.cnrs.fr/117389) alongside the differing [repertory](https://geschichtsquellen.de/werk/5445): ff. 115r–119v, 876–900 versus ff. 115r–119r, s. X. Neither is substituted for direct endpoint inspection.
+- [x] Reopen seven archived Vatican study captures; transcribe selective opening readings in four codices, with locus and image references. See [direct-image pilot](collation/boniface-discovery-and-raising.md#direct-image-opening-comparison--12-december-2026).
+- [ ] Complete direct minor collation against Levison; native folio images were not retrievable in this session. Catalogue checks and the Vatican maior/abbreviation pilot do not close this item.
