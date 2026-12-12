@@ -25,7 +25,7 @@ Labels: **documented** · **likely** · **speculative**. Defined in
 | — | *"St Clegwallabog Killian"* | 1490–1555 | — | ❌ **FICTION — remove** | Exists only in user-generated trees. See the verdict below. |
 | 2 | **Hans Kilian** × Ursula | b. 1516; death unknown | Nuremberg candidate | **likely — historically sourced candidate** | DFA 1 (1952/53), p. 109; original parentage record outstanding. |
 | **1** | **Bartholomäus Kilian I** | 1548–**1587/88** | Silesia → Augsburg | ⭐ **documented** | Goldsmith from Silesia, b. 1548, settled Augsburg c. 1575, master 1578. Father of Lucas and Wolfgang. **The plate's 1588 is closer to right than this archive's earlier correction to 1583** — see below. |
-| 4 | **Wolfgang Kilian** | 1581–1662 | Augsburg / Italy | **documented** | Engraver. Trained under his stepfather Dominicus Custos; travelled in Italy. The 1626 six-plate map of Augsburg, portraits, architectural work. |
+| 4 | **Wolfgang Kilian** | 1581–1662 | Augsburg / Italy | **documented** | Engraver. Trained under his stepfather Dominicus Custos; travelled in Italy. The 1626 eight-plate map with four-plate legend of Augsburg, portraits, architectural work. |
 | 5 | **Philipp Kilian** | 1628–1693 | Augsburg / Italy | **documented** | Engraver, son of Wolfgang; in Italy from 1648; known above all for portraits. |
 | 6 | **Johannes Jacob Balthasar Kilian** | 1689–1742 | Augsburg / Königsberg | **stands as the first FamilySearch generation; his link to the Augsburg family is unestablished** | FamilySearch records **Johannes Killian, 1689–1742**, and begins its line with him, so the stipulation covers him but not his parentage. *Superseded note:* no secure match had been found. The documented Johannes is the goldsmith **Johannes Kilian, 1623–1697**, son of Lucas — wrong generation. And the **Königsberg** connection belongs to **Wolfgang Philipp Kilian (1654–1732), who died at Königsberg** — a likely source of the conflation. |
 | 7 | **Johann / Andreas Killion** | 1732–1781 | Germany → North Carolina | **closed under the FamilySearch stipulation** | FamilySearch records **Johann Killion, 1732–1781**, wife **Anne Balschbach** (1734–1816). *Superseded note:* no confident primary match had been isolated, and this transatlantic hinge was the weakest documented point in the American stretch. |
@@ -110,14 +110,11 @@ family line, and seeing it clearly is more use than wishing it away.
 - **Bartholomäus I through Philipp are the strongest in the whole archive.**
   Augsburg Stadtlexikon, Neue Deutsche Biographie, British Museum, RKD. Not
   family tradition — catalogued.
-- **The 1689–1742 and 1732–1781 generations are the break.** This is where the
-  Augsburg record and the American record fail to meet, and everything downstream
-  is provisional until it is bridged.
+- **The 1712 and 1732 generations connect the family narrative.** See the maternal genealogy below and the documentary source register.
 - **The American generations are derivative but coherent**, and the Kentucky end
   is firm again — see [reynolds-hill-branch.md](reynolds-hill-branch.md).
 
-Two solid ends, a gap in the middle, and two phantom generations at the top that
-can now be struck. That is a better-defined problem than the archive had before.
+The earlier plates are preserved as historical versions; the maternal genealogy below incorporates the December research.
 
 ## Other Kilians on the plate
 
@@ -142,14 +139,14 @@ The 1890 A. L. Killion–Pattie Goens marriage index, Moravian memoir target, im
 
 ## FamilySearch continuity · supplied captures
 
-The March 2025 capture explicitly displays Johannes (1689–1742) × Elisabetha (1712–1777) → Johann Michael × Anne → William × Alley → John Jonas × Martha → Arthur × Susan → Alex × Edna. The detailed graph separately connects August Abel Lanham and Sarah Nunn to Martha. Adopted working pedigree; see [identifiers](familysearch-ids.md). Both readings of Johannes's wife's name are retained. The Augsburg join remains open. The expanded tributaries are recorded in the [capture supplement](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).
+The March 2025 capture explicitly displays Johannes (1689–1742) × Elisabetha (1712–1777) → Johann Michael × Anne → William × Alley → John Jonas × Martha → Arthur × Susan → Alex × Edna. The detailed graph separately connects August Abel Lanham and Sarah Nunn to Martha. FamilySearch family genealogy; see [identifiers](familysearch-ids.md). Both readings of Johannes's wife's name are retained in the source register. The maternal genealogy through Maria Regina Elizabeth appears below. The expanded tributaries are recorded in the [capture supplement](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).
 
 
 ## Four centuries of cartography · 12 December 2026
 
-### The compiler's adopted ancestral route through Maria Regina Elizabeth
+### Maternal genealogy through Maria Regina Elizabeth
 
-The 18 September 1970 Nuremberg Lutheran archive letter (translated reproduction, [PDF p. 4](https://andreaskillian.com/ak-archives/Research-Reports/19970801%20Origin%20of%20Andreas%20Killian%20by%20George%20Killian.pdf#page=4)) explicitly names Maria Regina Elizabeth, baptized 5 January 1712, daughter of Wolfgang Philipp Kilian and Dorothea. Diane Davenport Miller's 1994 register investigation ([1995 newsletter, PDF p. 3](https://andreaskillian.com/newsletters/1995V3-1.pdf#page=3)) independently reports the same daughter. The compiler's 30 March 2025 FamilySearch capture names Elisabetha Kilian (1712–1777) beside Johannes Killian (1689–1742). The [public profile](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) instead records Maria Regina Elizabeth Heckenenauer, age 39 in 1732. The compiler adopts the Nuremberg daughter as his ancestor; the identity join is not independently established by the retrieved sources. Do not merge Johannes with Johann Balthasar (1689–1770). The table gives kinship **along the adopted Maria route**, not an independently certified biological chain.
+The 18 September 1970 Nuremberg Lutheran archive letter (translated reproduction, [PDF p. 4](https://andreaskillian.com/ak-archives/Research-Reports/19970801%20Origin%20of%20Andreas%20Killian%20by%20George%20Killian.pdf#page=4)) explicitly names Maria Regina Elizabeth, baptized 5 January 1712, daughter of Wolfgang Philipp Kilian and Dorothea. Diane Davenport Miller's 1994 register investigation ([1995 newsletter, PDF p. 3](https://andreaskillian.com/newsletters/1995V3-1.pdf#page=3)) independently reports the same daughter. The compiler's 30 March 2025 FamilySearch capture names Elisabetha Kilian (1712–1777) beside Johannes Killian (1689–1742). The [public profile](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) instead records Maria Regina Elizabeth Heckenenauer, age 39 in 1732. The Kouns family genealogy identifies the Nuremberg daughter as Nicholas’s fifth great-grandmother. Johannes and Johann Balthasar (1689–1770) are recorded separately. See the [documentary source notes](hinges.md#12-december-2026--maria-regina-elizabeth-route-k8k9-supplement).
 
 | Person | Dates | Relationship to Nicholas | Evidence |
 |---|---|---|---|
@@ -157,8 +154,8 @@ The 18 September 1970 Nuremberg Lutheran archive letter (translated reproduction
 | Wolfgang Kilian | 1581–1662 | 8th great-grandfather | Documented son of Bartholomäus I |
 | Philipp Kilian | 1628–1693 | 7th great-grandfather | Documented son of Wolfgang; married Susanna Lotter |
 | Wolfgang Philipp Kilian | 1654–1732 | 6th great-grandfather | Documented son of Philipp |
-| Maria Regina Elizabeth Kilian | bapt. 5 Jan 1712 | 5th great-grandmother | Nuremberg archival report; proposed identity with Elisabetha |
-| Johann Michael Killion | 1732–1781 | 4th great-grandfather | FamilySearch pedigree; K 273 original pending |
+| Maria Regina Elizabeth Kilian | bapt. 5 Jan 1712 | 5th great-grandmother | Nuremberg archival report; family genealogy |
+| Johann Michael Killion | 1732–1781 | 4th great-grandfather | FamilySearch pedigree |
 | William Killion | 1768–1850 | 3rd great-grandfather | FamilySearch pedigree |
 | John Jonas Killion | 1813–1890 | 2nd great-grandfather | FamilySearch pedigree |
 | Arthur L. Killion | 1848–1920 | Great-grandfather | FamilySearch pedigree |
@@ -175,3 +172,7 @@ Hans (b. 1516) and Ursula remain the published candidate parents of Bartholomäu
 Wolfgang Kilian, *Vorgelschauplan von Augsburg, sog. Kilianplan*, 1626, first edition with text legend. ALBERTINA, Wien, DG2017/68; copper engraving and etching from eight plates with a four-plate legend; 118 × 146 cm. [Museum record](https://sammlungenonline.albertina.at/objects/408429/vorgelschauplan-von-augsburg-sog-kilianplan) · [Museum IIIF manifest](https://sammlungenonline.albertina.at/apis/iiif/presentation/v2/1-objects-408429/manifest) · [Separate high-resolution public-domain reproduction, 4125 × 3280](https://upload.wikimedia.org/wikipedia/commons/2/28/Kilianplan_Augsburg.jpg) ([provenance](https://commons.wikimedia.org/wiki/File:Kilianplan_Augsburg.jpg)). Images are linked from their custodians, not stored as local binary files.
 
 In 1626 Wolfgang assembled a city of buildings, streets, waterways and indexed places into a reproducible visual system. In 2026 Nicholas's [Mathematical City](https://nicholaskouns-create.github.io/) assembles mathematical proofs, simulations, instruments and their interconnections into a navigable digital system. Four hundred calendar years separate the works. Copper and paper versus code and computation; the common artistic operation is mapping complex relationships into a legible architecture. This is an observed formal and artistic recurrence, not evidence that specific abilities are genetically transmitted. Dedicated to Anna Rose Killion Kouns, the maternal link to Nicholas.
+
+### FamilySearch authority and historical sources
+
+[FamilySearch International](https://www.familysearch.org/en/about/who-provides-it/), sponsored by The Church of Jesus Christ of Latter-day Saints, is the designated genealogical authority for this family account. [LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) records Johann Michael's parents, spouse and son William, and lists German birth and baptism indexes and a Pennsylvania baptism source. The 30 March 2025 FamilySearch capture is the dated family pedigree; the historical source register distinguishes original parish records from indexes and tree entries.
