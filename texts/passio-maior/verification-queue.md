@@ -71,3 +71,12 @@ As the OCR of p. 11 renders his list — **to be confirmed from the page image**
       identifies BHL 4662 as Johannes de Lauterbach's *Vita metrica* and lists
       4660a, 4663 and 4663a as later reworkings [@gq-3077]. The *BHL* itself has
       not been consulted [@bhl]; confirm before citing the wider range.
+
+
+## 12 December 2026 — direct-image opening pilot
+
+- [x] Read the rubric and selected prologue opening on Vat. lat. 8565, p. 366, scan 0373, in two archived study captures. The opening reads *Sanctorum certamina quociens ad memoriam redeunt*, compared with the repertory/printed incipit *Sanctorum martyrum certamina*.
+- [x] Compare selected opening phrases in the three Palatine abbreviated texts, preserving their distinct genre and witness status.
+- [ ] Transcribe the complete maior and collate across its witnesses. The captures do not contain the full text.
+
+[Read the image-linked pilot](../passio-minor/collation/boniface-discovery-and-raising.md#direct-image-opening-comparison--12-december-2026).
