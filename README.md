@@ -241,3 +241,8 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 *Begun by Anna Rose. Continued by her children, Nicholas and Melanie. Preserved for those who come after us.*
 
 [The dedicated family archive](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive) honors Anna Rose Killion Kouns (1931–2015) and the family papers she gathered and cherished. [Photograph captions, Reynolds family recollections and source inventory](family/reynolds-hill-branch.md#the-anna-rose-killion-kouns-family-archive).
+
+
+## Linea Familiae
+
+[Direct Kilian–Killion–Kouns family pedigree transcription](family/maternal-killion-line.md#linea-familiae) · [Illustrated family edition](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). In memory of Anna Rose Killion Kouns, 1931–2015. The later Klein pedigree and earlier source readings are retained separately.
