@@ -81,3 +81,15 @@ Reynolds branch, so the surname enters this family twice.
 | Martha Lanham (displayed daughter) | 1817–1869 | `KPWC-VMS` |
 
 The graph explicitly connects Johann Michael and Anne to William, William and Alley to John Jonas, and Abel and Sarah to Martha. Six new IDs transcribed from the supplied graph on 11 December 2026.
+
+
+## Augsburg and Klein · 12 December 2026
+
+| Person | ID |
+|---|---|
+| Bartholomäus Kilian the Elder | [L7F1-1VF](https://www.familysearch.org/tree/person/details/L7F1-1VF) |
+| Wolfgang Kilian | [L7F1-YV4](https://www.familysearch.org/tree/person/details/L7F1-YV4) |
+| Bartholomäus Kilian the Younger | [L7F1-BYR](https://www.familysearch.org/tree/person/details/L7F1-BYR) |
+| Heckenauer | [LC82-J3L](https://www.familysearch.org/tree/person/details/LC82-J3L) |
+
+The new portrait captures display Philipp × Susanna Lotter → Johannes → Johann Michael → William; the earlier connector access limitation is superseded by the supplied screenshots. [Full transcription and integrity inventory](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
