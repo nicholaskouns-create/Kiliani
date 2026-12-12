@@ -211,6 +211,73 @@ In 1626 Wolfgang assembled a city of buildings, streets, waterways and indexed p
 
 ## Linea Familiae
 
+*Kiliani · Shared FamilySearch spine · 1548–2026*
+
+```text
+Bartholomäus Kilian I (1548–1587/88)
+× Maria Pfeyffelmann
+│
+▼
+Wolfgang Kilian (1581–1662)
+× Susanna Endriss (1585–1662)
+│
+▼
+Philipp Kilian (1628–1693)
+× Susanna Lotter
+│
+▼
+Johannes Killian (1689–1742)
+│
+▼
+Johann Michael Killion (1732–1781)
+× Anne Balschbach (1734–1816)
+│
+▼
+William Killion (1768–1850)
+× Alley Coleman (1789–?)
+│
+▼
+John Jonas Killion (1813–1890)
+× Martha Lanham (1817–1869)
+│
+▼
+Richard Arthur Killion (1848–1920)
+│
+▼
+Alexander J. Killion (1885–1961)
+× Edna Elizabeth Hill (1895–1973)
+│
+▼
+Anna Rose Killion (1931–2015)
+× Donald Ray Kouns (1932–2003)
+│
+▼
+Nicholas Shane Kouns (1965–)
+
+IN MEMORIAM
+Anna Rose Killion Kouns
+1931–2015
+```
+
+The shared spine is the intersection of the March 2025 and December 2026 FamilySearch captures, not a proof that every displayed link is biological. It has eleven named generations, ten parent–child links, and a 417-year span between the births of Bartholomäus (1548) and Nicholas (1965). Wolfgang is nine links above Nicholas, i.e. seventh great-grandfather on this recorded route. The earlier and later upstream sequences are separate source readings, not cumulative ancestors. FamilySearch remains the family's designated genealogical source.
+
+### Source concordance
+
+| Reading | March 30, 2025 capture | December 12, 2026 capture / historical sources | Editorial treatment |
+|---|---|---|---|
+| Before Bartholomäus I | Clegwallab Killian → Hans Killian × Ursula Britzi or Zyx | Hans Albrecht Klein → Hans Wolfgang Klein → Hans Georg Klain → Hans Johannes Klein × Margretha Beclereich | Keep both routes as dated transcriptions; no merger or extension of the shared spine. DFA 1952/53 separately reports Hans × Ursula as candidate parents. |
+| Bartholomäus I | 1548–1588 | FamilySearch: 1548–1583; art-historical biography: 1587/88 death | Use 1548–1587/88 in the shared spine; retain tree readings. |
+| Maria Pfeyffelmann | 1556–1617 | 1544–1617 | Keep the name, omit the conflicting birth year in the shared chart. |
+| Philipp → Johannes | Adjacent panels of the earlier lineage | IMG_7259.jpeg displays the parent connector | Recorded tree relationship; independent parent-naming record remains to be retrieved. |
+| Johannes's spouse | Elisabetha Kilian, 1712–1777 | Maria Regina Elizabeth Heckenenauer; the 1970/1994 Nuremberg reports identify a Maria Regina Elizabeth Kilian baptized 5 Jan 1712 | Do not merge the three name/identity readings; keep the alternate Nuremberg descent investigation separately. |
+| Arthur's spouse / Alex's mother | Susan Goins (1855–1889) | Susan appears in IMG_7258; Patsy appears in IMG_7257 and fan chart | Both recorded separately; no assumed identity or unproved maternity. |
+
+[December 2026 extended chart](#the-connected-familysearch-maternal-genealogy) · [Capture audit](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026) · [Illustrated family page](../docs/family.html#linea-familiae).
+
+<details><summary>March 2025 selected lineage, preserved as a dated source reading</summary>
+
+### March 2025 selected lineage transcription
+
 *Kiliani · Direct FamilySearch pedigree transcription · 1500–2026*
 
 ```text
@@ -272,3 +339,5 @@ Anna Rose Killion Kouns
 This is the family’s selected narrow lineage presentation, transcribed from the March 30, 2025 FamilySearch captures and the December 12, 2026 connected pedigree, with standardized spellings. Clegwallab is an abbreviated historical tree display name; that entry has no independently retrieved original historical record. The later Klein parentage of Bartholomäus and the original Ursula name variants are retained in the source register. The displayed pedigree is not a claim that all underlying parent–child records have been independently verified.
 
 [Illustrated lineage](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae) · [Earlier Augsburg source readings](#augsburg-pedigree-reopened--11-december-2026) · [Later connected FamilySearch capture](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
+
+</details>
