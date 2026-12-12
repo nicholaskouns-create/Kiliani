@@ -17,7 +17,9 @@ Labels: **documented** · **likely** · **speculative**. Defined in
 
 ---
 
-## The line as the plates print it
+## Historical plate transcription
+
+The current connected FamilySearch pedigree is presented in [Four centuries of cartography](#four-centuries-of-cartography--12-december-2026). The table below retains older readings as a historical snapshot, not the current sequence.
 
 | # | Person as printed | Dates | Place | Status | Note |
 |---|---|---|---|---|---|
