@@ -165,4 +165,4 @@ Fifteen displayed generations, including Nicholas, are now transcribed from the 
 
 ## Linea Familiae
 
-[Narrow family pedigree transcription](maternal-killion-line.md#linea-familiae) · [Illustrated lineage](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). Names, dates and spouses from the selected FamilySearch presentation; competing historical source readings remain in the archive.
+[Narrow family pedigree transcription](maternal-killion-line.md#linea-familiae) · [Illustrated lineage](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). The narrow shared 1548–1965 spine uses names and non-conflicting dates from the dated captures. Earlier extensions and conflicting co-parent entries are preserved as source readings. [Source concordance](maternal-killion-line.md#source-concordance).
