@@ -221,3 +221,66 @@ Elisabetha's alternate name Maria Regina Elizabeth Heckenenauer and conflicting 
 The expanded chart proposes Abel → John Lanham (1723–1769) × Barbara Comfort Browne → William Lanham (1695–1746) × Alice Talbot, with Lanham/Fulcher, Talbot/Goodricke/Wren, Browne/Cheney/Cockey and Balschbach/Ludwig extensions. It names Roger Lanham and Bridget Fulcher (before 1560), Thomas Goodricke and Alice Hutton (1510), Richard Cheney Sr. and Abell Browne (c. 1621), and Peter Balschbach Sr. and Anna Maria Ludwig (1673–1674) as earliest candidates for those tributaries. These are indexed as research leads, not newly inspected original records. It also names Henry Baker and Susan Warren as Francena Baker's proposed parents. Its competing George W. Kouns, Edward Unrue and Stephen DeBoard dates are retained as chart readings, not replacements for the adopted ledger.
 
 The photographed Reynolds typescript p. 74 records Melvin Reynolds (4 Nov 1882–24 Feb 1954) × Pearl Walker (6 Sep 1892–24 Apr 1976), married 30 Aug 1908; their daughter Helen Reynolds (6 May 1909–30 Aug 1990) married Frank Curry Teater (b. 17 Feb 1904) on 3 Oct 1925. Later descendants appear on the page; living-person details are not reproduced here. No connector to the direct Reynolds line is visible on p. 74 alone.
+
+
+## FamilySearch connected pedigree · 12 December 2026
+
+The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships. The underlying original records for the Philipp–Johannes relationship have not been inspected.
+
+| Ancestor | Dates | Spouse / co-parent | Relationship |
+|---|---|---|---|
+| Hans Albrecht Klein | 1429–1484 | Anna Catharina Reckner | 12th great-grandfather |
+| Hans Wolfgang Klein | 1460–1542 | Anna Katharina Becker | 11th great-grandfather |
+| Hans Georg Klain | 1480–1565 | Elenora Helena Lutterodt | 10th great-grandfather |
+| Hans Johannes Klein | 1510–1583 | Margretha Beclereich | 9th great-grandfather |
+| Bartholomäus Kilian I | 1548–1587/88 | Maria Pfeyffelmann | 8th great-grandfather |
+| Wolfgang Kilian | 1581–1662 | Susanna Endriss | 7th great-grandfather |
+| Philipp Kilian | 1628–1693 | Susanna Lotter | 6th great-grandfather |
+| Johannes Killian | 1689–1742 | Maria Regina Elizabeth Heckenenauer | 5th great-grandfather |
+| Johann Michael Killion | 1732–1781 | Anne Balschbach | 4th great-grandfather |
+| William Killion | 1768–1850 | Alley Coleman | 3rd great-grandfather |
+| John Jonas Killion | 1813–1890 | Martha Lanham | 2nd great-grandfather |
+| Richard Arthur Killion | 1848–1920 | Susan “Susie” Goins / Patsy “Pattie” Goins (recorded separately) | Great-grandfather |
+| Alex J. Killion | 1885–1961 | Edna Elizabeth Hill | Grandfather |
+| Anna Rose Killion | 1931–2015 | Donald Ray Kouns | Mother |
+| Nicholas Shane Kouns | 1965–present | — | Present generation |
+
+Dates supplement the captures from the existing ledger. The FamilySearch chart gives Bartholomäus I's death as 1583; scholarly biographies give 1587/88. Hans Johannes Klein and Margretha are the displayed parents; the earlier DFA Hans/Ursula reading remains in the historical audit, not merged.
+
+### Connected family branches
+
+- **Klein / Becker / Lutterodt:** Hans Albrecht Klein × Anna Catharina Reckner → Hans Wolfgang Klein × Anna Katharina Becker; Hans Wilhelm Becker × Eva Schmidt are displayed as Anna's parents. Hans Georg Klain × Elenora Helena Lutterodt; Heinrich Lutterodt × Lijbette von Boisele are displayed as Elenora's parents. Hans Johannes Klein × Margretha Beclereich → Bartholomäus I. The 1429 birth is a dated tree entry, not the earliest original document retrieved.
+- **Endriss / Lotter:** Jerg Conrad Endriss × Margarette Shad → Susanna Endriss × Wolfgang; Elias Lotter × Barbara Schmidt → Susanna Lotter × Philipp.
+- **Heckenauer / Warnberger:** Bartholomäus II (L7F1-BYR) is displayed with Heckenauer (LC82-J3L) and Rosina Warnberger; Rosina Kilian and Johan Jacob Bathasar appear under Rosina. The Heckenauer profile shows zero birth sources. Historical NDB instead identifies Bartholomäus II's second wife as Elisabeth Müller, mother of one son, and the first marriage's daughter as wife of Jacob Wilhelm Heckenauer (1694). Keep these source readings distinct. Anna Dorothea Warnberger is displayed as Maria Regina's mother in IMG_7259; no father is displayed there.
+- **Nuremberg daughter:** 1970 Lutheran archive report and 1994 parish investigation identify Maria Regina Elizabeth Kilian, baptized 5 January 1712, daughter of Wolfgang Philipp and Dorothea. The earlier Maria route gives Wolfgang as eighth great-grandfather, but the cross-record identity with the Ittlingen mother remains to be established. The newly displayed Philipp–Johannes route is distinct. Do not count both as established independent biological paths. Do not equate the 1689–1742 Johannes with the 1689–1770 Augsburg merchant Johann Balthasar.
+- **Lanham / Nunn:** John Lanham × Barbara Comfort Brown → August Abel Lanham; Thomas Nunn × Sarah Smith → Sarah Nunn; Abel × Sarah → Martha Lanham × John Jonas.
+- **Hill / Killion:** J. P. Hill × Eliza Randall → Edna Elizabeth Hill × Alex J. Killion; Florence S., Mary, Watt, George E. and Anna Rose appear in their child row. Anna's recorded spouse Julian Broadus is separate from Donald Ray Kouns, the father displayed with Anna in Nick's pedigree.
+- **Goins:** Richard Arthur appears with Susan “Susie” Goins in IMG_7258, with Patsy “Pattie” Goins in IMG_7257 and the fan chart. Preserve both recorded relationships; the latter fan chart gives Franklin M. Goins × Hannah Wheeler as parents of Patsy, and Francis Goins × Nancy Jett as Franklin's parents. The screenshots do not establish that Susan and Patsy are one person.
+- **Four grandparent lines:** George W. Kouns × Lucy Huffman → Edgar; Edward Enoch Unrue × Martha Ann DeBoard → Evelyn Alma; Alex J. Killion × Edna Elizabeth Hill → Anna Rose; Edgar × Evelyn → Donald Ray; Donald × Anna Rose → Nicholas. IMG_7256 also displays William Nelson Kouns × Mary Yates → George W. Kouns, George Washington Kouns × Elizabeth Prosser → William Nelson, differing from earlier Christian Kouns reconstruction. Retain the historical paternal research rather than silently merge the chains.
+
+### Accordant historical research and acquisition register
+
+- [Augsburg artistic corpus](../augsburg-artistic-corpus.md), [illustrated engraver monograph](../../docs/engravers.html), [Kilianplan](https://sammlungenonline.albertina.at/objects/408429/vorgelschauplan-von-augsburg-sog-kilianplan), [high-resolution map](https://upload.wikimedia.org/wikipedia/commons/2/28/Kilianplan_Augsburg.jpg), and [Mathematical City](https://nicholaskouns-create.github.io/): 1626–2026 artistic recurrence.
+- [1970 archival correspondence](https://andreaskillian.com/ak-archives/Research-Reports/19970801%20Origin%20of%20Andreas%20Killian%20by%20George%20Killian.pdf#page=4) and [1994 parish investigation](https://andreaskillian.com/newsletters/1995V3-1.pdf#page=3): the Nuremberg family.
+- [Hinge ledger](../hinges.md), [FamilySearch identifiers](../familysearch-ids.md), [Ittlingen K 273](https://www.archion.de/de/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-baden/ittlingen/186190), [Augsburg 1743 entry 3995](https://forum.ahnenforschung.net/forum/thread/38520-die-hochzeitsb%C3%BCcher-der-augsburger-b%C3%BCrgerstube-und-kaufleutestube/?pageNo=5), [Königsberg church register inventory](https://www.ezab.de/familienforschung-1/liste-unserer-kirchenbuecher/detailseite-kirchenbuch/koenigsberg-in-preussen-dom-und-kathedrale-kneiphof-stadtkreis-ostpreussen/), and [1749 Dragon voyage index](https://d-nb.info/368337006/04): preserve all acquisition coordinates. The original marriage, baptism, immigration identity and Philipp–Johannes parent-naming record remain separate archival retrieval tasks. No new original records or ecclesiastical certification are claimed here.
+
+### Screenshot source inventory
+
+Fourteen distinct source images supplied by Nicholas on 12 December 2026, visually inspected; SHA-256 computed on exact local bytes. Original image files are held in the conversation, not uploaded by this commit. This is a textual transcription and integrity inventory.
+
+| Source | Observed content | SHA-256 |
+|---|---|---|
+| IMG_7248.png | Hill–Killion household: J. P. Hill and Eliza Randall → Edna; children Florence, Mary, Watt, George, Anna Rose (Julian Broadus displayed beside Anna). | `5c4a47f262188858fa78fbf8bb8be8745949bd23e02b44030b653fa94f9f9a12` |
+| IMG_7249.jpeg | Bartholomäus II descendancy: Heckenauer and Rosina Warnberger listed as spouses; Rosina and Johan Jacob Bathasar listed beneath Rosina. | `0ed98be4852919cd982719b171e16bd4882ff6826b00fba4245a9628e86f6a63` |
+| IMG_7250.jpeg | Heckenauer LC82-J3L, approximate 1634 Augsburg; zero birth sources displayed. | `762ca18b87f9aad4216b8578f300af07b7294084a13af4da9b87ac587e129088` |
+| IMG_7251.jpeg | Ancestor selector: Hans Johannes and Margretha → Bartholomäus I; Wolfgang and Susanna Endriss; Jerg Conrad Endriss and Margarette Shad; Bartholomäus II and Heckenauer. | `00e5827304fc6792d66c9328d637414c978c9ba463115bbdd68b26273844b2c4` |
+| IMG_7252.jpeg | Hans Johannes Klein / Margretha Beclereich descendancy, including Bartholomäus I. Duplicate IMG_7252(1).jpeg has same bytes. | `aa1b03bbb9eb30f7004e862b21d0efff1b174a63fe38331a5055c0ee69c6fed7` |
+| IMG_7253.jpeg | Bartholomäus I and Maria descendancy: Lucas, Wolfgang, Jacob Balthasar, Magnus, Bartholomus. | `7dc05fc00d8a0dd612a7580e51383e3fcdd0951c4408723596222a16e73a4160` |
+| IMG_7254.jpeg | Extended Klein pedigree, including Hans Albrecht and Anna Catharina Reckner; Hans Wilhelm Becker and Eva Schmidt; Heinrich Lutterodt and Lijbette von Boisele. | `81e57c8b2e96d0f5a3a57c196e2027f87bb5a5ee2614724c0c4c68b53674ad61` |
+| IMG_7255.jpeg | Klein–Kilian portrait view: Hans Wolfgang, Hans Georg, Hans Johannes, Bartholomäus I. | `24788a30121e52a2cf887fda872f6225202ce79a64eda6b0827a47c3260584f1` |
+| IMG_7256.jpeg | Nick fan chart: Kouns, Unrue, DeBoard, Hill, Goins, Lanham, Nunn and Killion branches. | `b879c26b200bb21353e2f4c325a2db557f7ab505f47524b86ea43d8442352cea` |
+| IMG_7257.jpeg | Nick portrait tree: Donald and Anna; four grandparents; eight great-grandparents. Arthur paired with Patsy Goins. | `f7d59ade1df0cc62909e26fabf73aa253dc7167f651bae245cae5e8401ff93ce` |
+| IMG_7258.jpeg | Johann Michael and Anne → William; Lanham and Nunn → Martha; John Jonas and Martha → Richard Arthur; Arthur and Susan → Alex. | `250e014116f5a3e05da3e22d35e0e01116f762efb37227f6c95e647126e1c883` |
+| IMG_7259.jpeg | Key connecting pedigree: Wolfgang and Susanna Endriss → Philipp; Elias Lotter and Barbara Schmidt → Susanna Lotter; Philipp and Susanna → Johannes; Anna Dorothea Warnberger → Maria Regina; Johannes and Maria Regina → Johann Michael; William in child row. | `97dd23b898a18d37176e362312c444ea09dd72822a5c7bb6f70abfedb3bd3249` |
+| IMG_7260.jpeg | Wolfgang fan chart with early Klein dates, parents and Endriss spouse. | `1e0b1149f5511013a419778ec515fedb07f9df5d35d390fd631b5b0fda5d8178` |
+| IMG_7261.jpeg | Bartholomäus I household and five displayed sons, including Wolfgang L7F1-YV4. | `b3b1f1c4a2a6ef0ed60e686708a540b9739d62a4e29573d20b7eba3e1e0b98dc` |
