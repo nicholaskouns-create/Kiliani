@@ -145,3 +145,7 @@ See the [Augsburg pedigree reopening](maternal-killion-line.md#augsburg-pedigree
 
 
 [The Kilian Workshop — annotated monograph](augsburg-engravers-monograph.md) · [Web reader](../docs/engravers.html). Eight chapters, 19 annotated works, 20 source references.
+
+## Family genealogy · 12 December 2026
+
+[Four centuries of cartography](../docs/family.html#kilianplan-400) presents the Kouns–Kilian maternal genealogy through Maria Regina Elizabeth and the 1626 Kilianplan. [FamilySearch](https://www.familysearch.org/en/about/who-provides-it/), sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority, alongside historical parish research. [Maternal lineage](maternal-killion-line.md#four-centuries-of-cartography--12-december-2026) · [Documentary source register](hinges.md#12-december-2026--maria-regina-elizabeth-route-k8k9-supplement).
