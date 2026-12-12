@@ -170,7 +170,7 @@ Hans (b. 1516) and Ursula remain the published candidate parents of Bartholomäu
 
 ### Two cities, four centuries
 
-![Wolfgang Kilian, Augsburg, 1626, Albertina DG2017/68](https://sammlungenonline.albertina.at/apis/iiif/image/v2/542894/full/full/0/default.jpg)
+![Wolfgang Kilian, Augsburg, 1626, Albertina DG2017/68](https://sammlungenonline.albertina.at/internal/media/dispatcher/542894?download=)
 
 Wolfgang Kilian, *Vorgelschauplan von Augsburg, sog. Kilianplan*, 1626, first edition with text legend. ALBERTINA, Wien, DG2017/68; copper engraving and etching from eight plates with a four-plate legend; 118 × 146 cm. [Museum record](https://sammlungenonline.albertina.at/objects/408429/vorgelschauplan-von-augsburg-sog-kilianplan) · [Museum IIIF manifest](https://sammlungenonline.albertina.at/apis/iiif/presentation/v2/1-objects-408429/manifest) · [Separate high-resolution public-domain reproduction, 4125 × 3280](https://upload.wikimedia.org/wikipedia/commons/2/28/Kilianplan_Augsburg.jpg) ([provenance](https://commons.wikimedia.org/wiki/File:Kilianplan_Augsburg.jpg)). Images are linked from their custodians, not stored as local binary files.
 
