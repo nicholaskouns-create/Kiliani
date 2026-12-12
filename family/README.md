@@ -161,3 +161,8 @@ Fifteen displayed generations, including Nicholas, are now transcribed from the 
 *Begun by Anna Rose. Continued by her children, Nicholas and Melanie. Preserved for those who come after us.*
 
 [Memorial and family papers](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive) · [Reynolds family source record, original captions and image inventory](reynolds-hill-branch.md#the-anna-rose-killion-kouns-family-archive). Dedicated to the family custodian Anna Rose Killion Kouns (1931–2015), who preserved the collection before her children continued it digitally.
+
+
+## Linea Familiae
+
+[Narrow family pedigree transcription](maternal-killion-line.md#linea-familiae) · [Illustrated lineage](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). Names, dates and spouses from the selected FamilySearch presentation; competing historical source readings remain in the archive.
