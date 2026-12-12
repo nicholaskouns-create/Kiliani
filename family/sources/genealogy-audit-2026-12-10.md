@@ -284,3 +284,19 @@ Fourteen distinct source images supplied by Nicholas on 12 December 2026, visual
 | IMG_7259.jpeg | Key connecting pedigree: Wolfgang and Susanna Endriss → Philipp; Elias Lotter and Barbara Schmidt → Susanna Lotter; Philipp and Susanna → Johannes; Anna Dorothea Warnberger → Maria Regina; Johannes and Maria Regina → Johann Michael; William in child row. | `97dd23b898a18d37176e362312c444ea09dd72822a5c7bb6f70abfedb3bd3249` |
 | IMG_7260.jpeg | Wolfgang fan chart with early Klein dates, parents and Endriss spouse. | `1e0b1149f5511013a419778ec515fedb07f9df5d35d390fd631b5b0fda5d8178` |
 | IMG_7261.jpeg | Bartholomäus I household and five displayed sons, including Wolfgang L7F1-YV4. | `b3b1f1c4a2a6ef0ed60e686708a540b9739d62a4e29573d20b7eba3e1e0b98dc` |
+
+
+## Narrow lineage · source reconciliation
+
+The shared spine is the intersection of the March 2025 and December 2026 FamilySearch captures, not a proof that every displayed link is biological. It has eleven named generations, ten parent–child links, and a 417-year span between the births of Bartholomäus (1548) and Nicholas (1965). Wolfgang is nine links above Nicholas, i.e. seventh great-grandfather on this recorded route. The earlier and later upstream sequences are separate source readings, not cumulative ancestors. FamilySearch remains the family's designated genealogical source.
+
+| Reading | March 30, 2025 capture | December 12, 2026 capture / historical sources | Editorial treatment |
+|---|---|---|---|
+| Before Bartholomäus I | Clegwallab Killian → Hans Killian × Ursula Britzi or Zyx | Hans Albrecht Klein → Hans Wolfgang Klein → Hans Georg Klain → Hans Johannes Klein × Margretha Beclereich | Keep both routes as dated transcriptions; no merger or extension of the shared spine. DFA 1952/53 separately reports Hans × Ursula as candidate parents. |
+| Bartholomäus I | 1548–1588 | FamilySearch: 1548–1583; art-historical biography: 1587/88 death | Use 1548–1587/88 in the shared spine; retain tree readings. |
+| Maria Pfeyffelmann | 1556–1617 | 1544–1617 | Keep the name, omit the conflicting birth year in the shared chart. |
+| Philipp → Johannes | Adjacent panels of the earlier lineage | IMG_7259.jpeg displays the parent connector | Recorded tree relationship; independent parent-naming record remains to be retrieved. |
+| Johannes's spouse | Elisabetha Kilian, 1712–1777 | Maria Regina Elizabeth Heckenenauer; the 1970/1994 Nuremberg reports identify a Maria Regina Elizabeth Kilian baptized 5 Jan 1712 | Do not merge the three name/identity readings; keep the alternate Nuremberg descent investigation separately. |
+| Arthur's spouse / Alex's mother | Susan Goins (1855–1889) | Susan appears in IMG_7258; Patsy appears in IMG_7257 and fan chart | Both recorded separately; no assumed identity or unproved maternity. |
+
+**Scope.** Maintain the medieval Passiones and Würzburg cult, the Augsburg artistic and Roman documentary record, and the narrow Killion–Kouns family companion rooted in Anna Rose's papers. Retain existing collateral research as source material; do not add unrelated pedigrees, mathematical instruments, or new research portals to Kiliani. The saint's devotional name continuity is distinct from lineal descent.
