@@ -154,3 +154,10 @@ See the [Augsburg pedigree reopening](maternal-killion-line.md#augsburg-pedigree
 ### Connected FamilySearch genealogy · 1429–1965
 
 Fifteen displayed generations, including Nicholas, are now transcribed from the 12 December captures. Wolfgang Kilian is the seventh great-grandfather in this pedigree. [Complete lineage and source register](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026) · [Illustrated family page](../docs/family.html#kilianplan-400).
+
+
+## The Anna Rose Killion Kouns Family Archive
+
+*Begun by Anna Rose. Continued by her children, Nicholas and Melanie. Preserved for those who come after us.*
+
+[Memorial and family papers](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive) · [Reynolds family source record, original captions and image inventory](reynolds-hill-branch.md#the-anna-rose-killion-kouns-family-archive). Dedicated to the family custodian Anna Rose Killion Kouns (1931–2015), who preserved the collection before her children continued it digitally.
