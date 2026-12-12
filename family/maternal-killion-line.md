@@ -143,3 +143,35 @@ The 1890 A. L. Killion–Pattie Goens marriage index, Moravian memoir target, im
 ## FamilySearch continuity · supplied captures
 
 The March 2025 capture explicitly displays Johannes (1689–1742) × Elisabetha (1712–1777) → Johann Michael × Anne → William × Alley → John Jonas × Martha → Arthur × Susan → Alex × Edna. The detailed graph separately connects August Abel Lanham and Sarah Nunn to Martha. Adopted working pedigree; see [identifiers](familysearch-ids.md). Both readings of Johannes's wife's name are retained. The Augsburg join remains open. The expanded tributaries are recorded in the [capture supplement](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).
+
+
+## Four centuries of cartography · 12 December 2026
+
+### The compiler's adopted ancestral route through Maria Regina Elizabeth
+
+The 18 September 1970 Nuremberg Lutheran archive letter (translated reproduction, [PDF p. 4](https://andreaskillian.com/ak-archives/Research-Reports/19970801%20Origin%20of%20Andreas%20Killian%20by%20George%20Killian.pdf#page=4)) explicitly names Maria Regina Elizabeth, baptized 5 January 1712, daughter of Wolfgang Philipp Kilian and Dorothea. Diane Davenport Miller's 1994 register investigation ([1995 newsletter, PDF p. 3](https://andreaskillian.com/newsletters/1995V3-1.pdf#page=3)) independently reports the same daughter. The compiler's 30 March 2025 FamilySearch capture names Elisabetha Kilian (1712–1777) beside Johannes Killian (1689–1742). The [public profile](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) instead records Maria Regina Elizabeth Heckenenauer, age 39 in 1732. The compiler adopts the Nuremberg daughter as his ancestor; the identity join is not independently established by the retrieved sources. Do not merge Johannes with Johann Balthasar (1689–1770). The table gives kinship **along the adopted Maria route**, not an independently certified biological chain.
+
+| Person | Dates | Relationship to Nicholas | Evidence |
+|---|---|---|---|
+| Bartholomäus Kilian I | 1548–1587/88 | 9th great-grandfather | Documented workshop genealogy |
+| Wolfgang Kilian | 1581–1662 | 8th great-grandfather | Documented son of Bartholomäus I |
+| Philipp Kilian | 1628–1693 | 7th great-grandfather | Documented son of Wolfgang; married Susanna Lotter |
+| Wolfgang Philipp Kilian | 1654–1732 | 6th great-grandfather | Documented son of Philipp |
+| Maria Regina Elizabeth Kilian | bapt. 5 Jan 1712 | 5th great-grandmother | Nuremberg archival report; proposed identity with Elisabetha |
+| Johann Michael Killion | 1732–1781 | 4th great-grandfather | FamilySearch pedigree; K 273 original pending |
+| William Killion | 1768–1850 | 3rd great-grandfather | FamilySearch pedigree |
+| John Jonas Killion | 1813–1890 | 2nd great-grandfather | FamilySearch pedigree |
+| Arthur L. Killion | 1848–1920 | Great-grandfather | FamilySearch pedigree |
+| Alexander J. Killion | 1885–1961 | Grandfather | FamilySearch pedigree |
+| Anna Rose Killion Kouns | 1931–2015 | Mother | Family record and obituary |
+| Nicholas Shane Kouns | 1965– | Present generation | Compiler |
+
+Hans (b. 1516) and Ursula remain the published candidate parents of Bartholomäus I, as described above. All paternal and collateral pedigrees retain their existing evidence grades. Neither the 1694 Heckenauer marriage nor the 1743 Drexel index is proof of this identity. Outstanding originals: [Ittlingen baptism K 273](https://www.archion.de/de/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-baden/ittlingen/186190), first marriage, [Augsburg entry 3995](https://forum.ahnenforschung.net/forum/thread/38520-die-hochzeitsb%C3%BCcher-der-augsburger-b%C3%BCrgerstube-und-kaufleutestube/?pageNo=5) (4 November 1743), and 1712 Nuremberg baptism.
+
+### Two cities, four centuries
+
+![Wolfgang Kilian, Augsburg, 1626, Albertina DG2017/68](https://sammlungenonline.albertina.at/apis/iiif/image/v2/542894/full/full/0/default.jpg)
+
+Wolfgang Kilian, *Vorgelschauplan von Augsburg, sog. Kilianplan*, 1626, first edition with text legend. ALBERTINA, Wien, DG2017/68; copper engraving and etching from eight plates with a four-plate legend; 118 × 146 cm. [Museum record](https://sammlungenonline.albertina.at/objects/408429/vorgelschauplan-von-augsburg-sog-kilianplan) · [Museum IIIF manifest](https://sammlungenonline.albertina.at/apis/iiif/presentation/v2/1-objects-408429/manifest) · [Separate high-resolution public-domain reproduction, 4125 × 3280](https://upload.wikimedia.org/wikipedia/commons/2/28/Kilianplan_Augsburg.jpg) ([provenance](https://commons.wikimedia.org/wiki/File:Kilianplan_Augsburg.jpg)). Images are linked from their custodians, not stored as local binary files.
+
+In 1626 Wolfgang assembled a city of buildings, streets, waterways and indexed places into a reproducible visual system. In 2026 Nicholas's [Mathematical City](https://nicholaskouns-create.github.io/) assembles mathematical proofs, simulations, instruments and their interconnections into a navigable digital system. Four hundred calendar years separate the works. Copper and paper versus code and computation; the common artistic operation is mapping complex relationships into a legible architecture. This is an observed formal and artistic recurrence, not evidence that specific abilities are genetically transmitted. Dedicated to Anna Rose Killion Kouns, the maternal link to Nicholas.
