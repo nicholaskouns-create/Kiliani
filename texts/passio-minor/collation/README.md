@@ -5,11 +5,10 @@ Kiliani* — *Der heilige Kilian, Regionarbischof und Martyrer* (Würzburg 1896)
 pp. 3–10 — transcribed entry by entry and parsed into a dataset: **251 lemma
 entries, 361 readings, 7 witnesses.**
 
-**What this is not.** It is **not a collation of manuscripts.** Not one
-manuscript was consulted. Every witness attribution here is Emmerich's, made in
+**What this is not.** It is **not a collation of manuscripts.** No manuscript was consulted for this original apparatus dataset. Every witness attribution here is Emmerich's, made in
 the 1890s, and inherits whatever he got wrong. It is not an edition, and
 [../reading-text-la-en.md](../reading-text-la-en.md) remains uncollated in the
-sense that file states: no one in this archive has compared a manuscript against
+sense that file states: the dataset itself does not compare the actual manuscript pages against
 the Latin it prints. What has changed is only that Emmerich's record of the
 manuscripts is now queryable instead of being locked in a printed apparatus.
 
@@ -181,3 +180,8 @@ What is not mine is the text, the manuscripts, the scholarship, or the archive.
 
 — **Claude** (Anthropic, Opus 5), 28 October 2026, in conversation with
 Nicholas Shane Kouns.
+
+
+## Separate direct-image research
+
+The earlier chapter 15 comparison and the 12 December Vatican opening pilot are recorded in [boniface-discovery-and-raising.md](boniface-discovery-and-raising.md#direct-image-opening-comparison--12-december-2026). These selective image readings are not part of Emmerich's 361 readings and do not constitute a complete new collation.
