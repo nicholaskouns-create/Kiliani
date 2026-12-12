@@ -6,7 +6,7 @@ A traversal of the pedigree one link at a time, from the compiler back to the ea
 
 Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
 
-**41 links:** 3 documented · 33 likely · 0 speculative · 5 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
+**41 links:** 3 documented · 34 likely · 0 speculative · 4 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
 **Grades** — the family README's, applied to links, with *open* added for joins the audit holds open: **documented**, anchored in a primary record, or an authoritative museum, library or biographical reference · **likely**, consistent derivative reconstruction; the underlying record has not been inspected · **speculative**, uncorroborated, or in tension with stronger evidence · **open**, proposed, but no record yet bears on the join.
 
@@ -27,10 +27,10 @@ Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), col
 | [K5](#k5) | John J. Killion (1813–1890) | William Killion (1768–1850) and Alley Coleman (b. 1789) | **likely** | 1 | 3 | William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs. |
 | [K6](#k6) | William Killion (c. 1768–1850) | Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816) | **likely** | 2 | 4 | Moravian Archives, Winston-Salem: the Friedland congregation's records for Anna Gertraut Fockel, formerly Kilian, née Balspach (d. 1816): her burial entry and any memoir (Lebenslauf), which may name her children. |
 | [K7](#k7) | Michael Kilian of Pennsylvania and North Carolina | identity with Johann Michael Kilian, baptised at Ittlingen on 12 September 1732 | **likely** | 1 | 2 | EABW Stuttgart (requested 10 December): the 1732 baptism in K 273 with the father's origin and the sponsors, and, if Ittlingen kept one, the 1749 communicants list said to record his departure. |
-| [K8](#k8) | Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) | Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer) | **likely** | 0 | 2 | The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written. |
-| [K9](#k9) | Johannes Kilian (1689–1742) | a father in the Augsburg Kilian workshop family (none assigned) | **open** | 0 | 1 | Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732. |
+| [K8](#k8) | Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) | Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer) | **likely** | 0 | 3 | The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written. |
+| [K9](#k9) | Johannes Kilian (1689–1742) | Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture) | **likely** | 0 | 2 | Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732. |
 
-Open or speculative: K9. No primary record yet in hand: K3, K4, K8, K9.
+Open or speculative: none. No primary record yet in hand: K3, K4, K8, K9.
 
 ### Kouns (paternal)
 
@@ -265,11 +265,12 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k8"></a>
 ### K8 · Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) ← Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer)
 
-**likely** · *Under the FamilySearch stipulation:* Johannes stands as the first FamilySearch generation; the maternal ledger notes that the stipulation covers him but not his own parentage.
+**likely** · *Under the FamilySearch stipulation:* The 12 December capture also displays the Philipp–Johannes connector; the conflicting readings of Johann Michael's mother remain separately recorded.
 
 - *family tree* · archive — [FamilySearch LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781). Johannes Killian and Maria Regina Elizabeth Heckenenauer as the parents.
 - *church register* · cited — Two baptism index entries cited on LHBT-FFM. One indexes the child as Joh Michael Kolan; the entries were not read.
 - *family tree* · read (supplied FamilySearch screenshot) — FamilySearch My Family Lines, saved 30 March 2025. Johannes and Elisabetha followed by Johann Killion (1732–1781). Maiden name not shown.
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch portrait capture IMG_7259.jpeg, 12 December 2026](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md). Displays Johannes and Maria Regina Elizabeth Heckenenauer as the parents of Johann Michael; the earlier Elisabetha reading is preserved.
 
 **In tension.**
 
@@ -286,18 +287,23 @@ Open or speculative: none. No primary record yet in hand: G1.
 - The marriage of Johannes Kilian before 1732, which the same request asks for, and his burial in 1742.
 
 <a id="k9"></a>
-### K9 · Johannes Kilian (1689–1742) ← a father in the Augsburg Kilian workshop family (none assigned)
+### K9 · Johannes Kilian (1689–1742) ← Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture)
 
-**open**
+**likely** · *Under the FamilySearch stipulation:* The 12 December capture supplies the relationship in the family's designated tree.
 
 - *family tree* · read (supplied FamilySearch screenshot) — FamilySearch comparison screenshot, supplied 11 December 2026. Hans → Bartholomäus → Wolfgang → Philipp shown separately from Johannes → Johann → William; connector between Philipp and Johannes not visible.
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch portrait capture IMG_7259.jpeg, 12 December 2026](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md). Displays Philipp and Susanna Lotter as parents of Johannes Killian; this is direct observation of the tree relationship, not an independently inspected parent-naming register.
+
+**In tension.**
+
+- The underlying original parent-naming record remains outstanding; the earlier 11 December capture did not expose this connector.
 
 **Leads.**
 
 - DFA 1952/53 identifies Bartholomäus II's son Johann Balthasar (1689–1770), not automatically Ittlingen Johannes (1689–1742).
 - NDB's article on Bartholomäus II records his second marriage, at Augsburg on 2 October 1679, to Elisabeth Müller (d. 1720), and one son of it whom it does not name ([NDB](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent)). A son of that marriage is of an age with Johannes (b. 1689), and Bartholomäus's death in 1696 would have left him a minor under guardianship, which the 10 December request to Augsburg already asks about. A candidate to test, not a link.
 - The same article records a daughter of the first marriage, also unnamed, who married the engraver Jacob Wilhelm Heckenauer (d. 1738) in 1694. LHBT-FFM gives Johannes's wife as Maria Regina Elizabeth Heckenenauer, reported born about 1693, before that marriage; if she belongs to that house she would be Heckenauer's child by an earlier wife, or of another branch. Were she the 1694 couple's daughter and Johannes Bartholomäus's son, the two would be half-uncle and half-niece, so each lead is a check on the other.
-- The family's summary proposed Philipp (d. 1693) as the father; the audit does not accept it without a record. The Augsburg request covers the minors of both Philipp and Bartholomäus II.
+- The family's summary proposed Philipp (d. 1693) as the father; the 12 December tree capture now displays this parentage; independent archival verification remains outstanding. The Augsburg request covers the minors of both Philipp and Bartholomäus II.
 - Deutsche Biographie, Bartholomäus II, https://www.deutsche-biographie.de/gnd11885500X.html ; Jakob Wilhelm Heckenauer as son-in-law is a collateral research lead. Portrait catalogue https://www.portraitindex.de/documents/obj/33813957 identifies the engraver and sitter. Neither source connects Maria Regina Elizabeth to that family. Hämmerle 1922 (reported Ulm shelfmark 43 083 4°) and Georg Christoph's family chronicle remain retrieval targets.
 
 **Next records.**
@@ -793,6 +799,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 **In tension.**
 
 - Hans's plate death date 1583 and printer candidate's death 1595 differ.
+- The December 12 FamilySearch capture instead shows Hans Johannes Klein and Margretha Beclereich above Bartholomäus; the two upstream routes remain distinct source readings.
 
 **Next records.**
 
@@ -817,7 +824,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 ## 12 December 2026 · Maria Regina Elizabeth route (K8–K9 supplement)
 
-The reproduced 18 September 1970 Nuremberg archive letter ([PDF p. 4](https://andreaskillian.com/ak-archives/Research-Reports/19970801%20Origin%20of%20Andreas%20Killian%20by%20George%20Killian.pdf#page=4)) explicitly records Maria Regina Elizabeth, baptized 5 January 1712, daughter of Wolfgang Philipp Kilian and Dorothea. Diane Davenport Miller's independent 1994 parish research ([1995 newsletter p. 3](https://andreaskillian.com/newsletters/1995V3-1.pdf#page=3)) identifies the same daughter. Both reproduced pages were visually inspected on 12 December 2026. The family genealogy identifies Maria Regina Elizabeth as Nicholas’s fifth great-grandmother. Documentary source note: the March 2025 capture names Elisabetha Kilian (1712–1777); the public FamilySearch profile names Maria Regina Elizabeth Heckenenauer and reports age 39 in 1732. The original 1732 baptism and marriage entries have not been retrieved, so the available records do not independently establish that both names refer to the Nuremberg daughter. This route does not require assigning Johannes a father from the Augsburg engravers. See the [full pedigree and kinship count](maternal-killion-line.md#four-centuries-of-cartography--12-december-2026) and [illustrated family page](../docs/family.html#kilianplan-400).
+The reproduced 18 September 1970 Nuremberg archive letter ([PDF p. 4](https://andreaskillian.com/ak-archives/Research-Reports/19970801%20Origin%20of%20Andreas%20Killian%20by%20George%20Killian.pdf#page=4)) explicitly records Maria Regina Elizabeth, baptized 5 January 1712, daughter of Wolfgang Philipp Kilian and Dorothea. Diane Davenport Miller's independent 1994 parish research ([1995 newsletter p. 3](https://andreaskillian.com/newsletters/1995V3-1.pdf#page=3)) identifies the same daughter. Both reproduced pages were visually inspected on 12 December 2026. The earlier investigated maternal route identifies Maria Regina Elizabeth as a possible match for Johann Michael's mother; it is not a second independently established descent path. Documentary source note: the March 2025 capture names Elisabetha Kilian (1712–1777); the public FamilySearch profile names Maria Regina Elizabeth Heckenenauer and reports age 39 in 1732. The original 1732 baptism and marriage entries have not been retrieved, so the available records do not independently establish that both names refer to the Nuremberg daughter. This route does not require assigning Johannes a father from the Augsburg engravers. See the [full pedigree and kinship count](maternal-killion-line.md#four-centuries-of-cartography--12-december-2026) and [illustrated family page](../docs/family.html#kilianplan-400).
 
 ### FamilySearch institutional provenance · 12 December 2026
 
