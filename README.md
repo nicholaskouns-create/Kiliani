@@ -234,3 +234,10 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 ## Family archive update · 12 December 2026
 
 [The connected Klein–Kilian–Killion–Kouns genealogy](family/sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026) presents fifteen recorded generations from 1429 to 1965, transcribed from the compiler's FamilySearch screenshots. [Four centuries of cartography](https://nicholaskouns-create.github.io/Kiliani/family.html#kilianplan-400) compares Wolfgang Kilian's 1626 Augsburg map with Nicholas's Mathematical City in 2026. The companion source register preserves the original historical research, collateral lines, and outstanding archival acquisition references.
+
+
+## The Anna Rose Killion Kouns Family Archive
+
+*Begun by Anna Rose. Continued by her children, Nicholas and Melanie. Preserved for those who come after us.*
+
+[The dedicated family archive](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive) honors Anna Rose Killion Kouns (1931–2015) and the family papers she gathered and cherished. [Photograph captions, Reynolds family recollections and source inventory](family/reynolds-hill-branch.md#the-anna-rose-killion-kouns-family-archive).
