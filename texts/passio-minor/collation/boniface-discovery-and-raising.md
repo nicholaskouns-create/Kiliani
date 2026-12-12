@@ -49,3 +49,24 @@ Boniface's letter to Zacharias asks Rome to confirm the new episcopal sees, incl
 - [Pal. lat. 439, f. 183v](https://digi.vatlib.it/view/MSS_Pal.lat.439/0370) · [Pal. lat. 477, f. 107r](https://digi.vatlib.it/view/MSS_Pal.lat.477/0219)
 - [Levison, witness list, p. 717](https://archive.org/details/passionesvitaequesanctorum3/page/717/mode/1up) · [p. 718](https://archive.org/details/passionesvitaequesanctorum3/page/718/mode/1up) · [ch. 15 apparatus and longer account, p. 728](https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up)
 - [Vienna catalogue](https://data.onb.ac.at/rec/AL00173874) · [St. Gallen catalogue](https://www.e-codices.unifr.ch/de/description/csg/0566/)
+
+
+## Direct-image opening comparison · 12 December 2026
+
+Reopened and visually inspected all seven repository study captures of four Vatican codices. These are images of manuscript pages, not readings copied from Emmerich. They are supplied screenshots rather than complete native-resolution folio sets. Transcription below is selective, with word division, capitalization and abbreviation expansion where legible; ellipsis is editorial, not a claim of missing text. No unreadable text is reconstructed.
+
+| Witness | Locus | Archived study capture | Selected reading | Observation |
+|---|---|---|---|---|
+| Vat. lat. 8565 | p. 366, scan 0373 | [IMG_7160.jpeg](https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7160.jpeg); [IMG_7161.webp](https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7161.webp) | *Passio sanctorum martirum Kyliani …; Sanctorum certamina quociens ad memoriam redeunt* | The prologue opens without martyrum between Sanctorum and certamina; compare the printed maior incipit. |
+| Pal. lat. 439 | f. 182r, scan 0367 | [IMG_7162.webp](https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7162.webp); [IMG_7163.webp](https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7163.webp) | *Sanctus Kilianus Scotus nobilis* | Opening of the abbreviated narrative. |
+| Pal. lat. 477 | f. 106r, scan 0217 | [IMG_7164.webp](https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7164.webp); [IMG_7165.webp](https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7165.webp) | *Sanctus Kylianus Scotus nobilis* | Same four-word opening, with spelling normalized for comparison. |
+| Pal. lat. 863 | f. 21r, scan 0047 | [IMG_7166.webp](https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7166.webp) | *De sancto Kiliano; Kilianus Scotus nobilis* | Rubric and readable opening words; preceding epithet left unresolved. |
+
+The maior rubric and prologue on Vat. lat. 8565 p. 366 are distinct from the abbreviated Palatine narratives. In the repertory and printed maior the incipit is given as *Sanctorum martyrum certamina*; the capture reads *Sanctorum certamina*. This is a directly observed difference at the opening, not yet a determination of the direction of change. Pal. lat. 439 and 477 share the opening formula *Sanctus Kilianus Scotus nobilis* after spelling normalization. The Pal. lat. 863 capture confirms the corresponding name, origin and status phrase, but does not supply all words at adequate resolution. These abbreviated entries are not counted as additional witnesses to the minor's 361 apparatus readings.
+
+### Minor witness catalogue checks
+
+- [St. Gallen, Cod. Sang. 566 — e-codices catalogue](https://www.e-codices.unifr.ch/de/description/csg/0566): pp. 212–219 confirmed for the Passio minor; this is catalogue verification, not a new diplomatic transcription.
+- [Munich, Clm 4585 — IRHT Légendiers latins](https://legendiers-latins.irht.cnrs.fr/117389): ff. 115r–119v, 876–900 for the component. [Geschichtsquellen](https://geschichtsquellen.de/werk/5445) instead records ff. 115r–119r, s. X; retain both reported descriptions until the actual manuscript endpoints and codicological context can be inspected.
+
+Native facsimile retrieval for the complete minor sequence did not succeed in this session. The earlier 10 December Munich/Hannover c. 15 sample is retained as earlier work, not represented as newly reverified. The full minor collation against Levison and complete maior transcription remain open. The 251 lemmas, 361 readings and seven witness attributions of Emmerich's printed apparatus are unchanged.
