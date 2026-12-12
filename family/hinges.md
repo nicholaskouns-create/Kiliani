@@ -813,3 +813,8 @@ Open or speculative: none. No primary record yet in hand: G1.
 **Next records.**
 
 - Augsburg guardianship 1696–1697, Elisabeth's 1720 estate under Knauß, baptism and marriage entries.
+
+
+## 12 December 2026 · Maria Regina Elizabeth route (K8–K9 supplement)
+
+The reproduced 18 September 1970 Nuremberg archive letter ([PDF p. 4](https://andreaskillian.com/ak-archives/Research-Reports/19970801%20Origin%20of%20Andreas%20Killian%20by%20George%20Killian.pdf#page=4)) explicitly records Maria Regina Elizabeth, baptized 5 January 1712, daughter of Wolfgang Philipp Kilian and Dorothea. Diane Davenport Miller's independent 1994 parish research ([1995 newsletter p. 3](https://andreaskillian.com/newsletters/1995V3-1.pdf#page=3)) identifies the same daughter. Both reproduced pages were visually inspected on 12 December 2026. The compiler adopts this maternal route, preserving the recorded alternative of Heckenauer and the conflicting maternal age. The marriage/identity join remains unverified by the underlying original register. This route does not require assigning Johannes a father from the Augsburg engravers. See the [full pedigree and kinship count](maternal-killion-line.md#four-centuries-of-cartography--12-december-2026) and [illustrated family page](../docs/family.html#kilianplan-400).
