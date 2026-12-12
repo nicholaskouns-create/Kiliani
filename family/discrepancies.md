@@ -262,9 +262,25 @@ Susan Tipton's [2023 study](https://www.academia.edu/109345600/Lucas_Kilian_der_
 
 The same DFA transcription, pp. 104–105, entries 88/89 and 176/177, names Johann Balthasar Kilian (17 Jan 1689–17 Apr 1770, Augsburg), merchant and property owner, as son of Bartholomäus II and Elisabeth Miller/Müller. [Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) independently records one son without naming him. DFA names Maria Jakobina Gullmann (1691–1772) as his wife, married 27 Jan 1716, and Johann Friedrich (baptised 1728) as his son. Elisabeth reportedly remarried Johann Georg Knauß on 11 Nov 1697: search the 1720 estate under Knauß as well. The competing 1716 name and 1742 marriage reports require original-register comparison.
 
-Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The Augsburg–Ittlingen bridge remains open. Historical plates and the FamilySearch stipulation remain intact.
+Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The December 12 capture IMG_7259 displays Philipp and Susanna as Johannes's parents in the tree; an independent original parent-naming record remains outstanding. Historical plates and the FamilySearch source preference remain intact.
 
 
 ## December 11 capture readings
 
 The saved March 2025 view gives Johannes's wife as Elisabetha Kilian (1712–1777); Maria Regina Elizabeth Heckenenauer is a competing profile reading, not a silently substituted identity. The detailed graph names Martha Lanham and her parents August Abel Lanham and Sarah Nunn. Matilda remains the historical Scalf/plate reading. The extended chart's conflicting dates are preserved in the [capture audit](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).
+
+
+## Linea Familiae source reconciliation · 12 December 2026
+
+The shared spine is the intersection of the March 2025 and December 2026 FamilySearch captures, not a proof that every displayed link is biological. It has eleven named generations, ten parent–child links, and a 417-year span between the births of Bartholomäus (1548) and Nicholas (1965). Wolfgang is nine links above Nicholas, i.e. seventh great-grandfather on this recorded route. The earlier and later upstream sequences are separate source readings, not cumulative ancestors. FamilySearch remains the family's designated genealogical source.
+
+| Reading | March 30, 2025 capture | December 12, 2026 capture / historical sources | Editorial treatment |
+|---|---|---|---|
+| Before Bartholomäus I | Clegwallab Killian → Hans Killian × Ursula Britzi or Zyx | Hans Albrecht Klein → Hans Wolfgang Klein → Hans Georg Klain → Hans Johannes Klein × Margretha Beclereich | Keep both routes as dated transcriptions; no merger or extension of the shared spine. DFA 1952/53 separately reports Hans × Ursula as candidate parents. |
+| Bartholomäus I | 1548–1588 | FamilySearch: 1548–1583; art-historical biography: 1587/88 death | Use 1548–1587/88 in the shared spine; retain tree readings. |
+| Maria Pfeyffelmann | 1556–1617 | 1544–1617 | Keep the name, omit the conflicting birth year in the shared chart. |
+| Philipp → Johannes | Adjacent panels of the earlier lineage | IMG_7259.jpeg displays the parent connector | Recorded tree relationship; independent parent-naming record remains to be retrieved. |
+| Johannes's spouse | Elisabetha Kilian, 1712–1777 | Maria Regina Elizabeth Heckenenauer; the 1970/1994 Nuremberg reports identify a Maria Regina Elizabeth Kilian baptized 5 Jan 1712 | Do not merge the three name/identity readings; keep the alternate Nuremberg descent investigation separately. |
+| Arthur's spouse / Alex's mother | Susan Goins (1855–1889) | Susan appears in IMG_7258; Patsy appears in IMG_7257 and fan chart | Both recorded separately; no assumed identity or unproved maternity. |
+
+The six differences are reconciled editorially, not resolved by inventing identities. See [the narrow lineage](maternal-killion-line.md#linea-familiae).
