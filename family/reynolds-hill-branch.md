@@ -214,7 +214,7 @@ and that connection is the place to start.
 The expanded plate reproduces four photographs from the family papers:
 
 - **1952 Reynolds Family Reunion, Nicholasville, Ky.** — Forrest Fain, Stella Mae
-  Wylie Estes, Melvin Reynolds, Elva Mae Jeannette Miller, Ethel Mae Ware Foster,
+  Wylie Estes, Melvin Reynolds, Elva Mae Jennings Miller, Ethel Mae Ware Foster,
   Elizabeth "Lizzie" Hill Killion, Tulia Brumfield Watts, John Newton "Boss"
   Sewell
 - **Alex Killion and granddaughter Julia Ann Broadus ("Tootie")**
@@ -235,3 +235,47 @@ Mecklenburg County NC Deed Book 4 p. 367 indexes a 24 February 1767 transfer of 
 ## Supplied Reynolds typescript, p. 74
 
 Melvin Reynolds (1882–1954) married Pearl Walker (1892–1976) on 30 August 1908. Their daughter Helen Reynolds (1909–1990) married Frank Curry Teater on 3 October 1925. This is a collateral family-paper transcription; the page alone does not identify Melvin's parents. See [capture audit](sources/genealogy-audit-2026-12-10.md#familysearch-capture-supplement--11-december-2026).
+
+
+## The Anna Rose Killion Kouns Family Archive
+
+**Anna Rose Killion Kouns (1931–2015)**
+
+*Begun by Anna Rose. Continued by her children, Nicholas and Melanie. Preserved for those who come after us.*
+
+Nicholas attests that his mother collected and preserved these papers over time and was proud of them. The title page supplied on 12 December 2026 reads *The John Wesley Reynolds and Francena — Baker Reynolds Family History*. The compiler and publication date are not visible on the supplied pages. Anna Rose is credited as custodian and collector, not presumed author of the typescript. [Dedicated web section](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive).
+
+### Photographs and captions
+
+Page 1: “Francena — Baker Reynolds and John Wesley [Creek John] Reynolds.”
+
+Page 17, caption transcribed with line breaks normalized:
+
+> Grand-children of Creek John Reynolds that were present at the 1952 Reynolds Family Reunion held at the home of Mrs. Tulia Watts 216 Broadway Nicholasville, Ky. (Left to right) Forrest Fain, Stella Mae Wylie Estes, Melvin Reynolds, Elva Mae Jennings Miller, Ethel Mae Ware Foster, Elizabeth [Lizzie] Hill Killion, Tulia Brumfield Watts, and John Newton [Boss] Sewell.
+
+Second caption: “(Left) Salem Christian Church Cemetery, Poosey Ridge, Madison County, Ky.” The original reads **Elva Mae Jennings Miller**; this corrects the previous archive transcription “Jeannette.”
+
+### Stories preserved in the typescript
+
+Page 8 records approximately 100 acres at Pollard, Jessamine County, 48 years on the farm, ten children, operation of a threshing machine, the later move to Elizabeth Street (then renamed Oak Street, as of the typescript), Nicholasville, and burial in the Reynolds Graveyard on the farm. The family remembered Creek John giving his own milk cow to a neighbor whose cow died, protesting exclusion from a closed courthouse trial, and enjoying cabbage and cornbread. The typescript recounts illness before death; it does not establish a medical diagnosis.
+
+A further photographed page, with no visible page number, remembers Melvin Lowry Reynolds, the second child of John Wesley and Francena, as a carpenter and deputy U.S. marshal. It records John Newton “Boss” Sewell learning banjo at eight and performing on the W. S. “Bill” Hart showboat in 1912, and a recollection of recurring wedding and birthday dates. The two green web collages are preserved as surname-research context, not proof of particular descent.
+
+### Digital source inventory · 12 December 2026
+
+Ten supplied files have been archived byte-for-byte in a separate family download, `Anna_Rose_Killion_Kouns_Family_Archive.zip`, with an offline illustrated reader and integrity manifest. SHA-256 digests were calculated from the actual source bytes; the archive was reopened and all ten entries matched their digests. Alternate photographs of the same page are retained. This is an excerpt collection, not the complete original typescript. The image binaries are not yet deposited in this GitHub repository. The earlier compiled family plate remains available on the [family page](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive).
+
+| Original filename | Contents | SHA-256 |
+|---|---|---|
+| `IMG_9344(1).jpeg` | 1952 reunion and Salem Cemetery, p. 17 (alternate photograph) | `664e610b4b6e487b2500ea6a56afb196b77fdb631c3a75ccee5393597dee119a` |
+| `IMG_C9C156A2-0760-4088-A31E-84B23EBD2B28.webp` | 1952 reunion and Salem Cemetery, p. 17 (alternate photograph) | `24fe4345ce67dcf4fc9dd9e809a5d997c353aadcaf3b05622f5a107f0189c791` |
+| `IMG_E1F7920A-A972-459C-A125-0F77E4BD49A2.webp` | Title page and portrait of Francena Baker Reynolds and John Wesley Reynolds, p. 1 | `8e47814129a6d048c84e03be58e26a67d8aa1a58f436aeb0f4fcf737a66d316b` |
+| `IMG_9345(1).jpeg` | Creek John biography, p. 8 | `626e1093085dcac9edfdca8cb8dfd24cea36fb94eda535d6939b753f283f7834` |
+| `IMG_9350.jpeg` | Creek John biography, p. 8 (close-up) | `8752c6bdb59977b2e5dc98b035d0010d483f13a4d98881e11176d78986a82c91` |
+| `IMG_0428(1).jpeg` | Killion/Killian surname research screenshots (collage) | `9f7608d8b1c363a853ec35f94e8a204bbaaf2506ae36f2493d7cc8e9ab2ce66c` |
+| `IMG_0427.webp` | Killion/Killian surname research screenshots (collage) | `6dac04346c1596f3e4ae8529e89eb9c3c74ef28bad6c63913130e3b9971a38ba` |
+| `IMG_1898.webp` | Creek John biography, p. 8 (phone screenshot) | `8d96aa701f9a53ee93687daae0e5a8c8372d73f7945b2c20b7d2e7be5951c61a` |
+| `IMG_6959.jpeg` | Melvin Lowry Reynolds, Boss Sewell and family date recollections (page number not visible) | `2d1dada071a149b4eea2ff5bc6fe1e67ec5b86f55251fa415adbd5786ce5412f` |
+| `IMG_6968(2).jpeg` | 1952 reunion and Salem Cemetery, p. 17 (full page) | `3582794c8d4da636490a56efc5a09c509528b8a18b0389c3fd1bb9542d75c5b1` |
+
+The dedication connects Anna Rose's own collection with the [connected FamilySearch genealogy](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026) and the [Augsburg engravers' research](augsburg-engravers-monograph.md). Preserve the original family papers and historical source readings independently of later genealogical revisions.
