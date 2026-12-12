@@ -207,3 +207,68 @@ In 1626 Wolfgang assembled a city of buildings, streets, waterways and indexed p
 ### FamilySearch authority and historical sources
 
 [FamilySearch International](https://www.familysearch.org/en/about/who-provides-it/), sponsored by The Church of Jesus Christ of Latter-day Saints, is the designated genealogical authority for this family account. [LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) records Johann Michael's parents, spouse and son William, and lists German birth and baptism indexes and a Pennsylvania baptism source. The 30 March 2025 FamilySearch capture is the dated family pedigree; the historical source register distinguishes original parish records from indexes and tree entries.
+
+
+## Linea Familiae
+
+*Kiliani · Direct FamilySearch pedigree transcription · 1500–2026*
+
+```text
+Clegwallab Killian (1500–1555)
+× Gillian Killian (1492–1562)
+│
+▼
+Hans Killian (1516–1583)
+× Ursula Britzi (1520–1597)
+│
+▼
+Bartholomäus Kilian (1548–1588)
+× Maria Pfeyffelmann (1556–1617)
+│
+▼
+Wolfgang Kilian (1581–1662)
+× Susanna Endriss (1585–1662)
+│
+▼
+Philipp Kilian (1628–1693)
+× Susanna Lotter
+│
+▼
+Johannes Killian (1689–1742)
+× Elisabetha Kilian (1712–1777)
+│
+▼
+Johann Michael Killion (1732–1781)
+× Anne Balschbach (1734–1816)
+│
+▼
+William Killion (1768–1850)
+× Alley Coleman (1789–?)
+│
+▼
+John Jonas Killion (1813–1890)
+× Martha Lanham (1817–1869)
+│
+▼
+Richard Arthur Killion (1848–1920)
+× Susan Goins (1855–1889)
+│
+▼
+Alexander J. Killion (1885–1961)
+× Edna Elizabeth Hill (1895–1973)
+│
+▼
+Anna Rose Killion (1931–2015)
+× Donald Ray Kouns (1932–2003)
+│
+▼
+Nicholas Shane Kouns (1965–)
+
+IN MEMORIAM
+Anna Rose Killion Kouns
+1931–2015
+```
+
+This is the family’s selected narrow lineage presentation, transcribed from the March 30, 2025 FamilySearch captures and the December 12, 2026 connected pedigree, with standardized spellings. Clegwallab is an abbreviated historical tree display name; that entry has no independently retrieved original historical record. The later Klein parentage of Bartholomäus and the original Ursula name variants are retained in the source register. The displayed pedigree is not a claim that all underlying parent–child records have been independently verified.
+
+[Illustrated lineage](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae) · [Earlier Augsburg source readings](#augsburg-pedigree-reopened--11-december-2026) · [Later connected FamilySearch capture](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
