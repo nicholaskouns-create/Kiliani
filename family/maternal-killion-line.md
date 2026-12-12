@@ -77,7 +77,7 @@ Susan Tipton's [2023 study](https://www.academia.edu/109345600/Lucas_Kilian_der_
 
 The same DFA transcription, pp. 104–105, entries 88/89 and 176/177, names Johann Balthasar Kilian (17 Jan 1689–17 Apr 1770, Augsburg), merchant and property owner, as son of Bartholomäus II and Elisabeth Miller/Müller. [Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) independently records one son without naming him. DFA names Maria Jakobina Gullmann (1691–1772) as his wife, married 27 Jan 1716, and Johann Friedrich (baptised 1728) as his son. Elisabeth reportedly remarried Johann Georg Knauß on 11 Nov 1697: search the 1720 estate under Knauß as well. The competing 1716 name and 1742 marriage reports require original-register comparison.
 
-Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The Augsburg–Ittlingen bridge remains open. Historical plates and the FamilySearch stipulation remain intact.
+Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The 12 December 2026 FamilySearch capture now displays the separate Philipp–Johannes route. Historical plates and earlier source readings remain intact.
 
 ## ⚠ Bartholomäus I's death year — this archive's earlier correction was wrong
 
@@ -134,7 +134,7 @@ See [augsburg-artistic-corpus.md](augsburg-artistic-corpus.md).
 
 ## Collateral update
 
-The 1890 A. L. Killion–Pattie Goens marriage index, Moravian memoir target, immigration publication locators, Ittlingen municipal property records and Kilian–Heckenauer workshop/marriage network are recorded in [K3–K9](hinges.md#k3). Neither the Augsburg join nor the William-to-Michael link is independently closed by these leads.
+The 1890 A. L. Killion–Pattie Goens marriage index, Moravian memoir target, immigration publication locators, Ittlingen municipal property records and Kilian–Heckenauer workshop/marriage network are recorded in [K3–K9](hinges.md#k3). See the December 12 connected pedigree below for direct evidence of both displayed FamilySearch connections.
 
 
 ## FamilySearch continuity · supplied captures
@@ -143,6 +143,32 @@ The March 2025 capture explicitly displays Johannes (1689–1742) × Elisabetha 
 
 
 ## Four centuries of cartography · 12 December 2026
+
+### The connected FamilySearch maternal genealogy
+
+The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships. The underlying original records for the Philipp–Johannes relationship have not been inspected.
+
+| Ancestor | Dates | Spouse / co-parent | Relationship |
+|---|---|---|---|
+| Hans Albrecht Klein | 1429–1484 | Anna Catharina Reckner | 12th great-grandfather |
+| Hans Wolfgang Klein | 1460–1542 | Anna Katharina Becker | 11th great-grandfather |
+| Hans Georg Klain | 1480–1565 | Elenora Helena Lutterodt | 10th great-grandfather |
+| Hans Johannes Klein | 1510–1583 | Margretha Beclereich | 9th great-grandfather |
+| Bartholomäus Kilian I | 1548–1587/88 | Maria Pfeyffelmann | 8th great-grandfather |
+| Wolfgang Kilian | 1581–1662 | Susanna Endriss | 7th great-grandfather |
+| Philipp Kilian | 1628–1693 | Susanna Lotter | 6th great-grandfather |
+| Johannes Killian | 1689–1742 | Maria Regina Elizabeth Heckenenauer | 5th great-grandfather |
+| Johann Michael Killion | 1732–1781 | Anne Balschbach | 4th great-grandfather |
+| William Killion | 1768–1850 | Alley Coleman | 3rd great-grandfather |
+| John Jonas Killion | 1813–1890 | Martha Lanham | 2nd great-grandfather |
+| Richard Arthur Killion | 1848–1920 | Susan “Susie” Goins / Patsy “Pattie” Goins (recorded separately) | Great-grandfather |
+| Alex J. Killion | 1885–1961 | Edna Elizabeth Hill | Grandfather |
+| Anna Rose Killion | 1931–2015 | Donald Ray Kouns | Mother |
+| Nicholas Shane Kouns | 1965–present | — | Present generation |
+
+[Complete screenshot transcription, collateral lines and archival references](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
+
+<details><summary>Earlier Maria Regina Elizabeth research pathway (preserved)</summary>
 
 ### Maternal genealogy through Maria Regina Elizabeth
 
@@ -164,6 +190,9 @@ The 18 September 1970 Nuremberg Lutheran archive letter (translated reproduction
 | Nicholas Shane Kouns | 1965– | Present generation | Compiler |
 
 Hans (b. 1516) and Ursula remain the published candidate parents of Bartholomäus I, as described above. All paternal and collateral pedigrees retain their existing evidence grades. Neither the 1694 Heckenauer marriage nor the 1743 Drexel index is proof of this identity. Outstanding originals: [Ittlingen baptism K 273](https://www.archion.de/de/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-baden/ittlingen/186190), first marriage, [Augsburg entry 3995](https://forum.ahnenforschung.net/forum/thread/38520-die-hochzeitsb%C3%BCcher-der-augsburger-b%C3%BCrgerstube-und-kaufleutestube/?pageNo=5) (4 November 1743), and 1712 Nuremberg baptism.
+
+
+</details>
 
 ### Two cities, four centuries
 
