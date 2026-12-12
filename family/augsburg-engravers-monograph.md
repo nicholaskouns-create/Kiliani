@@ -303,3 +303,8 @@ The apparent annual solar path crosses the modern astronomical constellation Oph
 [ETH-Bibliothek title-page credits and catalogue](https://www.e-rara.ch/doi/10.3931/e-rara-8720?lang=en) · [Library of Congress atlas record](https://www.loc.gov/item/65059218/) · [Linda Hall Library, engraving technique and celestial cartography](https://www.lindahall.org/experience/digital-exhibitions/out-of-this-world/09-bayer-s-uranometria-and-its-legacy-1603-1705/12-schiller-julius-coelum-stellatum-christianum/) · [Plate index XIII–XIV](https://www.meteo-maarssen.nl/lib_schiller_1627.html) · [Astronomical solar transit of Ophiuchus](https://earthsky.org/astronomy-essentials/sun-in-ophiuchus-november-30-to-december-18/).
 
 The personal association is a modern authorial artefact, distinct from the historical object and the question of biological ancestry. The date of birth is supplied by the compiler; the solar-constellation association uses the modern astronomical boundaries and is not an astrological prediction.
+
+
+## Family continuity · December 12, 2026
+
+The connected FamilySearch portrait pedigree now displays Wolfgang → Philipp → Johannes → Johann Michael → William → John Jonas → Richard Arthur → Alex → Anna Rose → Nicholas: nine parent–child links, identifying Wolfgang as Nicholas’s seventh great-grandfather in the family genealogy. See [the illustrated family edition](../docs/family.html#kilianplan-400) and [source concordance](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026). The Nuremberg Maria Regina Elizabeth research is retained as a separate source pathway.
