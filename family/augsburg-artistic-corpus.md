@@ -155,3 +155,8 @@ The documented artist network branches from Bartholomäus I to Lucas and Wolfgan
 ## Annotated monograph · December 2026
 
 [The Kilian Workshop: Copper, Anatomy and the Architecture of Knowledge](augsburg-engravers-monograph.md) · [web edition](../docs/engravers.html). Eight chapters and 19 catalogue entries. The Albertina's record DG2017/68 identifies eight map plates and four legend plates in the 1626 first edition; the former six-plate count is superseded. See the monograph for the Remmelin edition history and attribution distinctions.
+
+
+## Kilianplan · 400 years of artistic recurrence
+
+[Illustrated family edition](../docs/family.html#kilianplan-400) · [Maternal lineage and relationship calculation](maternal-killion-line.md#four-centuries-of-cartography--12-december-2026). Albertina DG2017/68, 1626 first edition with text legend. [Museum image](https://sammlungenonline.albertina.at/apis/iiif/image/v2/542894/full/full/0/default.jpg) · [High-resolution public-domain reproduction](https://upload.wikimedia.org/wikipedia/commons/2/28/Kilianplan_Augsburg.jpg) · [Provenance](https://commons.wikimedia.org/wiki/File:Kilianplan_Augsburg.jpg). On the compiler's adopted Maria Regina route Wolfgang is the eighth great-grandfather; the identity join remains documentary work in progress.
