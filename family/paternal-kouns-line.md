@@ -226,3 +226,8 @@ Arithmetic was executed in JavaScript against these transcribed arrays in the up
 | 379 RPPM | Reported Lampertsloch marriage transcription (1660–1792), Wissembourg genealogical association; not retrieved. |
 
 The earlier Germanna and Dahn hypotheses remain separate; the fifteen-century Conrad lineage has no named intersection with Jean yet. This update adds source links and numerical comparisons, not a newly acquired original manuscript.
+
+
+## FamilySearch connected paternal pedigree · 12 December 2026
+
+IMG_7256 and IMG_7257 display George W. Kouns × Lucy Huffman → Edgar Kouns × Evelyn Alma Unrue → Donald Ray Kouns × Anna Rose Killion → Nicholas. The fan chart places William Nelson Kouns (1829–1870) and Mary Yates (1832–1880) as George's parents, and George Washington Kouns (1803–1870) and Elizabeth Prosser (1803–1894) as William Nelson's parents. This is a distinct source reading from the earlier Christian Kouns reconstruction above; both are preserved. [Screenshot inventory, four-grandparent continuity and associated sources](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
