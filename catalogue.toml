@@ -928,3 +928,11 @@ pattern = "docs/vatican-study/**"
 section = "Residency dossier"
 class = "E4/E5 · planning"
 status = "Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning). No award or inspection asserted."
+
+[[file]]
+path = "docs/genetic-recursion.html"
+section = "Site"
+class = "site"
+status = "Interpretive exhibition: the 1626 Kilianplan and 2026 Mathematical City, with family source links and Anna Rose dedication."
+hands = "N. S. Kouns / ChatGPT (implementation)"
+added = "2026-12-12"
