@@ -358,6 +358,8 @@ def build_hinges() -> None:
                 if h.get(key):
                     out += ["", f"**{label}.**", ""] + [f"- {x}" for x in h[key]]
             out.append("")
+    if d.get("supplement_markdown"):
+        out += ["", d["supplement_markdown"].rstrip(), ""]
     emit("family/hinges.md", "\n".join(out))
 
 
