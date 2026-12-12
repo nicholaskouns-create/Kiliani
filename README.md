@@ -229,3 +229,8 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 8 July. Kilian, Colonatus, Totnan. Patron of the Diocese of Würzburg.
 
 *Ad maiorem Dei gloriam et ad memoriam Sancti Kiliani, Apostoli Franconiae.*
+
+
+## Family archive update · 12 December 2026
+
+[The connected Klein–Kilian–Killion–Kouns genealogy](family/sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026) presents fifteen recorded generations from 1429 to 1965, transcribed from the compiler's FamilySearch screenshots. [Four centuries of cartography](https://nicholaskouns-create.github.io/Kiliani/family.html#kilianplan-400) compares Wolfgang Kilian's 1626 Augsburg map with Nicholas's Mathematical City in 2026. The companion source register preserves the original historical research, collateral lines, and outstanding archival acquisition references.
