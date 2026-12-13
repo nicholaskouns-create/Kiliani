@@ -73,3 +73,8 @@
   }
 }
 @media screen {html:root:not([data-theme=dark]) {--paper:#f6f4ed;--surface:#fdfcf7;--ink:#152727;--sunk:#eaede5;--muted:#445858;--rule:#b5c0b7;--serif:Georgia,serif;--siglum:#8b3f26;--siglum-soft:#f4e6d8;--open:#26574e;--open-soft:#e4eee7}}
+@media screen and (max-width:640px) {
+ body .wrap>.dossier {width:100%;max-width:100%;min-width:0}
+ body .tablewrap,body .table-scroll {max-width:100%;min-width:0;overflow-x:auto}
+ body .tablewrap table {min-width:100%}
+}
