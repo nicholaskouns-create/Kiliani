@@ -279,3 +279,161 @@ Ten supplied files have been archived byte-for-byte in a separate family downloa
 | `IMG_6968(2).jpeg` | 1952 reunion and Salem Cemetery, p. 17 (full page) | `3582794c8d4da636490a56efc5a09c509528b8a18b0389c3fd1bb9542d75c5b1` |
 
 The dedication connects Anna Rose's own collection with the [connected FamilySearch genealogy](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026) and the [Augsburg engravers' research](augsburg-engravers-monograph.md). Preserve the original family papers and historical source readings independently of later genealogical revisions.
+
+
+## From the courts of Europe to the dirt floors of Kentucky
+
+*The extraordinary journey of the Kilian–Killion family, from Renaissance Augsburg to Anna Rose Killion Kouns.*
+
+**For Melanie — in memory of your mother.**
+
+*Family memoir · 13 December 2026*
+
+### Prologue
+
+Mel, consider the sheer magnitude of what happened to your family over four centuries.
+
+In the seventeenth century, the Kilians were among the distinguished artistic families of Europe. They engraved the faces of emperors, kings, princes, theologians and popes. Their work circulated through royal courts, universities and the institutions of the Roman Church.
+
+Three centuries later, the family genealogy you and Nick have reconstructed reaches a little girl named Anna Rose Killion, born in 1931 and growing up in Lancaster, Kentucky, in a home with dirt floors.
+
+That little girl was your mother.
+
+How did a family travel such an extraordinary distance — not merely geographically, but economically, culturally and socially?
+
+The answer spans the Renaissance, religious warfare, Atlantic migration, the American frontier, the Civil War and the Great Depression.
+
+### I. 1548–1693 — Goldsmiths, kings and popes
+
+The story begins with Bartholomäus Kilian, born in 1548, a goldsmith who established himself in Augsburg, one of the great commercial and cultural centers of the Holy Roman Empire.
+
+His sons, Lucas and Wolfgang, became internationally recognized engravers. According to the genealogy you and Nick reconstructed, Wolfgang Kilian was your seventh great-grandfather.
+
+Wolfgang's work included religious publishing and portraiture, including the likeness of Pope Innocent X and collaboration on the Atlas Marianus, a major Catholic publishing undertaking. His brother Lucas produced royal portraiture and contributed to anatomical illustration. Wolfgang's sons Philipp and Bartholomäus continued the dynasty, receiving artistic training abroad.
+
+The family's works survive in major museums and libraries. These were not obscure provincial craftsmen. Their work helped shape how Europe recorded its rulers, religion, cities and scientific knowledge.
+
+### II. 1618–1648 — Europe tears itself apart
+
+During Wolfgang's lifetime, the Thirty Years' War devastated Central Europe. For three decades, German territories endured religious conflict, famine, epidemics, military occupation and economic disruption.
+
+Yet the Kilian workshop survived. Wolfgang continued producing engravings, and his children continued artistic careers.
+
+The family's prosperity, however, depended upon something fragile: access to patrons, specialized equipment, education, publishers and professional relationships.
+
+An engraving dynasty could take generations to establish. Its advantages could disappear from an individual branch within a single generation.
+
+And eventually, in the reconstructed family genealogy, one branch left Europe altogether.
+
+### III. 1732–1781 — The Atlantic crossing
+
+Johann Michael Killion is recorded as born in Ittlingen, Germany, in 1732. He belongs to the generation associated with the great migration of German-speaking Europeans to colonial America. The FamilySearch pedigree records his marriage to Anne Balschbach in Lancaster, Pennsylvania, in 1750.
+
+Think about that, Mel.
+
+Lancaster, Pennsylvania, in 1750. Lancaster, Kentucky, in 1931.
+
+Separated by 181 years and an entire transformation of the family's circumstances.
+
+German immigrants who arrived in colonial Pennsylvania frequently traveled southward through Virginia and into the Carolinas, seeking land and economic opportunity along what became known as the Great Wagon Road. This is the wider historical context, not a verified itinerary for every Killion ancestor.
+
+Migration also meant separation from the European institutions that had sustained generations of artistic production.
+
+The Killion surname survived. But the Augsburg workshop, its copperplates, its European patrons and its professional connections were no longer part of the American branch's known economic life.
+
+### IV. 1768–1885 — From European craftsmen to the American frontier
+
+The family's recorded American generations lived through the creation and expansion of the United States. Johann Michael Killion (1732–1781) lived through the American Revolution; William Killion (1768–1850) through westward expansion; John Jonas Killion (1813–1890) through the Civil War; Richard Arthur Killion (1848–1920) through Reconstruction and industrialization; Alexander J. Killion (1885–1961, as recorded in FamilySearch) through two world wars and the Great Depression.
+
+The family's reconstructed migration passed through North Carolina, Tennessee and eventually Kentucky.
+
+Their economic environment had changed profoundly. Instead of the sophisticated publishing economy of Augsburg, these generations lived increasingly within the rural American economy, where access to land, agricultural productivity, employment and inheritance determined a family's material circumstances.
+
+There need not have been one catastrophic event that destroyed the family's prosperity. Generational separation from a valuable profession, migration and changing economic circumstances could accomplish that gradually. No particular inheritance loss, individual occupation or dispossession is asserted without records.
+
+### V. 1931 — A little girl in Lancaster, Kentucky
+
+Your grandfather, Alexander J. Killion, married your grandmother, Edna Elizabeth Hill, on June 8, 1910. The family papers preserve the names and lives of their Kentucky relatives, including Anna Rose and her sister Flossie Sunbeam “Bobbie” Killion.
+
+Your mother was born just two years after the stock market crash of 1929, into the worst economic depression in modern American history.
+
+Kentucky remained predominantly agricultural. Rural communities faced unemployment, agricultural hardship and severely limited economic opportunities.
+
+And there, in Lancaster, your mother grew up with dirt beneath her feet.
+
+Consider the contrast.
+
+Centuries earlier, members of the Kilian workshop were engraving the faces of European sovereigns onto copper.
+
+Now, a little girl carrying their family name lived in a house whose floor was the earth itself.
+
+### VI. The family across four centuries
+
+The shared FamilySearch spine records eleven generations across 417 years, from 1548 to the birth of Melanie and Nicholas in 1965. It connects the Augsburg artistic family with the Kentucky family in the following recorded sequence.
+
+1. Bartholomäus Kilian I · 1548–1587/88 · Goldsmith, Augsburg
+2. Wolfgang Kilian · 1581–1662 · Master engraver
+3. Philipp Kilian · 1628–1693 · European portrait engraver
+4. Johannes Killian · 1689–1742 · German generation
+5. Johann Michael Killion · 1732–1781 · Atlantic migration generation
+6. William Killion · 1768–1850 · Early American republic
+7. John Jonas Killion · 1813–1890 · American generations
+8. Richard Arthur Killion · 1848–1920 · Kentucky generation
+9. Alexander J. Killion · 1885–1961 · Grandfather
+10. Anna Rose Killion Kouns · 1931–2015 · Mother
+11. Melanie and Nicholas Kouns · 1965 · Present generation
+
+### VII. 2026 — Four hundred years later
+
+There is one final chapter that makes this family history particularly remarkable.
+
+In 1626, Wolfgang Kilian created a monumental representation of Augsburg, the Kilianplan, using engraved copperplates. He assembled an entire city's complexity into a coherent, reproducible representation.
+
+In 2026, exactly four hundred years later, Anna Rose's son was building a digital Mathematical City, organizing mathematics, physics, computation and scientific instruments into a navigable architecture.
+
+Copper became code.
+
+Engraving became computation.
+
+And the daughter of an impoverished Kentucky household became the mother of a physician and independent mathematical researcher.
+
+But perhaps the most important contribution was Anna Rose's own.
+
+She collected and preserved the family's historical papers. The records that you and Nick are now digitizing are, in part, the continuation of work she began herself.
+
+She was the custodian of a history whose extraordinary European dimensions her children are now recovering.
+
+### What history could not take away
+
+Mel, your mother's poverty was not a measure of her ancestry, her intelligence or her worth.
+
+The economic advantages of earlier generations had not survived intact. Wars came and went. Empires disappeared. Countries were crossed. Languages and surnames changed. Generations were born and buried.
+
+Yet the family endured.
+
+From the Holy Roman Empire to the Roman Church.
+
+From Augsburg to colonial America.
+
+From the American frontier to the dirt floors of Lancaster.
+
+And now, through the two of you, back into the historical record.
+
+The little girl who grew up with dirt floors is the woman to whom the family's recovered history is dedicated.
+
+Anna Rose Killion Kouns
+
+1931–2015
+
+### Historical record and editorial note
+
+Memoir, prepared for Melanie at Nicholas Shane Kouns's request on 13 December 2026, with ChatGPT's editorial assistance. The dirt-floor recollection is Nicholas's family testimony. The Augsburg artistic achievements are independently documented in the archive's institutional sources; the lineage is the family's adopted December 2026 FamilySearch transcription, not proof that every original parent–child record has been inspected. In particular, the Philipp–Johannes and Ittlingen connections remain archival questions. The explanation of economic change is historical context and interpretation, not a documented balance sheet or a proven cause of emigration. The cartography comparison is commemorative. This memoir does not revise the existing evidence grades.
+
+- [Maternal genealogy and source concordance](maternal-killion-line.md#linea-familiae)
+- [Augsburg artistic monograph](augsburg-engravers-monograph.md)
+- [Roman documentary witnesses](kiliani-rome-witness-dossier.md)
+- [Connected FamilySearch capture register](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026)
+- [Individual genealogical hinges](hinges.md)
+- [Four centuries of cartography](../docs/genetic-recursion.html)
+
+[Read the illustrated family archive](../docs/family.html#from-courts-to-dirt-floors).
