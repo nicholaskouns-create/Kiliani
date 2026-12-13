@@ -936,3 +936,12 @@ class = "site"
 status = "Interpretive exhibition: the 1626 Kilianplan and 2026 Mathematical City, with family source links and Anna Rose dedication."
 hands = "N. S. Kouns / ChatGPT (implementation)"
 added = "2026-12-12"
+
+[[file]]
+path = "docs/spectral-folio.css"
+section = "Site"
+class = "site"
+status = "Spectral Folio typography, paper palette and responsive layout for the dossier."
+hands = "OpenAI Codex"
+added = "2026-12-13"
+commit = "9a11ac3"
