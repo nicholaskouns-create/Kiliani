@@ -166,3 +166,8 @@ Fifteen displayed generations, including Nicholas, are now transcribed from the 
 ## Linea Familiae
 
 [Narrow family pedigree transcription](maternal-killion-line.md#linea-familiae) · [Illustrated lineage](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). The narrow shared 1548–1965 spine uses names and non-conflicting dates from the dated captures. Earlier extensions and conflicting co-parent entries are preserved as source readings. [Source concordance](maternal-killion-line.md#source-concordance).
+
+
+## Family memoir · 13 December 2026
+
+[From the courts of Europe to the dirt floors of Kentucky](reynolds-hill-branch.md#from-the-courts-of-europe-to-the-dirt-floors-of-kentucky) · [Web edition](../docs/family.html#from-courts-to-dirt-floors). For Melanie, in memory of Anna Rose Killion Kouns. Family recollection and historical interpretation, with source links and the existing genealogical evidence grades preserved.
