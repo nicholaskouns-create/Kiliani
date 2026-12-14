@@ -93,3 +93,15 @@ The graph explicitly connects Johann Michael and Anne to William, William and Al
 | Heckenauer | [LC82-J3L](https://www.familysearch.org/tree/person/details/LC82-J3L) |
 
 The new portrait captures display Philipp × Susanna Lotter → Johannes → Johann Michael → William; the earlier connector access limitation is superseded by the supplied screenshots. [Full transcription and integrity inventory](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
+
+
+## Supplied captures · 14 December 2026
+
+| Person | Dates | ID |
+|---|---|---|
+| Maria Pfeyffelmann *(wife of Bartholomäus Kilian I)* | 1544–1617 | [LK44-MNL](https://www.familysearch.org/tree/person/details/LK44-MNL) |
+| Mary Killion *(daughter of Alex and Edna)* | 1913–2003 | `G8V9-LD5` |
+| Watt Killion *(son of Alex and Edna)* | 1916–1989 | `LR21-G4F` |
+| Dorothy Ann Sheron *(Watt's wife)* | 1928–2017 | `LRCN-YFH` |
+
+Read from the First Ancestor views IMG_7328 and IMG_7331, which also repeat `L7F1-1VF`, `L66J-QKB`, `KPWC-VMS`, `G86V-J98` and `G86V-5MT`. The fan charts of the same day name more people but display no identifiers. [Transcription and integrity inventory](sources/genealogy-audit-2026-12-10.md#familysearch-captures--14-december-2026).

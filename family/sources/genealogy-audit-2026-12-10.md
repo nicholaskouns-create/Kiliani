@@ -300,3 +300,36 @@ The shared spine is the intersection of the March 2025 and December 2026 FamilyS
 | Arthur's spouse / Alex's mother | Susan Goins (1855–1889) | Susan appears in IMG_7258; Patsy appears in IMG_7257 and fan chart | Both recorded separately; no assumed identity or unproved maternity. |
 
 **Scope.** Maintain the medieval Passiones and Würzburg cult, the Augsburg artistic and Roman documentary record, and the narrow Killion–Kouns family companion rooted in Anna Rose's papers. Retain existing collateral research as source material; do not add unrelated pedigrees, mathematical instruments, or new research portals to Kiliani. The saint's devotional name continuity is distinct from lineal descent.
+
+
+## FamilySearch captures · 14 December 2026
+
+Six screenshots supplied by Nicholas on 14 December 2026: three First Ancestor views, two fan charts set to seven generations, and one landscape view. They repeat the 12 December spine and carry three branches further. Nothing in them changes a grade on its own; where their dates conflict with each other or with the scholarly record, the conflict is entered in [discrepancies](../discrepancies.md) (D-17 to D-20).
+
+### What is new
+
+- **Gowin–Jett–Pollard, above Patsy "Pattie" Goins.** Francis Gowin (1778–1853) × Nancy Jett (1785–1875) ← **Pvt Joseph Gowin (1760–1822) × Judith Pollard (1760–1835)** and **Isaac Jett (1758–1792) × Mary Fletcher (1764–1830)**; above them William Gowan Sr × Annester (Joseph's parents), Francis Pollard × Elizabeth Phelps (Judith's) and Stephen J. Jett × Elizabeth Read (Isaac's). Joseph's Revolutionary pension file [S35979](https://revwarapps.org/s35979.pdf) agrees with the chart on his birth (aged 58 in September 1818), his death (29 August 1822) and his mother's name (Annester Goine, who testifies in it); a [Gowin family history](https://jg1758.blogspot.com/2011) gives Judith's parents as Francis Pollard and Betty Phelps. The branch stands on Pattie: [D-19](../discrepancies.md), [K3](../hinges.md#k3).
+- **Lanham–Nunn.** John Nunn × Ann Wharton (Thomas Nunn's parents) and William Smith (Sarah Smith's father) are new. The chart dates John Lanham 1723–1765 (the expanded chart has 1723–1769) and Barbara Comfort Brown 1710–1765: [D-20](../discrepancies.md). Abel Lanham's pension statement survives in an [abstract](https://files.usgwarchives.us/tn/claiborne/military/revwar/pensions/lanham58nmt.txt); see [L1](../hinges.md#l1).
+- **Lötter–Conrad, above Elias Lotter.** Bartholomäus Lötter (1536–1606) × Ursula Conrad (b. 1540); Caspar Lötter (b. 1500) × "Mev Caspar Lötter" (b. 1500); Georg Lötter (b. 1497) × "Mev Georg Lötter"; Balthasar Conrater (1505–1580) × Anna Roth (b. 1530). The two "Mev" entries are wives recorded under their husbands' names. Georg's birth falls three years before his son Caspar's, and Anna Roth's ten years before her daughter Ursula's. The branch hangs on Susanna Lotter: [D-17](../discrepancies.md).
+- **Collateral kin.** John Jonas and Martha's children include **Alexander J. Killion (1850–1881) × Sarah Jane Cogle (b. 1852)** and **Daniel Boon Killion (b. 1853)**. The Alexander is Scalf's (d. 1881, wife Sarah Cagle) but for Scalf's 1853 birth year; he bears on the namesake lead at [K3](../hinges.md#k3). Alex and Edna's children include **Mary Killion (1913–2003)** and **Watt Killion (1916–1989) × Dorothy Ann Sheron (1928–2017)**. Bartholomäus I and Maria's children shown are Wolfgang (1581–1662) × Susanna Endriss, Jacob Balt[hasar] (b. 1582) and Magnus (b. 1583).
+- **Identifiers.** Maria Pfeyffelmann `LK44-MNL`, Mary Killion `G8V9-LD5`, Watt Killion `LR21-G4F` and Dorothy Ann Sheron `LRCN-YFH` are entered in [FamilySearch identifiers](../familysearch-ids.md#supplied-captures--14-december-2026).
+
+### What the dates say
+
+- **Johannes's mother.** The landscape view repeats IMG_7259: Phillip Killian × Susanna Lotter above Johannes, and Anna Dorothea Warmber… above Maria Regina, with no father displayed. [NDB](https://www.deutsche-biographie.de/gnd123380464.html#ndbcontent) dates Philipp's marriage to Susanne Lotter to 1651, so a son by her in 1689 would come thirty-eight years into it: [D-17](../discrepancies.md), [K9](../hinges.md#k9).
+- **Wolfgang's wife's parents.** The chart's Jerg Conrad Endriss and Margarette Shad, both born 1535, would make Margarette fifty at Susanna's birth in 1585. [NDB](https://www.deutsche-biographie.de/sfz40945.html) names the bride of 31 January 1611 as the daughter of the goldsmith Philipp Endres and Susanne Müller: [D-18](../discrepancies.md).
+- **Alex's mother.** The fan chart pairs Richard Arthur Killion (1848–1920) with Patsy "Pattie" Goins (1867–1910); the 1890 Pattie Goens marriage follows Alex's birth: [D-19](../discrepancies.md).
+- **The First Ancestor views** add no people. FamilySearch built that view for Chinese clan genealogies, and its clan path follows only the paternal line of the person in focus ([FamilySearch help](https://familysearch.org/en/help/helpcenter/article/use-the-first-ancestor-view)), so it cannot draw the Killion line to Nicholas or Melanie.
+
+### Screenshot source inventory
+
+Six images supplied by Nicholas on 14 December 2026, visually inspected; SHA-256 computed on the bytes as received in this session, which the sender's app may have resized. Original image files are held in the conversation, not uploaded by this commit. This is a textual transcription and integrity inventory.
+
+| Source | Observed content | SHA-256 |
+|---|---|---|
+| IMG_7320.jpeg | Fan chart, seven generations, on Johannes Killian (1689–1742): Phillip × Susanna Lotter; Wolfgang × Susanna Endriss; Elias Lotter × Barbara Schmidt; Bartholomäus Kilian the Elder × Maria Pfeyffelmann; Jerg Conrad Endriss × Margarette Shad; the Lötter–Conrad and Klein–Lutterodt generations. Spouse Maria Regina Heckenenauer (1693–1763); child Johann Michael Killion (1732–1781). | `423d5eb698fa1918c1592ece90ca9513226f4ce7e8c2d8a13851e65e24ccebd9` |
+| IMG_7321.jpeg | Landscape view: Johann Michael Killion × Anne Maria Elizabeth Bal… ← Johannes Killian × Maria Regina Elizabeth H… ← Phillip Killian × Susanna Lotter (← Wolfgang Killian × Susanna Endriss; Elias Lötter × Barbara Schmidt) and Anna Dorothea Warmber… (no father displayed) as Maria Regina's mother. | `08539ec0da3923132cb091cc318e558b2092dd3d3b072130c4f4e33f998a0983` |
+| IMG_7327.jpeg | Fan chart, seven generations, on Anna Rose Killion (1931–2015): Killion, Hill, Goins–Gowin–Jett–Pollard, Lanham–Nunn–Browne–Talbot and Kilian branches. | `c18eaa588702c80c1abce29e7fd1e3abf6c9917a3ad87fe20d505954ed5edaa9` |
+| IMG_7328.jpeg | First Ancestor view: Alex J Killion `G86V-J98` × Edna Eliza[beth] Hill `G86V-5MT`; children Mary `G8V9-LD5` and Watt `LR21-G4F` × Dorothy Ann Sheron `LRCN-YFH`. | `ea8131bf1aba01ab6b93ae52d7d737e155801aaa88115bbbe61ea1c9308b1f01` |
+| IMG_7329.jpeg | First Ancestor view: John Jonas Killion `L66J-QKB` × Martha Lanham `KPWC-VMS`; children Alexander J. (1850–1881) × Sarah Jane Cogle and Daniel Boon (b. 1853). | `849ac9a06a91679a19f92396829245eb7d93142a05c5cf2822475208397f65f4` |
+| IMG_7331.jpeg | First Ancestor view: Bartholom[äus] Kilian `L7F1-1VF` (1548–1583) × Maria Pfeyffelma[nn] `LK44-MNL` (1544–1617); children Wolfgang × Susanna Endriss, Jacob Balt… (b. 1582) and Magnus (b. 1583). | `ba09a57296dbd3326461ae21bfbcad98bb005f03f15a43251bd2f93fd3418317` |
