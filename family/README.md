@@ -178,3 +178,8 @@ Fifteen displayed generations, including Nicholas, are now transcribed from the 
 [Chapter IV of the memoir](reynolds-hill-branch.md#iv-17751789--revolution-in-the-backcountry) · [Web edition](../docs/family.html#revolution-in-the-backcountry) · [The records, graded](maternal-killion-line.md#revolutionary-generation--14-december-2026). A Michael Killion on a Loyalist pay list of 1781 and his daughter-in-law's rejected pension claim of 1858 (R5918), which says father and son served together; Anna Gertraut's 1789 marriage into the Moravian settlement of Friedland; Abel Lanham's pension statement; and Joseph Gowin's pension file (S35979), whose place in the family waits on D-19. Which side Michael served stays open.
 
 The six FamilySearch captures of the same day are transcribed in the [capture register](sources/genealogy-audit-2026-12-10.md#familysearch-captures--14-december-2026), with four new [identifiers](familysearch-ids.md#supplied-captures--14-december-2026); the dates in them open [D-17 to D-20](discrepancies.md) and add to [K3, K6, K9 and L1](hinges.md).
+
+
+## The witness · 14 December 2026
+
+[Chapter IX of the memoir](reynolds-hill-branch.md#ix-the-witness) · [Web edition](../docs/family.html#the-witness). The family speaks as one witness and says, at each step back, what kind of evidence it stands on: documented links to 1885, the family's chosen tree to 1689, the Augsburg family across one open seam to 1548, trees alone to 1429, the name to 689, and the work of keeping an honest count to an Uruk III tablet of about 3200–3000 BCE. It quotes Nicholas's poems from *Songs From The Ruins* and records how this archive checks itself. Testimony and verse; it changes no grade.
