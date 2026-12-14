@@ -182,7 +182,7 @@ where no author was recorded, it says that too.
 | `docs/genetic-recursion.html` | site | Interpretive exhibition: the 1626 Kilianplan and 2026 Mathematical City, with family source links and Anna Rose dedication. | N. S. Kouns / ChatGPT (implementation) | 2026-12-12 |
 | `docs/spectral-folio.css` | site | Spectral Folio typography, paper palette and responsive layout for the dossier. | OpenAI Codex | 2026-12-13 |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (37 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (49 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -206,7 +206,7 @@ where no author was recorded, it says that too.
 | `.github/workflows/share-metadata-once.yml` | tool | One-off workflow for page share metadata. |  | 2026-12-10 |
 | `scripts/share_metadata.py` | tool | Helper for page share-card and favicon metadata. |  | 2026-12-10 |
 
-*208 files; every one is listed above, individually or under a pattern.*
+*220 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
