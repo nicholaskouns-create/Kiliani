@@ -4,7 +4,7 @@
 
 A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.
 
-Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
+Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026); Revolutionary records and the 14 December captures (Claude (Anthropic), 14 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
 
 **41 links:** 3 documented · 34 likely · 0 speculative · 4 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
@@ -22,7 +22,7 @@ Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), col
 |---|---|---|---|---|---|---|
 | [K1](#k1) | Nicholas Shane Kouns (b. 1965, Danville, Kentucky) | Anna Rose Killion (1931–2015) and Donald Ray Kouns (1932–2003) | **documented** | 1 | 1 | The compiler's birth certificate is the record of the time; as a living person's record it is not reproduced in this public archive. |
 | [K2](#k2) | Anna Rose Killion (25 May 1931 – 2015) | Alex Killion (1885–1961) and Edna Elizabeth "Lizzie" Hill (1895–1973) | **documented** | 1 | 1 | Anna Rose Kouns's death certificate (2015), which names her parents and settles 18 or 19 June. |
-| [K3](#k3) | Alex J. Killion (1885–1961) | Arthur L. Killion (1848–1920) and Susan Goins (1855–1889) | **likely** | 0 | 2 | Alex Killion's death certificate (1961), which names his parents. |
+| [K3](#k3) | Alex J. Killion (1885–1961) | Arthur L. Killion (1848–1920) and Susan Goins (1855–1889) | **likely** | 0 | 3 | Alex Killion's death certificate (1961), which names his parents. |
 | [K4](#k4) | Arthur L. Killion (1848–1920) | John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham | **likely** | 0 | 3 | Arthur L. Killion's death certificate (1920), which would name both parents and so settle Matilda or Martha. |
 | [K5](#k5) | John J. Killion (1813–1890) | William Killion (1768–1850) and Alley Coleman (b. 1789) | **likely** | 1 | 3 | William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs. |
 | [K6](#k6) | William Killion (c. 1768–1850) | Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816) | **likely** | 2 | 4 | Moravian Archives, Winston-Salem: the Friedland congregation's records for Anna Gertraut Fockel, formerly Kilian, née Balspach (d. 1816): her burial entry and any memoir (Lebenslauf), which may name her children. |
@@ -93,9 +93,9 @@ Open or speculative: A1. No primary record yet in hand: A2, A3, A4, A5, A6, A7.
 
 | Link | Child | Parents | Grade | Primary | Derivative | First record to seek |
 |---|---|---|---|---|---|---|
-| [L1](#l1) | Martha Lanham (1817–1869; KPWC-VMS) | August Abel Lanham (1762–1838; LHLM-7B9) and Sarah Nunn (1784–1860; LCDB-HP1) | **likely** | 0 | 1 | Inspect Martha's attached records, 1846 Claiborne marriage return and Abel's estate. |
+| [L1](#l1) | Martha Lanham (1817–1869; KPWC-VMS) | August Abel Lanham (1762–1838; LHLM-7B9) and Sarah Nunn (1784–1860; LCDB-HP1) | **likely** | 1 | 1 | Inspect Martha's attached records, 1846 Claiborne marriage return and Abel's estate. |
 
-Open or speculative: none. No primary record yet in hand: L1.
+Open or speculative: none. No primary record yet in hand: none.
 
 ### Augsburg workshop (separate candidate branch)
 
@@ -144,16 +144,23 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 - *family tree* · archive — FamilySearch G86V-J98, 9QYK-CY4, G5ZC-3JL. Arthur and Susan as Alex's parents; Susan is not otherwise named in this archive.
 - *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch My Family Lines, saved 30 March 2025](https://ancestors.familysearch.org/en/9QYK-CY4). Arthur Killion and Susan Goins followed by Alex Killion.
+- *family tree* · read (supplied FamilySearch screenshot) — FamilySearch fan chart IMG_7327.jpeg, supplied 14 December 2026. Richard Arthur Killion (1848–1920) paired with Patsy "Pattie" Goins (1867–1910) as Alex's parents; Pattie's parents Franklin M. Goins (1827–1895) and Hannah Wheeler (1830–1909); above them Francis Gowin × Nancy Jett, Pvt Joseph Gowin × Judith Pollard and Isaac Jett × Mary Fletcher.
+
+**In tension.**
+
+- Two mothers in one tree: FamilySearch pairs Arthur with Susan Goins (1855–1889) in the March 2025 capture and with Patsy "Pattie" Goins (1867–1910) in IMG_7257 and the 14 December fan chart. If the A. L. Killion who married Pattie Goens on 18 March 1890 is Arthur, that marriage follows Susan's death and Alex's birth, and Pattie is Alex's stepmother; the Gowin–Jett–Pollard ancestry above her is then Alex's only if Susan came of the same family ([D-19](discrepancies.md)).
 
 **Leads.**
 
 - A namesake. Lincoln County, Kentucky, newspaper items of January 1881, compiled on [papershake.blogspot.com](https://papershake.blogspot.com/2020/02/john-wesley-gooch-kills-constable-alex.html), report that Constable A. J. Killion was shot by John Wesley Gooch at King's Mountain; the compiler's heading names him Alex J. Killion. Scalf lists an Alexander Killion (1853–1881), son of John J., married to Sarah Cagle in Campbell County, Tennessee, in 1870. If the constable is Arthur's brother, Alex, born four years later, carries his name. The identification is not established.
 - Lincoln County marriage index: A. L. Killion married Pattie Goens 18 March 1890. Identity with Arthur and kinship to Susan Goins remain to be proved: https://kygenweb.net/lincoln/records/marriages/k_grooms.html
+- FamilySearch (IMG_7329, 14 December) lists Alexander J. Killion (1850–1881), husband of Sarah Jane Cogle, among John Jonas and Martha's children: Scalf's Alexander (1853–1881, wife Sarah Cagle) but for the birth year. The tree agrees with Scalf on a death in 1881, the year of the constable's killing; the identification is still not established.
 
 **Next records.**
 
 - Alex Killion's death certificate (1961), which names his parents.
-- The 1900 census household of Arthur Killion, with Alex about fifteen.
+- The 1900 census household of Arthur Killion, with Alex about fifteen, and the years-married figure the census gives beside Arthur's wife.
+- Franklin M. Goins's 1860 and 1870 census households: a Susan born about 1855 there would make Susan and Pattie sisters.
 
 <a id="k4"></a>
 ### K4 · Arthur L. Killion (1848–1920) ← John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham
@@ -206,7 +213,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **likely** · *Under the FamilySearch stipulation:* The stipulated tree gives this link (Johann Killion, 1732–1781, and Anne Balschbach, 1734–1816, as William's parents), and the maternal ledger holds that generation closed under the stipulation.
 
-- *pension file* · read — [Revolutionary War pension file R5918: declaration of Becky Killion, widow of John, 29 September 1858, Scott County, Virginia](https://revwarapps.org/r5918.pdf). Aged 90. Her husband John Killion "was drafted from Stokes County North Carolina" and served with his father: "his father Michel Killion was killed, both served together". John died in Surry County in February 1816; they were married by William Dobson of Stokes County. The transcriber's note cites a 1781 pay record published in Clark's *Loyalists in the Southern Campaign of the Revolution* (1981): Michael Killion, North Carolina militia, Colonel Fields's company, pay stopped 24 June to 24 August at His Majesty's Hospital, Wilmington.
+- *pension file* · read — [Revolutionary War pension file R5918: declaration of Becky Killion, widow of John, 29 September 1858, Scott County, Virginia](https://revwarapps.org/r5918.pdf). Aged 90. Her husband John Killion "was drafted from Stokes County North Carolina" and served with his father: "his father Michel Killion was killed, both served together". John died in Surry County in February 1816; they were married by William Dobson of Stokes County. The transcriber's note cites a 1781 pay record published in Clark's *Loyalists in the Southern Campaign of the Revolution* (1981): Michael Killion, North Carolina militia, Colonel Fields's company, pay stopped 24 June to 24 August at His Majesty's Hospital, Wilmington. She credits him with the whole war, "seven years"; names the fights as Guilford Court House, the Horse Shoe, Two Sisters and Monks Old Field, with a wound in the shoulder; and cannot name his company, regiment or colonel (she offers "Hogg & Donohue"). The R prefix marks a rejected application; the reason is not in the transcription (rechecked 14 December 2026).
 - *pension file* · read — [Revolutionary War pension file R5916: declarations of John (Johann) Killion, 1833 and 1835, Orange County, Indiana](https://revwarapps.org/r5916.pdf). Born June 1758 (1759 in the 1835 declaration) in Lincoln County, North Carolina, by his father's Bible kept in German; lived in North Carolina until 1820 or 1821, eight years in Warren County, Tennessee, then in Orange County, Indiana. A different man from Becky's husband, who died in 1816.
 - *pension file* · read — [Revolutionary War pension file S32362: declaration of Jacob Killion, 6 November 1832, Scott County, Indiana](https://revwarapps.org/s32362.pdf). Born in Orange County, North Carolina, 16 March 1755, by his best information; aged 77; names no relatives.
 - *compiled genealogy* · read — [Fockel/Fogle family page, Jarvis family site (fmoran.com)](https://fmoran.com/fogle.html). Samuel Fockel (1719–1799) came from Lititz, Pennsylvania, to the Friedland area in 1776; his first wife died in 1789, and he married the widow Anna Gertraut (Balspach) Kilian (1734–1816).
@@ -227,6 +234,9 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 - The project's goals page (October 2011) counts a "Soldier" John Killion, born about 1758, among Andreas Killian's grandsons whose descendants it seeks ([FamilyTreeDNA](https://www.familytreedna.com/groups/killian-killion/about/goals)). R5916's John was born in 1758; on the project's reading he belongs to the Andreas family, apart from Michel's.
 - Moravian Archives digital collections: https://moravianarchivesdigital.quartexcollections.com/ ; seek Anna Gertraut Fockel's 1816 burial entry or Lebenslauf naming children. Inquiry already reported sent.
+- Place-names: Stokes County was formed from Surry in 1789 ([NCpedia](https://ncpedia.org/node/4145)), so "drafted from Stokes County" names wartime Surry by its later name.
+- Context for the 1781 pay record: Major James Craig held Wilmington from January to November 1781 and that summer required the men of the surrounding country to enrol in the Loyalist militia ([NC DNCR](https://www.dncr.nc.gov/blog/2016/08/02/britons-under-craig-rout-militia-1781)); David Fanning's Loyalist command took in Orange and Chatham from July ([NCpedia](https://ncpedia.org/node/13548)). Becky's "Horse Shoe" matches the 1781 fight at Philip Alston's house, which Fanning's Loyalists attacked; a fight's name does not show a man's side.
+- Friedland, where Samuel Fockel had bought land in 1776, was organized as a society of the Moravian Church in 1771 and named Land of Peace ([Moravian Archives](https://moravianarchives.org/congregations/friedland-moravian-church/)); its records are the place for Anna Gertraut's burial entry.
 
 **Next records.**
 
@@ -297,6 +307,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 **In tension.**
 
 - The underlying original parent-naming record remains outstanding; the earlier 11 December capture did not expose this connector.
+- Chronology of the mother: [NDB](https://www.deutsche-biographie.de/gnd123380464.html#ndbcontent) dates Philipp's marriage to Susanne, daughter of the art publisher Elias Lotter, to 1651, records no second marriage, and names Wolfgang Philipp and Jeremias I (1665–1730) among twelve children. A son born to her in 1689 would come thirty-eight years into the marriage, and the tree's own 1583 birth for her mother, Barbara Schmidt, puts Susanna in her mid-fifties at the youngest. The father in the tree is untouched; the mother is in tension ([D-17](discrepancies.md)). If Philipp is the father, the mother is a later wife whom NDB does not record.
 
 **Leads.**
 
@@ -305,6 +316,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 - The same article records a daughter of the first marriage, also unnamed, who married the engraver Jacob Wilhelm Heckenauer (d. 1738) in 1694. LHBT-FFM gives Johannes's wife as Maria Regina Elizabeth Heckenenauer, reported born about 1693, before that marriage; if she belongs to that house she would be Heckenauer's child by an earlier wife, or of another branch. Were she the 1694 couple's daughter and Johannes Bartholomäus's son, the two would be half-uncle and half-niece, so each lead is a check on the other.
 - The family's summary proposed Philipp (d. 1693) as the father; the 12 December tree capture now displays this parentage; independent archival verification remains outstanding. The Augsburg request covers the minors of both Philipp and Bartholomäus II.
 - Deutsche Biographie, Bartholomäus II, https://www.deutsche-biographie.de/gnd11885500X.html ; Jakob Wilhelm Heckenauer as son-in-law is a collateral research lead. Portrait catalogue https://www.portraitindex.de/documents/obj/33813957 identifies the engraver and sitter. Neither source connects Maria Regina Elizabeth to that family. Hämmerle 1922 (reported Ulm shelfmark 43 083 4°) and Georg Christoph's family chronicle remain retrieval targets.
+- NDB counts both Philipp and Bartholomäus II among Wolfgang's fifteen children ([NDB](https://www.deutsche-biographie.de/sfz40945.html)), so the generations from Wolfgang upward are the same under either candidate father. What K9 has to settle is whether Johannes belongs to the Augsburg family at all, and through which brother.
 
 **Next records.**
 
@@ -779,14 +791,24 @@ Open or speculative: none. No primary record yet in hand: G1.
 **likely** · *Under the FamilySearch stipulation:* The supplied FamilySearch pedigree explicitly connects this couple to Martha.
 
 - *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch pedigree graph, supplied 11 December 2026](https://ancestors.familysearch.org/en/LHLM-7B9). Visible connector from August Abel and Sarah to Martha; parental cards contain grave-marker thumbnails.
+- *pension file* · read (abstract) — [Abel Lanham's pension statement, 6 February 1837, Claiborne County, Tennessee, and widow Sarah's application, 17 March 1853: abstract in Zella Armstrong, *Some Tennessee Heroes of the Revolution*, pamphlet no. I, transcribed by USGenWeb](https://files.usgwarchives.us/tn/claiborne/military/revwar/pensions/lanham58nmt.txt). Abel, aged 75 in 1837, first enlisted in Rutherford County, North Carolina, on 1 March 1778; in 1782 he served under Col. John Sevier against the Cherokee towns and came home on 1 December 1782; he died in Claiborne County on 25 August 1837. His widow Sarah applied as a resident of Laurel County, Kentucky, aged 66, and gave her marriage to Abel as about 1814. No children are named.
 
 **In tension.**
 
 - Expanded chart uses Matilda; deeper Lanham ancestry and underlying documents remain to be examined.
+- Dates: Abel's death is 25 August 1837 in the pension abstract, 1838 in FamilySearch, 22 August 1838 (after a will of 3 July 1838) in a [Lanham family history](https://kithandkinchronicles.blogspot.com/2015/10), and 25 August 1836 on a [Cumberland Gap chapter page](https://josephmartinchapter.org/lanham.html). Sarah's marriage is about 1814 in her own declaration and 1818 in the family histories; her age of 66 in 1853 puts her birth about 1787, where FamilySearch has 1784.
+
+**Leads.**
+
+- Sarah's 1853 residence, Laurel County, is the county John J. Killion and Martha settled in 1849 (K4, Scalf). Consistent with Martha as her daughter; not proof.
+- Wharton Nunn (b. 1755), a Virginia Continental soldier, moved to Claiborne County in 1818 and died in 1842 ([General Joseph Martin Chapter](https://josephmartinchapter.org/nunn.html); his widow's 1843 application, [TNGenWeb](https://tngenweb.org/claiborne/?p=414)). The 14 December fan chart names Ann Wharton as Thomas Nunn's mother: Wharton Nunn is a candidate kinsman of Sarah, not a link.
 
 **Next records.**
 
 - Inspect Martha's attached records, 1846 Claiborne marriage return and Abel's estate.
+- Abel Lanham's pension file (NARA M804), with Sarah's 1853 application, for any family record or child's name.
+- The 1850 census of Laurel County, Kentucky: Sarah Lanham's household and John J. Killion's.
+- Abel Lanham's will (1838) in Claiborne County, Tennessee.
 
 <a id="g1"></a>
 ### G1 · Bartholomäus Kilian I (1548–1587/88) ← Hans Kilian (b. 1516) and Ursula (b. c. 1534)

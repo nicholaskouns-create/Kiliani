@@ -301,7 +301,7 @@ That little girl was your mother.
 
 How did a family travel such an extraordinary distance — not merely geographically, but economically, culturally and socially?
 
-The answer spans the Renaissance, religious warfare, Atlantic migration, the American frontier, the Civil War and the Great Depression.
+The answer spans the Renaissance, religious warfare, Atlantic migration, the American Revolution, the frontier, the Civil War and the Great Depression.
 
 ### I. 1548–1693 — Goldsmiths, kings and popes
 
@@ -341,9 +341,41 @@ Migration also meant separation from the European institutions that had sustaine
 
 The Killion surname survived. But the Augsburg workshop, its copperplates, its European patrons and its professional connections were no longer part of the American branch's known economic life.
 
-### IV. 1768–1885 — From European craftsmen to the American frontier
+### IV. 1775–1789 — Revolution in the backcountry
 
-The family's recorded American generations lived through the creation and expansion of the United States. Johann Michael Killion (1732–1781) lived through the American Revolution; William Killion (1768–1850) through westward expansion; John Jonas Killion (1813–1890) through the Civil War; Richard Arthur Killion (1848–1920) through Reconstruction and industrialization; Alexander J. Killion (1885–1961, as recorded in FamilySearch) through two world wars and the Great Depression.
+In Augsburg the family had kept its own record, in copper: signed plates, catalogued portraits, the likeness of a pope. In the Carolina backcountry the record passes into other hands. What survives of the Revolutionary generation was written about them by others — a passenger index, a pay list, a widow's sworn statement. The question those papers answer is no longer what the Kilians made, but which side a man stood on, and whether he came home.
+
+Johann Michael Killion reached North Carolina by way of Pennsylvania. A passenger index places a Michael Kilian on the ship *Dragon* in 1749, and a compiled Killian genealogy gives him and his wife, Anna Gertraut Balspach, three children born in Pennsylvania between 1756 and 1759. The same compilation finds him in Orange County, North Carolina, by 1772 and names him a constable there in 1777. Those county records have not yet been seen, and the archive grades them that way.
+
+In 1781 the war came hard into the Carolina interior. British troops under Major James Craig took Wilmington in January and held it until November, and that summer Craig ordered the men of the surrounding country to enrol in the Loyalist militia. From July, David Fanning's Loyalists — his commission ran across five counties, Orange and Chatham among them — carried a partisan war through the centre of the state until December.
+
+Two records place Killions inside that war. A British pay list of 1781, printed in Mertie June Clark's *Loyalists in the Southern Campaign of the Revolution* and cited in the transcription of the pension file below, names a Michael Killion of the North Carolina militia in a Loyalist company under a Colonel Fields. His pay was stopped from 24 June to 24 August 1781 while he lay in His Majesty's Hospital at Wilmington.
+
+Seventy-seven years later, in Scott County, Virginia, a ninety-year-old widow named Becky Killion swore that her late husband, John, had been drafted from "Stokes County" — country that belonged to Surry County during the war and took the name Stokes only in 1789 — and had served through the war. Of his father she said one sentence:
+
+> his father Michel Killion was killed, both served together
+
+She remembered the fights by name — Guilford Court House, the Horse Shoe, Two Sisters, Monks Old Field — and a wound in John's shoulder, but not his company, his regiment or his colonel. Her claim was not allowed: the file is numbered R5918, and an R marks a rejected application. The Horse Shoe she named matches the 1781 fight at Colonel Philip Alston's house, the House in the Horseshoe, which Fanning's Loyalists attacked; the name of a fight does not say on which side a man stood.
+
+The two records may describe one man, or two men of one name; neither says. Read one way, they show a father who died in the King's service in 1781 and a son who served beside him. Read another, a father and son in the Whig militia whose widow could not name the officers a claim required. The archive keeps the question open rather than choose a side for them. What the papers do not support is a simple story of either side.
+
+Michael's own record ends in 1781. His widow, Anna Gertraut, stayed in the Piedmont. In 1789, the compilation reports, she married Samuel Fockel, who had come south in 1776 from the Moravian town of Lititz, Pennsylvania, and bought land at Friedland. The Moravian Church had organized Friedland in 1771 and given it its name: *Land of Peace*. She died in 1816. The Moravian Archives in Winston-Salem keep Friedland's records; they may hold her burial entry and a *Lebenslauf*, the memoir a Moravian congregation could keep for a member. The family's inquiry is with them.
+
+Her son William, your third great-grandfather, was about thirteen in 1781. The same compilation finds him grown, in Orange County, in 1790; by 1820 a census list places him in Warren County, Tennessee.
+
+The war reached the family through a second door. Martha Lanham, who married John Jonas Killion in 1846, was the daughter of Abel Lanham, and Abel told his own war in a pension statement made in Claiborne County, Tennessee, in 1837, which survives in a published abstract. He first enlisted in Rutherford County, North Carolina, on 1 March 1778. In 1782 he marched under Colonel John Sevier against the Cherokee towns — "destroyed the Indian crops and fourteen towns," the statement says — and came home on 1 December. A Lanham family history adds that in July 1782 he was among more than a hundred Rutherford County men charged with having joined the British major Patrick Ferguson two years before, and that nothing came of it. In 1853 his widow, Sarah, applied for a pension on his service from Laurel County, Kentucky, where Martha and John Jonas had settled four years earlier.
+
+In the Killion line and the Lanham line alike, the records of the Revolution point two ways at once.
+
+One more soldier may belong to the family. The fan chart now carries Joseph Gowin of the Goins line, whose pension file, S35979, follows him from Bedford, Virginia, in 1777 through Brandywine, Germantown and Monmouth with the 14th Virginia; his mother, Annester, testified to his eighteen months away. He is your mother's ancestor only if Alex Killion's mother proves to have come of that Goins family, and the archive keeps that question open too.
+
+So the family that had engraved princes and a pope enters American history as names in other people's records: a pay list kept for the Crown, a pension file kept by the Republic, and perhaps, if the Moravian Archives find it, a burial entry in a congregation named for peace. Each speaks for a different allegiance. Together they are the first American chapter of the archive Anna Rose began.
+
+*Records behind this chapter:* [Becky Killion's declaration, R5918](https://revwarapps.org/r5918.pdf) · [Joseph Gowin's pension file, S35979](https://revwarapps.org/s35979.pdf) · [Abel Lanham's pension statement, abstract](https://files.usgwarchives.us/tn/claiborne/military/revwar/pensions/lanham58nmt.txt) · [the Lanham family history](https://kithandkinchronicles.blogspot.com/2015/10) · [Samuel Fockel of Friedland](https://fmoran.com/fogle.html) · [Friedland Moravian Church](https://moravianarchives.org/congregations/friedland-moravian-church/) · [Wilmington, 1781](https://www.dncr.nc.gov/blog/2016/11/18/british-forces-leave-wilmington-and-nc-1781) · [Craig's proclamation](https://www.dncr.nc.gov/blog/2016/08/02/britons-under-craig-rout-militia-1781) · [David Fanning and the Tory War of 1781](https://ncpedia.org/node/13548) · [Stokes County, formed 1789](https://ncpedia.org/node/4145) · [the records, graded](maternal-killion-line.md#revolutionary-generation--14-december-2026) · [hinges K3, K6, K7, L1](hinges.md#k6)
+
+### V. 1768–1885 — From European craftsmen to the American frontier
+
+The family's recorded American generations lived through the creation and expansion of the United States. Johann Michael Killion (1732–1781) lived into the American Revolution but not to its end; William Killion (1768–1850) through westward expansion; John Jonas Killion (1813–1890) through the Civil War; Richard Arthur Killion (1848–1920) through Reconstruction and industrialization; Alexander J. Killion (1885–1961, as recorded in FamilySearch) through two world wars and the Great Depression.
 
 The family's reconstructed migration passed through North Carolina, Tennessee and eventually Kentucky.
 
@@ -351,7 +383,7 @@ Their economic environment had changed profoundly. Instead of the sophisticated 
 
 There need not have been one catastrophic event that destroyed the family's prosperity. Generational separation from a valuable profession, migration and changing economic circumstances could accomplish that gradually. No particular inheritance loss, individual occupation or dispossession is asserted without records.
 
-### V. 1931 — A little girl in Lancaster, Kentucky
+### VI. 1931 — A little girl in Lancaster, Kentucky
 
 Your grandfather, Alexander J. Killion, married your grandmother, Edna Elizabeth Hill, on June 8, 1910. The family papers preserve the names and lives of their Kentucky relatives, including Anna Rose and her sister Flossie Sunbeam “Bobbie” Killion.
 
@@ -367,7 +399,7 @@ Centuries earlier, members of the Kilian workshop were engraving the faces of Eu
 
 Now, a little girl carrying their family name lived in a house whose floor was the earth itself.
 
-### VI. The family across four centuries
+### VII. The family across four centuries
 
 The shared FamilySearch spine records eleven generations across 417 years, from 1548 to the birth of Melanie and Nicholas in 1965. It connects the Augsburg artistic family with the Kentucky family in the following recorded sequence.
 
@@ -383,7 +415,7 @@ The shared FamilySearch spine records eleven generations across 417 years, from 
 10. Anna Rose Killion Kouns · 1931–2015 · Mother
 11. Melanie and Nicholas Kouns · 1965 · Present generation
 
-### VII. 2026 — Four hundred years later
+### VIII. 2026 — Four hundred years later
 
 There is one final chapter that makes this family history particularly remarkable.
 
@@ -429,6 +461,9 @@ Anna Rose Killion Kouns
 
 Memoir, prepared for Melanie at Nicholas Shane Kouns's request on 13 December 2026, with ChatGPT's editorial assistance. The dirt-floor recollection is Nicholas's family testimony. The Augsburg artistic achievements are independently documented in the archive's institutional sources; the lineage is the family's adopted December 2026 FamilySearch transcription, not proof that every original parent–child record has been inspected. In particular, the Philipp–Johannes and Ittlingen connections remain archival questions. The explanation of economic change is historical context and interpretation, not a documented balance sheet or a proven cause of emigration. The cartography comparison is commemorative. This memoir does not revise the existing evidence grades.
 
+Chapter IV, on the Revolutionary generation, was added on 14 December 2026 at Nicholas Shane Kouns's request, with Claude's editorial assistance (Anthropic). Its records are listed beneath it and graded in the [maternal line](maternal-killion-line.md#revolutionary-generation--14-december-2026); a record seen only in a compilation or an abstract is named as such. The chapter does not settle which side Michael Killion served, or whether the Goins line is Anna Rose's.
+
+- [Revolutionary generation, graded](maternal-killion-line.md#revolutionary-generation--14-december-2026)
 - [Maternal genealogy and source concordance](maternal-killion-line.md#linea-familiae)
 - [Augsburg artistic monograph](augsburg-engravers-monograph.md)
 - [Roman documentary witnesses](kiliani-rome-witness-dossier.md)

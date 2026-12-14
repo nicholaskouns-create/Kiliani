@@ -235,6 +235,64 @@ in this generation.
 *Superseded note, November 2026.* [reynolds-hill-branch.md](reynolds-hill-branch.md)
 had given **1774**. Three years, recorded so it is not silently smoothed.
 
+## D-17 · Susanna Lotter as Johannes Killian's mother — open
+
+FamilySearch displays **Philipp Kilian (1628–1693) and Susanna Lotter** as
+Johannes's parents (IMG_7259, 12 December; IMG_7321, 14 December).
+[NDB](https://www.deutsche-biographie.de/gnd123380464.html#ndbcontent) dates
+Philipp's marriage to Susanne, daughter of the art publisher Elias Lotter, to
+**1651** and records no second marriage. A son born to her in **1689** would come
+thirty-eight years into the marriage, and the tree's own 1583 birth for her
+mother, Barbara Schmidt, puts Susanna in her mid-fifties at the youngest.
+
+The father is not touched by this; the mother is. If Philipp is the father,
+Johannes's mother is a later wife whom NDB does not record, and Johannes, about
+four when Philipp died in October 1693, is a ward the Augsburg guardianship
+request already asks about ([K9](hinges.md#k9)). The Lötter–Conrad generations
+that the 14 December fan chart builds above Elias Lotter stand or fall with
+Susanna, and two of their dates fail on their face: Georg Lötter is born in 1497
+and his son Caspar in 1500; Anna Roth in 1530 and her daughter Ursula Conrad in
+1540.
+
+## D-18 · Susanna Endriss's parents — resolved
+
+**Philipp Endres, goldsmith, and Susanne Müller**, as
+[NDB](https://www.deutsche-biographie.de/sfz40945.html) names the parents of the
+Susanne who married Wolfgang Kilian at Augsburg on 31 January 1611. The stipulation
+covers the line FamilySearch records from Johannes down; the Augsburg generations
+rest on the scholarly record, as D-06 does for Bartholomäus I's death year.
+
+*FamilySearch reading, kept.* The 12 and 14 December captures (IMG_7251, IMG_7320)
+give **Jerg Conrad Endriss (1535–1610) and Margarette Shad (b. 1535)**, which would
+make Margarette fifty at Susanna's birth in 1585. The correction belongs in
+FamilySearch itself, with NDB as its source.
+
+## D-19 · Alex Killion's mother — open
+
+FamilySearch pairs Arthur Killion (1848–1920) with two wives in different views:
+**Susan "Susie" Goins (1855–1889)** (`G5ZC-3JL`; the March 2025 capture, IMG_7258)
+and **Patsy "Pattie" Goins (1867–1910)** (IMG_7257, and the 14 December fan chart
+IMG_7327, which builds the Gowin–Jett–Pollard ancestry above her). The Lincoln
+County marriage index records A. L. Killion's marriage to **Pattie Goens on
+18 March 1890**, after Susan's death and five years after Alex's birth. If that
+groom is Arthur, Pattie is Alex's stepmother, and the ancestry above her, with
+Joseph Gowin's Revolutionary service, is Alex's only if Susan came of the same
+family.
+
+Three records decide it: Alex's 1961 death certificate, which names his mother;
+Franklin M. Goins's 1860 and 1870 census households, where a Susan born about 1855
+would make Susan and Pattie sisters; and Arthur's 1900 household, where the census
+gives the years each wife had been married. See [K3](hinges.md#k3).
+
+## D-20 · Barbara Comfort Brown's birth year — open
+
+The 14 December fan chart gives **Barbara Comfort Brown 1710–1765**, mother of
+August Abel Lanham, born 1762: fifty-two at his birth. A
+[Lanham family history](https://kithandkinchronicles.blogspot.com/2015/10)
+reports John Lanham's marriage to Comfort Brown recorded in North Carolina in 1742
+and Abel as the youngest of six children; on that account the birth year, not the
+parentage, is the likelier error. The 1742 marriage record would bound it.
+
 ---
 
 ## Scorecard
@@ -242,9 +300,9 @@ had given **1774**. Three years, recorded so it is not silently smoothed.
 <!-- BEGIN GENERATED: scorecard (tools/build_dossier.py) -->
 | Status | Items |
 |---|---|
-| open | D-02, D-12 |
+| open | D-02, D-12, D-17, D-19, D-20 |
 | settled under the stipulation | D-00, D-01, D-11, D-14, D-15 |
-| resolved | D-03, D-04, D-05, D-09, D-16 |
+| resolved | D-03, D-04, D-05, D-09, D-16, D-18 |
 | partly resolved | D-08 |
 | reversed against this archive | D-06, D-13 |
 | not an error | D-07, D-10 |

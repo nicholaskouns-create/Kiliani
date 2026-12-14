@@ -341,3 +341,24 @@ This is the family’s selected narrow lineage presentation, transcribed from th
 [Illustrated lineage](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae) · [Earlier Augsburg source readings](#augsburg-pedigree-reopened--11-december-2026) · [Later connected FamilySearch capture](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
 
 </details>
+
+
+## Revolutionary generation · 14 December 2026
+
+The records behind [chapter IV of the family memoir](reynolds-hill-branch.md#iv-17751789--revolution-in-the-backcountry), graded with this directory's labels. Relationships are to Nicholas and Melanie. The parent–child links themselves are graded in the [hinge ledger](hinges.md) (K3, K6, K7, L1); this table grades what the war records show.
+
+| Person | Relation | Record | Seen | What it shows | Standing |
+|---|---|---|---|---|---|
+| Johann Michael Killion (bapt. 1732, d. c. 1781) | 4th great-grandfather | Passenger index, *Dragon*, 1749 | index only | A Michael Kilian on the ship | **likely** (K7) |
+| | | Killian compilation (W. Milam) | excerpt only | Orange County estate sale, 1772; constable, 1777 | **likely**; the county records are not yet seen |
+| | | British pay list, 1781, printed in M. J. Clark, *Loyalists in the Southern Campaign of the Revolution* (1981) | cited in the R5918 transcription | Michael Killion, North Carolina militia, Colonel Fields's company; pay stopped 24 June–24 August 1781 at His Majesty's Hospital, Wilmington | identity with the Ittlingen man not established; side **open** |
+| John Killion (d. February 1816, Surry County) | son of "Michel" by his widow's account; William's brother is not established | Pension file [R5918](https://revwarapps.org/r5918.pdf): Becky Killion's declaration, 29 September 1858, Scott County, Virginia | read (transcription) | Drafted "from Stokes County" (Surry until 1789); Guilford Court House, the Horse Shoe, Two Sisters, Monks Old Field; shoulder wound; "his father Michel Killion was killed, both served together" | the declaration **documented**; the service uncorroborated, and the claim rejected (R) |
+| Anna Gertraut Balspach (1734–1816) | 4th great-grandmother | Killian compilation; [Fockel family page](https://fmoran.com/fogle.html) | excerpt; read | Married Samuel Fockel of Friedland in 1789 (the compilation: 2 August, Surry County) | **likely**; the Moravian burial entry is sought |
+| William Killion (c. 1768–1850) | 3rd great-grandfather | Killian compilation; 1820 Warren County, Tennessee, census list | excerpt; read | About thirteen in 1781; in the Orange County list of 1790 | **likely** (K6) |
+| Abel Lanham (c. 1762–1837/38) | 3rd great-grandfather, Martha Lanham's father | Pension statement of 1837, [abstract](https://files.usgwarchives.us/tn/claiborne/military/revwar/pensions/lanham58nmt.txt) in Z. Armstrong, *Some Tennessee Heroes of the Revolution* | read (abstract) | Rutherford County, North Carolina, from 1 March 1778; Sevier's Cherokee campaign, 1782; widow Sarah's application from Laurel County, Kentucky, 1853 | service **documented** in the abstract, the file not yet read; Martha's parentage **likely** (L1) |
+| | | [Lanham family history](https://kithandkinchronicles.blogspot.com/2015/10) | read | Charged in Rutherford County, July 1782, with over a hundred others, with having joined Ferguson in 1780; not pursued | **speculative** until the court record is seen |
+| Joseph Gowin (c. 1760–1822) | 4th great-grandfather, if Alex Killion's mother was of this Goins family | Pension file [S35979](https://revwarapps.org/s35979.pdf) | read (transcription) | Bedford, Virginia, 1777; 14th Virginia; Brandywine, Germantown, Monmouth; his mother Annester testifies; died 29 August 1822 | service **documented**; kinship **open** ([D-19](discrepancies.md)) |
+
+**What would move these grades.** Clark's volume, for the pay-list entry as printed and the company it names; Becky's file in full (NARA M804), for the reason her claim was refused; Abel Lanham's original file, with Sarah's 1853 application; the Friedland burial register at the Moravian Archives. Each is listed as a next record in the [hinge ledger](hinges.md#k6).
+
+Context, not evidence about the family: Major James Craig held [Wilmington from January to November 1781](https://www.dncr.nc.gov/blog/2016/11/18/british-forces-leave-wilmington-and-nc-1781); David Fanning's Loyalist command took in [Orange and Chatham from July 1781](https://ncpedia.org/node/13548); Stokes County was [formed from Surry in 1789](https://ncpedia.org/node/4145); Friedland was [organized by the Moravian Church in 1771](https://moravianarchives.org/congregations/friedland-moravian-church/). Becky's "Horse Shoe" matches the 1781 fight at Philip Alston's house, which Fanning's Loyalists attacked; a fight's name does not show a man's side.
