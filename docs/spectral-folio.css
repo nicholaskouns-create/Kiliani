@@ -78,3 +78,7 @@
  body .tablewrap,body .table-scroll {max-width:100%;min-width:0;overflow-x:auto}
  body .tablewrap table {min-width:100%}
 }
+
+@media screen {
+  body:has(>a[style*="position:fixed"][style*="right:12px"][style*="top:12px"]) .sf-imprint{padding-right:max(0px,calc(90px - (100vw - min(1180px,100vw - 36px))/2))}
+}
