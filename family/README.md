@@ -1,6 +1,6 @@
 # The family
 
-Two lines, iron and gold. Both real. Neither descends from a saint.
+Two lines, iron and gold.
 
 > **Volume II — companion to the dossier, not part of it.** *Iron and Gold* has
 > its own subject (genealogy), its own evidence grades (documented / likely /
