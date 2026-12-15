@@ -79,9 +79,7 @@ Used identically everywhere in this directory.
 | [iron-and-gold.txt](iron-and-gold.txt) | The full critical synthesis of both plates, as written |
 | [augsburg-artistic-corpus-source.txt](augsburg-artistic-corpus-source.txt) | The artistic monograph as written; note its interpretive register |
 
-## What the evidence actually supports
-
-Stated plainly, because it is stronger than the version that needed a saint.
+## What the evidence supports
 
 **The maternal line is a craft dynasty.** The Augsburg Kilians were goldsmiths
 who became one of the best-documented engraving houses of early modern Europe.
@@ -120,9 +118,6 @@ What joins the two lines is not medieval continuity. It is the repeated survival
 of technically trained households through confessional upheaval, Atlantic
 migration, Appalachian settlement and industrial reorganisation. Skilled hands
 carrying technique, memory and names across four centuries.
-
-That is a harder and better claim than descent from a saint, and unlike descent
-from a saint, it is true.
 
 
 ## Incoming research narratives — November 2026
