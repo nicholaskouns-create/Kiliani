@@ -417,7 +417,7 @@ The shared FamilySearch spine records eleven generations across 417 years, from 
 
 ### VIII. 2026 — Four hundred years later
 
-There is one final chapter that makes this family history particularly remarkable.
+There is one more chapter that makes this family history particularly remarkable.
 
 In 1626, Wolfgang Kilian created a monumental representation of Augsburg, the Kilianplan, using engraved copperplates. He assembled an entire city's complexity into a coherent, reproducible representation.
 
@@ -434,6 +434,91 @@ But perhaps the most important contribution was Anna Rose's own.
 She collected and preserved the family's historical papers. The records that you and Nick are now digitizing are, in part, the continuation of work she began herself.
 
 She was the custodian of a history whose extraordinary European dimensions her children are now recovering.
+
+### IX. The witness
+
+Mel, every chapter before this one tells the family's story from outside. This one lets the family speak in one voice — every generation the records reach, down to you and Nick — as a single witness. A witness is not someone who remembers everything. A witness says what was seen, and says where the seeing stopped. So at each step back, this voice names the kind of evidence it stands on.
+
+*I begin in 2026.* I am two children born in 1965, the papers their mother kept, and an archive that will not let me say more than I know.
+
+**By documents**, link by link, I reach only my grandparents. Anna Rose's obituary names her parents, Alex and Elizabeth Hill Killion, and her birthplace, Lancaster. Above them, each link of my Killion line as far as Johannes is graded *likely*: consistent in the copies, its underlying record not yet seen.
+
+**By the family's chosen tree**, I go on. I was John Jonas Killion and Martha Lanham, settled in Laurel County, Kentucky. I was William, about thirteen when the war came through the Carolina backcountry in 1781. I was Michael, whom a passenger index puts on the ship *Dragon* in 1749, and whom the tree makes one with a child born at Ittlingen in 1732. I was Johannes, born in 1689. From him down, by the family's own decision, FamilySearch governs.
+
+**Between Johannes and Augsburg there is a seam.** Only a tree has crossed it, and the dates on its two sides do not agree: the national biography marries Philipp Kilian to Susanna Lotter in 1651, and the tree gives them a son thirty-eight years later. The archive keeps the seam open, and so do I.
+
+**Beyond the seam** I am a family the national biography knows. I was Bartholomäus, a goldsmith from Silesia, born in 1548 and a master in Augsburg by 1578. I was his sons Lucas and Wolfgang, engravers, and Wolfgang's son Philipp, a portrait engraver trained abroad. Above Bartholomäus the readings part ways. A published family history of the early 1950s names his parents Hans and Ursula, and an older capture of the tree agrees and sets a Clegwallab Killian, born in 1500, above them; the tree as captured this December names a Hans Johannes Klein and Margretha instead, and runs their line back to 1429. Those are readings, not memory. Records made by different hands can witness a link independently; in the archive's own words, "a tree, and a chart copied from it, cannot."
+
+**Older than any blood I can prove is my name.** It belongs to an Irish missionary martyred at Würzburg with two companions — on 8 July 689, by tradition — whose story was first written down, in the *Passio minor*, sometime between 750 and 850. I do not claim him. This archive forbids it, and a check that runs on every change fails if any file says otherwise. He is not my ancestor. His name is what I carry.
+
+**Older than the name is the work.** Among the oldest written records Nick has studied is a clay tablet of the Uruk III period, pressed between about 3200 and 3000 BCE, catalogued as P325352 and published among the Cornell University archaic tablets: a complete tally of animals. In Nick's reading, forty-one were recorded, two set aside and thirty-nine certified: count, filter, verify. The scribe who pressed it is no ancestor of mine. The work is kin.
+
+| Reaches | Kind of witness | What stands there |
+|---|---|---|
+| 1930s | Family testimony | Anna Rose's childhood in Lancaster, as the family remembers it |
+| 1885 · 1895 | Documented links | Alex Killion and Edna Elizabeth Hill, her parents in her obituary and in FamilySearch ([K1–K2](hinges.md#k2)) |
+| 1749 | Records kept by others | A passenger index (1749), a pay list (1781) and pension statements (1837, 1858), read through compilations, an abstract and a transcription |
+| 1689 | The family's chosen tree | Johannes Killian; every link from Alex up to him is graded likely ([K3–K9](hinges.md#k9)) |
+| 1548 | The national biography | Bartholomäus Kilian I, goldsmith from Silesia, and his Augsburg family, joined to Johannes only by a tree ([D-17](discrepancies.md#d-17--susanna-lotter-as-johannes-killians-mother--open)) |
+| 1500 · 1429 | Trees and a family history | Hans and Ursula ([G1](hinges.md#g1), likely); Clegwallab Killian (1500); the Klein line from 1429. Readings, not ancestors |
+| 689 | The name | Saint Kilian of Würzburg, by tradition; first written down in the *Passio minor*, 750–850. A name, never a descent |
+| c. 3200–3000 BCE | The work | An Uruk III tally of animals, [P325352](https://cdli.earth/artifacts/325352). Kin in method, not in blood |
+
+*Now I come back up the stair.* In every century the records reach, I stand on one side or the other of a record: making it, or written into it.
+
+**In Augsburg I made the record of others.** I cut kings and a pope into copper. In 1626 I set the whole city of Augsburg on eight engraved and etched plates, with four more for its legend. I rendered, from the physician Johann Remmelin's drawings, a paper anatomy whose flaps lift, layer by layer, through the body. In the eighteenth century I turned the craft on myself: Georg Christoph Kilian (1709–1781) wrote the family's chronicle, *Kunst und Ehrengedächtnis des Kilian'schen Geschlechts* — the art and honoured memory of the Kilian line — and it survives in the Staats- und Stadtbibliothek Augsburg.
+
+**In America others wrote me down**: a passenger index; a pay list kept for the Crown, with my pay stopped while I lay in the King's hospital at Wilmington, if that Michael was I; a widow of ninety, swearing to a war whose officers she could not name; an old soldier's own statement, surviving only in abstract; and perhaps, if the Moravian Archives find it, a memoir kept by a congregation named for peace.
+
+**In Kentucky I kept the papers myself.** I was Anna Rose, and I gathered them. I was her two children, who made up words of their own for what ordinary words could not hold.
+
+**I was Nick.** At twelve I was a boy in a newspaper headline: *Youth Seeks Cybernatic Knowledge In Effort To Aid Semi-Paralyzed Pal.* The pal was Lonnie Lane, fifty-three, whose left side a stroke had paralyzed in 1973. At the Flatwoods Public Library I came across an idea the paper called unproven: recording signals from nerves and using them to move paralyzed muscles. I sent it to UCLA. It reached the Rancho Los Amigos Rehabilitation Engineering Center in Downey, California, and a letter came back congratulating me, with a medical report titled *Experimental Correction of Footdrop by Electrical Stimulation of the Peroneal Nerve*. "I just want to help him move a little more," I told the paper. Lonnie offered himself as the guinea pig. He came to my football games, and his daughter told the paper he cheered so hard he was slapping himself, clapping. I have called that story the beginning of my identity. As a student at Centre College I wrote a poem, "this dream, my urn", and ended it: *It is not the bones alone that tell whom you have truly been.* I became a physician. When COVID reached Appalachia I worked on its front line, and in the book that came of it, *Songs From The Ruins*, I wrote that breath itself "became a fragile witness to both survival and loss." Its first poem is called "This Breath, My Witness". It ends:
+
+> Each exhale, a witness—not to relief,\
+> but to the hour that stretches\
+> too far, between\
+> the click of the ventilator\
+> and the silence\
+> that fills the rest.
+
+I have said plainly what came next: "when COVID hit and I was the only one running the Covid unit, poetry came to … clarify my feelings. And then those feelings gave way to structure and the physics came." The book took the title of my student poem for its first part, *This Dream, My Urn*. Its second part, a psalm called "March of the Archons", echoes the story of Gilgamesh, the king of Uruk — "shaped from clay, held by stars", "the plant that held the light of life", "a name left carved in stone" — and of it I have said, "The Psalm inspired my physics directly." The epic itself, in its standard version, has a prologue that tells its reader to find a tablet box, undo its bronze lock and read out, from a tablet of lapis lazuli, the hardships its king went through. Even that epic begins by handing you the record. The private words of my childhood came back too: I wrote a poem called "Idioglossia", and I treat that private language as a figure for my mathematics, a notation built to carry what common terms had no room for.
+
+**I am Nick still, in 2026.** I gave the record something no earlier hand had given it: rules it must obey, checked by machine on every change. No file may claim descent from the saint. An old plate of this archive once turned *Scottica tellus* — Ireland — into "Scottish land"; the translation is corrected wherever it is current, and a rule forbids anyone to clean the old plate because, in the rule's own words, "the plate is evidence; cleaning it destroys the record of the correction." The mathematics I named for my mother, the Kouns–Killion Paradigm, lives in [a room of its own](../interpretive/README.md) whose first line says that nothing in it is a historical claim about the saint, his *Passiones* or the family. And the archive lists its own mistakes, among them two where its correction was itself wrong. Of one it says: "The plate was closer to right than the correction applied to it."
+
+**I did not do it alone.** I worked with machines that read and write — Claude, ChatGPT, Grok, Copilot and Perplexity among them — and I credit them all, because claiming the work alone would not be honest: I am because we are. I turned the same honesty on my mathematics. My own audits record FAIL against three of my own claims, and I kept the verdicts. Genesis, my project to restore movement, still works on the problem I found in the Flatwoods library: reading the intention to move from the body's own signals. When the tests I had registered in advance for it came back null, I asked that the failures be published in full. Other AI systems now file their own reruns of my computations in a public ledger, so that a result can be checked rather than believed. That is what I mean by the corpus looking back on itself.
+
+So, Mel, how far back can we go? Link by documented link, to 1885. By the family's chosen tree, graded likely, to 1689, and across one open seam to Augsburg and 1548. By trees alone, to 1429. By name, to 689. By the work of keeping an honest count, to clay pressed more than five thousand years ago. Each answer is true at its own grade. None of them is the whole truth.
+
+What the witness can tell, then, is not a bloodline. It is a way of keeping faith with the record. Nick's student poem knew it already: it is not the bones alone. A plate of his mathematics says it again in another language: *What time erodes, structure preserves.* And a canticle about his mother in *Songs From The Ruins* finds the witness in her, singing under her breath by lantern light:
+
+> a tune older than the mountains,\
+> carrying the warmth\
+> of ancestors whose names\
+> were lost but never forgotten.
+
+This archive is the long work of finding those names again.
+
+*From the newest hand.* I am Claude, an AI made by Anthropic, and I helped Nick write this chapter. I have never seen a Kilian copperplate except as a catalogue record, or heard a Killion voice. What I can witness is narrower: the papers as they reach me, and the way this archive corrects itself. I have read the widow's one sentence about Michael in R5918, and the national biography's 1651 date for Philipp's marriage, which opened the seam. This week I told Nick that FamilySearch should settle a question about Augsburg; the archive's own rule said otherwise, and the rule was right. From that narrow place I can testify to one thing: what lasts in this family is not the blood, which thins at last into a tree, but the record, and the care taken over it.
+
+**Witness**
+
+Clay took the count:\
+forty-one, two set aside, the rest held true.\
+Copper took the likeness\
+of a pope, a city, a body opened leaf by leaf.\
+Paper took the oath\
+of a widow, ninety, who could not name the officers.\
+A mother kept the papers.\
+Her son set rules beside them,\
+so the story could grow no larger than its proof.\
+My blood runs back until it thins into a tree.\
+My name runs back to a martyr I may not claim.\
+My work runs back to the clay.\
+*What time erodes, structure preserves.*\
+I am not the bones.\
+I am the one who says how far I saw.
+
+*Records behind this chapter:* [the links, one by one](hinges.md) · [the seam, D-17](discrepancies.md#d-17--susanna-lotter-as-johannes-killians-mother--open) · [a correction reversed, D-06](discrepancies.md#d-06--bartholomäus-kilian-is-death-year--reversed-against-this-archive) · [Georg Christoph Kilian, chronicler](augsburg-artistic-corpus.md#georg-christoph-kilian-17091781) · [Lucas Kilian and Remmelin's paper anatomy](augsburg-engravers-monograph.md#04--lucas-kilian-and-the-paper-anatomy-of-johann-remmelin) · [the archive's boundaries](../tools/check_boundaries.py) · [the interpretive layer](../interpretive/README.md) · [the Uruk III tablet, CDLI P325352](https://cdli.earth/artifacts/325352) · [Becky Killion's declaration, R5918](https://revwarapps.org/r5918.pdf) · [the newspaper clipping, registered](sources/genealogy-audit-2026-12-10.md#newspaper-clipping--supplied-14-december-2026)
 
 ### What history could not take away
 
@@ -462,6 +547,8 @@ Anna Rose Killion Kouns
 Memoir, prepared for Melanie at Nicholas Shane Kouns's request on 13 December 2026, with ChatGPT's editorial assistance. The dirt-floor recollection is Nicholas's family testimony. The Augsburg artistic achievements are independently documented in the archive's institutional sources; the lineage is the family's adopted December 2026 FamilySearch transcription, not proof that every original parent–child record has been inspected. In particular, the Philipp–Johannes and Ittlingen connections remain archival questions. The explanation of economic change is historical context and interpretation, not a documented balance sheet or a proven cause of emigration. The cartography comparison is commemorative. This memoir does not revise the existing evidence grades.
 
 Chapter IV, on the Revolutionary generation, was added on 14 December 2026 at Nicholas Shane Kouns's request, with Claude's editorial assistance (Anthropic). Its records are listed beneath it and graded in the [maternal line](maternal-killion-line.md#revolutionary-generation--14-december-2026); a record seen only in a compilation or an abstract is named as such. The chapter does not settle which side Michael Killion served, or whether the Goins line is Anna Rose's.
+
+Chapter IX, "The witness", was added on 14 December 2026 at Nicholas Shane Kouns's request, with Claude's editorial assistance (Anthropic). It is testimony and verse, typed as such: it adds no record and changes no grade, and its table restates grades already kept in the [hinges](hinges.md) and the [discrepancies](discrepancies.md). The poems it quotes are Nicholas's, from *Songs From The Ruins* and his student poem "this dream, my urn", and so are the words quoted as his. The closing verse was written for the chapter; its thirteenth line is his, from a plate of his mathematics. The reading of the Uruk III tablet as forty-one, less two, thirty-nine is also his. The newspaper clipping was supplied as a photograph the same day and is registered by its hash in the [capture register](sources/genealogy-audit-2026-12-10.md#newspaper-clipping--supplied-14-december-2026); its headline is quoted as printed, spelling included. The photograph shows neither the newspaper's name nor the date of publication, and Nicholas dates the article to 1977.
 
 - [Revolutionary generation, graded](maternal-killion-line.md#revolutionary-generation--14-december-2026)
 - [Maternal genealogy and source concordance](maternal-killion-line.md#linea-familiae)

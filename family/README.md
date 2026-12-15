@@ -1,6 +1,6 @@
 # The family
 
-Two lines, iron and gold. Both real. Neither descends from a saint.
+Two lines, iron and gold.
 
 > **Volume II — companion to the dossier, not part of it.** *Iron and Gold* has
 > its own subject (genealogy), its own evidence grades (documented / likely /
@@ -79,9 +79,7 @@ Used identically everywhere in this directory.
 | [iron-and-gold.txt](iron-and-gold.txt) | The full critical synthesis of both plates, as written |
 | [augsburg-artistic-corpus-source.txt](augsburg-artistic-corpus-source.txt) | The artistic monograph as written; note its interpretive register |
 
-## What the evidence actually supports
-
-Stated plainly, because it is stronger than the version that needed a saint.
+## What the evidence supports
 
 **The maternal line is a craft dynasty.** The Augsburg Kilians were goldsmiths
 who became one of the best-documented engraving houses of early modern Europe.
@@ -120,9 +118,6 @@ What joins the two lines is not medieval continuity. It is the repeated survival
 of technically trained households through confessional upheaval, Atlantic
 migration, Appalachian settlement and industrial reorganisation. Skilled hands
 carrying technique, memory and names across four centuries.
-
-That is a harder and better claim than descent from a saint, and unlike descent
-from a saint, it is true.
 
 
 ## Incoming research narratives — November 2026
@@ -178,3 +173,8 @@ Fifteen displayed generations, including Nicholas, are now transcribed from the 
 [Chapter IV of the memoir](reynolds-hill-branch.md#iv-17751789--revolution-in-the-backcountry) · [Web edition](../docs/family.html#revolution-in-the-backcountry) · [The records, graded](maternal-killion-line.md#revolutionary-generation--14-december-2026). A Michael Killion on a Loyalist pay list of 1781 and his daughter-in-law's rejected pension claim of 1858 (R5918), which says father and son served together; Anna Gertraut's 1789 marriage into the Moravian settlement of Friedland; Abel Lanham's pension statement; and Joseph Gowin's pension file (S35979), whose place in the family waits on D-19. Which side Michael served stays open.
 
 The six FamilySearch captures of the same day are transcribed in the [capture register](sources/genealogy-audit-2026-12-10.md#familysearch-captures--14-december-2026), with four new [identifiers](familysearch-ids.md#supplied-captures--14-december-2026); the dates in them open [D-17 to D-20](discrepancies.md) and add to [K3, K6, K9 and L1](hinges.md).
+
+
+## The witness · 14 December 2026
+
+[Chapter IX of the memoir](reynolds-hill-branch.md#ix-the-witness) · [Web edition](../docs/family.html#the-witness). The family speaks as one witness and says, at each step back, what kind of evidence it stands on: documented links to 1885, the family's chosen tree to 1689, the Augsburg family across one open seam to 1548, trees alone to 1429, the name to 689, and the work of keeping an honest count to an Uruk III tablet of about 3200–3000 BCE. It quotes Nicholas's poems from *Songs From The Ruins*, tells the story of his friend Lonnie Lane from the newspaper clipping now in the [capture register](sources/genealogy-audit-2026-12-10.md#newspaper-clipping--supplied-14-december-2026), and records how this archive checks itself. Testimony and verse; it changes no grade, and the clipping adds a newspaper witness at [P1](hinges.md#p1).
