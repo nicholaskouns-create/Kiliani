@@ -333,3 +333,21 @@ Six images supplied by Nicholas on 14 December 2026, visually inspected; SHA-256
 | IMG_7328.jpeg | First Ancestor view: Alex J Killion `G86V-J98` × Edna Eliza[beth] Hill `G86V-5MT`; children Mary `G8V9-LD5` and Watt `LR21-G4F` × Dorothy Ann Sheron `LRCN-YFH`. | `ea8131bf1aba01ab6b93ae52d7d737e155801aaa88115bbbe61ea1c9308b1f01` |
 | IMG_7329.jpeg | First Ancestor view: John Jonas Killion `L66J-QKB` × Martha Lanham `KPWC-VMS`; children Alexander J. (1850–1881) × Sarah Jane Cogle and Daniel Boon (b. 1853). | `849ac9a06a91679a19f92396829245eb7d93142a05c5cf2822475208397f65f4` |
 | IMG_7331.jpeg | First Ancestor view: Bartholom[äus] Kilian `L7F1-1VF` (1548–1583) × Maria Pfeyffelma[nn] `LK44-MNL` (1544–1617); children Wolfgang × Susanna Endriss, Jacob Balt… (b. 1582) and Magnus (b. 1583). | `ba09a57296dbd3326461ae21bfbcad98bb005f03f15a43251bd2f93fd3418317` |
+
+## Newspaper clipping · supplied 14 December 2026
+
+A photograph of a newspaper clipping, supplied by Nicholas on 14 December 2026 and quoted in memoir [Chapter IX](../reynolds-hill-branch.md#ix-the-witness). The original image file is held in the conversation, not uploaded by this commit; the hash identifies the file as received.
+
+| Field | As shown in the photograph |
+|---|---|
+| Headline | Youth Seeks Cybernatic Knowledge In Effort To Aid Semi-Paralyzed Pal (spelling as printed) |
+| Byline | Frank Brown Jr., Regional News Staff |
+| Dateline | Flatwoods |
+| Photograph | Staff photo by Frank Brown Jr., captioned "Best of Friends" |
+| Newspaper and date | Not shown. Nicholas dates the article to 1977. |
+
+What it records: Nicky Kouns, 12, an eighth grader at Russell Middle School, and his friend Lonnie Lane, 53, whose left side had been paralyzed by a stroke in 1973. After reading at the Flatwoods Public Library about recording signals from nerves to move paralyzed muscles, Nicky sent the suggestion to UCLA. It reached the Rancho Los Amigos Rehabilitation Engineering Center in Downey, California, and a letter came back with a report, *Experimental Correction of Footdrop by Electrical Stimulation of the Peroneal Nerve*. The caption names Kouns as a son of Mr. and Mrs. Don Kouns of Russell; this archive enters that as a newspaper witness at [P1](../hinges.md#p1).
+
+| Source | Observed content | SHA-256 |
+|---|---|---|
+| IMG_9657.jpeg (1084 × 1097) | The clipping: headline, article and staff photograph of Nicky Kouns and Lonnie Lane | `5b9b60a843af6719c7a03eaf6c28f61ad3331f7de9db070c24f19a1e1e38798e` |
