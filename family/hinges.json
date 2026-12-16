@@ -134,14 +134,14 @@
             "The 1900 census household of Arthur Killion, with Alex about fifteen, and the years-married figure the census gives beside Arthur's wife.",
             "Franklin M. Goins's 1860 and 1870 census households: a Susan born about 1855 there would make Susan and Pattie sisters."
           ],
-          "stipulation": "Arthur and Susan → Alex is displayed in the FamilySearch line (March 2025 capture)."
+          "familysearch_note": "Arthur and Susan → Alex is displayed in the FamilySearch line (March 2025 capture)."
         },
         {
           "id": "K4",
           "child": "Arthur L. Killion (1848–1920)",
           "parents": "John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham",
           "grade": "likely",
-          "stipulation": "D-14 is settled for Martha Lanham; Scalf's Matilda is kept as a reading.",
+          "familysearch_note": "D-14 is settled for Martha Lanham; Scalf's Matilda is kept as a reading.",
           "evidence": [
             {
               "class": "published family history",
@@ -221,14 +221,14 @@
             "William's 1850 household in Claiborne County.",
             "Y-DNA: a male-line descendant of John J. (through Walter or another son) compared with the project's William baseline (K6)."
           ],
-          "stipulation": "Explicit parent–child connector to John Jonas in the supplied pedigree graph."
+          "familysearch_note": "Explicit parent–child connector to John Jonas in the supplied pedigree graph."
         },
         {
           "id": "K6",
           "child": "William Killion (c. 1768–1850)",
           "parents": "Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816)",
           "grade": "likely",
-          "stipulation": "The FamilySearch pedigree records Johann Killion (1732–1781) and Anne Balschbach (1734–1816) as William's parents.",
+          "familysearch_note": "The FamilySearch pedigree records Johann Killion (1732–1781) and Anne Balschbach (1734–1816) as William's parents.",
           "evidence": [
             {
               "class": "pension file",
@@ -324,7 +324,7 @@
           "child": "Michael Kilian of Pennsylvania and North Carolina",
           "parents": "identity with Johann Michael Kilian, baptised at Ittlingen on 12 September 1732",
           "grade": "likely",
-          "stipulation": "The FamilySearch pedigree records Johann Killion (1732–1781).",
+          "familysearch_note": "The FamilySearch pedigree records Johann Killion (1732–1781).",
           "evidence": [
             {
               "class": "passenger list",
@@ -373,7 +373,7 @@
           "child": "Johann Michael Kilian (bapt. 12 September 1732, Ittlingen)",
           "parents": "Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer)",
           "grade": "likely",
-          "stipulation": "The 12 December capture also displays the Philipp–Johannes connector; the conflicting readings of Johann Michael's mother remain separately recorded.",
+          "familysearch_note": "The 12 December capture also displays the Philipp–Johannes connector; the conflicting readings of Johann Michael's mother remain separately recorded.",
           "evidence": [
             {
               "class": "family tree",
@@ -452,7 +452,7 @@
             "Georg Christoph Kilian's family chronicle, *Kunst und Ehrengedächtnis des Kilian'schen Geschlechts*, Staats- und Stadtbibliothek Augsburg.",
             "Jacob Wilhelm Heckenauer's marriages and his children's baptisms, c. 1685–1700, to place Maria Regina."
           ],
-          "stipulation": "The 12 December capture supplies the relationship in the family's designated tree."
+          "familysearch_note": "The 12 December capture supplies the relationship in the family's designated tree."
         }
       ]
     },
@@ -495,7 +495,7 @@
           "child": "Donald Ray Kouns (1932–2003)",
           "parents": "Edgar Kouns (1902–1967) and Evelyn Alma Unrue (1907–1996)",
           "grade": "likely",
-          "stipulation": "D-00 is settled for Edgar Kouns.",
+          "familysearch_note": "D-00 is settled for Edgar Kouns.",
           "evidence": [
             {
               "class": "family tree",
@@ -523,7 +523,7 @@
           "child": "Edgar Kouns (1902–1967)",
           "parents": "George W. Kouns (1863–1952; the plates give 1939) and Lucy",
           "grade": "likely",
-          "stipulation": "D-15 is settled for 1952.",
+          "familysearch_note": "D-15 is settled for 1952.",
           "evidence": [
             {
               "class": "family tree",
@@ -993,7 +993,7 @@
           "child": "Edna Elizabeth \"Lizzie\" Hill (1895–1973)",
           "parents": "John Patterson Hill (1849–1923) and Ann Elizabeth \"Eliza\" Reynolds (1856–1944)",
           "grade": "likely",
-          "stipulation": "D-01 is settled for Edna Elizabeth Hill.",
+          "familysearch_note": "D-01 is settled for Edna Elizabeth Hill.",
           "evidence": [
             {
               "class": "family papers",
@@ -1319,7 +1319,7 @@
           "child": "Martha Lanham (1817–1869; KPWC-VMS)",
           "parents": "August Abel Lanham (1762–1838; LHLM-7B9) and Sarah Nunn (1784–1860; LCDB-HP1)",
           "grade": "likely",
-          "stipulation": "The supplied FamilySearch pedigree explicitly connects this couple to Martha.",
+          "familysearch_note": "The supplied FamilySearch pedigree explicitly connects this couple to Martha.",
           "evidence": [
             {
               "class": "family tree",
