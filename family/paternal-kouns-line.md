@@ -21,7 +21,7 @@ Labels: **documented** · **likely** · **speculative**. Defined in
 | 8 | **Christian Kouns / Kunz / Coontz** | 1759–1837 | Shenandoah → Greenbrier | **likely** |
 | 9 | **John Lamp Kouns** | c. 1780–1826 *(FamilySearch gives 1780–1851)* | Ohio / Kentucky | **likely**; dates disagree — see [discrepancies.md](discrepancies.md) D-02 |
 | 10 | **Christian Kouns** | 1815–1870 | Kentucky | **likely** |
-| 11 | **George W. Kouns** | 1863–**1952** | Kentucky | **settled under the FamilySearch stipulation** — FamilySearch (L615-BHK) gives **1863–1952**, with wife **Lucy Kouns** (1868–, LYR8-FLT). *Superseded note:* this archive's plates give 1863–1939, thirteen years earlier — the same-name confusion predicted below. See [discrepancies.md](discrepancies.md) D-15 |
+| 11 | **George W. Kouns** | 1863–**1952** | Kentucky | **recorded in FamilySearch** — FamilySearch (L615-BHK) gives **1863–1952**, with wife **Lucy Kouns** (1868–, LYR8-FLT). *Superseded note:* this archive's plates give 1863–1939, thirteen years earlier — the same-name confusion predicted below. See [discrepancies.md](discrepancies.md) D-15 |
 | 12 | **Edgar Kouns** | 1902–1967 | Kentucky | **likely** — derivative but record-linked FamilySearch profile (LCT2-XN4). Wife **Evelyn Alma Unrue (1907–1996, MYPR-BVT)**, daughter of Edward Enoch Unrue (1872–1940, LWW8-276) and Martha Ann Deboard (1878–1952, K8Q1-DBS). This resolves the plate reading "Evelyn Alma / Ann Unrue", which had split one woman's name into two |
 | 13 | **Donald Ray Kouns** | 1932–2003 | Kentucky | **documented** — FamilySearch; confirmed as Anna Rose's husband by her obituary |
 | 14 | **Nicholas Shane Kouns** | 1965– | Danville, Kentucky | **documented** |
@@ -105,7 +105,7 @@ endpoint.** The *Documented* plate has no Joseph Jost, no Georg Heinrich, no
 Balthasar, no John Lamp, no George W. — and it gives Nick's father three
 different years and a different father of his own.
 
-### Settled under the FamilySearch stipulation
+### recorded in FamilySearch
 
 FamilySearch records **Donald Ray Kouns, 1932–2003** (LH8V-CLD), son of **Edgar Kouns**
 (LCT2-XN4) — the line every other plate gives. Under the compiler's stipulation of
