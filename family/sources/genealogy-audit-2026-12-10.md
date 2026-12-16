@@ -351,3 +351,70 @@ What it records: Nicky Kouns, 12, an eighth grader at Russell Middle School, and
 | Source | Observed content | SHA-256 |
 |---|---|---|
 | IMG_9657.jpeg (1084 × 1097) | The clipping: headline, article and staff photograph of Nicky Kouns and Lonnie Lane | `5b9b60a843af6719c7a03eaf6c28f61ad3331f7de9db070c24f19a1e1e38798e` |
+
+
+## Dedicated birth-record investigation · 16 December 2026
+
+Entered for the Anna Rose Killion Kouns Family Archive at the compiler's request. FamilySearch is the family's designated genealogical source. The following is a direct transcription of the published profile as accessed on 16 December, with the record collection references retained for manuscript acquisition.
+
+### Johann Michael Killion · FamilySearch LHBT-FFM
+
+Source: [FamilySearch published profile](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781).
+
+| Field | Recorded data |
+|---|---|
+| Profile ID | LHBT-FFM |
+| Born | 12 September 1732 |
+| Birthplace | Ittlingen, Germany (Heilbronn, Baden-Württemberg in modern location terminology) |
+| Father | Johannes Killian |
+| Mother | Maria Regina Elizabeth Heckenenauer |
+| Wife | Anne Maria Elizabeth Balschbach |
+| Marriage | 1750, Lancaster, Pennsylvania |
+| Death | 1781, Wilmington, New Hanover County, North Carolina |
+| Son | William Killion, 1768–1850 |
+
+The profile reports paternal age 43 and maternal age 39 at Michael's birth, residence at Ittlingen in 1732, and eleven children. The displayed child list records Andrew (1750–1793), Samuel (b. 1750), George (b. 1753), Jacob John Sr (1755–1838), Anna Elizabeth (1756–1815), Ann Elizabeth (1756–1856), Maria Margaret (b. 1758), Johann Dieterich (1759–1816), Henry (b. 1763), William (1768–1850) and Daniel (b. 1775). Names and potentially overlapping entries are preserved as displayed.
+
+Six sources are reported; three visible source titles:
+- Johann Michael Kilian — Germany Births and Baptisms, 1558–1898.
+- Joh Michael Kolan — Germany, Lutheran Baptisms, Marriages, and Burials, 1500–1971.
+- Michael Kilian, in the entry for Maria Margaret Kilian — Pennsylvania, Historical Society of Pennsylvania, Births and Baptisms, 1520–1999.
+
+The public profile was directly inspected; its individual source images were not. Ittlingen Lutheran register K 273 (1665–1811), FamilySearch films 1189132 / 1189133, DGS 102060879 / 102060880, are the inherited acquisition references for 12 September 1732. Preserve as locators, pending image-level confirmation.
+
+### Anne Maria Elizabeth Balschbach
+
+[FamilySearch LHBT-F6D](https://ancestors.familysearch.org/en/LHBT-F6D/anne-maria-elizabeth-balschbach-1734-1820): birth 6 January 1734, Fahrenbach, Mosbach, Baden; marriage to Johann Michael in Lancaster in 1750; death 8 October 1816, Friedland, Stokes County, North Carolina; burial at Friedland Moravian God's Acre, Winston-Salem. Search-index text corroborated the dates and burial; direct profile access returned a browser-support page during recheck. The URL's 1820 suffix differs from the displayed death year. Earlier report of twelve attached sources retained as reported, not independently recounted in this pass.
+
+### American generations and migration
+
+- Anna Rose Killion Kouns: born 25 May 1931, Lancaster, Garrard County, Kentucky; died 19 June 2015; parents Alex and Elizabeth Hill Killion, according to [Caniff Funeral Home obituary](https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068) (search-index text read; live page did not expose full obituary).
+- Alexander (Alex J.) Killion, 1885–1961, is the existing archive's maternal grandfather entry; his parentage requires the original birth or delayed certificate for image-level corroboration. Distinguish from Alexander Killion (1853–1881 in Scalf).
+- Richard Arthur Killion (1848–1920 in family pedigree) is Arthur L. Killion, born 1848, in [Elmer D. Scalf, Chapter XVIII, Killion section (1982)](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). Scalf places Arthur and Walter (1847–1884) in the household of John J. and Matilda before the 1849 Kentucky move.
+- Scalf records John J. Killion (1813–1890), son of William, born in North Carolina, first marriage to Matilda Lanham on 29 May 1846 in Claiborne County, Tennessee. In 1849 John sold property to W. R. Recktor and moved to Laurel County, Kentucky; his brother Andrew went to Whitley County. Second marriage to Sally Hodge on 4 February 1869 in Laurel County.
+- William Killion, born circa 1768 in North Carolina, married there and migrated to Tennessee following the reported 1816 death of his father; Scalf cites Warren County's 1820 census, later Claiborne County residence, and daughter Nancy's appearance in the 1850 census.
+- Scalf reports an intermediate John Killion (1758–1816), husband of Becky Wilborn, son of Michel Killion, with military service for both men. This conflicts with the FamilySearch direct Johann Michael → William link and gives the intermediate John a ten-year age at William's birth. Retain the published alternative for reconciliation, not as an insertion into the designated pedigree.
+- Other recorded differences: North Carolina versus Tennessee for John J.'s birthplace; Arthur L. versus Richard Arthur; Matilda versus Martha Lanham; Elizabeth Hill in obituary versus Edna Elizabeth Hill in tree. No automatic identity changes.
+
+### Comparative surname genetics
+
+[FamilyTreeDNA public Killian surname project results](https://www.familytreedna.com/public/killian_killion?iframe=ydna-results-overview) records a participant with reported paternal ancestry William Killion (c.1768 NC) → John J. Killion (c.1813), displayed haplogroup R-L151 (public row 58; kit 101189). [Project findings, October 2011](https://www.familytreedna.com/groups/killian-killion/about/results) report a marker baseline for descendants of William, attributed birthplace Orange County, NC, confirmed by a descendant of John H. Killian (c.1850 MO). This is a published comparative paternal-line dataset, not a DNA test of Nicholas or Melanie and not a genetic demonstration of the Augsburg link. Full STR arrays remain at the source.
+
+### Lanham collateral branch
+
+Scalf, Chapter XVIII, Lanham section: John Lanham (reported Irish origin) → John Lanham Jr × Mary Dickenson → John Lanham III × Comfort Brown → Abel Lanham × Sarah Nunn → Matilda Lanham × John J. Killion → Arthur. John III's will is dated 22 October 1765, Mecklenburg County, NC. Abel reportedly served in the Revolution, married Jean on 3 December 1777 and Sarah Nunn in September 1812. Matilda is listed among the children of the second marriage. These are published genealogical statements; underlying will and pension records are separate acquisition targets.
+
+### Birth-record acquisition references
+
+| Individual | Target |
+|---|---|
+| Anna Rose Killion | Kentucky statewide birth certificate, 1931; [official request](https://www.chfs.ky.gov/agencies/dph/dehp/vsb/pages/birth-certificates.aspx); [Kentucky Vital Record Indexes](https://www.familysearch.org/en/search/collection/2531527). Earlier reported request fee $10; recheck before ordering. |
+| Alexander Killion | 1885 delayed registration or baptism; [Kentucky Births and Christenings](https://www.familysearch.org/en/search/collection/1674843); [delayed birth index](https://kygenweb.net/allky/collections/birthsdelay/data-delayed-births.html). |
+| Arthur Killion | 1848 Tennessee church or family register; Claiborne County marriage/property records of parents. |
+| John J. Killion | 1813 North Carolina/Tennessee parish or family Bible; marriage 1846 and property 1849. |
+| William Killion | c.1768 North Carolina parish records; federal census Warren County 1820 and Claiborne County household records. |
+| Johann Michael Kilian | Ittlingen baptism, 12 September 1732, K 273 and film locators above. |
+| Johannes Killian | German parish baptism circa 1689 and Augsburg marriage/estate records already inventoried. |
+
+Additional repositories: [Kentucky Department for Libraries and Archives](https://kdla.ky.gov/Archives-and-Reference/Pages/Records-Requests.aspx), [Tennessee State Library and Archives birth resources](https://teva.contentdm.oclc.org/customizations/global/pages/collections/birth/birth.html), US National Archives for Revolutionary service and census records, Moravian Archives for Balschbach–Killion records. Original birth-register images, military files and probate manuscripts were not acquired in this pass. No certificate was ordered.
+
