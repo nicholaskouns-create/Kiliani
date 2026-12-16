@@ -126,7 +126,7 @@ Three supplied modern lineage/artistic-output narratives are indexed in [the sou
 
 ## Expanded family network — 10 December 2026
 
-The [lateral Augsburg workshop and four-grandparent continuity supplement](sources/genealogy-audit-2026-12-10.md#supplement--lateral-augsburg-workshop-and-four-grandparent-continuity) preserves the supplied Kouns, Unrue/Deboard, Killion and Hill/Reynolds branches, the documented engraver siblings and collateral marriages, the Heckenauer lead, competing dates and the archive retrieval targets. The existing FamilySearch stipulation remains distinct from independent documentary closure. The [family web page](../docs/family.html#lateral-workshop) presents the same expanded network.
+The [lateral Augsburg workshop and four-grandparent continuity supplement](sources/genealogy-audit-2026-12-10.md#supplement--lateral-augsburg-workshop-and-four-grandparent-continuity) preserves the supplied Kouns, Unrue/Deboard, Killion and Hill/Reynolds branches, the documented engraver siblings and collateral marriages, the Heckenauer lead, competing dates and the archive retrieval targets. The December 2026 FamilySearch genealogy supplies the family relationships; the supplementary records expand their historical context. The [family web page](../docs/family.html#lateral-workshop) presents the same expanded network.
 
 ## Dahn–Alsace genetic reconstruction
 
