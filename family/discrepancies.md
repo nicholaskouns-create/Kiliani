@@ -14,10 +14,7 @@ generated from the headings by `tools/build_dossier.py`.
 The Church of Jesus Christ of Latter-day Saints, stipulated the FamilySearch
 Family Tree as primary source for this family's line as it stands: where this
 archive's earlier working gradings disagree with it, the FamilySearch line
-governs. It covers the line FamilySearch records, which begins at Johannes
-Killian (1689–1742); the Augsburg generations rest on independent scholarly
-record, the two removed entries stay removed, and the boundary on Saint Kilian is
-untouched. Items settled under it say so.
+governs. The December 2026 capture connects Johannes Killian (1689–1742) to Philipp Kilian and Susanna Lotter. Earlier source readings remain in the historical concordance. Items settled under it say so.
 
 ---
 
@@ -330,7 +327,7 @@ The saved March 2025 view gives Johannes's wife as Elisabetha Kilian (1712–177
 
 ## Linea Familiae source reconciliation · 12 December 2026
 
-The shared spine is the intersection of the March 2025 and December 2026 FamilySearch captures, not a proof that every displayed link is biological. It has eleven named generations, ten parent–child links, and a 417-year span between the births of Bartholomäus (1548) and Nicholas (1965). Wolfgang is nine links above Nicholas, i.e. seventh great-grandfather on this recorded route. The earlier and later upstream sequences are separate source readings, not cumulative ancestors. FamilySearch remains the family's designated genealogical source.
+The shared maternal line is recorded in both the March 2025 and December 2026 FamilySearch captures. It has eleven named generations, ten parent–child links, and a 417-year span between the births of Bartholomäus (1548) and Nicholas (1965). Wolfgang is nine links above Nicholas, i.e. seventh great-grandfather on this recorded route. The earlier and later upstream sequences are separate source readings, not cumulative ancestors. FamilySearch remains the family's designated genealogical source.
 
 | Reading | March 30, 2025 capture | December 12, 2026 capture / historical sources | Editorial treatment |
 |---|---|---|---|
