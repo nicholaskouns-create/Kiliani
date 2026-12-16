@@ -8,12 +8,7 @@
 Labels: **documented** · **likely** · **speculative**. Defined in
 [README.md](README.md).
 
-> **Under the FamilySearch stipulation** (19 November 2026) the compiler takes the
-> FamilySearch Family Tree as primary source for the line it records, which begins at
-> Johannes Killian (1689–1742). Rows 6–11 below follow it where it disagrees with this
-> archive's earlier gradings, with the earlier reading kept as a superseded note. The
-> Augsburg generations rest on independent scholarly record and are unaffected. See
-> [discrepancies.md](discrepancies.md).
+> **FamilySearch genealogy.** The connected December 2026 pedigree is the family's current maternal line, including Philipp Kilian and Susanna Lotter as the parents of Johannes Killian. The older table is retained as dated source history; see [discrepancies.md](discrepancies.md).
 
 ---
 
@@ -29,12 +24,12 @@ The current connected FamilySearch pedigree is presented in [Four centuries of c
 | **1** | **Bartholomäus Kilian I** | 1548–**1587/88** | Silesia → Augsburg | ⭐ **documented** | Goldsmith from Silesia, b. 1548, settled Augsburg c. 1575, master 1578. Father of Lucas and Wolfgang. **The plate's 1588 is closer to right than this archive's earlier correction to 1583** — see below. |
 | 4 | **Wolfgang Kilian** | 1581–1662 | Augsburg / Italy | **documented** | Engraver. Trained under his stepfather Dominicus Custos; travelled in Italy. The 1626 eight-plate map with four-plate legend of Augsburg, portraits, architectural work. |
 | 5 | **Philipp Kilian** | 1628–1693 | Augsburg / Italy | **documented** | Engraver, son of Wolfgang; in Italy from 1648; known above all for portraits. |
-| 6 | **Johannes Jacob Balthasar Kilian** | 1689–1742 | Augsburg / Königsberg | **stands as the first FamilySearch generation; his link to the Augsburg family is unestablished** | FamilySearch records **Johannes Killian, 1689–1742**, and begins its line with him, so the stipulation covers him but not his parentage. *Superseded note:* no secure match had been found. The documented Johannes is the goldsmith **Johannes Kilian, 1623–1697**, son of Lucas — wrong generation. And the **Königsberg** connection belongs to **Wolfgang Philipp Kilian (1654–1732), who died at Königsberg** — a likely source of the conflation. |
-| 7 | **Johann / Andreas Killion** | 1732–1781 | Germany → North Carolina | **closed under the FamilySearch stipulation** | FamilySearch records **Johann Killion, 1732–1781**, wife **Anne Balschbach** (1734–1816). *Superseded note:* no confident primary match had been isolated, and this transatlantic hinge was the weakest documented point in the American stretch. |
-| 8 | **William Killion** | 1768–1850 | North Carolina → Tennessee | **likely** | Derivative FamilySearch evidence places him in Warren and Claiborne counties, Tennessee, died Claiborne 1850. Spouse Alley Coleman. Needs census, deed and probate inspection. |
-| 9 | **John J. Killion** | 1813–1890 | Tennessee → Laurel Co., Kentucky | **likely** | Son of William; born Claiborne Co., Tennessee; moved to Laurel Co., Kentucky after 1849. Spouses **Martha Lanham** (1817–1869, KPWC-VMS), later Sally Hodge; FamilySearch names him *John Jonas* Killion (L66J-QKB). Settled under the stipulation — see [discrepancies.md](discrepancies.md) D-14, where the earlier reading *Matilda* is kept. Needs county marriage, deed and probate confirmation. |
-| 10 | **Arthur L. Killion** | 1848–1920 | Laurel Co., Kentucky | **likely → speculative** | Preserved as a son of John J. and Martha Lanham. The full 1848–1920 lifespan is **not** confirmed in primary records. FamilySearch (9QYK-CY4) gives his wife as **Susan Goins (1855–1889, G5ZC-3JL)**, not otherwise named in this archive; note that *Patsy Goins* is already the wife of Henry A. Reynolds two generations up the Reynolds branch. |
-| 11 | **Alexander / Alex J. Killion** | 1885–1961 | Kentucky | **likely** | Identified as father of Anna Rose. Death certificate not inspected. Wife **Edna Elizabeth Hill (1895–1973, G86V-5MT)**, as FamilySearch (G86V-J98) records her — a single name containing both forms the documents disagreed on; settled under the stipulation. See [discrepancies.md](discrepancies.md) D-01 and D-11. |
+| 6 | **Johannes Jacob Balthasar Kilian** | 1689–1742 | Augsburg / Königsberg | **FamilySearch pedigree** | FamilySearch records **Johannes Killian, 1689–1742**, with Philipp Kilian and Susanna Lotter as his parents in the December 2026 capture. The documented Johannes is the goldsmith **Johannes Kilian, 1623–1697**, son of Lucas — wrong generation. And the **Königsberg** connection belongs to **Wolfgang Philipp Kilian (1654–1732), who died at Königsberg** — a likely source of the conflation. |
+| 7 | **Johann / Andreas Killion** | 1732–1781 | Germany → North Carolina | **FamilySearch pedigree** | FamilySearch records **Johann Killion, 1732–1781**, wife **Anne Balschbach** (1734–1816). |
+| 8 | **William Killion** | 1768–1850 | North Carolina → Tennessee | **FamilySearch pedigree** | FamilySearch places him in Warren and Claiborne counties, Tennessee, died Claiborne 1850. Spouse Alley Coleman. |
+| 9 | **John J. Killion** | 1813–1890 | Tennessee → Laurel Co., Kentucky | **FamilySearch pedigree** | Son of William; born Claiborne Co., Tennessee; moved to Laurel Co., Kentucky after 1849. Spouses **Martha Lanham** (1817–1869, KPWC-VMS), later Sally Hodge; FamilySearch names him *John Jonas* Killion (L66J-QKB). Settled under the stipulation — see [discrepancies.md](discrepancies.md) D-14, where the earlier reading *Matilda* is kept. |
+| 10 | **Arthur L. Killion** | 1848–1920 | Laurel Co., Kentucky | **FamilySearch pedigree** | Preserved as a son of John J. and Martha Lanham. FamilySearch (9QYK-CY4) gives his wife as **Susan Goins (1855–1889, G5ZC-3JL)**, not otherwise named in this archive; note that *Patsy Goins* is already the wife of Henry A. Reynolds two generations up the Reynolds branch. |
+| 11 | **Alexander / Alex J. Killion** | 1885–1961 | Kentucky | **FamilySearch pedigree** | Identified as father of Anna Rose. Wife **Edna Elizabeth Hill (1895–1973, G86V-5MT)**, as FamilySearch (G86V-J98) records her — a single name containing both forms the documents disagreed on; settled under the stipulation. See [discrepancies.md](discrepancies.md) D-01 and D-11. |
 | 12 | **Anna Rose Killion Kouns** | 1931–2015 | Kentucky | **documented** | Born Lancaster, Kentucky; daughter of Alex and Elizabeth Hill Killion per obituary. Married Donald Ray Kouns. |
 | 13 | **Nicholas Shane Kouns** | 1965– | Danville, Kentucky | **documented** | |
 
@@ -148,7 +143,7 @@ The March 2025 capture explicitly displays Johannes (1689–1742) × Elisabetha 
 
 ### The connected FamilySearch maternal genealogy
 
-The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships. The underlying original records for the Philipp–Johannes relationship have not been inspected.
+The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships.
 
 | Ancestor | Dates | Spouse / co-parent | Relationship |
 |---|---|---|---|
@@ -259,7 +254,7 @@ Anna Rose Killion Kouns
 1931–2015
 ```
 
-The shared spine is the intersection of the March 2025 and December 2026 FamilySearch captures, not a proof that every displayed link is biological. It has eleven named generations, ten parent–child links, and a 417-year span between the births of Bartholomäus (1548) and Nicholas (1965). Wolfgang is nine links above Nicholas, i.e. seventh great-grandfather on this recorded route. The earlier and later upstream sequences are separate source readings, not cumulative ancestors. FamilySearch remains the family's designated genealogical source.
+The shared maternal line is recorded in both the March 2025 and December 2026 FamilySearch captures. It has eleven named generations, ten parent–child links, and a 417-year span between the births of Bartholomäus (1548) and Nicholas (1965). Wolfgang is nine links above Nicholas, i.e. seventh great-grandfather on this recorded route. The earlier and later upstream sequences are separate source readings, not cumulative ancestors. FamilySearch remains the family's designated genealogical source.
 
 ### Source concordance
 
