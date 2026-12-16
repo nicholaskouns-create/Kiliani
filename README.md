@@ -161,7 +161,7 @@ away. The standing ones are:
 Emmerich's page range (confirmed); the earliest witness (Vienna ÖNB 552);
 "St Clegwallabog Killian" (fiction). Hans Kilian was reinstated as a published candidate on 11 December 2026; see [Augsburg pedigree](family/maternal-killion-line.md#augsburg-pedigree-reopened--11-december-2026).
 
-**Settled in November 2026 under the compiler's FamilySearch stipulation:** the
+**Settled in November 2026 under the family's FamilySearch genealogy:** the
 paternal line (Edgar Kouns → Donald Ray Kouns, 1932–2003), George W. Kouns
 (1863–1952), Martha Lanham, Edna Elizabeth Hill and the Atlantic hinge. The
 earlier readings are kept as superseded notes in
