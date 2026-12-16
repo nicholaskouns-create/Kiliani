@@ -35,3 +35,7 @@ The project establishes a source-linked annotated Latin–English translation of
 - [Research report](../../scholarship/research-report.md), [bibliography](../../scholarship/bibliography.md), [repository evidence classes](../../STATUS.md)
 
 This directory is additive. It does not replace the existing textual corpus or claim Vatican endorsement. Personal identity documents, credentials, private correspondence, references, restricted images and family records belong in a privately transmitted application, not this public repository.
+
+### Connected dynastic-memory research
+
+[Dynastic Memory and Relational Invariance](../dynastic-memory.html) adds BAV Reg. lat. 637, ff. 80v–81r (sixteenth-century copy of the medieval genealogy), to the research targets. See the [artefact register](../assets/dynastic-memory.json) for its earlier St Petersburg witness and comparative sources. High-resolution publication permissions remain subject to the holding libraries.

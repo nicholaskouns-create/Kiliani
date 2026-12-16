@@ -103,6 +103,7 @@ where no author was recorded, it says that too.
 | `scholarship/citation-concordance.csv` | E4 | **Master data**: how each of the report's 109 chat-export markers was resolved, with basis and confidence. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `scholarship/citation-concordance.md` | E4 | Generated from citation-concordance.csv. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `scholarship/web-survey-2026-10.md` | E5 | Index of the October 2026 research pass: what it resolved, added, and could not do. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `scholarship/dynastic-memory.md` | E5 | Research seed: Hedenid patronage, Kilian cult, dynastic memory and source register. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
 
 ### Volume I · Saints
 
@@ -155,6 +156,8 @@ where no author was recorded, it says that too.
 |---|---|---|---|---|
 | `interpretive/README.md` | E4 | States that nothing in the directory is a historical claim; lists every path moved here in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `interpretive/kkp-factual-monograph.pdf` | **E7** | Mathematics. Not hagiography. Not evidence for anything in `texts/` or `family/`. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `interpretive/dynastic-memory.md` | E7 | Relational invariance model for historical graphs; interpretive, not historical evidence. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
+| `interpretive/quantum-theology/validate.py` | tool | Existing Quantum Theology validation script; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `interpretive/e47/**` (33 files) | **E7** | E₄₇ / KKP-R mathematics filed elsewhere between 6 and 29 Nov 2026, moved here in version 1.0 with relative paths unchanged. Not evidence for anything in the dossier. | | |
 
 ### Devotional instruments
@@ -181,8 +184,10 @@ where no author was recorded, it says that too.
 | `docs/vatican.html` | site | Vatican manuscript gallery, seven original captures, offline reader, and 23 linked full-size folios across four codices. | N. S. Kouns (archive) / ChatGPT (implementation) | 2026-12-10 |
 | `docs/genetic-recursion.html` | site | Interpretive exhibition: the 1626 Kilianplan and 2026 Mathematical City, with family source links and Anna Rose dedication. | N. S. Kouns / ChatGPT (implementation) | 2026-12-12 |
 | `docs/spectral-folio.css` | site | Spectral Folio typography, paper palette and responsive layout for the dossier. | OpenAI Codex | 2026-12-13 |
+| `docs/dynastic-memory.html` | site | Research article, searchable artefact register and Spectral Folio metadata. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
+| `docs/quantum-theology.html` | site | Existing Quantum Theology page; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (49 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (53 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -206,7 +211,7 @@ where no author was recorded, it says that too.
 | `.github/workflows/share-metadata-once.yml` | tool | One-off workflow for page share metadata. |  | 2026-12-10 |
 | `scripts/share_metadata.py` | tool | Helper for page share-card and favicon metadata. |  | 2026-12-10 |
 
-*220 files; every one is listed above, individually or under a pattern.*
+*229 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

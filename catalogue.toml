@@ -945,3 +945,46 @@ status = "Spectral Folio typography, paper palette and responsive layout for the
 hands = "OpenAI Codex"
 added = "2026-12-13"
 commit = "9a11ac3"
+
+[[file]]
+path = "scholarship/dynastic-memory.md"
+section = "Volume I · Scholarship"
+class = "E5"
+status = "Research seed: Hedenid patronage, Kilian cult, dynastic memory and source register."
+hands = "N. S. Kouns; ChatGPT (catalogue deposit)"
+added = "2026-12-15"
+commit = "—"
+
+[[file]]
+path = "interpretive/dynastic-memory.md"
+section = "Interpretive layer"
+class = "E7"
+status = "Relational invariance model for historical graphs; interpretive, not historical evidence."
+hands = "N. S. Kouns; ChatGPT (catalogue deposit)"
+added = "2026-12-15"
+commit = "—"
+
+[[file]]
+path = "docs/dynastic-memory.html"
+section = "Site"
+class = "site"
+status = "Research article, searchable artefact register and Spectral Folio metadata."
+hands = "N. S. Kouns; ChatGPT (catalogue deposit)"
+added = "2026-12-15"
+commit = "—"
+
+[[file]]
+path = "docs/quantum-theology.html"
+section = "Site"
+class = "site"
+status = "Existing Quantum Theology page; catalogue coverage restored."
+hands = "Existing file; original attribution not reaudited"
+commit = "—"
+
+[[file]]
+path = "interpretive/quantum-theology/validate.py"
+section = "Interpretive layer"
+class = "tool"
+status = "Existing Quantum Theology validation script; catalogue coverage restored."
+hands = "Existing file; original attribution not reaudited"
+commit = "—"
