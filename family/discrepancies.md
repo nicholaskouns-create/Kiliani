@@ -10,19 +10,18 @@ is the current one; where an item was settled, the earlier reading follows it as
 a superseded note rather than being deleted. The scorecard at the end is
 generated from the headings by `tools/build_dossier.py`.
 
-**The FamilySearch stipulation.** On 19 November 2026 the compiler, a member of
-The Church of Jesus Christ of Latter-day Saints, stipulated the FamilySearch
-Family Tree as primary source for this family's line as it stands: where this
+**the FamilySearch genealogy.** On 19 November 2026 the compiler, a member of
+The Church of Jesus Christ of Latter-day Saints, identified the FamilySearch
+Family Tree as the genealogical source for this family's line as it stands: where this
 archive's earlier working gradings disagree with it, the FamilySearch line
 governs. The December 2026 capture connects Johannes Killian (1689–1742) to Philipp Kilian and Susanna Lotter. Earlier source readings remain in the historical concordance. Items settled under it say so.
 
 ---
 
-## D-00 · Two incompatible paternal lines — settled under the stipulation
+## D-00 · Two incompatible paternal lines — recorded in FamilySearch
 
 FamilySearch records **Donald Ray Kouns, 1932–2003** (`LH8V-CLD`), son of
-**Edgar Kouns** (`LCT2-XN4`) — the line every plate but one gives. Under the
-stipulation that line governs. The *Documented Family Tree* plate stays in
+**Edgar Kouns** (`LCT2-XN4`) — the line every plate but one gives. That is the recorded family line. The *Documented Family Tree* plate stays in
 [plates/](plates/) as issued, its line superseded. Donald Ray Kouns's death
 certificate remains the document that would confirm the point independently of
 FamilySearch.
@@ -37,7 +36,7 @@ endpoint.
 
 Full treatment: [paternal-kouns-line.md](paternal-kouns-line.md).
 
-## D-01 · Alexander Killion's wife — settled under the stipulation
+## D-01 · Alexander Killion's wife — recorded in FamilySearch
 
 **Edna Elizabeth Hill, 1895–1973** (`G86V-5MT`), married to Alex Killion
 (`G86V-J98`): one name that holds both forms the documents disagreed on. The
@@ -49,7 +48,7 @@ was Elizabeth "Lizzie" Hill (17 Aug 1895 – 20 Dec 1973), married 8 June 1910,
 and that "Edna E. Hill" was a transcription slip — the given name of *Edna Alice
 Reynolds* (1861–1956), Lizzie's great-aunt, migrating one generation down onto
 Lizzie's box in one plate. The November FamilySearch capture re-opened that
-explanation, and the stipulation closed the question in FamilySearch's favour.
+explanation, and the FamilySearch genealogy records Edna Elizabeth Hill.
 Her death certificate, the Lancaster Cemetery record or the 1910 marriage return
 would still confirm it from a record of the time.
 
@@ -64,7 +63,7 @@ Detail: [reynolds-hill-branch.md](reynolds-hill-branch.md).
 | [Kouns family genealogy of Lawrence County, Ohio](https://lawrencecountyohio.com/pioneers/kouns-family/) (S. M. Kouns, M. Hostetler and others) | aged 70 in the 1850 Boone County, Indiana, census as it transcribes it; d. **10 June 1851** by a probate voucher, 18 June 1851 by a Rosston Cemetery entry, both cited |
 
 A twenty-five-year gap. The November 2026 capture of the FamilySearch tree did
-not reach this generation, so the stipulation has no captured reading to apply.
+not reach this generation, so that capture does not include this generation.
 The Lawrence County transcription of the 1850 household would rule out 1826
 once the image is seen; it does not fix the day in June 1851. **To settle:** the
 1850 census image and the Boone County probate file, whose list of heirs also
@@ -161,7 +160,7 @@ The maternal plate terminates in **Nicholas "Nick" Kouns**, the paternal in
 Kept because it is a small instance of what the archive is about: one person held
 by two lines, under two versions of a name.
 
-## D-11 · Alex Killion's dates — settled under the stipulation
+## D-11 · Alex Killion's dates — recorded in FamilySearch
 
 **1885–1961**, as FamilySearch records him (`G86V-J98`). The plates' readings
 divide as 1885–1961, **27 Sept 1848** – 5 Jan 1961, 1884–1961 and 1884–1961. The
@@ -202,7 +201,7 @@ and the original attribution in the research report was right.
 
 Detail: [../cult/worldwide.md](../cult/worldwide.md).
 
-## D-14 · Matilda or Martha Lanham — settled under the stipulation
+## D-14 · Matilda or Martha Lanham — recorded in FamilySearch
 
 **Martha Lanham, 1817–1869** (`KPWC-VMS`), wife of John Jonas Killion
 (`L66J-QKB`, 1813–1890) and mother of Arthur L. Killion.
@@ -211,7 +210,7 @@ Detail: [../cult/worldwide.md](../cult/worldwide.md).
 Gold*, gives **Matilda** Lanham. Both sources are derivative; the Claiborne or
 Laurel County marriage record would confirm the name from a record of the time.
 
-## D-15 · George W. Kouns's death year — settled under the stipulation
+## D-15 · George W. Kouns's death year — recorded in FamilySearch
 
 **1863–1952** (`L615-BHK`), with wife **Lucy Kouns** (1868–, `LYR8-FLT`), whom no
 plate here names.
@@ -255,9 +254,7 @@ and his son Caspar in 1500; Anna Roth in 1530 and her daughter Ursula Conrad in
 
 **Philipp Endres, goldsmith, and Susanne Müller**, as
 [NDB](https://www.deutsche-biographie.de/sfz40945.html) names the parents of the
-Susanne who married Wolfgang Kilian at Augsburg on 31 January 1611. The stipulation
-covers the line FamilySearch records from Johannes down; the Augsburg generations
-rest on the scholarly record, as D-06 does for Bartholomäus I's death year.
+Susanne who married Wolfgang Kilian at Augsburg on 31 January 1611. The December 2026 FamilySearch pedigree includes the Augsburg generations, alongside the scholarly record.
 
 *FamilySearch reading, kept.* The 12 and 14 December captures (IMG_7251, IMG_7320)
 give **Jerg Conrad Endriss (1535–1610) and Margarette Shad (b. 1535)**, which would
@@ -298,7 +295,7 @@ parentage, is the likelier error. The 1742 marriage record would bound it.
 | Status | Items |
 |---|---|
 | open | D-02, D-12, D-17, D-19, D-20 |
-| settled under the stipulation | D-00, D-01, D-11, D-14, D-15 |
+| recorded in FamilySearch | D-00, D-01, D-11, D-14, D-15 |
 | resolved | D-03, D-04, D-05, D-09, D-16, D-18 |
 | partly resolved | D-08 |
 | reversed against this archive | D-06, D-13 |
