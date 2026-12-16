@@ -165,8 +165,8 @@ def build():
 
     # legend
     lx, ly = M, 322
-    track(d, (lx, ly), "CONFIDENCE  ·  THE FAMILYSEARCH LINE IS STIPULATED PRIMARY BY THE COMPILER, A MEMBER OF THE CHURCH", mono(20, True), MUTED, sp=2.4)
-    items = [(INK, "validated — FamilySearch, stipulated"), (INK, "documented — scholarly record"),
+    track(d, (lx, ly), "SOURCES  ·  FAMILYSEARCH AND THE FAMILY ARCHIVE", mono(20, True), MUTED, sp=2.4)
+    items = [(INK, "FamilySearch genealogy"), (INK, "documented — scholarly record"),
              (RULE_STRONG, "likely"), (OPEN, "speculative"),
              (SIGLUM, "removed — kept struck through")]
     x = lx
@@ -179,8 +179,8 @@ def build():
     nf = lit_i(25)
     d.text((M, ly + 84), "A filled mark denotes an entry validated through FamilySearch; "
            "where an identifier was captured it stands in place of the label.", font=nf, fill=MUTED)
-    d.text((M, ly + 114), "The Augsburg generations rest on independent scholarly record, "
-           "not on the stipulation. The removed entries stay removed.", font=nf, fill=MUTED)
+    d.text((M, ly + 114), "Augsburg generations also appear in the scholarly record. "
+           "Earlier source readings are retained in the archive.", font=nf, fill=MUTED)
 
     ymat = column(d, M, MATERNAL, "Maternal — Kilian / Killion",
                   "Augsburg goldsmiths and engravers, into Appalachia")
@@ -240,7 +240,7 @@ def build():
     d.line([(M, fy - 34), (W - M, fy - 34)], fill=RULE, width=1)
     ff = mono(22)
     d.text((M, fy), "nicholaskouns-create.github.io/Kiliani/family.html", font=ff, fill=MUTED)
-    t = "Revised 18 November 2026 · FamilySearch line stipulated primary · family/familysearch-ids.md"
+    t = "Revised 18 November 2026 · FamilySearch genealogy · family/familysearch-ids.md"
     d.text((W - M - d.textlength(t, font=ff), fy), t, font=ff, fill=MUTED)
 
     out = pathlib.Path("family/plates/killion-kouns-full-tree.png")
