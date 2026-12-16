@@ -251,7 +251,7 @@ def build_scorecard() -> None:
     ids = [i for i, _, _ in items]
     if len(ids) != len(set(ids)):
         PROBLEMS.append("family/discrepancies.md: a D-xx ID is used twice")
-    order = ["open", "settled under the stipulation", "resolved", "partly resolved",
+    order = ["open", "recorded in FamilySearch", "resolved", "partly resolved",
              "reversed against this archive", "not an error"]
     groups: dict[str, list[str]] = {}
     for i, title, status in items:
@@ -308,9 +308,8 @@ def build_hinges() -> None:
         "",
         f"Compiled {d['compiled']} · {d['hands']}. It sits beside the "
         "[10 December audit](sources/genealogy-audit-2026-12-10.md) and the "
-        "[discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the "
-        "stipulated tree appears at each link as one witness among the others, and where the "
-        "stipulation settles a link, the link says so.",
+        "[discrepancies](discrepancies.md). The FamilySearch genealogy presents the family "
+        "pedigree; the ledger records additional historical witnesses and dated source comparisons.",
         "",
         f"**{len(hinges)} links:** {tally}. For {len(certificates)} of them "
         f"({', '.join(certificates)}), the first record to seek is the child's death certificate.",
@@ -347,7 +346,7 @@ def build_hinges() -> None:
                     f"### {h['id']} · {h['child']} ← {h['parents']}", ""]
             grade = f"**{h['grade']}**"
             if h.get("stipulation"):
-                grade += f" · *Under the FamilySearch stipulation:* {h['stipulation']}"
+                grade += f" · *FamilySearch genealogy:* {h['stipulation']}"
             out += [grade, ""]
             for e in h["evidence"]:
                 rec = f"[{e['record']}]({e['url']})" if e.get("url") else e["record"]
