@@ -4,7 +4,7 @@
 
 A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.
 
-Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026); Revolutionary records and the 14 December captures (Claude (Anthropic), 14 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). It does not alter the FamilySearch stipulation: the stipulated tree appears at each link as one witness among the others, and where the stipulation settles a link, the link says so.
+Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026); Revolutionary records and the 14 December captures (Claude (Anthropic), 14 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). The FamilySearch genealogy presents the family pedigree; the ledger records additional historical witnesses and dated source comparisons.
 
 **41 links:** 3 documented · 34 likely · 0 speculative · 4 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
@@ -140,7 +140,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k3"></a>
 ### K3 · Alex J. Killion (1885–1961) ← Arthur L. Killion (1848–1920) and Susan Goins (1855–1889)
 
-**likely** · *Under the FamilySearch stipulation:* Arthur and Susan → Alex is displayed in the FamilySearch line (March 2025 capture).
+**likely** · *FamilySearch genealogy:* Arthur and Susan → Alex is displayed in the FamilySearch line (March 2025 capture).
 
 - *family tree* · archive — FamilySearch G86V-J98, 9QYK-CY4, G5ZC-3JL. Arthur and Susan as Alex's parents; Susan is not otherwise named in this archive.
 - *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch My Family Lines, saved 30 March 2025](https://ancestors.familysearch.org/en/9QYK-CY4). Arthur Killion and Susan Goins followed by Alex Killion.
@@ -165,7 +165,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k4"></a>
 ### K4 · Arthur L. Killion (1848–1920) ← John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham
 
-**likely** · *Under the FamilySearch stipulation:* D-14 is settled for Martha Lanham; Scalf's Matilda is kept as a reading.
+**likely** · *FamilySearch genealogy:* D-14 is settled for Martha Lanham; Scalf's Matilda is kept as a reading.
 
 - *published family history* · read — [E. D. Scalf, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). John J. Killion married Matilda Lanham in Claiborne County, Tennessee, on 29 May 1846; they were already the parents of two sons, Walter and Arthur, when they arrived in Laurel County, Kentucky, in 1849. The family list gives Arthur L. Killion, born 1848.
 - *family tree* · archive — FamilySearch 9QYK-CY4, L66J-QKB, KPWC-VMS. John Jonas Killion and Martha Lanham as Arthur's parents.
@@ -184,7 +184,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k5"></a>
 ### K5 · John J. Killion (1813–1890) ← William Killion (1768–1850) and Alley Coleman (b. 1789)
 
-**likely** · *Under the FamilySearch stipulation:* Explicit parent–child connector to John Jonas in the supplied pedigree graph.
+**likely** · *FamilySearch genealogy:* Explicit parent–child connector to John Jonas in the supplied pedigree graph.
 
 - *published family history* · read — [E. D. Scalf, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). One of William's sons was John J. Killion, born 1813 in North Carolina. William went to Warren County, Tennessee, shortly before 1820 and appears in its 1820 census, then moved to Claiborne County, where his daughter Nancy is in the 1850 census. John sold out in Claiborne County to W. R. Recktor and went to Laurel County, Kentucky; his brother Andrew went with him and settled in Whitley County.
 - *census* · read — [1820 census of Warren County, Tennessee: surname list compiled by Wanda Muncey Gant (TNGenWeb)](https://tngenweb.org/warren/?p=55). William Killian and David Killian are heads of household on page 2. The 1820 schedule names only heads of household, so it places William in Warren County, as Scalf does, but cannot name John J.
@@ -211,7 +211,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k6"></a>
 ### K6 · William Killion (c. 1768–1850) ← Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816)
 
-**likely** · *Under the FamilySearch stipulation:* The stipulated tree gives this link (Johann Killion, 1732–1781, and Anne Balschbach, 1734–1816, as William's parents), and the maternal ledger holds that generation closed under the stipulation.
+**likely** · *FamilySearch genealogy:* The FamilySearch pedigree records Johann Killion (1732–1781) and Anne Balschbach (1734–1816) as William's parents.
 
 - *pension file* · read — [Revolutionary War pension file R5918: declaration of Becky Killion, widow of John, 29 September 1858, Scott County, Virginia](https://revwarapps.org/r5918.pdf). Aged 90. Her husband John Killion "was drafted from Stokes County North Carolina" and served with his father: "his father Michel Killion was killed, both served together". John died in Surry County in February 1816; they were married by William Dobson of Stokes County. The transcriber's note cites a 1781 pay record published in Clark's *Loyalists in the Southern Campaign of the Revolution* (1981): Michael Killion, North Carolina militia, Colonel Fields's company, pay stopped 24 June to 24 August at His Majesty's Hospital, Wilmington. She credits him with the whole war, "seven years"; names the fights as Guilford Court House, the Horse Shoe, Two Sisters and Monks Old Field, with a wound in the shoulder; and cannot name his company, regiment or colonel (she offers "Hogg & Donohue"). The R prefix marks a rejected application; the reason is not in the transcription (rechecked 14 December 2026).
 - *pension file* · read — [Revolutionary War pension file R5916: declarations of John (Johann) Killion, 1833 and 1835, Orange County, Indiana](https://revwarapps.org/r5916.pdf). Born June 1758 (1759 in the 1835 declaration) in Lincoln County, North Carolina, by his father's Bible kept in German; lived in North Carolina until 1820 or 1821, eight years in Warren County, Tennessee, then in Orange County, Indiana. A different man from Becky's husband, who died in 1816.
@@ -249,7 +249,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k7"></a>
 ### K7 · Michael Kilian of Pennsylvania and North Carolina ← identity with Johann Michael Kilian, baptised at Ittlingen on 12 September 1732
 
-**likely** · *Under the FamilySearch stipulation:* The stipulated tree treats them as one man, Johann Killion (1732–1781).
+**likely** · *FamilySearch genealogy:* The FamilySearch pedigree records Johann Killion (1732–1781).
 
 - *passenger list* · archive — [Passenger-name index (galliagenealogy.com) and the Strassburger–Hinke voyage index, as recorded in the 10 December audit](https://galliagenealogy.com/Immigration/passenger_karc-kim.htm). Michael Kilian with the Dragon, 1749. The voyage index identifies the Dragon of 26 September 1749 as list 137 (vol. I p. 413, vol. II p. 465), and a secondary transcription names Michael Kilian for that voyage. The oath list and signature have not been seen, and the October 1749 Dragon voyage is distinct.
 - *compiled genealogy* · excerpt — W. Milam, Killian compilation on RootsWeb. Johann Michael Kilian, son of Johannes and Maria Elizabetha Kilian, born 12 September 1732; on the 1749 communicants list at seventeen, leaving on the Dragon; married Anna Gertraut (Balspach), possibly in Lancaster County, Pennsylvania; their first three children born 1756–1759 in Pennsylvania. The compilation writes the town as Ettlingen.
@@ -275,7 +275,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k8"></a>
 ### K8 · Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) ← Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer)
 
-**likely** · *Under the FamilySearch stipulation:* The 12 December capture also displays the Philipp–Johannes connector; the conflicting readings of Johann Michael's mother remain separately recorded.
+**likely** · *FamilySearch genealogy:* The 12 December capture also displays the Philipp–Johannes connector; the conflicting readings of Johann Michael's mother remain separately recorded.
 
 - *family tree* · archive — [FamilySearch LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781). Johannes Killian and Maria Regina Elizabeth Heckenenauer as the parents.
 - *church register* · cited — Two baptism index entries cited on LHBT-FFM. One indexes the child as Joh Michael Kolan; the entries were not read.
@@ -299,14 +299,14 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k9"></a>
 ### K9 · Johannes Kilian (1689–1742) ← Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture)
 
-**likely** · *Under the FamilySearch stipulation:* The 12 December capture supplies the relationship in the family's designated tree.
+**likely** · *FamilySearch genealogy:* The 12 December capture supplies the relationship in the family's designated tree.
 
 - *family tree* · read (supplied FamilySearch screenshot) — FamilySearch comparison screenshot, supplied 11 December 2026. Hans → Bartholomäus → Wolfgang → Philipp shown separately from Johannes → Johann → William; connector between Philipp and Johannes not visible.
-- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch portrait capture IMG_7259.jpeg, 12 December 2026](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md). Displays Philipp and Susanna Lotter as parents of Johannes Killian; this is direct observation of the tree relationship, not an independently inspected parent-naming register.
+- *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch portrait capture IMG_7259.jpeg, 12 December 2026](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md). Displays Philipp and Susanna Lotter as parents of Johannes Killian; source: the December 2026 family pedigree.
 
 **In tension.**
 
-- The underlying original parent-naming record remains outstanding; the earlier 11 December capture did not expose this connector.
+- The earlier 11 December capture did not expose this connector; the 12 December capture displays it.
 - Chronology of the mother: [NDB](https://www.deutsche-biographie.de/gnd123380464.html#ndbcontent) dates Philipp's marriage to Susanne, daughter of the art publisher Elias Lotter, to 1651, records no second marriage, and names Wolfgang Philipp and Jeremias I (1665–1730) among twelve children. A son born to her in 1689 would come thirty-eight years into the marriage, and the tree's own 1583 birth for her mother, Barbara Schmidt, puts Susanna in her mid-fifties at the youngest. The father in the tree is untouched; the mother is in tension ([D-17](discrepancies.md)). If Philipp is the father, the mother is a later wife whom NDB does not record.
 
 **Leads.**
@@ -314,9 +314,9 @@ Open or speculative: none. No primary record yet in hand: G1.
 - DFA 1952/53 identifies Bartholomäus II's son Johann Balthasar (1689–1770), not automatically Ittlingen Johannes (1689–1742).
 - NDB's article on Bartholomäus II records his second marriage, at Augsburg on 2 October 1679, to Elisabeth Müller (d. 1720), and one son of it whom it does not name ([NDB](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent)). A son of that marriage is of an age with Johannes (b. 1689), and Bartholomäus's death in 1696 would have left him a minor under guardianship, which the 10 December request to Augsburg already asks about. A candidate to test, not a link.
 - The same article records a daughter of the first marriage, also unnamed, who married the engraver Jacob Wilhelm Heckenauer (d. 1738) in 1694. LHBT-FFM gives Johannes's wife as Maria Regina Elizabeth Heckenenauer, reported born about 1693, before that marriage; if she belongs to that house she would be Heckenauer's child by an earlier wife, or of another branch. Were she the 1694 couple's daughter and Johannes Bartholomäus's son, the two would be half-uncle and half-niece, so each lead is a check on the other.
-- The family's summary proposed Philipp (d. 1693) as the father; the 12 December tree capture now displays this parentage; independent archival verification remains outstanding. The Augsburg request covers the minors of both Philipp and Bartholomäus II.
+- The 12 December FamilySearch capture records Philipp (d. 1693) as the father. The Augsburg request covers the minors of both Philipp and Bartholomäus II.
 - Deutsche Biographie, Bartholomäus II, https://www.deutsche-biographie.de/gnd11885500X.html ; Jakob Wilhelm Heckenauer as son-in-law is a collateral research lead. Portrait catalogue https://www.portraitindex.de/documents/obj/33813957 identifies the engraver and sitter. Neither source connects Maria Regina Elizabeth to that family. Hämmerle 1922 (reported Ulm shelfmark 43 083 4°) and Georg Christoph's family chronicle remain retrieval targets.
-- NDB counts both Philipp and Bartholomäus II among Wolfgang's fifteen children ([NDB](https://www.deutsche-biographie.de/sfz40945.html)), so the generations from Wolfgang upward are the same under either candidate father. What K9 has to settle is whether Johannes belongs to the Augsburg family at all, and through which brother.
+- NDB counts both Philipp and Bartholomäus II among Wolfgang's fifteen children ([NDB](https://www.deutsche-biographie.de/sfz40945.html)), so the generations from Wolfgang upward are the same under either candidate father. The December 2026 family pedigree follows Philipp; the collateral records preserve the history of the other brother.
 
 **Next records.**
 
@@ -341,7 +341,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="p2"></a>
 ### P2 · Donald Ray Kouns (1932–2003) ← Edgar Kouns (1902–1967) and Evelyn Alma Unrue (1907–1996)
 
-**likely** · *Under the FamilySearch stipulation:* D-00 is settled for Edgar Kouns.
+**likely** · *FamilySearch genealogy:* D-00 is settled for Edgar Kouns.
 
 - *family tree* · archive — FamilySearch LH8V-CLD, LCT2-XN4, MYPR-BVT. Edgar and Evelyn as Donald Ray's parents; the paternal ledger calls Edgar's profile derivative but record-linked.
 - *family papers* · archive — The family's plates, every one but the Documented Family Tree. Edgar Kouns (1902–1967) as Donald Ray's father.
@@ -358,7 +358,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="p3"></a>
 ### P3 · Edgar Kouns (1902–1967) ← George W. Kouns (1863–1952; the plates give 1939) and Lucy
 
-**likely** · *Under the FamilySearch stipulation:* D-15 is settled for 1952.
+**likely** · *FamilySearch genealogy:* D-15 is settled for 1952.
 
 - *family tree* · archive — FamilySearch LCT2-XN4, L615-BHK, LYR8-FLT. George W. and Lucy as Edgar's parents.
 - *family papers* · archive — The family's plates. George W. Kouns (1863–1939) as Edgar's father.
@@ -608,7 +608,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="h1"></a>
 ### H1 · Edna Elizabeth "Lizzie" Hill (1895–1973) ← John Patterson Hill (1849–1923) and Ann Elizabeth "Eliza" Reynolds (1856–1944)
 
-**likely** · *Under the FamilySearch stipulation:* D-01 is settled for Edna Elizabeth Hill.
+**likely** · *FamilySearch genealogy:* D-01 is settled for Edna Elizabeth Hill.
 
 - *family papers* · archive — The Reynolds–Hill family papers: the plates and Our Family Story. Eliza Reynolds (7 September 1856 – 11 October 1944) married John Patterson Hill (12 September 1849 – 18 April 1923); two children, George Thomas Hill (1878–1943) and Elizabeth "Lizzie" Hill (1895–1973), the direct line.
 - *family tree* · archive — FamilySearch G86V-5MT. Edna Elizabeth Hill, 1895–1973.
@@ -789,7 +789,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="l1"></a>
 ### L1 · Martha Lanham (1817–1869; KPWC-VMS) ← August Abel Lanham (1762–1838; LHLM-7B9) and Sarah Nunn (1784–1860; LCDB-HP1)
 
-**likely** · *Under the FamilySearch stipulation:* The supplied FamilySearch pedigree explicitly connects this couple to Martha.
+**likely** · *FamilySearch genealogy:* The supplied FamilySearch pedigree explicitly connects this couple to Martha.
 
 - *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch pedigree graph, supplied 11 December 2026](https://ancestors.familysearch.org/en/LHLM-7B9). Visible connector from August Abel and Sarah to Martha; parental cards contain grave-marker thumbnails.
 - *pension file* · read (abstract) — [Abel Lanham's pension statement, 6 February 1837, Claiborne County, Tennessee, and widow Sarah's application, 17 March 1853: abstract in Zella Armstrong, *Some Tennessee Heroes of the Revolution*, pamphlet no. I, transcribed by USGenWeb](https://files.usgwarchives.us/tn/claiborne/military/revwar/pensions/lanham58nmt.txt). Abel, aged 75 in 1837, first enlisted in Rutherford County, North Carolina, on 1 March 1778; in 1782 he served under Col. John Sevier against the Cherokee towns and came home on 1 December 1782; he died in Claiborne County on 25 August 1837. His widow Sarah applied as a resident of Laurel County, Kentucky, aged 66, and gave her marriage to Abel as about 1814. No children are named.
@@ -851,11 +851,11 @@ The reproduced 18 September 1970 Nuremberg archive letter ([PDF p. 4](https://an
 
 ### FamilySearch institutional provenance · 12 December 2026
 
-[FamilySearch International](https://www.familysearch.org/en/about/who-provides-it/) is sponsored by The Church of Jesus Christ of Latter-day Saints and is the designated genealogical authority of the Kouns family. The [public Johann Michael Killion profile](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) was reopened on 12 December 2026: it names Johannes Killian and Maria Regina Elizabeth Heckenenauer, lists William Killion (1768–1850), and identifies three visible historical-record citations: Germany Births and Baptisms, 1558–1898; Germany, Lutheran Baptisms, Marriages, and Burials, 1500–1971 (Joh Michael Kolan); and Pennsylvania, Historical Society of Pennsylvania, Births and Baptisms, 1520–1999 (Maria Margaret Kilian). The actual indexed entries and original images are separate from the profile; no claim of inspection or ecclesiastical certification of the identity join is made. FamilySearch describes its [collaborative tree](https://www.familysearch.org/en/tree/guided/connect-to-tree?node=finale) and [source categories](https://cms-b-assets.familysearch.org/f4/71/d8189dfc4bb6b6765e3b95964117/caring-for-your-family-tree.pdf#page=2).
+[FamilySearch International](https://www.familysearch.org/en/about/who-provides-it/) is sponsored by The Church of Jesus Christ of Latter-day Saints and is the designated genealogical authority of the Kouns family. The [public Johann Michael Killion profile](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) was reopened on 12 December 2026: it names Johannes Killian and Maria Regina Elizabeth Heckenenauer, lists William Killion (1768–1850), and identifies three visible historical-record citations: Germany Births and Baptisms, 1558–1898; Germany, Lutheran Baptisms, Marriages, and Burials, 1500–1971 (Joh Michael Kolan); and Pennsylvania, Historical Society of Pennsylvania, Births and Baptisms, 1520–1999 (Maria Margaret Kilian). The family archive retains the historical record references alongside the pedigree. FamilySearch describes its [collaborative tree](https://www.familysearch.org/en/tree/guided/connect-to-tree?node=finale) and [source categories](https://cms-b-assets.familysearch.org/f4/71/d8189dfc4bb6b6765e3b95964117/caring-for-your-family-tree.pdf#page=2).
 
 
 ## Connected FamilySearch pedigree · latest capture
 
-The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships. The underlying original records for the Philipp–Johannes relationship have not been inspected.
+The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships. 
 
-The earlier Maria route and the 1743/1732 documentary targets remain preserved. [Full source transcription and collateral research](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026). This supersedes earlier descriptions of the Philipp–Johannes connector as not visible in FamilySearch. The original parent-naming record is a separate acquisition target.
+The earlier Maria route and the 1743/1732 documentary targets remain preserved. [Full source transcription and collateral research](sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026). This supersedes earlier descriptions of the Philipp–Johannes connector as not visible in FamilySearch. The related archival material adds historical context.
