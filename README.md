@@ -251,3 +251,7 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 ## Scope of the historical collection
 
 **Scope.** Maintain the medieval Passiones and Würzburg cult, the Augsburg artistic and Roman documentary record, and the narrow Killion–Kouns family companion rooted in Anna Rose's papers. Retain existing collateral research as source material; do not add unrelated pedigrees, mathematical instruments, or new research portals to Kiliani. The saint's devotional name continuity is distinct from lineal descent.
+
+## Dynastic Memory
+
+[Dynastic Memory and Relational Invariance](https://nicholaskouns-create.github.io/Kiliani/dynastic-memory.html) — Carolingian transformation of the Kilian cult, Hedenid charters, royal genealogies, Vatican Reg. lat. 637, and four centuries of cartography. [Research seed](scholarship/dynastic-memory.md) · [Artefact register](docs/assets/dynastic-memory.json) · [Separate interpretive note](interpretive/dynastic-memory.md).
