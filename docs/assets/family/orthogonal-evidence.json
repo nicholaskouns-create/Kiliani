@@ -218,5 +218,184 @@
       "status": "Newspaper and funeral-home testimony."
     }
   ],
-  "notes": "Independent subject domains are orthogonal in the historical sense; they are not necessarily statistically or genealogically independent. Distinguish identity, event, kinship, and institutional attribution; avoid counting derivative copies as additional proof."
+  "notes": "Independent subject domains are orthogonal in the historical sense; they are not necessarily statistically or genealogically independent. Distinguish identity, event, kinship, and institutional attribution; avoid counting derivative copies as additional proof.",
+  "educational_plates": [
+    {
+      "id": "ED001",
+      "date": "1613",
+      "people": "Lucas Kilian",
+      "domain": "Anatomy",
+      "title": "Johann Remmelin, Catoptri microcosmici, three Visiones",
+      "locator": "Germanisches Nationalmuseum HB 23865a–c; catalogue 47, p. 284",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/43769F07D2871352906E50BDEBB8388C/S0025727300073142a.pdf/catalogue_of_anatomical_fugitive_sheets_cat_2648.pdf#page=53",
+      "detail": "Catalogue transcribes I. R. Inventor; L. K. Sculptor; Stephan Michelspacher Excudit. Three sheets show layered anatomy.",
+      "access": "Production inscription transcribed in scholarship; page image inaccessible in this session."
+    },
+    {
+      "id": "ED002",
+      "date": "1619",
+      "people": "Lucas Kilian",
+      "domain": "Anatomy",
+      "title": "Remmelin, Catoptrum microcosmicum",
+      "locator": "Wellcome Collection, yf2buxfa; University of Iowa Hardin Library",
+      "url": "https://wellcomecollection.org/works/yf2buxfa",
+      "detail": "Later authorized edition of the anatomical flap atlas; compare original production roles with Iowa's differing modern attribution.",
+      "access": "Edition catalogue; https://sdrc.lib.uiowa.edu/exhibits/imaging/remmelin/about.htm"
+    },
+    {
+      "id": "ED003",
+      "date": "1627",
+      "people": "Lucas Kilian",
+      "domain": "Astronomy",
+      "title": "Julius Schiller, Coelum stellatum Christianum",
+      "locator": "Library of Congress 65059218",
+      "url": "https://www.loc.gov/item/65059218/",
+      "detail": "Title page credits Lucas Kilian; atlas transforms traditional constellations into Christian figures in an astronomical framework. Collaborators include Bayer, Kager and Schecks.",
+      "access": "Catalogue and title-page image inspected; https://www.loc.gov/resource/rbc0001.2017rosen1317/?st=gallery"
+    },
+    {
+      "id": "ED004",
+      "date": "1627",
+      "people": "Lucas Kilian; Andreas Aperger",
+      "domain": "Astronomy",
+      "title": "Saint Stephen (Cepheus), constellation IV",
+      "locator": "Minneapolis Institute of Art 73906",
+      "url": "https://collections.artsmia.org/art/73906/saint-stephen-julius-schiller",
+      "detail": "Object-level attribution to Lucas Kilian and Andreas Aperger after Mathias Kager.",
+      "access": "Institutional catalogue"
+    },
+    {
+      "id": "ED005",
+      "date": "c. 1627",
+      "people": "Lucas Kilian",
+      "domain": "Letterform and design",
+      "title": "Newes ABC Buchlein",
+      "locator": "Metropolitan Museum of Art 352499; Cleveland Museum of Art 1932.392",
+      "url": "https://www.metmuseum.org/art/collection/search/352499",
+      "detail": "Ornamental alphabet demonstrating visual letterform design; use as a design reference, not assumed a children's reading primer.",
+      "access": "Institutional catalogue; https://www.clevelandart.org/art/1932.392"
+    },
+    {
+      "id": "ED006",
+      "date": "1652",
+      "people": "Wolfgang Kilian",
+      "domain": "Medicine and natural philosophy",
+      "title": "All Things from One, in Malachias Geiger, Microcosmus hypochondriacus",
+      "locator": "Getty exhibition checklist, no. 57, plate following p. 422",
+      "url": "https://wellcomecollection.org/works/t76ryzae",
+      "detail": "Getty credits Wolfgang with the emblematic engraving in Geiger's medical treatise on hypochondriacal melancholy. Wellcome catalogues the volume.",
+      "access": "Getty checklist indexed text, not page image: https://www.getty.edu/research/exhibitions_events/exhibitions/alchemy/exhibition_checklist.pdf#page=20"
+    },
+    {
+      "id": "ED007",
+      "date": "1664; later impressions",
+      "people": "Bartholomäus Kilian II",
+      "domain": "University education and missionary history",
+      "title": "Die Weltmission der Gesellschaft Jesu",
+      "locator": "Staats- und Stadtbibliothek Augsburg; 91.9 x 64.4 cm",
+      "url": "https://commons.wikimedia.org/wiki/File:Thesenblatt.jpg",
+      "detail": "Engraving after Johann Christoph Storer. Scholarly reference records use at Dillingen 1664, Freiburg 1672 and Prague 1705. Separate print states from individual academic uses.",
+      "access": "Object reproduction and genre bibliography; https://de.wikipedia.org/wiki/Thesenblatt"
+    },
+    {
+      "id": "ED008",
+      "date": "1663",
+      "people": "Bartholomäus Kilian II",
+      "domain": "University theology",
+      "title": "Laurus Boica, Dillingen",
+      "locator": "Ottobeuren, Wiblingeriana 35, fol. 11",
+      "url": "https://www.marienlexikon.de/wp-content/uploads/Marienlexikon_T_U-kompr.pdf#page=47",
+      "detail": "Lexicon identifies B. Kilian after Christoph Storer; Marian imagery and Bavarian saints in a thesis print.",
+      "access": "Indexed lexicon entry, scan not inspected."
+    },
+    {
+      "id": "ED009",
+      "date": "1670",
+      "people": "Bartholomäus Kilian II",
+      "domain": "University education",
+      "title": "Ingolstadt thesis broadside after Jonas Umbach",
+      "locator": "Albertina DI 38,36",
+      "url": "https://www.marienlexikon.de/wp-content/uploads/Marienlexikon_T_U-kompr.pdf#page=47",
+      "detail": "Lexicon identifies the print with the education of Max Emanuel as Christian ruler; object accession to verify directly.",
+      "access": "Indexed lexicon entry; https://www.ingolstadt.de/stadtmuseum/scheuerer/ausstell/sj-these.htm"
+    },
+    {
+      "id": "ED010",
+      "date": "1675",
+      "people": "Lucas Kilian; Wolfgang Kilian",
+      "domain": "Contemporary family testimony",
+      "title": "Sandrart, Teutsche Academie, II, book 3, p. 358",
+      "locator": "Digital scholarly edition, text 587",
+      "url": "https://ta.sandrart.net/de/text/587",
+      "detail": "Sandrart names the two Augsburg brothers and praises their importance in the transmission of engraving.",
+      "access": "Contemporary authored biography, digital transcription"
+    },
+    {
+      "id": "ED011",
+      "date": "1675",
+      "people": "Wolfgang; Lucas; Bartholomäus II; Philipp Kilian",
+      "domain": "Contemporary family testimony",
+      "title": "Sandrart, Teutsche Academie, II, book 3, p. 364, chapters XXXI–XXXII",
+      "locator": "Digital scholarly edition, text 594",
+      "url": "https://ta.sandrart.net/en/text/594",
+      "detail": "Contemporary witness explicitly names Wolfgang's two engraver sons Bartholomäus and Philipp; describes Bartholomäus's academic theses and credits plates H and I. Credits Philipp with classical sculptures and numerous portrait plates; plate B attribution conflicts with its signature G. A. Wolfgang f.",
+      "access": "Contemporary authored biography and editorial annotations"
+    },
+    {
+      "id": "ED012",
+      "date": "1675",
+      "people": "Bartholomäus Kilian II",
+      "domain": "Classical philosophy",
+      "title": "Sandrart plates H and I, Greek philosophers",
+      "locator": "Digital scholarly edition, Socrates 1523; Seneca 1698; Diogenes 1702",
+      "url": "https://ta.sandrart.net/en/artwork/view/1523",
+      "detail": "Socrates on H; Seneca and Diogenes on I; individual records transcribe Kilian sculp. Sandrart's text 594 attributes plates H/I to Bartholomäus.",
+      "access": "Plate-level catalogue; https://ta.sandrart.net/en/artwork/view/1698 ; https://ta.sandrart.net/en/artwork/view/1702"
+    },
+    {
+      "id": "ED013",
+      "date": "1675",
+      "people": "Philipp Kilian",
+      "domain": "Classical and artistic education",
+      "title": "Sandrart portrait plates BB, DD, OO, QQ",
+      "locator": "Digital scholarly edition",
+      "url": "https://ta.sandrart.net/en/artwork/view/1653",
+      "detail": "Plate BB includes Lucas Cranach; DD includes Lucas van Leyden; OO includes Matthäus Merian; QQ includes Wenzel Jamnitzer and Anna Maria van Schurman. Catalogue individual portraits and check every attribution.",
+      "access": "See https://ta.sandrart.net/en/artwork/view/2178 ; https://ta.sandrart.net/en/artwork/view/1474 ; https://ta.sandrart.net/en/artwork/view/1648 ; https://ta.sandrart.net/en/artwork/view/1622"
+    },
+    {
+      "id": "ED014",
+      "date": "1675",
+      "people": "Lucas Kilian",
+      "domain": "Contemporary family portrait",
+      "title": "Sandrart, Teutsche Academie, plate PP",
+      "locator": "Digital scholarly edition, artwork 1544",
+      "url": "https://ta.sandrart.net/en/artwork/view/1544",
+      "detail": "Lucas appears as a biographical portrait subject in the textbook, not just a contributor.",
+      "access": "Object catalogue; engraver of this portrait not established here."
+    },
+    {
+      "id": "ED015",
+      "date": "1683",
+      "people": "Bartholomäus Kilian II",
+      "domain": "Astronomy and natural philosophy",
+      "title": "Sandrart, Academia, plate 7",
+      "locator": "NYPL 510d47e2-c629-a3d9-e040-e00a18064a99",
+      "url": "https://old-digitalcollections.nypl.org/items/510d47e2-c629-a3d9-e040-e00a18064a99",
+      "detail": "NYPL credits Bartholomäus with plate containing Galileo and Athanasius Kircher; Sandrart's editorial annotation identifies a portrait of Bartholomäus himself on this plate.",
+      "access": "Catalogue indexing; https://ta.sandrart.net/de/artwork/view/5227 ; https://ta.sandrart.net/en/artwork/view/5370"
+    },
+    {
+      "id": "ED016",
+      "date": "1619; reused 1675",
+      "people": "Lucas Kilian",
+      "domain": "Architecture and transmission",
+      "title": "Portrait of Elias Holl, Augsburg city architect",
+      "locator": "British Museum 1871,0812.4156; Sandrart artwork 4990",
+      "url": "https://ta.sandrart.net/en/artwork/view/4990",
+      "detail": "Original signed portrait by Lucas dated 1619 served as model for Sandrart's later textbook portrait (plate MM); catalogue describes changed composition.",
+      "access": "Inscription and editorial cross-reference; https://ta.sandrart.net/en/artwork/view/3946"
+    }
+  ],
+  "educational_scope": "Selected 16 bibliographic and object-level records, not an exhaustive oeuvre. Separate direct historical statements of kinship, signed production roles, modern attribution, and later reuse. No original scan binaries deposited."
 }

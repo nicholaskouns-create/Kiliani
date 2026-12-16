@@ -312,3 +312,7 @@ The connected FamilySearch portrait pedigree now displays Wolfgang → Philipp �
 ## Orthogonal source supplement · 16 December 2026
 
 [OR001–OR009](orthogonal-evidence.md) trace the Kilian–Lotter marriage, Philipp's named collaborators, the Sandrart portrait inscription and the Mozart correspondence. For the current recorded direct-line placement of Philipp, use [the maternal pedigree](maternal-killion-line.md#four-centuries-of-cartography--12-december-2026); the earlier monograph's placement is historical. The proposed identification of Joseph Killian in Mozart's letter remains a research lead.
+
+## Educational plates and contemporary testimony
+
+[Sixteen source-linked educational works and family references](orthogonal-evidence.md#educational-plates-and-contemporary-family-testimony--16-december-2026), including the 1627 Schiller celestial atlas and Sandrart's explicit 1675 account of Wolfgang's engraver sons, are now indexed in the family evidence register. The existing catalogue remains intact.
