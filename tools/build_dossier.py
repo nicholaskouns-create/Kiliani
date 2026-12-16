@@ -251,7 +251,7 @@ def build_scorecard() -> None:
     ids = [i for i, _, _ in items]
     if len(ids) != len(set(ids)):
         PROBLEMS.append("family/discrepancies.md: a D-xx ID is used twice")
-    order = ["open", "recorded in FamilySearch", "resolved", "partly resolved",
+    order = ["open", "settled under the stipulation", "resolved", "partly resolved",
              "reversed against this archive", "not an error"]
     groups: dict[str, list[str]] = {}
     for i, title, status in items:
