@@ -255,3 +255,6 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 ## Dynastic Memory
 
 [Dynastic Memory and Relational Invariance](https://nicholaskouns-create.github.io/Kiliani/dynastic-memory.html) — Carolingian transformation of the Kilian cult, Hedenid charters, royal genealogies, Vatican Reg. lat. 637, and four centuries of cartography. [Research seed](scholarship/dynastic-memory.md) · [Artefact register](docs/assets/dynastic-memory.json) · [Separate interpretive note](interpretive/dynastic-memory.md).
+
+
+[Sanctification of Succession](https://nicholaskouns-create.github.io/Kiliani/dynastic-memory.html#sanctification-of-succession) · [Digital humanities archive register](https://nicholaskouns-create.github.io/Kiliani/dynastic-memory.html#digital-archives) — Hedenid charter texts, property transfer, comparative hagiography and twenty acquisition resources. Existing source and scan ledgers retained.

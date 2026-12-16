@@ -89,3 +89,93 @@ The companion interpretive note defines a typed historical graph of persons, doc
 ## Bounded acquisition
 
 Godescalc calendar: ff. 121v–124r ([BnF description](https://iiif.biblissima.fr/collections/manifest/235b1b1841297f895be1f63ee1f5a9b0a772ec54)). The exact July entry is to be visually confirmed. The [current deposit register](../docs/assets/dynastic-memory.json) lists verified image bytes, folio, dimensions, original URL, rights and SHA-256 when acquired. [Vatican reproductions policy](https://www.vaticanlibrary.va/en/information-for-readers/photographic-reproductions.html) applies to very high-resolution and specified publication requests. The one-shot acquisition is limited to identified Gallica folios under noncommercial terms and the public-domain Commons map. No unrestricted Vatican scan replication is implied.
+
+
+## Sanctification of Succession · 16 December 2026
+
+Hagiography as an instrument of dynastic legitimacy is an inquiry into the political function of the texts, not a presupposition of royal commission or deliberate falsification. Compare devotional transmission with the independent documentary genre of property grants. The original act date, surviving witness date, and edition date must remain separate.
+
+### Papal authorization
+
+Narrative grounds Kilian's mission in papal authority and places marriage discipline above local ducal preference. Analyze the jurisdictional rhetoric against contemporary missionary charters; no claim of historical papal commission established.
+
+Source: Passio minor, BHL 4660; Levison, MGH SRM 5, pp. 722–728.
+
+### Dynastic displacement
+
+The narrative presents Heden's ejection within a moral account of the ruling house. Compare with 704 and 716/717 donations; the cause of his removal remains disputed.
+
+Source: Passio minor ch. 14, p. 727; Thornborough 2015 pp. 159–162.
+
+### Heden and Theodrada
+
+The edited Latin names Heden and his wife Theodrada as acting together to give property to Bishop Willibrord, invoking love of Christ, remission of sins and future reward. Documentary counterweight to the later household's portrayal; no original parchment inspected.
+
+Source: [Wampach no. 8, 1 May 704](https://werkstatt.formulae.uni-hamburg.de/texts/urn:cts:formulae:echternach.wampach0008.lat001/passage/all).
+
+### Hammelburg
+
+Heden grants inherited land and resources to Willibrord and intends a monastery. Text also records eight enslaved persons; preserve this social dimension. Charter survives by transmission; distinguish date of act from date of copy.
+
+Source: [Wampach no. 26, 18 April 717 (also 716)](https://werkstatt.formulae.uni-hamburg.de/texts/urn:cts:formulae:echternach.wampach0026.lat001/passage/all).
+
+### Property transfer
+
+Later transfer to Fulda suggests a change in recognition of Heden's gift. Thornborough discusses Mordek's interpretation of displacement; Fouracre also entertains alliance and death in a later engagement. Test sequences and boundaries before inferring seizure or motive.
+
+Source: Eigil, Vita Sturmi, ch. 21, MGH SS 2 p. 375; Thornborough pp. 160–161.
+
+### Vita Bonifatii
+
+Hostile narrative of Heden and Theobald contrasts with Heden's documented Christian patronage. Determine which Heden each account refers to and common source dependencies.
+
+Source: Willibald, Vita Bonifatii; Thornborough pp. 161–162.
+
+### Minor versus Major
+
+Minor dated 750–850 (proposals c. 788 or c. 840); Major dated 950–970, expands biography with largely probably fictional particulars. The traditional relic translation date has alternatives 743/44 or 752. Neither chronological proximity nor manuscript count establishes independence.
+
+Source: Geschichtsquellen 5445 and 5446.
+
+### Authority and textual invariance
+
+Transmission fidelity is distinct from external historical fidelity: copying preserves a claim without adding independent attestation. Classify each claim by its source family, date, genre, and evidence of material action. Test local ecclesiastical legitimation versus direct royal commission; Thornborough pp. 67–69 finds little courtly language and limited early dissemination.
+
+Source: Interpretive hypothesis, N. S. Kouns / ChatGPT.
+
+### Digital humanities acquisition register
+
+- **DH01 · [MGH royal charter image index](https://data.mgh.de/databases/abbildungsverzeichnis/abbver_search_mask.html)** — Charter facsimile discovery; CEI XML. 6,263 image entries/references announced April 2025; authentic, forged, interpolated and uncertain documents. Links to facsimiles and editions; item-specific image rights. Relevance: priority: Merovingian and Carolingian comparison.
+- **DH02 · [Formulae–Litterae–Chartae, Hamburg](https://werkstatt.formulae.uni-hamburg.de/corpus/urn:cts:formulae:echternach)** — Edited Latin charter texts; download options. Wampach nos. 8 and 26 specifically read; distinguish text editions from surviving physical witnesses. Check edition-specific reuse terms. Relevance: priority: Heden grants.
+- **DH03 · [Gotha Digital, Liber aureus Epternacensis](https://dhb.thulb.uni-jena.de/rsc/viewer/ufb_derivate_00011020/Memb-I-00071_000007.tif)** — Digitized cartulary. Memb. I 71; exact Heden folios to locate. Later copy, not original 704/717 parchment. Image rights to inspect. Relevance: priority: charter witnesses.
+- **DH04 · [e-codices](https://www.e-codices.unifr.ch/en/list/one/csg/0566)** — IIIF images; OAI metadata. St Gallen 566 pp. 212–219; manifest https://www.e-codices.unifr.ch/metadata/iiif/csg-0566/manifest.json . Noncommercial research use generally free; public republication subject to holding library permission unless specific unrestricted rights apply. Relevance: priority: Passio minor.
+- **DH05 · [BSB / Munich Digitization Centre](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00033096/manifest)** — IIIF, PDFs, DaFo 300 ppi JPEG when eligible. Clm 4585 ff. 115r–119r. Catalogue locator https://daten.digitale-sammlungen.de/bsb00033096/image_237 . Object-level rights must be checked; DaFo high-resolution download service. Relevance: priority: Passio minor.
+- **DH06 · [ÖNB / Austrian National Library](https://api.onb.ac.at/)** — IIIF/API. Cod. 552 ff. 107v–112r; manuscript description https://manuscripta.at/_scripts/php/msDescription2_m1_NEU.php?ID=9913&IDinitia= . Exact manifest and rights not verified. Relevance: priority: early Passio minor.
+- **DH07 · [Gottfried Wilhelm Leibniz Bibliothek](http://digitale-sammlungen.gwlb.de/resolve?id=1734041420)** — Digitized manuscript. Hannover Ms I 189 ff. 1r–11r, tenth century. Item rights and image resolution to inspect. Relevance: priority: early Passio minor.
+- **DH08 · [Biblissima IIIF collections](https://iiif.biblissima.fr/collections/)** — Cross-repository IIIF discovery. Find manuscript and rare-book manifests, including St-Omer ms. 716-7 ff. 34r–35r (https://iiif.biblissima.fr/collections/manifest/bfe6dee4f7df3ce93bdd71ae0b68f4fafa0eede1). Rights remain with individual repositories. Relevance: witness discovery.
+- **DH09 · [OPenn, Penn Libraries](https://openn.library.upenn.edu/)** — Bulk TIFF masters, JPEG, TEI P5, technical metadata. Open cultural works (PD/CC0/CC BY/CC BY-SA); item license and attribution retained. https://openn.library.upenn.edu/TechnicalReadMe.html . No specific Kilian witness identified in this pass. Relevance: open image substrate.
+- **DH10 · [Walters Ex Libris](https://manuscripts.thewalters.org/)** — Full-resolution TIFF and 300 ppi TIFF/JPEG. CC0 manuscript images; excellent comparative manuscript material. No specific Kilian witness identified. Relevance: open image substrate.
+- **DH11 · [Gallica / BnF](https://api.bnf.fr/fr/api-iiif-de-recuperation-des-images-de-gallica)** — IIIF manifests and images. Fredegar Latin 10910; Godescalc NAL 1203; existing DM records. Noncommercial reuse generally allowed with source attribution, subject to item exceptions; previous acquisition failed HTTP 403. Relevance: priority: royal chronicles and liturgy.
+- **DH12 · [Monasterium](https://www.monasterium.net/mom/home)** — Charter images and descriptions. Platform reports 796,626 charters and 1,250,053 images at lookup; item-level permissions vary. Related preservation repository https://gams.uni-graz.at/context%3Acord?locale=en . Relevance: charter discovery.
+- **DH13 · [openMGH](https://www.mgh.de/en/digital-mgh/openmgh)** — TEI XML editions. Edited medieval texts made available as XML, cite MGH and BSB. Not original manuscript scans. Relevance: textual comparison.
+- **DH14 · [Capitularia](https://capitularia.uni-koeln.de/en/resources/downloads/)** — XML transcriptions, manuscript descriptions, linked facsimiles. Carolingian legal and administrative texts; check linked image rights and data license. Relevance: institutional comparison.
+- **DH15 · [Cartae Europae Medii Aevi](https://cema.lamop.fr/)** — Edition PDF images and XML text. Open research platform for diplomatic corpora; edition scans not necessarily manuscript images. Relevance: document mining.
+- **DH16 · [Making of Charlemagne's Europe](https://charlemagneseurope.ac.uk/)** — Searchable prosopographic and socioeconomic charter database. About 1,000 selected charters from reign 768–814; CC BY-NC-SA per project. Distinguishes transmission type. Relevance: property and patronage comparison.
+- **DH17 · [DigiVatLib](https://digi.vatlib.it/)** — IIIF manuscript viewing. Existing Vatican witnesses and Reg. lat. 637. Very high-resolution and certain publication uses require advance approval; https://www.vaticanlibrary.va/en/information-for-readers/photographic-reproductions.html . Relevance: Rome research.
+- **DH18 · [Geschichtsquellen and Légendiers latins](https://geschichtsquellen.de/werk/5445)** — Witness register and bibliographic links. Minor BHL 4660, dated 750–850; Major BHL 4661, dated 950–970: https://geschichtsquellen.de/werk/5446?s=en . Légendiers https://legendiers-latins.irht.cnrs.fr/9650 . Repertory descriptions CC BY-SA; manuscript images have separate rights. Relevance: textual witnesses.
+- **DH19 · [Library of Congress / World Digital Library](https://www.loc.gov/item/2021668231/)** — Digitized deeds of Carolingian kings and predecessors. BnF original resources; consult item rights and downloadable image options. Independent comparative access route. Relevance: royal acts.
+- **DH20 · [Bavarian State Archives](https://www.gda.bayern.de/en/footer/nutzungsbedingungen/index.html)** — Archival digitizations. CC0 or Public Domain Mark for published digitizations as described by archive; third-party rights may apply. Search holdings for regional property and later family sources. Relevance: regional archives.
+
+### Research references and technical documentation
+
+- [Thornborough, The Passiones of St Kilian (2015), pp. 67–69, 159–162](https://research-repository.st-andrews.ac.uk/handle/10023/6953)
+- [Felice Lifshitz, Religious Women in Early Carolingian Francia (2014), ch. 1](https://academic.oup.com/fordham-scholarship-online/book/29107/chapter-abstract/242071445)
+- [MGH charter index announcement, 10 April 2025](https://www.mgh.de/en/blog/post/open-access-database-6263-charter-images-goes-online)
+- [e-codices terms](https://www.e-codices.unifr.ch/en/about/terms)
+- [MDZ download options](https://www.digitale-sammlungen.de/en/download-options)
+- [OPenn technical instructions](https://openn.library.upenn.edu/TechnicalReadMe.html)
+- [IIIF Image API 3.0](https://iiif.io/api/image/3.0/)
+
+### Acquisition state
+
+No new scan binaries in this pass. Earlier requests to BnF and Wikimedia returned HTTP 403 and 429 respectively (existing acquisition ledger). Thornborough thesis text was accessible; screenshot calls failed. High-resolution rights and exact canvas identification remain per-object work. For acquired images record holding institution, shelfmark, folio, manifest/canvas, image URI, license, attribution, dimensions, retrieval date and SHA-256. OPenn and Walters supply genuinely open comparative imagery, not an asserted Kilian holding. Preserve prior source data and acquisition failures.
