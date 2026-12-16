@@ -2,9 +2,8 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Passio minor Collation</title>
+<title>Verification Record — Passio minor Collation · Kiliani</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-
 <style>
 /* Layout: single reading column; sigla carry one accent colour wherever they
    appear, so a manuscript reads as a different class of token than prose.
@@ -26,7 +25,6 @@
   --ink:#DCE3E7; --muted:#8B99A3; --rule:#263037; --rule-strong:#3A474F;
   --siglum:#E29286; --siglum-soft:#2E1E1C; --open:#D7AC48; --open-soft:#2B2414;
   color-scheme:dark}
-
 *{box-sizing:border-box}
 body{
   background:var(--paper); color:var(--ink);
@@ -49,13 +47,11 @@ a{color:var(--siglum)}
 em{font-style:italic}
 code{font-family:var(--mono);font-size:.86em;background:var(--sunk);
   padding:.1em .34em;border-radius:2px}
-
 /* sigla — one colour, one shape, everywhere */
 .sg{font-family:var(--mono);font-weight:600;font-style:italic;color:var(--siglum);
   white-space:nowrap}
 .lbl{font-family:var(--mono);font-size:.655rem;font-weight:600;letter-spacing:.14em;
   text-transform:uppercase;color:var(--muted)}
-
 header{display:flex;flex-direction:column;gap:1.1rem;
   border-bottom:2px solid var(--rule-strong);padding-bottom:1.6rem}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));
@@ -63,7 +59,6 @@ header{display:flex;flex-direction:column;gap:1.1rem;
 .meta div{display:flex;flex-direction:column;gap:.18rem;min-width:0}
 .meta span{font-size:.93rem}
 .standfirst{color:var(--muted);font-size:1.03rem}
-
 /* tables */
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;min-width:0}
 table{border-collapse:collapse;width:100%;min-width:20rem;font-size:.93rem}
@@ -76,19 +71,16 @@ td:first-child,th:first-child{padding-left:0}
 td:last-child,th:last-child{padding-right:0}
 .num{font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:.88rem}
 tbody tr:last-child td{border-bottom:0}
-
 /* a count rendered as a bar, so the inverse relation is visible at a glance */
 .bar{display:flex;align-items:center;gap:.5rem}
 .bar i{display:block;height:.42rem;border-radius:1px;background:var(--siglum);
   opacity:.42;width:calc(var(--w) * 3.1rem);min-width:2px}
-
 .note{background:var(--surface);border:1px solid var(--rule);border-radius:3px;
   padding:1rem 1.15rem;display:flex;flex-direction:column;gap:.7rem}
 .caution{background:var(--open-soft);border:1px solid var(--open);
   border-left-width:3px;border-radius:3px;padding:1rem 1.15rem;
   display:flex;flex-direction:column;gap:.7rem}
 .caution .lbl{color:var(--open)}
-
 /* the worked example */
 .lemma{font-family:var(--serif);font-style:italic;font-size:1.06rem;
   background:var(--sunk);border-radius:3px;padding:.85rem 1rem;line-height:1.55}
@@ -102,7 +94,6 @@ tbody tr:last-child td{border-bottom:0}
   .rdg{grid-template-columns:3rem 1fr}
   .rdg .gloss{grid-column:1 / -1}
 }
-
 .residue{display:flex;flex-direction:column;gap:.55rem}
 .residue li{list-style:none}
 .residue code{display:block;background:var(--sunk);padding:.45rem .6rem;
@@ -111,31 +102,36 @@ tbody tr:last-child td{border-bottom:0}
 .residue .where{font-family:var(--mono);font-size:.72rem;color:var(--muted);
   letter-spacing:.04em}
 .residue ul{padding-left:0;gap:.75rem}
-
 footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
   color:var(--muted);display:flex;flex-direction:column;gap:.45rem}
 </style>
-
-
+<!-- AIMS local share metadata -->
+<link rel="icon" type="image/svg+xml" href="assets/og/favicon.svg">
+<link rel="stylesheet" href="spectral-folio.css">
+<!-- Kiliani coherent page metadata -->
+<link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/verification.html">
+<meta name="description" content="The reproducibility record for the Passio minor witness collation, including source transcriptions, reading counts, unresolved readings and affinity analysis.">
+<meta name="author" content="Nicholas Shane Kouns">
+<meta name="keywords" content="Passio minor, manuscript collation, textual criticism, reproducibility, Emmerich 1896, variant readings, witness affinity, philological methodology">
+<meta name="theme-color" content="#f6f4ed">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kiliani">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Verification Record — Passio minor Collation">
+<meta property="og:description" content="The reproducibility record for the Passio minor witness collation, including source transcriptions, reading counts, unresolved readings and affinity analysis.">
 <meta property="og:url" content="https://nicholaskouns-create.github.io/Kiliani/verification.html">
-<meta property="og:title" content="Verification record — Passio minor collation">
-<meta property="og:description" content="What was read and from what, the counts, the seven readings that need autopsy, and why the affinity figures are a signal and not a stemma.">
 <meta property="og:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/sf-v4-bd5cd7181a7996154526.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="Verification record — Passio minor collation · Spectral Folio schematic">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Verification Record — Passio minor Collation">
+<meta name="twitter:description" content="The reproducibility record for the Passio minor witness collation, including source transcriptions, reading counts, unresolved readings and affinity analysis.">
 <meta name="twitter:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/sf-v4-bd5cd7181a7996154526.png">
-
-<!-- AIMS local share metadata -->
-<link rel="icon" type="image/svg+xml" href="assets/og/favicon.svg">
-
-<link rel="stylesheet" href="spectral-folio.css">
-<!-- Spectral Folio share card -->
-<meta property="og:image:type" content="image/png">
 <meta name="twitter:image:alt" content="Verification record — Passio minor collation · Spectral Folio schematic">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://nicholaskouns-create.github.io/Kiliani/verification.html#content","name":"Verification Record — Passio minor Collation","description":"The reproducibility record for the Passio minor witness collation, including source transcriptions, reading counts, unresolved readings and affinity analysis.","url":"https://nicholaskouns-create.github.io/Kiliani/verification.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://nicholaskouns-create.github.io/Kiliani/assets/og/sf-v4-bd5cd7181a7996154526.png","width":1200,"height":630,"caption":"Verification record — Passio minor collation · Spectral Folio schematic"},"keywords":["Passio minor","manuscript collation","textual criticism","reproducibility","Emmerich 1896","variant readings","witness affinity","philological methodology"],"author":{"@type":"Person","name":"Nicholas Shane Kouns"},"isPartOf":{"@type":"WebSite","@id":"https://nicholaskouns-create.github.io/Kiliani/#website","name":"Kiliani","url":"https://nicholaskouns-create.github.io/Kiliani/"},"mainEntityOfPage":"https://nicholaskouns-create.github.io/Kiliani/verification.html"}</script>
 </head><body>
 <div class="sf-imprint"><span>Nicholas Kouns</span><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-folio/">App Collection ↗</a></div>
 
