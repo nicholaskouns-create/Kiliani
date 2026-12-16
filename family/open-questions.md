@@ -111,8 +111,7 @@ counties, Kentucky.
 **Pull:** marriage books for John J. Killion; deed indexes for the 1849 move to
 Kentucky; probate and cemetery records for Arthur Killion; the death certificate
 or death register entry for Alex J. Killion — which would also confirm, from a
-record of the time, the reading of [D-01](discrepancies.md) adopted under the
-FamilySearch stipulation.
+record of the time, the FamilySearch reading of [D-01](discrepancies.md).
 
 **Search variants:** Kilian · Killian · Killion, and phonetic neighbours where
 handwriting is poor.
