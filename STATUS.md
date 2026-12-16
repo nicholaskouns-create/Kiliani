@@ -132,7 +132,7 @@ where no author was recorded, it says that too.
 | `family/README.md` | E4 | **States the claim boundary** and the companion-volume status. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/CITATION.cff` | — | Machine-readable citation for the companion volume. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `family/maternal-killion-line.md` | **E6** | December 2026 FamilySearch pedigree connects the Augsburg and American generations; includes dated source concordance. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `family/paternal-kouns-line.md` | **E6** | Graded. Generation 5 fully documented; the two-plates conflict and George W. Kouns settled under the FamilySearch stipulation. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/paternal-kouns-line.md` | **E6** | Graded. Generation 5 fully documented; the two-plates conflict and George W. Kouns recorded in FamilySearch. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/reynolds-hill-branch.md` | **E6** | ⭐ The best-evidenced stretch, from the family's own papers. Cherokee tradition labelled [D]. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/familysearch-ids.md` | E6 | FamilySearch identifiers for the direct line, captured November 2026. | Claude (Anthropic) | 2026-11-19 |
 | `family/lds-church-history.md` | E6 | Four records-based entries from the Church History Biographical Database; surname matches, none yet tied to the line. | Claude (Anthropic) | 2026-11-19 |
@@ -179,7 +179,7 @@ where no author was recorded, it says that too.
 | `docs/collation.html` | site | Apparatus browser over docs/data/. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
-| `docs/family.html` | site | The companion volume as a page, under the FamilySearch stipulation. | Claude (Anthropic) | 2026-11-18 |
+| `docs/family.html` | site | The companion volume as a page, under the FamilySearch genealogy. | Claude (Anthropic) | 2026-11-18 |
 | `docs/engravers.html` | site | Annotated monograph reader with institutional catalogue links and print layout. | Prepared for N. S. Kouns | 2026-12-11 |
 | `docs/rome-engravers.html` | site | Web edition of the Rome documentary witness dossier. | Prepared for N. S. Kouns | 2026-12-11 |
 | `docs/vatican.html` | site | Vatican manuscript gallery, seven original captures, offline reader, and 23 linked full-size folios across four codices. | N. S. Kouns (archive) / ChatGPT (implementation) | 2026-12-10 |
@@ -240,7 +240,7 @@ several E6 rows toward **documented**.
 
 Cheaper than any of those: **two Kentucky cemeteries and a handful of county
 death certificates** would confirm the Reynolds–Hill–Killion branch, and the
-readings settled under the FamilySearch stipulation, from records of the time.
+readings recorded in FamilySearch, from records of the time.
 
 Queues:
 [`texts/passio-minor/verification-queue.md`](texts/passio-minor/verification-queue.md),
@@ -283,7 +283,7 @@ accommodation, or formal application asserted.
 | Chat-export citation markers replaced | **109** of 109: 100 traced to a source in [references.bib](scholarship/references.bib), 9 flagged because the page was never recorded ([concordance](scholarship/citation-concordance.md)) |
 | Corrections of this archive **reversed against it** | 1 more (the Erfurt homily; [D-13](family/discrepancies.md)) |
 | Witness descriptions compared | Emmerich's 7 against the repertory's 19; **6** differ, not yet settled ([conspectus](texts/passio-minor/conspectus-siglorum.md)) |
-| Family discrepancies under permanent IDs | **17** (D-00 – D-16), five settled under the FamilySearch stipulation |
+| Family discrepancies under permanent IDs | **17** (D-00 – D-16), five recorded in FamilySearch |
 | Boundary checks | 14 → **17** |
 
 The full record of what changed and why is in
