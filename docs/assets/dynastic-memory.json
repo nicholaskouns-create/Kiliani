@@ -327,7 +327,25 @@
   ],
   "acquisition": {
     "new_binary_scans": 0,
-    "reason": "Direct container DNS and download failed; repository connector can write bytes but cannot retrieve them from custodian URLs. Reuse terms must be checked individually. Existing Vatican captures remain in place."
+    "errors": [
+      {
+        "artefact_id": "DM12",
+        "error": "HTTP Error 429: Too Many Requests (015d12c)"
+      },
+      {
+        "artefact_id": "DM01",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "artefact_id": "DM02",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "artefact_id": "DM07",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "scope": "Selected exact folios and the public-domain Kilianplan; no Vatican or other rights-restricted originals."
   },
   "scan_deposits": []
 }
