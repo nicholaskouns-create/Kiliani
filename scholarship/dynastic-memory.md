@@ -84,4 +84,4 @@ The companion interpretive note defines a typed historical graph of persons, doc
 - S8: [Albertina, Wolfgang Kilian, Vogelschauplan von Augsburg, 1626.](https://sammlungenonline.albertina.at/objects/408429/vorgelschauplan-von-augsburg-sog-kilianplan)
 - S9: [Helmut Reimitz, Wahlverwandtschaften im frühen Mittelalter, in Creative Selection between Emending and Forming Medieval Memory (2022), 137–151; cited by repertory 5330.](https://geschichtsquellen.de/werk/5330)
 
-[Public dossier](../docs/dynastic-memory.html) · [Machine-readable register](../docs/data/dynastic-memory.json) · [Interpretive note](../interpretive/dynastic-memory.md) · [Family archive](../family/maternal-killion-line.md) · [Vatican study](../docs/vatican-study/README.md)
+[Public dossier](../docs/dynastic-memory.html) · [Machine-readable register](../docs/assets/dynastic-memory.json) · [Interpretive note](../interpretive/dynastic-memory.md) · [Family archive](../family/maternal-killion-line.md) · [Vatican study](../docs/vatican-study/README.md)
