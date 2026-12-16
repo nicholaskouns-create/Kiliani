@@ -418,3 +418,38 @@ Scalf, Chapter XVIII, Lanham section: John Lanham (reported Irish origin) → Jo
 
 Additional repositories: [Kentucky Department for Libraries and Archives](https://kdla.ky.gov/Archives-and-Reference/Pages/Records-Requests.aspx), [Tennessee State Library and Archives birth resources](https://teva.contentdm.oclc.org/customizations/global/pages/collections/birth/birth.html), US National Archives for Revolutionary service and census records, Moravian Archives for Balschbach–Killion records. Original birth-register images, military files and probate manuscripts were not acquired in this pass. No certificate was ordered.
 
+
+
+## Supplementary FamilySearch profile captures and Cuntz importation statement · 16 December 2026
+
+Nine FamilySearch screenshots and one historical-document reproduction supplied by Nicholas Shane Kouns. The following transcription preserves the displayed relationships, names, dates and place strings. FamilySearch is the family's designated genealogical source.
+
+### Reciprocal FamilySearch pedigree
+
+- Johann Michael Killion (1732–1781), LHBT-FFM, married Anne Maria Elizabeth Balschbach (1734–1816) in Lancaster, Pennsylvania, in 1750. His Family Members panel identifies Johannes Killian (1689–1742) and Maria Regina Elizabeth Heckenenauer (1693–1763) as his parents. Its eleven child entries explicitly include William Killion (1768–1850).
+- Johannes Killian, G6QW-G3G: born 1689, “Augsberg, Illschwang, Amberg-Sulzbach, Bavaria, Germany” as displayed; father Phillip Killian; mother Susanna Lotter; partner Maria Regina Elizabeth Heckenenauer; at least one son; died 3 October 1742 in Kraichtal, Karlsruhe, Baden-Württemberg, aged 53. The exact displayed birthplace is preserved rather than silently substituted with Augsburg city. His parents-and-siblings timeline displays Phillip (1628–1693), Susanna Lotter, Anna Maria Killian (1652–1674), Rosina KILIAN (1657–deceased), Johannes Phillip Killian (1654–1732), Jeremias Killian (1665–1730), Ronna KILIAN (1687–deceased), and Johannes (1689–1742). Two sources are indicated; the visible first entry begins with Joh Kolan in an entry for Joh Michael Kolan, Germany, Lutheran Baptisms…; full source metadata and manuscript not visible.
+- Phillip Killian: born 8 July 1628 in Augsburg; parents Wolfgang Killian and Susanna Endriss, aged 47 and 43 respectively as displayed; married Susanna Lotter in Augsburg in 1651; died 14 October 1693 in Augsburg, aged 65. Three sons and three daughters are reported. The spouse-and-children timeline explicitly displays the same six children as Johannes's parents-and-siblings timeline, including Johannes (1689–1742). This is reciprocal display of the family-tree relationship, not two independent historical witnesses. One portrait and two sources are indicated; portrait identity and source contents were not separately authenticated.
+- Wolfgang Killian: born 10 May 1581, Augsburg; parents Bartholomaus Kilian The Elder and Maria Pfeyffelmann, aged 33 and 37 respectively as displayed; married Susanna Endriss 31 January 1611 in Augsburg; at least seven sons and eight daughters; died about 1662 in Augsburg and buried there. The profile displays age 82 at death and an impossible residence in Saxony in 1932; retain the latter as a visible profile error, not as a life event.
+
+Recorded sequence: Bartholomäus → Wolfgang → Philipp → Johannes → Johann Michael → William. The new captures supply direct visual documentation of the published FamilySearch pedigree and its reciprocal displays. They do not contain the original German register pages.
+
+### Paternal companion: Cuntz importation statement
+
+The supplied cropped reproduction bears the modern caption “Cuntz Importation Statement.” Provisional reading (spelling retained where legible): Joseph Cuntz, the same order for himself and Katharin his wife and his son John, Annalis and Kathirina his daughters. The next entry begins John Fishback. Some spelling and the marginal annotations require comparison with the full original page. The manuscript excerpt explicitly groups Joseph, wife, son and two daughters. The crop alone supplies no authenticated volume/page reference, full date or independent identification of the later Kouns line; preserve it as a reproduction of a historical record, separate from FamilySearch tree captures.
+
+### Source inventory · SHA-256 of supplied bytes
+
+| File | Content | SHA-256 |
+|---|---|---|
+| IMG_7368.webp | Johann Michael spouse, marriage and first child entries | 6d9e2be9ea4c09f74b9854144f052b9ce4615d95e85177f3199cb476a77b2024 |
+| IMG_7369.webp | Remaining children including William; parents | 28ed9f28c65c5c98da1e67d586e33f12d283e340b5190026eb8d96796a0302e0 |
+| IMG_7370.webp | Johannes profile and ID | 8736fda38703d12629adfa69ef5e75424b13b2d8e5d8ac2b117b40e39acddab4 |
+| IMG_7371.webp | Johannes life history | 081f4e330004c4e769a3f69ac08209cde8ce8df5dadb28321ca82ff52c82628f |
+| IMG_7372.webp | Johannes life history repeated | 49e80ae539760ead442b94e61c6aecdfb3d44ad03943ffe86b0688b3e15de1cc |
+| IMG_7373.webp | Johannes parents and siblings; source count | 333396c5ee4eb8cc1bbf9c1e534d11521ebf208d4e80277e7f006634f7264438 |
+| IMG_7374.webp | Phillip life history | 0a77e5c4898d4d102676ab45c1fe4b504fdfe6c9c11380a935e60ff4df548b12 |
+| IMG_7375.webp | Phillip portrait and spouse/children timeline | 66d161c67702e418cba7fac0d925932e753105adf343375292ee0cd28be39fb2 |
+| IMG_7376.webp | Wolfgang life history | 4e03d2e5e07dbdb90d1be1c734a9a8d3bae75bc21e2d065bc450926e43079b25 |
+| 5F97ED2D-48BD-4CA6-8917-9B989F3F0876.jpeg | Cuntz importation statement crop | 3c40cedd14b0b1c307ac1ea974f03814002c129ecae66fb0ff2f8b44f3c7eb35 |
+
+The original supplied image bytes were hashed locally; this commit records the transcriptions and inventory, not the image binaries.
