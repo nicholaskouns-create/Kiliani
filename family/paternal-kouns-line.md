@@ -108,8 +108,7 @@ different years and a different father of his own.
 ### recorded in FamilySearch
 
 FamilySearch records **Donald Ray Kouns, 1932–2003** (LH8V-CLD), son of **Edgar Kouns**
-(LCT2-XN4) — the line every other plate gives. Under the compiler's stipulation of
-19 November 2026 that line governs, and the *Documented Family Tree* plate's line is
+(LCT2-XN4) — the line every other plate gives. The 19 November 2026 FamilySearch genealogy records that line, and the *Documented Family Tree* plate's line is
 superseded; the plate itself stays in [plates/](plates/) as issued. Donald Ray Kouns's
 death certificate remains the record that would confirm the point independently of
 FamilySearch. See [discrepancies.md](discrepancies.md) D-00.
@@ -169,7 +168,7 @@ Fourteen named positions from Jean (c. 1530) to the compiler (1965), a 435-year 
 | 8 | Christian Kouns | 1759–1837 | Married Anna Catherine Lamp; Virginia and Ohio River corridor; paternity supported by tax association and Y-STR affinity of reported descendant lines. |
 | 9 | John Lamp Kouns | 1780–1851 | Married Eleanor Miller; named in the 1827 inheritance agreement; estate dates follow the working family ledger. |
 | 10 | Christian Kouns | 1815–1870 | Greenup County, Kentucky; American working pedigree. |
-| 11 | George W. Kouns | 1863–1952 | Kentucky; dates under the family stipulation (1939 alternative retained in ledger). |
+| 11 | George W. Kouns | 1863–1952 | Kentucky; FamilySearch dates (1939 alternative retained in ledger). |
 | 12 | Edgar Kouns | 1902–1967 | Married Evelyn Alma Unrue; Kentucky. |
 | 13 | Donald Ray Kouns | 1932–2003 | Married Anna Rose Killion; Kentucky. |
 | 14 | Nicholas Shane Kouns | 8 Dec 1965 | Physician and independent researcher; compiler of Kiliani. |
