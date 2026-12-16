@@ -5,10 +5,9 @@ Ordered by how much depends on them. Drawn from the prioritised research plan in
 
 ---
 
-## ✅ 0. Which paternal line is real — settled under the FamilySearch stipulation
+## ✅ 0. Which paternal line is real — recorded in FamilySearch
 
-FamilySearch records Donald Ray Kouns, 1932–2003, son of Edgar Kouns; under the
-compiler's stipulation of 19 November 2026 that line governs, and the *Documented
+FamilySearch records Donald Ray Kouns, 1932–2003, son of Edgar Kouns; in the 19 November 2026 FamilySearch genealogy that line governs, and the *Documented
 Family Tree* plate's line is superseded ([discrepancies.md](discrepancies.md) D-00).
 What follows is kept as the record that would confirm it independently.
 
@@ -122,7 +121,7 @@ The Irish end of this is now scoped separately in
 [irish-leads.md](irish-leads.md), with three corrections to how the plate
 transmits the leads.
 
-## ✅ 7. George W. Kouns — settled under the FamilySearch stipulation
+## ✅ 7. George W. Kouns — recorded in FamilySearch
 
 **1863–1952**, wife Lucy, as FamilySearch records him
 ([discrepancies.md](discrepancies.md) D-15). The plates' 1939 is kept as a
