@@ -8,7 +8,7 @@ Kiliani · Iron and Gold · Research edition, 11 December 2026. Prepared for Nic
 
 ## Abstract
 
-This monograph follows the Augsburg Kilian family across metalwork, copperplate printmaking, anatomy, portraiture, cartography, academic thesis prints and the preservation of artistic memory. Nineteen annotated catalogue entries connect the narrative to identifiable objects and research collections. Historical art scholarship is presented alongside the compiler’s stipulated maternal pedigree; contemporary computational analogies are explicitly interpretive.
+This monograph follows the Augsburg Kilian family across metalwork, copperplate printmaking, anatomy, portraiture, cartography, academic thesis prints and the preservation of artistic memory. Nineteen annotated catalogue entries connect the narrative to identifiable objects and research collections. Historical art scholarship is presented alongside the compiler’s recorded maternal pedigree; contemporary computational analogies are explicitly interpretive.
 
 ## Contents
 
@@ -34,7 +34,7 @@ Augsburg was an imperial city in which artisanal production, commercial exchange
 
 The resulting dynasty was formed through two distinct channels: biological family and apprenticeship. The widow’s second marriage made professional equipment, methods, contacts and publishing experience available to the boys. The case is a reminder that artistic inheritance is not merely the passing of a surname; it includes skills, access to a market and the material means of producing work.
 
-The family placement used here follows Nicholas Shane Kouns’s stipulated maternal pedigree. Wolfgang and Bartholomäus II are placed in the direct ancestral reconstruction; Lucas and Philipp are collateral figures. The older family records and the specific Augsburg–Ittlingen research are retained in Kiliani’s companion genealogy. This monograph concentrates on the independently documented artistic family and its oeuvre.
+The family placement used here follows Nicholas Shane Kouns’s recorded maternal pedigree. Wolfgang and Philipp appear in the direct maternal pedigree recorded in December 2026; Lucas and Bartholomäus II are collateral figures in that sequence. The older family records and the specific Augsburg–Ittlingen research are retained in Kiliani’s companion genealogy. This monograph concentrates on the independently documented artistic family and its oeuvre.
 
 ## 02 · Copper as a technology of transmission
 
@@ -96,7 +96,7 @@ An engraved plate is a stable representation from which multiple impressions are
 
 The modern analogues are reproducible computation, coordinate registration, interactive layer disclosure, information design and durable provenance. In medical imaging, for example, registered layers make spatial relationships interpretable; in mathematical visualization a stable basis or transformation can make successive states comparable. These are structural correspondences, not assertions that early modern artists formulated modern algorithms.
 
-The monograph’s historical argument is that this artistic family made knowledge visible, portable, structured and transmissible. Its family significance is the compiler’s own stipulated genealogy and his dedication to preserving the works. The connection between historical craft and present scientific practice is a contemporary reading of that legacy.
+The monograph’s historical argument is that this artistic family made knowledge visible, portable, structured and transmissible. Its family significance is the compiler’s own family genealogy and his dedication to preserving the works. The connection between historical craft and present scientific practice is a contemporary reading of that legacy.
 
 ## 08 · Conservation, attribution and future scholarship
 
