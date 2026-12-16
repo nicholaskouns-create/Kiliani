@@ -131,13 +131,13 @@ where no author was recorded, it says that too.
 | `family/sources/genealogy-audit-2026-12-10.md` | E6 | Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records. | N. S. Kouns (research) / ChatGPT (audit); Claude (Anthropic) | 2026-12-10 |
 | `family/README.md` | E4 | **States the claim boundary** and the companion-volume status. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/CITATION.cff` | — | Machine-readable citation for the companion volume. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
-| `family/maternal-killion-line.md` | **E6** | Graded. The Atlantic hinge closed under the FamilySearch stipulation; the link from the Augsburg family to Johannes Killian (1689–1742) unestablished. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/maternal-killion-line.md` | **E6** | December 2026 FamilySearch pedigree connects the Augsburg and American generations; includes dated source concordance. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/paternal-kouns-line.md` | **E6** | Graded. Generation 5 fully documented; the two-plates conflict and George W. Kouns settled under the FamilySearch stipulation. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/reynolds-hill-branch.md` | **E6** | ⭐ The best-evidenced stretch, from the family's own papers. Cherokee tradition labelled [D]. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/familysearch-ids.md` | E6 | FamilySearch identifiers for the direct line, captured November 2026. | Claude (Anthropic) | 2026-11-19 |
 | `family/lds-church-history.md` | E6 | Four records-based entries from the Church History Biographical Database; surname matches, none yet tied to the line. | Claude (Anthropic) | 2026-11-19 |
 | `family/augsburg-artistic-corpus.md` | E6 | Documented core of the Augsburg engravers' works, with accession numbers. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `family/augsburg-engravers-monograph.md` | E6 / E7 | Annotated art-historical monograph: eight chapters, 19 catalogue entries and 20 sources; stipulated family context and interpretive comparison distinguished. | Prepared for N. S. Kouns | 2026-12-11 |
+| `family/augsburg-engravers-monograph.md` | E6 / E7 | Annotated art-historical monograph: eight chapters, 19 catalogue entries and 20 sources; recorded family history and interpretive comparison distinguished. | Prepared for N. S. Kouns | 2026-12-11 |
 | `family/kiliani-rome-witness-dossier.md` | E6 / E7 | Rome documentary witness dossier, with historical object records, archival locators and reception history. | Prepared for N. S. Kouns | 2026-12-11 |
 | `family/discrepancies.md` | E4 | The archive's internal contradictions under permanent IDs (D-00 …), with status; scorecard generated. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/open-questions.md` | E4 | Prioritised archival checklist. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
