@@ -231,3 +231,7 @@ The earlier Germanna and Dahn hypotheses remain separate; the fifteen-century Co
 ## FamilySearch connected paternal pedigree · 12 December 2026
 
 IMG_7256 and IMG_7257 display George W. Kouns × Lucy Huffman → Edgar Kouns × Evelyn Alma Unrue → Donald Ray Kouns × Anna Rose Killion → Nicholas. The fan chart places William Nelson Kouns (1829–1870) and Mary Yates (1832–1880) as George's parents, and George Washington Kouns (1803–1870) and Elizabeth Prosser (1803–1894) as William Nelson's parents. This is a distinct source reading from the earlier Christian Kouns reconstruction above; both are preserved. [Screenshot inventory, four-grandparent continuity and associated sources](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026).
+
+## Orthogonal civic and occupational evidence · 16 December 2026
+
+See [OR010–OR011 and OR013](orthogonal-evidence.md): emigration and guild record locators, collateral Cuntze migrants, and Boone County probate/census references for John Lamp Kouns and Christian Kouns. These are contextual and documentary leads; see the individual source-access labels.

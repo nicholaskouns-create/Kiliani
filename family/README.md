@@ -178,3 +178,7 @@ The six FamilySearch captures of the same day are transcribed in the [capture re
 ## The witness · 14 December 2026
 
 [Chapter IX of the memoir](reynolds-hill-branch.md#ix-the-witness) · [Web edition](../docs/family.html#the-witness). The family speaks as one witness and says, at each step back, what kind of evidence it stands on: documented links to 1885, the family's chosen tree to 1689, the Augsburg family across one open seam to 1548, trees alone to 1429, the name to 689, and the work of keeping an honest count to an Uruk III tablet of about 3200–3000 BCE. It quotes Nicholas's poems from *Songs From The Ruins*, tells the story of his friend Lonnie Lane from the newspaper clipping now in the [capture register](sources/genealogy-audit-2026-12-10.md#newspaper-clipping--supplied-14-december-2026), and records how this archive checks itself. Testimony and verse; it changes no grade, and the clipping adds a newspaper witness at [P1](hinges.md#p1).
+
+## Family in the margins
+
+[Orthogonal historical evidence](orthogonal-evidence.md) · [Searchable family page](../docs/family.html#orthogonal-evidence). Source-linked encounters with named relatives across art history, music, civil records, migration, church and newspaper material. Retains recorded relationships and source-access distinctions.

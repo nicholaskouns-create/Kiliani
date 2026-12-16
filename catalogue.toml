@@ -1006,3 +1006,12 @@ status = "Single push-triggered or manually invoked acquisition of public resear
 hands = "ChatGPT for N. S. Kouns"
 added = "2026-12-15"
 commit = "—"
+
+[[file]]
+path = "family/orthogonal-evidence.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Source-linked biographical and collateral evidence across eras; candidate links distinguished."
+hands = "N. S. Kouns; ChatGPT (research deposit)"
+added = "2026-12-16"
+commit = "—"

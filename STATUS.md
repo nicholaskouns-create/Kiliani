@@ -147,6 +147,7 @@ where no author was recorded, it says that too.
 | `family/augsburg-artistic-corpus-source.txt` | **E7 / E5 mixed** | Documentary catalogue woven with interpretive framing; read with its register in mind. | N. S. Kouns, Claude (Anthropic). *Content:* Deposited monograph; author not recorded. | 2026-10-26 |
 | `family/plates/README.md` | E4 | The family's own charts and source webpages, kept as issued, with their errors listed. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/sources/three-uploaded-lineage-sources-2026-11-22.md` | E4 | Register of three supplied lineage documents with SHA-256 digests and claim boundaries. Moved from research/history/ in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-11-22 |
+| `family/orthogonal-evidence.md` | E6 | Source-linked biographical and collateral evidence across eras; candidate links distinguished. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-16 |
 | `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 
@@ -187,7 +188,7 @@ where no author was recorded, it says that too.
 | `docs/dynastic-memory.html` | site | Research article, searchable artefact register and Spectral Folio metadata. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
 | `docs/quantum-theology.html` | site | Existing Quantum Theology page; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (53 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (54 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -213,7 +214,7 @@ where no author was recorded, it says that too.
 | `tools/acquire_dynastic_memory.py` | tool | Bounded acquisition of selected licensed facsimiles; exact canvas matching and SHA-256. | ChatGPT for N. S. Kouns | 2026-12-15 |
 | `.github/workflows/dynastic-memory-acquisition.yml` | tool | Single push-triggered or manually invoked acquisition of public research facsimiles. | ChatGPT for N. S. Kouns | 2026-12-15 |
 
-*231 files; every one is listed above, individually or under a pattern.*
+*233 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

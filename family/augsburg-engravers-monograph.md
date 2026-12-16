@@ -308,3 +308,7 @@ The personal association is a modern authorial artefact, distinct from the histo
 ## Family continuity · December 12, 2026
 
 The connected FamilySearch portrait pedigree now displays Wolfgang → Philipp → Johannes → Johann Michael → William → John Jonas → Richard Arthur → Alex → Anna Rose → Nicholas: nine parent–child links, identifying Wolfgang as Nicholas’s seventh great-grandfather in the family genealogy. See [the illustrated family edition](../docs/family.html#kilianplan-400) and [source concordance](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/genealogy-audit-2026-12-10.md#familysearch-connected-pedigree--12-december-2026). The Nuremberg Maria Regina Elizabeth research is retained as a separate source pathway.
+
+## Orthogonal source supplement · 16 December 2026
+
+[OR001–OR009](orthogonal-evidence.md) trace the Kilian–Lotter marriage, Philipp's named collaborators, the Sandrart portrait inscription and the Mozart correspondence. For the current recorded direct-line placement of Philipp, use [the maternal pedigree](maternal-killion-line.md#four-centuries-of-cartography--12-december-2026); the earlier monograph's placement is historical. The proposed identification of Joseph Killian in Mozart's letter remains a research lead.

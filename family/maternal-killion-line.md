@@ -362,3 +362,7 @@ The records behind [chapter IV of the family memoir](reynolds-hill-branch.md#iv-
 **What would move these grades.** Clark's volume, for the pay-list entry as printed and the company it names; Becky's file in full (NARA M804), for the reason her claim was refused; Abel Lanham's original file, with Sarah's 1853 application; the Friedland burial register at the Moravian Archives. Each is listed as a next record in the [hinge ledger](hinges.md#k6).
 
 Context, not evidence about the family: Major James Craig held [Wilmington from January to November 1781](https://www.dncr.nc.gov/blog/2016/11/18/british-forces-leave-wilmington-and-nc-1781); David Fanning's Loyalist command took in [Orange and Chatham from July 1781](https://ncpedia.org/node/13548); Stokes County was [formed from Surry in 1789](https://ncpedia.org/node/4145); Friedland was [organized by the Moravian Church in 1771](https://moravianarchives.org/congregations/friedland-moravian-church/). Becky's "Horse Shoe" matches the 1781 fight at Philip Alston's house, which Fanning's Loyalists attacked; a fight's name does not show a man's side.
+
+## Orthogonal biographical evidence · 16 December 2026
+
+[OR001–OR009, OR012, OR014, OR016](orthogonal-evidence.md) add the Kilian–Lotter marriage network, Philipp's Italian travel, institutional art objects, Mozart's 1778 mention of Joseph Killian (a candidate collateral relative), migration and modern family sources. The existing lineage and competing source readings are retained.

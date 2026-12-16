@@ -559,3 +559,7 @@ Chapter IX, "The witness", was added on 14 December 2026 at Nicholas Shane Kouns
 - [Four centuries of cartography](../docs/genetic-recursion.html)
 
 [Read the illustrated family archive](../docs/family.html#from-courts-to-dirt-floors).
+
+## Orthogonal evidence · 16 December 2026
+
+[OR016](orthogonal-evidence.md#or016--anna-rose-killion-kouns-alex-killion-elizabeth-hill-donald-ray-kouns) re-indexes Anna Rose's funeral-home notice and its independent parent names. The expanded register also includes other branches; no new Reynolds–Hill person match was accepted in this pass.

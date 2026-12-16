@@ -1,0 +1,175 @@
+# Family in the margins · Orthogonal historical evidence
+
+Nicholas Shane Kouns · Kiliani, Iron and Gold · 16 December 2026
+
+An additive register of occasions when relatives or possible collateral relatives appear in records created for other purposes: art catalogues, correspondence, immigration, land, probate, newspapers and religious communities. The recorded pedigree remains unchanged. A source may establish a person's work or location without establishing a genealogical link. Original scans are not newly deposited by this pass.
+
+## OR001 · Philipp Kilian; Susanne Lotter; Elias Lotter
+
+**1651 · Augsburg / Kilian–Lotter**
+
+Names Philipp's father Wolfgang, uncle Lucas, brothers Johann Baptist and Bartholomäus II; records the 1651 marriage to Susanne, daughter of art publisher Elias Lotter, and twelve children, including Wolfgang Philipp and Jeremias I.
+
+**Family connection:** Directly relevant to the recorded maternal spine; the named twelve-child set is a target for further parish reconstruction. The entry does not list Johannes (1689–1742).
+
+**Source:** [Neue Deutsche Biographie 11 (1977), p. 604](https://www.deutsche-biographie.de/pnd123380464.html). Scholarly biography, genealogical section; read.
+
+## OR002 · Philipp Kilian; Johann Baptist Kilian
+
+**1648–1650 · Augsburg / Italy**
+
+After training with Wolfgang, Philipp traveled with his goldsmith brother Johannes in Italy, particularly Venice, Florence and Rome.
+
+**Family connection:** Biographical context for the planned Rome research. Same source as OR001, not another independent witness.
+
+**Source:** [Neue Deutsche Biographie 11 (1977), p. 604](https://www.deutsche-biographie.de/pnd123380464.html). Scholarly biography; read.
+
+## OR003 · Philipp Kilian; Joachim von Sandrart; Johann Ulrich Mayr
+
+**1675 · Augsburg / Nuremberg / Wolfenbüttel**
+
+Copper engraving of Sandrart after Mayr's painting, in front of Sandrart's Teutsche Academie, volume 1. The Latin dedication names Philipp as engraver and dedicator; sheet 390 × 266 mm, plate 325 × 214 mm. The catalogue provides IIIF access.
+
+**Family connection:** Directly named maker. Evidence of scholarly and artistic collaboration, not kinship with the sitter.
+
+**Source:** [Herzog August Bibliothek, A 18676, II 4747a](https://portraits.hab.de/werk/18783). Institutional object catalogue; inscription transcription; read.
+
+## OR004 · Philipp Kilian; Joachim von Sandrart
+
+**17th century · Augsburg / Amsterdam**
+
+The museum's indexed catalogue attributes the Sandrart portrait to Philipp, after Johann Ulrich Mayr; both names are recorded on the object.
+
+**Family connection:** Distinct holding of the portrait tradition; do not count impressions as independent genealogical proof.
+
+**Source:** [Rijksmuseum, persistent object 200211774](https://id.rijksmuseum.nl/200211774). Institutional object catalogue; indexed excerpt.
+
+## OR005 · Philipp Kilian
+
+**17th century · Augsburg / Detroit**
+
+Print comprising portraits of Matthäus Merian, David Klöcker, Johann Heinrich Schönfeld, Wenceslaus Jamnitzer and Anna Maria van Schurman; the museum credits Philipp and Sandrart.
+
+**Family connection:** Named maker; expands the artistic and learned network, including the woman scholar van Schurman.
+
+**Source:** [Detroit Institute of Arts, collection object 50960](https://dia.org/collection/portraits-matthaus-merian-david-klocker-johan-h-schoenfeld-wenceslaus-iamiczer-anna-maria-a-schvrman/50960). Institutional object catalogue; indexed excerpt.
+
+## OR006 · Wolfgang Philipp Kilian
+
+**1654–1732 · Augsburg / Nuremberg / Königsberg**
+
+Records birth in Augsburg on 1 May 1654, residence in Nuremberg and later Königsberg, and death there on 3 April 1732; names Philipp as father.
+
+**Family connection:** Identifies the engraver on the collateral route preserved in the maternal dossier; distinct from Johannes Killian (1689–1742).
+
+**Source:** [Allgemeine Deutsche Biographie, family article](https://www.deutsche-biographie.de/gnd124212832.html). Scholarly historical biography; indexed excerpt.
+
+## OR007 · Wolfgang Philipp Kilian
+
+**17th–18th century · Augsburg / Washington**
+
+Engraving of Louis XIII of France credited to Wolfgang Philipp.
+
+**Family connection:** Evidence of a print depicting the French king, not proof of a personal audience or commission by Louis XIII.
+
+**Source:** [National Gallery of Art, Rosenwald Collection 1950.14.802](https://www.nga.gov/artists/6256-wolfgang-philipp-kilian). Institutional collection; indexed excerpt.
+
+## OR008 · Wolfgang Philipp Kilian
+
+**17th–18th century · Augsburg / Münster**
+
+Artist record gives the Augsburg birth and Königsberg death dates and indexes twenty works at the museum.
+
+**Family connection:** Independent collection search target; collection count as indexed, not twenty genealogical witnesses.
+
+**Source:** [LWL-Museum für Kunst und Kultur, artist catalogue](https://sammlung-online.lwl-museum-kunst-kultur.de/kuenstler-details/kilian-wolfgang-philipp). Institutional collection; indexed excerpt.
+
+## OR009 · Joseph Killian; Philipp Kilian; Susanne Lotter; Wolfgang Amadeus Mozart
+
+**18 December 1778 · Augsburg / Kaisheim / Salzburg**
+
+Mozart tells his father that his newly published sonatas may be with Joseph Killian in Augsburg. The editor identifies Joseph as a presumed descendant of Philipp and Susanne Lotter and connects the Lotter family to Leopold Mozart's violin-school publisher.
+
+**Family connection:** Joseph's mention in the letter is attested; the editorial identification is a hypothesis, not a completed kinship edge. Investigate Joseph's occupation and parents in Augsburg.
+
+**Source:** [Digital Mozart Edition, letter 0510, p. 3, lines 80–82 and note 27](https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0510_WAM_LM_1778.pdf). Edited correspondence with scholarly annotation; text read; page image retrieval failed.
+
+## OR010 · Jost/Joseph Cuntze; Anna Gertrud Reinschmidt; Johannes Cuntze
+
+**1713–1731 · Niederndorf / Virginia**
+
+Reports guild membership for Jost and his father and brothers, emigration permission on 31 July 1713, marriage on 7 February 1704, importation proof in 1724, and probate on 10 February 1731. References Fürstentum Siegen Landesarchiv 11 no. 28, Spotsylvania Will Book A p. 74, Stafford Will Book 1729–48 p. 22.
+
+**Family connection:** Context and exact record locators for the paternal archive; original documents not newly read in this pass.
+
+**Source:** [Historic Germanna, Cuntze Family of Niederndorf and Oberfischbach](https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/). Institutional historical account citing archival records; read.
+
+## OR011 · Johann Jost Cuntze/Coons; Anna Margarethe Kuntze
+
+**1737–1750 · Niederndorf / Little Fork**
+
+Reports nephew Johann Jost's 1737 arrival and 127½-acre grant on 8 December 1747, and niece Anna Margarethe's 1750 migration with Tillmann Weissgerber and six children. It distinguishes the 1737 immigrant from the 1714 immigrant.
+
+**Family connection:** Collateral migration network; preserve separate person IDs for same-name immigrants. Same source as OR010; article contains differing maternal particulars for the nephew.
+
+**Source:** [Historic Germanna, Cuntze Family of Niederndorf and Oberfischbach](https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/). Institutional historical account; read.
+
+## OR012 · Anne Balschbach / Anna Gertraud Kilian
+
+**1734–1816 · Pennsylvania / Friedland, North Carolina**
+
+Profile lists Friedland Moravian God's Acre as burial place and references a Pennsylvania baptism entry for Maria Margaret Kilian naming Anna Gertraud Kilian.
+
+**Family connection:** A source-discovery lead, not a newly inspected baptism; retrieve the underlying record and Friedland burial/memoir. Preserve name and date discrepancies.
+
+**Source:** [FamilySearch LHBT-F6D, spouse profile](https://ancestors.familysearch.org/en/LHBT-F6D/anne-maria-elizabeth-balschbach-1734-1820). FamilySearch profile; referenced historical baptism index; indexed excerpt.
+
+## OR013 · John Lamp Kouns; Christian Kouns
+
+**1850–1863 · Boone County, Indiana**
+
+Reports John L. aged 70 in 1850, wife Elizabeth in household, estate opened 26 June 1851, death 10 June 1851, and Christian among named heirs. The tombstone voucher reportedly gives birth 28 June 1780.
+
+**Family connection:** Concrete collateral evidence for P5; John Lamp's recorded birthday varies from the family account. Original Boone probate and census still to inspect.
+
+**Source:** [Lawrence County Ohio historical genealogy, John L. Kouns section](https://lawrencecountyohio.com/kouns-family/). Historical compilation citing census and probate; read.
+
+## OR014 · John J. Killion; Matilda/Martha Lanham
+
+**1846–1849 · Claiborne County, Tennessee / Laurel County, Kentucky**
+
+Reports marriage of John Killion and Matilda Lanham in 1846 and relocation to Laurel County in 1849 after two sons were born.
+
+**Family connection:** Preserve alongside FamilySearch's Martha reading; this is an independent publication context, not demonstrated independent original-record derivation.
+
+**Source:** [E. D. Scalf family history, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). Published collateral family history; indexed excerpt.
+
+## OR015 · Samantha Ellen DeBord Creech; Martha Unrue; Stephen DeBord; Augusta Hatfield
+
+**23 November 1945 · Lawrence County / Westwood, Kentucky**
+
+Names Steve and Augusta Hatfield Debord as Samantha's parents and Martha Unrue as her surviving sister; also records brother John Debord and membership in Enterprise Baptist Church.
+
+**Family connection:** Direct orthogonal support for the DeBord–Unrue branch (U2/U3): sibling and parent context; underlying newspaper image remains to acquire.
+
+**Source:** [Big Sandy News, obituary of Samantha Ellen Creech, transcribed by Lawrence County KY Genealogical and Historical Society](https://lckghs.com/index.php/en/obituaries/2-uncategorised/417-obit-1945). Contemporary newspaper, online transcription; read transcription.
+
+## OR016 · Anna Rose Killion Kouns; Alex Killion; Elizabeth Hill; Donald Ray Kouns
+
+**2015 · Lancaster / Russell, Kentucky**
+
+Gives birth on 25 May 1931 in Lancaster, identifies Alex and Elizabeth Hill Killion as parents and Donald Ray Kouns as predeceased husband, and gives death on 19 June 2015.
+
+**Family connection:** Direct family anchor; already used in the archive, re-indexed here rather than claimed as new.
+
+**Source:** [Caniff Funeral Home, Anna Kouns obituary](https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068). Funeral-home obituary; indexed excerpt.
+
+## Coverage and next retrieval targets
+
+- 15th–16th century: Klein and early Cuntze identities require person-specific civic or church sources; no surname-only matches admitted.
+- 17th century: Augsburg scholarly biographies, marriage and museum objects.
+- 18th century: Mozart correspondence, Germanna historical accounts, Moravian/Pennsylvania record leads.
+- 19th century: Boone probate/census and collateral Lanham migration account.
+- 20th–21st century: Newspaper and funeral-home testimony.
+
+[Family archive](README.md) · [Maternal line](maternal-killion-line.md) · [Paternal line](paternal-kouns-line.md) · [Hinge ledger](hinges.md) · [Machine-readable evidence](../docs/assets/family/orthogonal-evidence.json) · [Public family page](../docs/family.html#orthogonal-evidence)
