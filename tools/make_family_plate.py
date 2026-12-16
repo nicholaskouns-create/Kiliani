@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""The full family tree, as a publication plate in the Kiliani site grammar.
+"""Historical November 2026 plate renderer; use make_lineage_plates.mjs for current maternal plates.
+
+The full family tree, as a publication plate in the Kiliani site grammar.
 
 Confidence is drawn, not described: every card carries the archive's own grading
 as a coloured spine and a mono label. Entries the archive has removed are kept

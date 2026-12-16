@@ -10,6 +10,13 @@ the same principle that keeps the first *Passio* source plate intact in
 
 ---
 
+## Current publication plates
+
+- [Shared maternal genealogy · 11 generations](../../docs/assets/family/linea-familiae-2026.svg)
+- [Extended maternal genealogy · 15 generations](../../docs/assets/family/linea-familiae-extended-2026.svg)
+
+Generated from the December 2026 pedigree table by `node tools/make_lineage_plates.mjs`. The earlier PNG and JPEG plates remain preserved as issued.
+
 ## The charts
 
 | File | What it is |
@@ -17,7 +24,7 @@ the same principle that keeps the first *Passio* source plate intact in
 | [kouns-family-tree-expanded.png](kouns-family-tree-expanded.png) | The fullest chart: both lines, the Hill–Reynolds–Killion branch, burial notes, four archival photographs |
 | [kouns-family-tree-two-column.png](kouns-family-tree-two-column.png) | Both lines side by side, 14 generations each |
 | [kouns-reynolds-hill-killion-tree.png](kouns-reynolds-hill-killion-tree.png) | The Reynolds line from 1737, the ten children, the direct descent |
-| [documented-family-tree-alternate-paternal.jpg](documented-family-tree-alternate-paternal.jpg) | **A different paternal line entirely** — superseded under the FamilySearch stipulation ([D-00](../discrepancies.md)), kept as issued. See [../paternal-kouns-line.md](../paternal-kouns-line.md) |
+| [documented-family-tree-alternate-paternal.jpg](documented-family-tree-alternate-paternal.jpg) | **A different paternal line entirely** — superseded in the FamilySearch genealogy ([D-00](../discrepancies.md)), kept as issued. See [../paternal-kouns-line.md](../paternal-kouns-line.md) |
 | [our-family-story.png](our-family-story.png) | The narrative version — seven eras, the golden thread and the iron thread |
 | [nicks-family-tree-kid-friendly.png](nicks-family-tree-kid-friendly.png) | The version made for children |
 | [killion-lineage-text-chain.png](killion-lineage-text-chain.png) | The bare 14-generation chain as text |

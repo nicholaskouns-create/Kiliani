@@ -179,7 +179,7 @@ where no author was recorded, it says that too.
 | `docs/collation.html` | site | Apparatus browser over docs/data/. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
-| `docs/family.html` | site | The companion volume as a page, under the FamilySearch genealogy. | Claude (Anthropic) | 2026-11-18 |
+| `docs/family.html` | site | The companion volume as a page, with the FamilySearch genealogy and current plates. | Claude (Anthropic) | 2026-11-18 |
 | `docs/engravers.html` | site | Annotated monograph reader with institutional catalogue links and print layout. | Prepared for N. S. Kouns | 2026-12-11 |
 | `docs/rome-engravers.html` | site | Web edition of the Rome documentary witness dossier. | Prepared for N. S. Kouns | 2026-12-11 |
 | `docs/vatican.html` | site | Vatican manuscript gallery, seven original captures, offline reader, and 23 linked full-size folios across four codices. | N. S. Kouns (archive) / ChatGPT (implementation) | 2026-12-10 |
@@ -188,7 +188,7 @@ where no author was recorded, it says that too.
 | `docs/dynastic-memory.html` | site | Research article, searchable artefact register and Spectral Folio metadata. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
 | `docs/quantum-theology.html` | site | Existing Quantum Theology page; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (54 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (56 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -204,7 +204,7 @@ where no author was recorded, it says that too.
 | `docs/.nojekyll` | tool | Serves docs/ without Jekyll. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `tools/check_boundaries.py` | tool | The boundary check: the labels and walls the archive's argument depends on (CI). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `tools/build_dossier.py` | tool | Generates STATUS.md tables, the conspectus, the citation concordance and the discrepancy scorecard; `--check` fails on drift (CI). | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
-| `tools/make_family_plate.py` | tool | Draws the whole family tree plate. | Claude (Anthropic) | 2026-11-19 |
+| `tools/make_family_plate.py` | tool | Historical November 2026 two-line plate renderer; current plates use make_lineage_plates.mjs. | Claude (Anthropic) | 2026-11-19 |
 | `tools/make_share_cards.py` | tool | Draws the 1200×630 link-share cards. | Claude (Anthropic) | 2026-11-18 |
 | `.github/workflows/boundaries.yml` | tool | CI: runs the boundary check on every push. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `.github/workflows/site.yml` | tool | CI: validates the site served from docs/. | Claude (Anthropic) | 2026-11-18 |
@@ -213,8 +213,10 @@ where no author was recorded, it says that too.
 | `scripts/share_metadata.py` | tool | Helper for page share-card and favicon metadata. |  | 2026-12-10 |
 | `tools/acquire_dynastic_memory.py` | tool | Bounded acquisition of selected licensed facsimiles; exact canvas matching and SHA-256. | ChatGPT for N. S. Kouns | 2026-12-15 |
 | `.github/workflows/dynastic-memory-acquisition.yml` | tool | Single push-triggered or manually invoked acquisition of public research facsimiles. | ChatGPT for N. S. Kouns | 2026-12-15 |
+| `integrations/sensorium.js` | tool | Existing Sensorium site integration. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
+| `tools/make_lineage_plates.mjs` | tool | Generates the shared and extended maternal genealogy SVGs from the current source table. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 
-*233 files; every one is listed above, individually or under a pattern.*
+*237 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
