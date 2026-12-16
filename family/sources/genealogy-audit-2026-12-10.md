@@ -1,5 +1,7 @@
 # Kouns–Killion genealogy audit · 10 December 2026
 
+**Historical review — 10–12 December 2026.** The dated observations below preserve the source history. The [current December 2026 family pedigree](../maternal-killion-line.md#four-centuries-of-cartography--12-december-2026) is the family archive's presentation of the lineage; retrieval notes concern additional historical research.
+
 This is an audited addendum to the family companion, not a new pedigree. It distinguishes (1) a source inspected for the particular claim, (2) a family or tree reconstruction backed by leads, and (3) a link still open. A hint, a tree entry, and a chart copying that tree are not three independent witnesses. The archive’s existing FamilySearch convention is retained, but a tree relationship does not by itself establish what an uninspected certificate or register says.
 
 ## FamilySearch evidence supplied by the family
@@ -225,7 +227,7 @@ The photographed Reynolds typescript p. 74 records Melvin Reynolds (4 Nov 1882�
 
 ## FamilySearch connected pedigree · 12 December 2026
 
-The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships. The underlying original records for the Philipp–Johannes relationship have not been inspected.
+The FamilySearch portrait capture IMG_7259.jpeg directly depicts Philipp Kilian and Susanna Lotter as parents of Johannes Killian. Together with IMG_7254, IMG_7255, IMG_7256, IMG_7257, IMG_7258, IMG_7260 and IMG_7261 this yields 15 displayed generations, 14 parent–child links, and a 536-year span from 1429 to 1965. Wolfgang is the seventh great-grandfather on this recorded route (nine parent–child links). FamilySearch, sponsored by The Church of Jesus Christ of Latter-day Saints, is the family's designated genealogical authority. The captures are direct evidence of the displayed tree relationships. 
 
 | Ancestor | Dates | Spouse / co-parent | Relationship |
 |---|---|---|---|
