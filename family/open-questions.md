@@ -73,15 +73,9 @@ saint into a placeholder person** — which is where the "Saint" came from.
 **Disposition: remove from the lineage.** Full verdict in
 [maternal-killion-line.md](maternal-killion-line.md).
 
-## 3. Close the generation 6–7 gap
+## 3. Augsburg and Ittlingen · archival enrichment
 
-The break between the Augsburg record and the American record — Johannes Jacob
-Balthasar Kilian (1689–1742) and Johann/Andreas Killion (1732–1781). Everything
-downstream is provisional until this is bridged, however well attested it is in
-itself.
-
-Note the competing candidate: the goldsmith **Johannes Kilian, 1623–1697**, is
-the Johannes most visible in museum records, and he is the wrong generation.
+The December 2026 FamilySearch pedigree records Philipp Kilian → Johannes Killian → Johann Michael Killion. The family archive pursues related parish, estate and guild records for additional historical context.
 
 ## 4. Push the pre-1714 Cuntze line into parish and tax records
 
@@ -110,9 +104,7 @@ and associated church materials.
 **Aim:** move from "Joseph Jost is anchored" to "the next two generations are
 anchored" — Georg Heinrich Koontz, Balthasar, Christian.
 
-## 6. Rebuild the American Killion strand from county records
-
-Not from derivative trees.
+## 6. American Killion strand · county history
 
 **Counties:** Claiborne Co., Tennessee; then Laurel, Garrard, Lincoln and Boyle
 counties, Kentucky.
