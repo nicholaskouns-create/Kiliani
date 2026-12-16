@@ -87,7 +87,7 @@ Two children:
 *Superseded note.* This section settled [D-01](discrepancies.md) in October 2026, and
 the November FamilySearch capture re-opened it: FamilySearch records her as
 **Edna Elizabeth Hill** (1895–1973, G86V-5MT), one name holding both forms, and the
-compiler's stipulation of 19 November 2026 adopts that reading. The account below is
+19 November 2026 FamilySearch genealogy records that name. The account below is
 kept as the October reasoning. Two documents disagreed on Alex Killion's wife:
 
 | Source | Name |
