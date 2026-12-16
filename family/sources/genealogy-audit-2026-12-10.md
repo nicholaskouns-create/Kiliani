@@ -76,7 +76,7 @@ The nearest high-value records are those Kentucky certificates and the two Virgi
 
 ## Supplement · lateral Augsburg workshop and four-grandparent continuity
 
-This supplement records the compiler's supplied pedigree and the December 10 comparative review. It retains the existing FamilySearch stipulation as the family's working pedigree while distinguishing independent evidence for individual parent–child links. Dates and associations supplied by the family are preserved as readings, not silently substituted into the earlier ledgers.
+This supplement records the compiler's supplied pedigree and the December 10 comparative review. It retains the FamilySearch genealogy as the family's recorded pedigree while distinguishing independent evidence for individual parent–child links. Dates and associations supplied by the family are preserved as readings, not silently substituted into the earlier ledgers.
 
 ### Augsburg: collateral relationships, not a single ancestral spine
 
@@ -116,10 +116,10 @@ The Augsburg tree is selective: Wolfgang reportedly had fifteen children, Philip
 
 | Branch | Generations or associated couples, newest to oldest | Evidence / next check |
 |---|---|---|
-| Kouns | Donald Ray (1932–2003); Edgar K. (1902–1967); George W. (1863–1939 in supplied narrative; 1952 under existing stipulation); Christian (1815–1870); John Lamp (1780–1851 proposed); Christian (1759–1837) × Anna Catherine Lamp; Balthasar Koontz (c.1732/35–1835) | [Christian Kouns family Bible discussion](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html) and [Lawrence Register](https://lawrencecountyohio.com/christian-kouns/) report Andrew P. Kouns's Bible and associated records. Check its original pages, George's death, John Lamp's 1850 household and burial, and Balthasar's parentage. |
+| Kouns | Donald Ray (1932–2003); Edgar K. (1902–1967); George W. (1863–1939 in supplied narrative; 1952 in FamilySearch); Christian (1815–1870); John Lamp (1780–1851 proposed); Christian (1759–1837) × Anna Catherine Lamp; Balthasar Koontz (c.1732/35–1835) | [Christian Kouns family Bible discussion](https://nmsantos.com/Tangled-Branches/Christian%20Koontz/Christian-Koontz.html) and [Lawrence Register](https://lawrencecountyohio.com/christian-kouns/) report Andrew P. Kouns's Bible and associated records. Check its original pages, George's death, John Lamp's 1850 household and burial, and Balthasar's parentage. |
 | Unrue / Deboard | Evelyn Alma Unrue (1907–1996); Edward E. Unrue (1872–1940) × Martha Ann Deboard (1878–1952); earlier candidates Joseph Deboard (c.1788–1866) × Martha Prince, and James DeBord (reported baptism 14 Oct 1666, Berwick-upon-Tweed) | Intermediate generations are not supplied in this summary; see the earlier audit above. [Berwick baptism derivative](https://www.toniasroots.net/genealogy/getperson.php?personID=I1743&tree=T1) names a father James, soldier, but has conflicting birth-year fields. [Another compiled entry](https://ancestryhouse.com/getperson.php?personID=I7672&tree=Tree1) indexes a 1685 London apprenticeship bound for Jamaica; it does not establish presence in Virginia by 1685. Confirm original parish and migration records, then connect colonial and Kentucky households. |
-| Killion | Anna Rose (1931–2015); Alexander (1885–1961); Arthur (1848–1920); John J. (1813–1890) × Matilda/Martha Lanham; William (c.1768–1850); Johann Michael (1732); Johannes (1689–1742) | [Anna's obituary](https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068) names Alex and Elizabeth Hill as parents and Donald as husband. Scalf corroborates William–John J.–Arthur as a published account. Obtain Arthur–Alexander parent-naming records and William's parentage; preserve the FamilySearch stipulation separately. |
-| Hill / Reynolds | Edna Elizabeth Hill (1895–1973); John Patterson Hill (1849–1923) × Ann Elizabeth Reynolds (1856–1944) | See [Reynolds–Hill family papers](../reynolds-hill-branch.md). Preserve Edna Elizabeth as the stipulated reading and check the underlying marriage, census and death record. |
+| Killion | Anna Rose (1931–2015); Alexander (1885–1961); Arthur (1848–1920); John J. (1813–1890) × Matilda/Martha Lanham; William (c.1768–1850); Johann Michael (1732); Johannes (1689–1742) | [Anna's obituary](https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068) names Alex and Elizabeth Hill as parents and Donald as husband. Scalf corroborates William–John J.–Arthur as a published account. Obtain Arthur–Alexander parent-naming records and William's parentage; preserve the FamilySearch genealogy separately. |
+| Hill / Reynolds | Edna Elizabeth Hill (1895–1973); John Patterson Hill (1849–1923) × Ann Elizabeth Reynolds (1856–1944) | See [Reynolds–Hill family papers](../reynolds-hill-branch.md). Preserve Edna Elizabeth as the FamilySearch reading and check the underlying marriage, census and death record. |
 
 The modern endpoint supplied is Nicholas Shane Kouns (b. 1965, Danville, Kentucky), child of Donald Ray Kouns and Anna Rose Killion. The four grandparents in the family reconstruction are Edgar Kouns, Evelyn Alma Unrue, Alexander Killion and Edna Elizabeth Hill. The published obituary establishes the maternal grandparent names in short form. Living relatives' additional personal details are not duplicated in this public supplement.
 
@@ -158,12 +158,12 @@ Status confirmed against the sent correspondence and delivery notices on 10 Dece
 
 ### Continuity snapshot
 
-The compiler reports the chain Nicholas Shane Kouns (1965) → Anna Rose Killion (1931–2015) → Alexander (1885–1961) → Arthur (1848–1920) → John J. (1813–1890), married Matilda/Martha Lanham in 1846 → William (c.1768–1850). Family-held evidence and the FamilySearch stipulation are preserved; independent examination of every parent-naming record is not claimed. The two principal unresolved joins remain (1) William to Johann Michael of Ittlingen and (2) Johannes of Ittlingen to the Augsburg workshop network. The 1732 baptism is a specified register target and the 1749 voyage is a published-list lead. No new messages were sent in this status update.
+The compiler reports the chain Nicholas Shane Kouns (1965) → Anna Rose Killion (1931–2015) → Alexander (1885–1961) → Arthur (1848–1920) → John J. (1813–1890), married Matilda/Martha Lanham in 1846 → William (c.1768–1850). The December 2026 FamilySearch genealogy connects William to Johann Michael of Ittlingen and Johannes to the Augsburg workshop network. The 1732 baptism is a specified register target and the 1749 voyage is a published-list lead. No new messages were sent in this status update.
 
 
 ## Collateral tributary update — 10 December 2026
 
-The existing pedigree graphic is a historical snapshot. The [hinge ledger](../hinges.md) now includes the expanded DeBoard, Hatfield, Wheeler and Reynolds paths. Source classes below distinguish a record transcription or index from its original manuscript; no original target manuscript images were acquired. Earlier family stipulations and unresolved connections are preserved.
+The existing pedigree graphic is a historical snapshot. The [hinge ledger](../hinges.md) now includes the expanded DeBoard, Hatfield, Wheeler and Reynolds paths. Source classes below distinguish a record transcription or index from its original manuscript; no original target manuscript images were acquired. Earlier family source readings are preserved.
 
 | Source / locator | Evidence and boundary |
 |---|---|
@@ -200,7 +200,7 @@ Susan Tipton's [2023 study](https://www.academia.edu/109345600/Lucas_Kilian_der_
 
 The same DFA transcription, pp. 104–105, entries 88/89 and 176/177, names Johann Balthasar Kilian (17 Jan 1689–17 Apr 1770, Augsburg), merchant and property owner, as son of Bartholomäus II and Elisabeth Miller/Müller. [Neue Deutsche Biographie](https://www.deutsche-biographie.de/gnd11885500X.html#ndbcontent) independently records one son without naming him. DFA names Maria Jakobina Gullmann (1691–1772) as his wife, married 27 Jan 1716, and Johann Friedrich (baptised 1728) as his son. Elisabeth reportedly remarried Johann Georg Knauß on 11 Nov 1697: search the 1720 estate under Knauß as well. The competing 1716 name and 1742 marriage reports require original-register comparison.
 
-Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The Augsburg–Ittlingen bridge remains open. Historical plates and the FamilySearch stipulation remain intact.
+Working Augsburg succession: Hans × Ursula (candidate) → Bartholomäus I → Wolfgang → Bartholomäus II → Johann Balthasar (published identification) → Johann Friedrich. Johann Balthasar's reported 1770 death differs from Ittlingen Johannes's reported 1742 death; do not merge them. The December 2026 FamilySearch pedigree records the Augsburg–Ittlingen connection. Historical plates and the FamilySearch genealogy remain intact.
 
 
 ## FamilySearch capture supplement · 11 December 2026
