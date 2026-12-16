@@ -397,5 +397,9 @@
       "access": "Inscription and editorial cross-reference; https://ta.sandrart.net/en/artwork/view/3946"
     }
   ],
-  "educational_scope": "Selected 16 bibliographic and object-level records, not an exhaustive oeuvre. Separate direct historical statements of kinship, signed production roles, modern attribution, and later reuse. No original scan binaries deposited."
+  "educational_scope": "Selected 16 bibliographic and object-level records, not an exhaustive oeuvre. Separate direct historical statements of kinship, signed production roles, modern attribution, and later reuse. No original scan binaries deposited.",
+  "closing_motto": {
+    "language": "la",
+    "text": "Terram terra tenet, spiritus astra petit."
+  }
 }

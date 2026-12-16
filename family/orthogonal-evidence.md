@@ -305,3 +305,7 @@ NYPL credits Bartholomäus with plate containing Galileo and Athanasius Kircher;
 Original signed portrait by Lucas dated 1619 served as model for Sandrart's later textbook portrait (plate MM); catalogue describes changed composition.
 
 [Source](https://ta.sandrart.net/en/artwork/view/4990) — British Museum 1871,0812.4156; Sandrart artwork 4990. Inscription and editorial cross-reference; https://ta.sandrart.net/en/artwork/view/3946
+
+---
+
+*Terram terra tenet, spiritus astra petit.*
