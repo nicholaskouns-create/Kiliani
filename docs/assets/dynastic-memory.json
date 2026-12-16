@@ -117,7 +117,7 @@
       "repository": "BnF Latin 10910",
       "locus": "Seventh-century compilation; manuscript witness",
       "url": "https://www.loc.gov/resource/gdcwdl.wdl_20005/?sp=1&st=list",
-      "secondary": "https://arca.irht.cnrs.fr/ark:/63955/md09j3860z22",
+      "secondary": "https://gallica.bnf.fr/ark:/12148/btv1b10511002k",
       "relation": "Frankish historiography; Gregory of Tours and Fredegar; not a direct witness to Kilian's death.",
       "status": "Locator verified; scans not acquired",
       "local_file": null,
@@ -127,7 +127,7 @@
       "id": "DM02",
       "title": "Godescalc Evangelistary",
       "repository": "BnF NAL 1203",
-      "locus": "781–783; July 8 calendar entry to locate",
+      "locus": "781–783; calendar ff. 121v–124r, July 8 entry exact folio to inspect",
       "url": "https://gallica.bnf.fr/ark:/12148/btv1b6000718s",
       "secondary": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b6000718s/manifest.json",
       "relation": "Royal liturgical reception of Kilian. Exact calendar canvas requires inspection.",
@@ -157,7 +157,8 @@
       "relation": "Claimed Merovingian ancestry of Carolingians; copy of St Petersburg witness. Viewer not verified.",
       "status": "Repertory verified; scans not acquired",
       "local_file": null,
-      "sha256": null
+      "sha256": null,
+      "rights": "Very high-resolution and specified publication uses require advance approval; https://www.vaticanlibrary.va/en/information-for-readers/photographic-reproductions.html"
     },
     {
       "id": "DM05",
@@ -189,7 +190,7 @@
       "repository": "BnF Latin 11749",
       "locus": "f. 78va–b; eleventh century",
       "url": "https://iiif.biblissima.fr/collections/manifest/06c2be91939362c511d46eae0b7b4c92f25ff0ab",
-      "secondary": "https://geschichtsquellen.de/werk/5327",
+      "secondary": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10550778q/manifest.json",
       "relation": "Arnulf genealogical tradition; source relationships for DM04.",
       "status": "Catalogue verified; scans not acquired",
       "local_file": null,
@@ -327,5 +328,6 @@
   "acquisition": {
     "new_binary_scans": 0,
     "reason": "Direct container DNS and download failed; repository connector can write bytes but cannot retrieve them from custodian URLs. Reuse terms must be checked individually. Existing Vatican captures remain in place."
-  }
+  },
+  "scan_deposits": []
 }

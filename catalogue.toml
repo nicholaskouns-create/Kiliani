@@ -988,3 +988,21 @@ class = "tool"
 status = "Existing Quantum Theology validation script; catalogue coverage restored."
 hands = "Existing file; original attribution not reaudited"
 commit = "—"
+
+[[file]]
+path = "tools/acquire_dynastic_memory.py"
+section = "Infrastructure"
+class = "tool"
+status = "Bounded acquisition of selected licensed facsimiles; exact canvas matching and SHA-256."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-15"
+commit = "—"
+
+[[file]]
+path = ".github/workflows/dynastic-memory-acquisition.yml"
+section = "Infrastructure"
+class = "tool"
+status = "Single push-triggered or manually invoked acquisition of public research facsimiles."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-15"
+commit = "—"

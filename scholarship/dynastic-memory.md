@@ -85,3 +85,7 @@ The companion interpretive note defines a typed historical graph of persons, doc
 - S9: [Helmut Reimitz, Wahlverwandtschaften im frühen Mittelalter, in Creative Selection between Emending and Forming Medieval Memory (2022), 137–151; cited by repertory 5330.](https://geschichtsquellen.de/werk/5330)
 
 [Public dossier](../docs/dynastic-memory.html) · [Machine-readable register](../docs/assets/dynastic-memory.json) · [Interpretive note](../interpretive/dynastic-memory.md) · [Family archive](../family/maternal-killion-line.md) · [Vatican study](../docs/vatican-study/README.md)
+
+## Bounded acquisition
+
+Godescalc calendar: ff. 121v–124r ([BnF description](https://iiif.biblissima.fr/collections/manifest/235b1b1841297f895be1f63ee1f5a9b0a772ec54)). The exact July entry is to be visually confirmed. The [current deposit register](../docs/assets/dynastic-memory.json) lists verified image bytes, folio, dimensions, original URL, rights and SHA-256 when acquired. [Vatican reproductions policy](https://www.vaticanlibrary.va/en/information-for-readers/photographic-reproductions.html) applies to very high-resolution and specified publication requests. The one-shot acquisition is limited to identified Gallica folios under noncommercial terms and the public-domain Commons map. No unrestricted Vatican scan replication is implied.

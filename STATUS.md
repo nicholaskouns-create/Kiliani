@@ -210,8 +210,10 @@ where no author was recorded, it says that too.
 | `.github/workflows/dossier.yml` | tool | CI: fails if any generated table or copy has drifted from its master. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `.github/workflows/share-metadata-once.yml` | tool | One-off workflow for page share metadata. |  | 2026-12-10 |
 | `scripts/share_metadata.py` | tool | Helper for page share-card and favicon metadata. |  | 2026-12-10 |
+| `tools/acquire_dynastic_memory.py` | tool | Bounded acquisition of selected licensed facsimiles; exact canvas matching and SHA-256. | ChatGPT for N. S. Kouns | 2026-12-15 |
+| `.github/workflows/dynastic-memory-acquisition.yml` | tool | Single push-triggered or manually invoked acquisition of public research facsimiles. | ChatGPT for N. S. Kouns | 2026-12-15 |
 
-*229 files; every one is listed above, individually or under a pattern.*
+*231 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
