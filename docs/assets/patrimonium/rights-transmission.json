@@ -1,0 +1,990 @@
+{
+  "schema": "patrimonium-rights-transmission-v1",
+  "date": "2026-12-18",
+  "counts": {
+    "districts_889": 17,
+    "districts_923": 15,
+    "estate_mentions_889": 26,
+    "estate_mentions_923": 26,
+    "retained": 41,
+    "baseline": 43,
+    "omitted": 2,
+    "retention_fraction": 0.9534883720930233
+  },
+  "concordance": [
+    {
+      "id": "889-district-01",
+      "kind": "District",
+      "name_889": "Uualdsazzi",
+      "name_923": "Uualdsazzi",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-02",
+      "kind": "District",
+      "name_889": "Thubargouue",
+      "name_923": "Tubargouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-03",
+      "kind": "District",
+      "name_889": "Vuingartuueiba",
+      "name_923": "Uuîngartuueiba",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-04",
+      "kind": "District",
+      "name_889": "Iagasgeuui",
+      "name_923": "Iagasgouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-05",
+      "kind": "District",
+      "name_889": "Mulahgeuui",
+      "name_923": "Mulahgouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-06",
+      "kind": "District",
+      "name_889": "Necchargeuui",
+      "name_923": "Necchargouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-07",
+      "kind": "District",
+      "name_889": "Chohangevui",
+      "name_923": "Chohhangouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-08",
+      "kind": "District",
+      "name_889": "Rangeuui",
+      "name_923": "Rangouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-09",
+      "kind": "District",
+      "name_889": "Gollahgevui",
+      "name_923": "",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "omitted; disposition unknown",
+      "basis": "absent from later enumeration; no inferred extinguishment",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-10",
+      "kind": "District",
+      "name_889": "Iphgevui",
+      "name_923": "Iphigouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-11",
+      "kind": "District",
+      "name_889": "Hasagevui",
+      "name_923": "Hasagouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-12",
+      "kind": "District",
+      "name_889": "Grapfeld",
+      "name_923": "Grapfeld",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-13",
+      "kind": "District",
+      "name_889": "Dullifeld",
+      "name_923": "Tulliueld",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-14",
+      "kind": "District",
+      "name_889": "Salageuvi",
+      "name_923": "Salageuui",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-15",
+      "kind": "District",
+      "name_889": "Uueringeuui",
+      "name_923": "",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "omitted; disposition unknown",
+      "basis": "absent from later enumeration; no inferred extinguishment",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-16",
+      "kind": "District",
+      "name_889": "Gozfeld",
+      "name_923": "Gozfeld",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-district-17",
+      "kind": "District",
+      "name_889": "Badanahgeuui",
+      "name_923": "Badanacgeuui",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-01",
+      "kind": "Fiscal estate",
+      "name_889": "Ingulunheim",
+      "name_923": "Ingilunheim",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-02",
+      "kind": "Fiscal estate",
+      "name_889": "Reotfeld in Rangevue",
+      "name_923": "Riotfeld in Rangeuue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-03",
+      "kind": "Fiscal estate",
+      "name_889": "Rǒudeshof in Folhfeldon",
+      "name_923": "Ruodeshof in Uolcfeldon",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-04",
+      "kind": "Fiscal estate",
+      "name_889": "Chruzinaha",
+      "name_923": "Crucinacha",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-05",
+      "kind": "Fiscal estate",
+      "name_889": "Neristein",
+      "name_923": "Neristein",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-06",
+      "kind": "Fiscal estate",
+      "name_889": "Omuntesstat",
+      "name_923": "Ommuntestat",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-07",
+      "kind": "Fiscal estate",
+      "name_889": "Albsteti",
+      "name_923": "Albsteti",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-08",
+      "kind": "Fiscal estate",
+      "name_889": "Chuningeshofa",
+      "name_923": "Chuningeshoua",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-09",
+      "kind": "Fiscal estate",
+      "name_889": "Sundrunhofa",
+      "name_923": "Sunderunhoua",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-10",
+      "kind": "Fiscal estate",
+      "name_889": "Gollahofa",
+      "name_923": "Gollehoua",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-11",
+      "kind": "Fiscal estate",
+      "name_889": "Berenheim",
+      "name_923": "Berenheim",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-12",
+      "kind": "Fiscal estate",
+      "name_889": "Ikilenheim",
+      "name_923": "Ikilenheim",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-13",
+      "kind": "Fiscal estate",
+      "name_889": "Uuielantesheim",
+      "name_923": "Vuielantesheim",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-14",
+      "kind": "Fiscal estate",
+      "name_889": "Rǒmfeld",
+      "name_923": "Rûmueld",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-15",
+      "kind": "Fiscal estate",
+      "name_889": "Gouvmheim in Gozfeldon",
+      "name_923": "Gouunheim in Gozfeldon",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-16",
+      "kind": "Fiscal estate",
+      "name_889": "Prozoltesheim",
+      "name_923": "Brozzoltesheim",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-17",
+      "kind": "Fiscal estate",
+      "name_889": "Halazesstat in Ratenzgovue",
+      "name_923": "Halazzestat in Ratinzgouue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-18",
+      "kind": "Fiscal estate",
+      "name_889": "Chungeshofe",
+      "name_923": "Chuningeshoue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-19",
+      "kind": "Fiscal estate",
+      "name_889": "Chuningeshofe",
+      "name_923": "Chuningeshoue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-20",
+      "kind": "Fiscal estate",
+      "name_889": "Salz",
+      "name_923": "Salz",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-21",
+      "kind": "Fiscal estate",
+      "name_889": "Hamulunburcg",
+      "name_923": "Hamulunburg",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-22",
+      "kind": "Fiscal estate",
+      "name_889": "Iphahofa",
+      "name_923": "Iphahoue",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-23",
+      "kind": "Fiscal estate",
+      "name_889": "Thetilabah",
+      "name_923": "Tettilebah",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-24",
+      "kind": "Fiscal estate",
+      "name_889": "Blaihfeld",
+      "name_923": "Bleihfeld",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-25",
+      "kind": "Fiscal estate",
+      "name_889": "Heiligbrunno",
+      "name_923": "Heilacbrunnen",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    {
+      "id": "889-fiscal-estate-26",
+      "kind": "Fiscal estate",
+      "name_889": "Lǒufin",
+      "name_923": "Loufen",
+      "relation": "fiscal revenue entitlement",
+      "beneficiary": "Würzburg church / basilica of the Saviour where Kilian rests",
+      "classification": "reconfirmed",
+      "basis": "ordered documentary name concordance; not surveyed parcel or actual receipts",
+      "source_889": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "source_923": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    }
+  ],
+  "events": [
+    {
+      "corridor": "Würzburg fiscal",
+      "date": "889-11-21",
+      "right_kind": "revenue",
+      "classification": "confirmation",
+      "holder": "Würzburg basilica",
+      "object": "One-tenth of district tribute and of named royal fiscal estates",
+      "evidence": "Primary charter edition",
+      "scope_limit": "Recites Pippin, Carloman and Louis; earlier original grants not reconstructed.",
+      "sources": [
+        "wub889"
+      ]
+    },
+    {
+      "corridor": "Würzburg fiscal",
+      "date": "911–918",
+      "right_kind": "revenue",
+      "classification": "reported predecessor",
+      "holder": "Würzburg basilica",
+      "object": "Fiscal grant of Conrad I",
+      "evidence": "Recited in 923; MGH editor infers it was exemplar",
+      "scope_limit": "Lost instrument; date and exact words unknown.",
+      "sources": [
+        "mgh923",
+        "wub923"
+      ]
+    },
+    {
+      "corridor": "Würzburg fiscal",
+      "date": "923-04-08",
+      "right_kind": "revenue",
+      "classification": "confirmation",
+      "holder": "Würzburg basilica",
+      "object": "15 districts + 26 fiscal-estate mentions",
+      "evidence": "Primary charter edition, StAWü Kaiserselekt 112",
+      "scope_limit": "Two districts omitted; annual receipts and modern parcels not established.",
+      "sources": [
+        "mgh923",
+        "wub923"
+      ]
+    },
+    {
+      "corridor": "Würzburg market",
+      "date": "923-04-07",
+      "right_kind": "toll",
+      "classification": "confirmation",
+      "holder": "Würzburg basilica",
+      "object": "Market toll formerly held in benefice by Count Uuicbold",
+      "evidence": "Primary charter edition D H I 5",
+      "scope_limit": "Earlier Louis charter burned; distinct from next day’s fiscal-tithe diploma.",
+      "sources": [
+        "mgh-toll"
+      ]
+    },
+    {
+      "corridor": "Hammelburg",
+      "date": "777-01-07",
+      "right_kind": "land",
+      "classification": "grant",
+      "holder": "Abbey of Fulda",
+      "object": "Royal estate Hammelburg",
+      "evidence": "Charter transcription",
+      "scope_limit": "Separate from church or fiscal-tithe title.",
+      "sources": [
+        "fulda"
+      ]
+    },
+    {
+      "corridor": "Hammelburg",
+      "date": "777-10-08",
+      "right_kind": "possession / boundary",
+      "classification": "possession attested",
+      "holder": "Abbey of Fulda",
+      "object": "Boundaries of granted estate",
+      "evidence": "Archive description: copy c.830 of boundary and possession record",
+      "scope_limit": "Boundary markers are historical; no cadastral parcel identification.",
+      "sources": [
+        "boundary"
+      ]
+    },
+    {
+      "corridor": "Hammelburg",
+      "date": "822-12-19",
+      "right_kind": "church property",
+      "classification": "confirmation",
+      "holder": "Würzburg church",
+      "object": "Church in Hammelburg with appurtenances",
+      "evidence": "Primary charter edition",
+      "scope_limit": "Ecclesiastical grant does not subsume entire Fulda estate.",
+      "sources": [
+        "wub822"
+      ]
+    },
+    {
+      "corridor": "Hammelburg",
+      "date": "889 → 923",
+      "right_kind": "revenue",
+      "classification": "confirmation",
+      "holder": "Würzburg basilica",
+      "object": "Fiscal-tithe entitlement at Hamulunburcg / Hamulunburg",
+      "evidence": "Primary charter editions",
+      "scope_limit": "Revenue right distinct from Fulda landholding; not proof of collection.",
+      "sources": [
+        "wub889",
+        "mgh923"
+      ]
+    },
+    {
+      "corridor": "Hammelburg",
+      "date": "12th–13th centuries",
+      "right_kind": "territorial lordship",
+      "classification": "continuity",
+      "holder": "Abbey of Fulda",
+      "object": "Territorial rule in Hammelburg",
+      "evidence": "Academy historical synthesis",
+      "scope_limit": "Not proof of the survival or termination of Würzburg fiscal tithe.",
+      "sources": [
+        "hammelburg"
+      ]
+    },
+    {
+      "corridor": "Hammelburg",
+      "date": "1816-04-14",
+      "right_kind": "territorial jurisdiction",
+      "classification": "transfer",
+      "holder": "Kingdom of Bavaria",
+      "object": "Former Fulda offices including Hammelburg",
+      "evidence": "State archive provenance, Munich treaty",
+      "scope_limit": "State jurisdiction passes; private parcels and tithe obligations require individual records.",
+      "sources": [
+        "fulda1816"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "822-12-19",
+      "right_kind": "church property",
+      "classification": "confirmation",
+      "holder": "Würzburg church",
+      "object": "Nieder-Ingelheim church/endowment",
+      "evidence": "Primary charter edition; historical identification",
+      "scope_limit": "No modern parcel match.",
+      "sources": [
+        "wub822",
+        "classen"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "889 → 923",
+      "right_kind": "revenue",
+      "classification": "confirmation",
+      "holder": "Würzburg basilica",
+      "object": "Named royal fiscal-estate tithe at Ingulunheim / Ingilunheim",
+      "evidence": "Primary charter editions",
+      "scope_limit": "Distinct from endowment and local church tithe.",
+      "sources": [
+        "wub889",
+        "mgh923"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "1270-06-17",
+      "right_kind": "land / revenue / patronage",
+      "classification": "sale",
+      "holder": "Dean Walter of St. Stephan, Mainz",
+      "object": "Würzburg estate, land, vineyard, revenues, tithes, patronage; 200 Cologne marks",
+      "evidence": "Classen p.135; charter locator MB 37, nos.379–380",
+      "scope_limit": "Edition pages identified but not inspected directly; not proven identical to 889 fiscal tribute.",
+      "sources": [
+        "classen",
+        "ingelheim1270"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "1273",
+      "right_kind": "land / revenue / patronage",
+      "classification": "gift",
+      "holder": "Collegiate church of St. Stephan, Mainz",
+      "object": "Walter’s acquired property and rights",
+      "evidence": "Classen p.135",
+      "scope_limit": "Underlying donation instrument not yet inspected.",
+      "sources": [
+        "classen"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "1792–1802",
+      "right_kind": "institution / church revenues",
+      "classification": "disruption and dissolution",
+      "holder": "French administration; St. Stephan dissolved",
+      "object": "Church property and privileges; collegiate institution ended in 1802",
+      "evidence": "Historical synthesis and Klosterlexikon",
+      "scope_limit": "Final title transfer, auction deeds and exact fiscal extinction dates require instruments; no automatic inference from dissolution.",
+      "sources": [
+        "classen",
+        "mainz1802",
+        "secularization"
+      ]
+    },
+    {
+      "corridor": "Karlburg",
+      "date": "822-12-19",
+      "right_kind": "monastery property",
+      "classification": "confirmation",
+      "holder": "Würzburg church",
+      "object": "Karlburg monastery with appurtenances",
+      "evidence": "Primary charter edition",
+      "scope_limit": "Not identical to later castle or vineyards.",
+      "sources": [
+        "wub822"
+      ]
+    },
+    {
+      "corridor": "Karlburg",
+      "date": "1254",
+      "right_kind": "territorial administration",
+      "classification": "attested exercise",
+      "holder": "Bishop of Würzburg",
+      "object": "Charter issued at Karlburg",
+      "evidence": "University regest/database",
+      "scope_limit": "Does not itself grant land; not a continuous title chain from 822.",
+      "sources": [
+        "karlburg"
+      ]
+    },
+    {
+      "corridor": "Karlburg",
+      "date": "1286",
+      "right_kind": "vineyard right",
+      "classification": "grant",
+      "holder": "Bishop of Würzburg (grantor)",
+      "object": "Vineyards beneath Karlburg castle",
+      "evidence": "University regest/database, entry 1120",
+      "scope_limit": "Separate object from 822 monastery; exact modern parcel not located.",
+      "sources": [
+        "karlburg"
+      ]
+    },
+    {
+      "corridor": "Bavarian legal regime",
+      "date": "1848-06-04",
+      "right_kind": "jurisdiction / land charges",
+      "classification": "abolition or redemption mechanism",
+      "holder": "State / former right holders",
+      "object": "Manorial jurisdiction abolished; specified charges abolished; others fixed/redeemable",
+      "evidence": "Statute and historical lexicon",
+      "scope_limit": "Only legal categories affected established; no specific 889 tithe extinguishment inferred.",
+      "sources": [
+        "bavaria1848",
+        "bavarian-context"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "1596",
+      "right_kind": "possession",
+      "classification": "transfer",
+      "holder": "Apostolic Chamber",
+      "object": "Castel Gandolfo and Rocca Priora seized from Savelli for debt",
+      "evidence": "Official Vatican institutional history",
+      "scope_limit": "Original debt instrument/bull not yet inspected; Rocca Priora later returned.",
+      "sources": [
+        "castel"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "1604-05-27",
+      "right_kind": "land / temporal domain",
+      "classification": "incorporation",
+      "holder": "Holy See",
+      "object": "Castel Gandolfo declared inalienable patrimony",
+      "evidence": "Official Vatican institutional history",
+      "scope_limit": "Original consistorial decree not yet inspected.",
+      "sources": [
+        "castel"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "1769–1774",
+      "right_kind": "land",
+      "classification": "purchase",
+      "holder": "Holy See / papal residence",
+      "object": "Villa Cybo purchased for 18,000 ecus",
+      "evidence": "Official Vatican institutional history",
+      "scope_limit": "Individual deeds and cadastral boundaries not yet obtained.",
+      "sources": [
+        "castel"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "19th century",
+      "right_kind": "cadastre",
+      "classification": "mapped attestation",
+      "holder": "Not determined from title register",
+      "object": "Castel Gandolfo, Villa Cibo, Villa Barberini; map ASR Comarca 28",
+      "evidence": "Published scholarly locator and map reproduction",
+      "scope_limit": "Map identifies places; matching brogliardo and parcel number needed for owner.",
+      "sources": [
+        "cadastre"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "1870",
+      "right_kind": "sovereignty",
+      "classification": "extinguishment",
+      "holder": "Kingdom of Italy",
+      "object": "Papal States end; former temporal sovereignty",
+      "evidence": "Official institutional history / later treaty context",
+      "scope_limit": "Does not imply automatic extinguishment of every property title.",
+      "sources": [
+        "castel",
+        "lateran"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "1929-02-11; effective 1929-06-07",
+      "right_kind": "ownership",
+      "classification": "recognition",
+      "holder": "Holy See",
+      "object": "Papal Palace already held; dependencies",
+      "evidence": "Lateran Treaty art.14",
+      "scope_limit": "Recognition distinct from new delivery of Villa Barberini.",
+      "sources": [
+        "lateran"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "1929-02-11; effective 1929-06-07",
+      "right_kind": "ownership / delivery",
+      "classification": "transfer obligation",
+      "holder": "Holy See",
+      "object": "Villa Barberini and dependencies",
+      "evidence": "Lateran Treaty art.14",
+      "scope_limit": "Treaty obliges delivery within six months; separate delivery record not inspected.",
+      "sources": [
+        "lateran"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "1929",
+      "right_kind": "immunity",
+      "classification": "recognition",
+      "holder": "Holy See",
+      "object": "Named extraterritorial properties",
+      "evidence": "Lateran Treaty art.15",
+      "scope_limit": "Diplomatic immunity, not territorial sovereignty.",
+      "sources": [
+        "lateran"
+      ]
+    },
+    {
+      "corridor": "Castel Gandolfo",
+      "date": "2026",
+      "right_kind": "administration",
+      "classification": "current institutional attestation",
+      "holder": "Ville Pontificie",
+      "object": "Apostolic palace and estate",
+      "evidence": "Official institutional site",
+      "scope_limit": "Current operation is not an extract of the modern land register or a parcel-level APSA crosswalk.",
+      "sources": [
+        "papal-palace"
+      ]
+    }
+  ],
+  "sources": {
+    "wub822": {
+      "label": "WUB I, no. 87 (19 Dec 822)",
+      "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf"
+    },
+    "wub889": {
+      "label": "WUB I, no. 165 (21 Nov 889)",
+      "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf"
+    },
+    "wub923": {
+      "label": "WUB II, pp. 438–439 (8 Apr 923); Kaiserselekt 112",
+      "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-282.pdf"
+    },
+    "mgh923": {
+      "label": "MGH D H I 6, pp. 43–44 (critical edition and full text)",
+      "url": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00066.jpg"
+    },
+    "mgh-toll": {
+      "label": "MGH D H I 5, p. 43 (7 Apr 923)",
+      "url": "https://www.dmgh.de/mgh_dd_ko_i__dd_h_i__dd_o_i/img/300/mgh_dd_ko_i__dd_h_i__dd_o_i_00065.jpg"
+    },
+    "fulda": {
+      "label": "Charlemagne’s Hammelburg grant, 7 Jan 777, transcription",
+      "url": "https://www.hammelburger-geschichte.de/index.php/urkunde-jan-777/urkundentext-in-latein"
+    },
+    "boundary": {
+      "label": "StAWü, Hochstift Fulda Urkunden 2, 8 Oct 777 (copy c. 830)",
+      "url": "https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++84297EA5-D5AA-4244-A194-242667692ECC"
+    },
+    "hammelburg": {
+      "label": "Göttingen Academy, Hammelburg territorial history",
+      "url": "https://adw-goe.de/en/digitale-bibliothek/residenzstaedte-im-alten-reich-1300-1800/id/RESIST-HB1-BD3-ART054"
+    },
+    "fulda1816": {
+      "label": "Staatliche Archive Bayerns, Nachrichten 46/2002, p. 12",
+      "url": "https://www.gda.bayern.de/mam/typo3/_migrated/content_uploads/heft_46.pdf#page=12"
+    },
+    "classen": {
+      "label": "Peter Classen, Geschichte der Königspfalz Ingelheim (1964), p. 135",
+      "url": "https://www.mgh-bibliothek.de/dokumente/a/a103172.pdf"
+    },
+    "ingelheim1270": {
+      "label": "1270 charter repertory, entry 236; Monumenta Boica 37, nos. 379–380, pp. 439–441",
+      "url": "https://www.academia.edu/181000959/Die_Grafen_von_Wildberg_und_ihre_Wappengenossen_sowie_die_Dynasten_von_Thundorf_und_Tannroda"
+    },
+    "mainz1802": {
+      "label": "Klosterlexikon Rheinland-Pfalz, St. Stephan, dissolution 1802",
+      "url": "https://www.klosterlexikon-rlp.de/rheinhessen/mainz-st-stephan/geschichtlicher-abriss.html"
+    },
+    "secularization": {
+      "label": "Ingelheim local historical documentation, secularization",
+      "url": "https://www.ingelheimer-geschichte.de/m/fileadmin/fileadmin/user_upload/fileadmin/ingelheimergeschichte/Burgkirche/index.php?id=258"
+    },
+    "karlburg": {
+      "label": "Universität Würzburg, Historisches Unterfranken, Karlburg no. 101",
+      "url": "https://www.historisches-unterfranken.uni-wuerzburg.de/burgen/burgen-einzeln.php?burg=101"
+    },
+    "bavaria1848": {
+      "label": "Bavarian law, 4 June 1848; text",
+      "url": "https://www.verfassungen.de/by/bayern1818/bayern48-gesetz6.htm"
+    },
+    "bavarian-context": {
+      "label": "Historisches Lexikon Bayerns, Bauernbefreiung",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernbefreiung"
+    },
+    "castel": {
+      "label": "Vatican City, official history of Castel Gandolfo",
+      "url": "https://www.vaticanstate.va/en/other-bodies/castel-gandolfo.html"
+    },
+    "cadastre": {
+      "label": "I. Della Giovampaola, Studi Romani LVI (2008), p. 48, n. 93 and plate XIII: ASR Catasto Gregoriano, Comarca 28",
+      "url": "https://www.studiromani.it/wp-content/uploads/2019/01/STUDI-ROMANI-ANNO-LVI-NN-1-4-2008.pdf#page=72"
+    },
+    "lateran": {
+      "label": "Lateran Treaty (1929), arts. 14–15, official English text",
+      "url": "https://www.vaticanstate.va/phocadownload/laws-decrees/LateranTreaty.pdf"
+    },
+    "papal-palace": {
+      "label": "Ville Pontificie, present institutional management",
+      "url": "https://www.villepontificie.va/en/palace/the-apostolic-palace"
+    }
+  }
+}
