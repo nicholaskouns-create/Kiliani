@@ -1,0 +1,406 @@
+{
+  "schema": "patrimonium-restitutio-v1",
+  "date": "2026-12-18",
+  "scope": "Ingelheim; Würzburg/St. Stephan distinct from Holy See and modern successors. Comparative moral/canonical assessment, not adjudication or retroactivity.",
+  "events_added": [
+    {
+      "corridor": "Ingelheim",
+      "date": "1469 (before 17 July heading)",
+      "right_kind": "lease of Bergzehnt",
+      "classification": "exercise attested in dispute",
+      "holder": "St. Stephan, Mainz; private lessees",
+      "object": "Henne Antze and Clese Ruße dispute joint lease; claimant alleges 10 guilders lost",
+      "evidence": "Court book transcription and native scan, fol. 46",
+      "scope_limit": "Dispute between lessees; no final award, specific parcel or ecclesiastical wrongdoing established.",
+      "sources": [
+        "hader1469"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "1787",
+      "right_kind": "major and minor tithes",
+      "classification": "revenue attested",
+      "holder": "St. Stephan, Mainz",
+      "object": "Widder identifies major crop and minor tithes; locality reported exempt from wine tithe",
+      "evidence": "Published historical description, local transcription",
+      "scope_limit": "Not an account ledger; distinct from the 1469 Bergzehnt and 889 fiscal tribute unless a linking instrument is found.",
+      "sources": [
+        "widder1787"
+      ]
+    }
+  ],
+  "sources": {
+    "hader1469": {
+      "label": "Nieder-Ingelheimer Haderbuch 1468–1485, Stadtarchiv Ingelheim 5895, fol. 46",
+      "url": "https://www.haderbuecher.de/baende/1468-1485-nieder-ingelheim/blatt/band-2-ni-1468-1485-bl-046/pagination/5/"
+    },
+    "widder1787": {
+      "label": "Widder, Geographisch-historische Beschreibung der Kurpfalz III (1787), pp. 303ff, local transcription",
+      "url": "https://www.ingelheimer-geschichte.de/index.php?id=187"
+    },
+    "census1803": {
+      "label": "Handschriftencensus RLP, Mainz Best. 13/370, dissolution 9 June 1803",
+      "url": "https://www.hss-census-rlp.ub.uni-mainz.de/best-13370/"
+    }
+  },
+  "acquisitions": [
+    {
+      "id": "R01",
+      "locator": "Monumenta Boica 37, nos. 379–380, pp. 439–441",
+      "goal": "Original 1270 sale and scope",
+      "status": "located; pages not acquired",
+      "url": "https://www.mgh-bibliothek.de/dokumente/a/a103172.pdf"
+    },
+    {
+      "id": "R02",
+      "locator": "BnF Latin 17794, St. Stephan cartulary",
+      "goal": "Find 1270/1273 copy, rubric and folio",
+      "status": "162-image catalogue acquired; 10 native images acquired; folio collation pending",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b9067213f"
+    },
+    {
+      "id": "R03",
+      "locator": "Mainz Stadtarchiv Best. 13/369 and 13/370",
+      "goal": "Copy/register and 1803 suppression chain",
+      "status": "locator; census for 13/370 acquired",
+      "url": "https://www.hss-census-rlp.ub.uni-mainz.de/best-13370/"
+    },
+    {
+      "id": "R04",
+      "locator": "Hessisches Staatsarchiv Darmstadt C 2 Nr. 516/3",
+      "goal": "Revenue ledger 1481–1498",
+      "status": "locator; request inspection",
+      "url": "https://arcinsys.hessen.de/"
+    },
+    {
+      "id": "R05",
+      "locator": "Stadtarchiv Ingelheim, Haderbuch 5895; cadastral maps, registers",
+      "goal": "Lease, parcels, changes in legal title",
+      "status": "court fol. 46 acquired; later deeds pending",
+      "url": "https://www.haderbuecher.de/baende/1468-1485-nieder-ingelheim/blatt/band-2-ni-1468-1485-bl-046/pagination/5/"
+    },
+    {
+      "id": "R06",
+      "locator": "French sequestration / biens nationaux sale and auction registers",
+      "goal": "Loss, purchasers, proceeds and allocation",
+      "status": "archival search required",
+      "url": "https://www.ingelheim.de/leben-freizeit/kultur-und-tourismus/stadtarchiv/"
+    },
+    {
+      "id": "R07",
+      "locator": "Bistum Mainz / Hessen / Rheinland-Pfalz",
+      "goal": "Compensation agreements, liquidations and payment schedules",
+      "status": "budget disclosure acquired; historical linkage pending",
+      "url": "https://bistummainz.de/finanzen/finanzberichte/wirtschaftsplan-2025/"
+    },
+    {
+      "id": "R08",
+      "locator": "Archivio Apostolico Vaticano",
+      "goal": "Confirmations, petitions, suppression and alienation correspondence",
+      "status": "query finding aids; separate from BAV",
+      "url": "https://www.archivioapostolicovaticano.va/"
+    },
+    {
+      "id": "R09",
+      "locator": "Modern Grundbuch extracts",
+      "goal": "Matched parcel and current right/holder",
+      "status": "legitimate interest access required; not acquired",
+      "url": "https://www.gesetze-im-internet.de/gbo/__12.html"
+    },
+    {
+      "id": "R10",
+      "locator": "MGH Abbildungsverzeichnis D H I 6",
+      "goal": "923 charter catalogue record",
+      "status": "date query acquired; bulk CEI/images not downloaded",
+      "url": "https://data.mgh.de/databases/abbildungsverzeichnis/abbver_db_search.xql?date=923.04.08"
+    }
+  ],
+  "native_images": [
+    {
+      "file": "bnf-lat17794-001.jpg",
+      "dimensions": [
+        8078,
+        5657
+      ],
+      "bytes": 5235903,
+      "sha256": "655f704dd97809d176ef7a97b502678bbc5682317f01c71c87cbda2407a9dd8c"
+    },
+    {
+      "file": "bnf-lat17794-002.jpg",
+      "dimensions": [
+        8088,
+        5595
+      ],
+      "bytes": 4920143,
+      "sha256": "0b007c155c898eaffee946c4b64094210bb3755bd2acc5c78f8f749f34754e42"
+    },
+    {
+      "file": "bnf-lat17794-003.jpg",
+      "dimensions": [
+        8085,
+        5593
+      ],
+      "bytes": 5209869,
+      "sha256": "ad53817cb498556376ca162732d3ef4ae8d4e39afe7486e1fb635d50c68cdb8f"
+    },
+    {
+      "file": "bnf-lat17794-004.jpg",
+      "dimensions": [
+        8086,
+        5593
+      ],
+      "bytes": 4997766,
+      "sha256": "c6fc9fa736fb296b3535fda09b2e2778c99555d4864c765fab7eb673b0cd345b"
+    },
+    {
+      "file": "bnf-lat17794-005.jpg",
+      "dimensions": [
+        8081,
+        5593
+      ],
+      "bytes": 5242481,
+      "sha256": "5fa613a4cf2e91f900628a19cac17dcdd5a810150f0119913eb9e1af35691230"
+    },
+    {
+      "file": "bnf-lat17794-158.jpg",
+      "dimensions": [
+        8070,
+        5573
+      ],
+      "bytes": 5225979,
+      "sha256": "e6efae9064c3e0db11a7203a99109d12e98783347c0cc0dbf7bb637bbcfff674"
+    },
+    {
+      "file": "bnf-lat17794-159.jpg",
+      "dimensions": [
+        8073,
+        5610
+      ],
+      "bytes": 5319032,
+      "sha256": "7ba97575ff5919849845580ff57be9c446d3123e9b38d28e6e0ed5d4b316a646"
+    },
+    {
+      "file": "bnf-lat17794-160.jpg",
+      "dimensions": [
+        8069,
+        5588
+      ],
+      "bytes": 5228471,
+      "sha256": "5e4f02e4638ebdc7c9efdea2802e01ec4bd455e40f22ab52f38535edf702e14c"
+    },
+    {
+      "file": "bnf-lat17794-161.jpg",
+      "dimensions": [
+        8076,
+        5585
+      ],
+      "bytes": 5312895,
+      "sha256": "d1b315e29f783c41724dd41f93959900810885c723ab2b48c01dd137f3ba0417"
+    },
+    {
+      "file": "bnf-lat17794-162.jpg",
+      "dimensions": [
+        8077,
+        5557
+      ],
+      "bytes": 5166297,
+      "sha256": "1032b73c33306d2c78f7e5846425d0e015dbea188b1b901a385428cebe263f26"
+    },
+    {
+      "file": "haderbuch-46.jpg",
+      "dimensions": [
+        5168,
+        6672
+      ],
+      "bytes": 5156845,
+      "sha256": "88aee83eb70dcf6f4103685e369ed7394cbd2c603e453c61e7d8005e8eb325d3"
+    }
+  ],
+  "audit_definition": {
+    "1": "Positive affirmative evidence for narrowly formulated test",
+    "0": "Affirmative evidence not established; not a proven violation",
+    "no_retroactivity": "Current canons are comparative standards (canon 9); historical legal applicability requires verification",
+    "proven_violation_count": 0,
+    "passed": 4,
+    "tested": 11
+  },
+  "vectors": [
+    {
+      "id": "A01",
+      "test": "Documentary preservation",
+      "authority": "1283–1284",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 1,
+      "receipt": "889 and 923 fiscal charter editions and a surviving royal confirmation; Mainz cartulary witness and fol. 46",
+      "scope": "Preservation of some records demonstrated; not completeness.",
+      "proven_violation": false
+    },
+    {
+      "id": "A02",
+      "test": "Institutional beneficiary independently identified",
+      "authority": "1256",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 1,
+      "receipt": "889/923 Würzburg basilica; 1270/1273 reported St. Stephan acquisition; 1469 and 1787 attest St. Stephan",
+      "scope": "Institutional identity is distinguished from lineage; original alienation not yet collated.",
+      "proven_violation": false
+    },
+    {
+      "id": "A03",
+      "test": "Evidence of economic exercise",
+      "authority": "1284",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 1,
+      "receipt": "1469 Bergzehnt lease dispute (10 guilders alleged); Widder 1787 crop and minor tithes",
+      "scope": "Not an audit of actual receipts or proof they were the same tithe.",
+      "proven_violation": false
+    },
+    {
+      "id": "A04",
+      "test": "Just and competent 1270 alienation established",
+      "authority": "1296; CCC 2410–2411",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 0,
+      "receipt": "Classen p. 135 reports sale for 200 Cologne marks; 1273 gift reported",
+      "scope": "Need MB 37 nos. 379–380, original grant scope, applicable law, authorization and execution.",
+      "proven_violation": false
+    },
+    {
+      "id": "A05",
+      "test": "Specific unjust taking by ecclesiastical actor established",
+      "authority": "CCC 2409, 2412; canon 128",
+      "authority_url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html",
+      "bit": 0,
+      "receipt": "Private lessees dispute in 1469; secularization sources identify institutional disruption",
+      "scope": "No evidence establishes a particular wrongful taking by Holy See or St. Stephan. Establish wrongdoer, owner, object, loss and law of time.",
+      "proven_violation": false
+    },
+    {
+      "id": "A06",
+      "test": "Succession of obligations on dissolution established",
+      "authority": "123",
+      "authority_url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann96-123_en.html",
+      "bit": 0,
+      "receipt": "Dissolution dated 1802 vs 9 June 1803; records dispersed",
+      "scope": "Need suppression act, liquidation, successors, assigned assets and liabilities.",
+      "proven_violation": false
+    },
+    {
+      "id": "A07",
+      "test": "Parcel continuity and complete inventory established",
+      "authority": "1283–1284",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 0,
+      "receipt": "Partial charter, court and fiscal records",
+      "scope": "Need mapped parcel crosswalk and later land/title registers.",
+      "proven_violation": false
+    },
+    {
+      "id": "A08",
+      "test": "Prescription / good faith established",
+      "authority": "198; 197",
+      "authority_url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann197-199_en.html",
+      "bit": 0,
+      "receipt": "No specific prescription instrument assessed",
+      "scope": "Need governing regime, time, holder and evidence of good faith throughout applicable term.",
+      "proven_violation": false
+    },
+    {
+      "id": "A09",
+      "test": "Reparation or lawful settlement for identified loss established",
+      "authority": "CCC 2412, 1459; canon 128",
+      "authority_url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.index.html",
+      "bit": 0,
+      "receipt": "No parcel-specific compensation receipt recovered; state payments in Mainz budget are aggregate",
+      "scope": "Need loss, entitlement, obligor, settlement, redemption or restitution instrument.",
+      "proven_violation": false
+    },
+    {
+      "id": "A10",
+      "test": "Present claimant and enforceable entitlement established",
+      "authority": "1256; 123; 1296",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 0,
+      "receipt": "No modern title/obligation extract linking these historical claims",
+      "scope": "Identify surviving juridic person and forum, applicable law and remedies.",
+      "proven_violation": false
+    },
+    {
+      "id": "A11",
+      "test": "Modern public financial disclosure exists",
+      "authority": "1284 (comparative principle)",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 1,
+      "receipt": "Mainz 2025 plan lists Staatsleistungen; Lateran financial agreement is a separate bilateral settlement",
+      "scope": "Disclosure exists; no demonstrated Ingelheim-specific financial continuity.",
+      "proven_violation": false
+    }
+  ],
+  "comparative_finance": [
+    {
+      "source": "https://bistummainz.de/finanzen/finanzberichte/wirtschaftsplan-2025/",
+      "description": "Mainz 2025 plan lists state payments from Hessen and Rheinland-Pfalz; no parcel attribution"
+    },
+    {
+      "source": "https://www.gesetze-im-internet.de/gg/art_140.html",
+      "description": "Basic Law art. 140 incorporating Weimar art. 138 provides historical state obligations redemption framework"
+    },
+    {
+      "source": "https://www.vaticanstate.va/phocadownload/laws-decrees/LateranTreaty.pdf",
+      "description": "1929 treaty separately recognizes properties; financial convention 750 million lire cash and 1 billion nominal government bonds; not Ingelheim compensation"
+    }
+  ],
+  "import": {
+    "schema": "patrimonium-import-v1",
+    "source": "https://doi.org/10.6092/unibo/amsacta/8624",
+    "source_archive": "FISCUS_main_20250206.zip",
+    "source_sha256": "e6b0e3c0a16aaa3b8f10fc8ecc5b813dfce0a977b842b14800e976ca76382d98",
+    "license": "CC BY-SA 4.0 (FISCUS-derived data)",
+    "fiscus": {
+      "document_xml_parsed": 2551,
+      "unique_ids": 2544,
+      "duplicate_ids": {
+        "doc2364": 2,
+        "doc1035": 2,
+        "doc4017": 2,
+        "doc4018": 2,
+        "doc4019": 2,
+        "doc5485": 2,
+        "doc3364": 2
+      },
+      "authority_xml_parsed": 5,
+      "authority_xml_element_counts": {
+        "estates.xml": 18389,
+        "juridical_persons.xml": 12054,
+        "people.xml": 17496,
+        "places.xml": 31137,
+        "thesaurus.xml": 1001
+      },
+      "parse_errors": [],
+      "reference_tag_counts": {
+        "rs": 7662,
+        "name": 19310,
+        "orgName": 5427,
+        "placeName": 12238,
+        "persName": 8640
+      },
+      "date_attribute_present": 2550,
+      "index_sha256": "f1bce3e89d6e23b1a481f603a8b66512326f91fabe61a91a070b5eb44cc1945a"
+    },
+    "concordance": {
+      "earlier_candidates": 43,
+      "later_attestations": 41,
+      "omitted_unresolved": [
+        "Gollahgevui",
+        "Uueringeuui"
+      ],
+      "coverage": 0.9534883720930233,
+      "leave_one_out_earlier_candidate_inclusion": {
+        "included": 41,
+        "trials": 41
+      },
+      "interpretation": "Candidate retrieval using known historical concordance; not blind entity resolution, prediction of lost text, or proof of extinguishment."
+    }
+  }
+}

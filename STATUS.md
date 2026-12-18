@@ -193,7 +193,7 @@ where no author was recorded, it says that too.
 | `docs/sf-continuity.css` | site | Existing Spectral Folio continuity navigation stylesheet; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `docs/patrimonium.html` | site | Interactive historical time slices, 69 charter entries, APSA disclosures and source-provenance manifest; private study scans are not redistributed. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-18 |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (77 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (81 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -221,7 +221,7 @@ where no author was recorded, it says that too.
 | `integrations/sensorium.js` | tool | Existing Sensorium site integration. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 | `tools/make_lineage_plates.mjs` | tool | Generates the shared and extended maternal genealogy SVGs from the current source table. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 
-*263 files; every one is listed above, individually or under a pattern.*
+*267 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

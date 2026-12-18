@@ -720,17 +720,44 @@
     },
     {
       "corridor": "Ingelheim",
-      "date": "1792–1802",
+      "date": "1469 (before 17 July heading)",
+      "right_kind": "lease of Bergzehnt",
+      "classification": "exercise attested in dispute",
+      "holder": "St. Stephan, Mainz; private lessees",
+      "object": "Henne Antze and Clese Ruße dispute joint lease; claimant alleges 10 guilders lost",
+      "evidence": "Court book transcription and native scan, fol. 46",
+      "scope_limit": "Dispute between lessees; no final award, specific parcel or ecclesiastical wrongdoing established.",
+      "sources": [
+        "hader1469"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "1787",
+      "right_kind": "major and minor tithes",
+      "classification": "revenue attested",
+      "holder": "St. Stephan, Mainz",
+      "object": "Widder identifies major crop and minor tithes; locality reported exempt from wine tithe",
+      "evidence": "Published historical description, local transcription",
+      "scope_limit": "Not an account ledger; distinct from the 1469 Bergzehnt and 889 fiscal tribute unless a linking instrument is found.",
+      "sources": [
+        "widder1787"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
+      "date": "1792–1803",
       "right_kind": "institution / church revenues",
       "classification": "disruption and dissolution",
       "holder": "French administration; St. Stephan dissolved",
-      "object": "Church property and privileges; collegiate institution ended in 1802",
-      "evidence": "Historical synthesis and Klosterlexikon",
+      "object": "Church property and privileges; institutional dissolution dated 1802 or 9 June 1803",
+      "evidence": "Historical synthesis; conflicting institutional and manuscript-census dates",
       "scope_limit": "Final title transfer, auction deeds and exact fiscal extinction dates require instruments; no automatic inference from dissolution.",
       "sources": [
         "classen",
         "mainz1802",
-        "secularization"
+        "secularization",
+        "census1803"
       ]
     },
     {
@@ -985,6 +1012,18 @@
     "papal-palace": {
       "label": "Ville Pontificie, present institutional management",
       "url": "https://www.villepontificie.va/en/palace/the-apostolic-palace"
+    },
+    "hader1469": {
+      "label": "Nieder-Ingelheimer Haderbuch 1468–1485, Stadtarchiv Ingelheim 5895, fol. 46",
+      "url": "https://www.haderbuecher.de/baende/1468-1485-nieder-ingelheim/blatt/band-2-ni-1468-1485-bl-046/pagination/5/"
+    },
+    "widder1787": {
+      "label": "Widder, Geographisch-historische Beschreibung der Kurpfalz III (1787), pp. 303ff, local transcription",
+      "url": "https://www.ingelheimer-geschichte.de/index.php?id=187"
+    },
+    "census1803": {
+      "label": "Handschriftencensus RLP, Mainz Best. 13/370, dissolution 9 June 1803",
+      "url": "https://www.hss-census-rlp.ub.uni-mainz.de/best-13370/"
     }
   }
 }

@@ -1,0 +1,52 @@
+{
+  "schema": "patrimonium-import-v1",
+  "source": "https://doi.org/10.6092/unibo/amsacta/8624",
+  "source_archive": "FISCUS_main_20250206.zip",
+  "source_sha256": "e6b0e3c0a16aaa3b8f10fc8ecc5b813dfce0a977b842b14800e976ca76382d98",
+  "license": "CC BY-SA 4.0 (FISCUS-derived data)",
+  "fiscus": {
+    "document_xml_parsed": 2551,
+    "unique_ids": 2544,
+    "duplicate_ids": {
+      "doc2364": 2,
+      "doc1035": 2,
+      "doc4017": 2,
+      "doc4018": 2,
+      "doc4019": 2,
+      "doc5485": 2,
+      "doc3364": 2
+    },
+    "authority_xml_parsed": 5,
+    "authority_xml_element_counts": {
+      "estates.xml": 18389,
+      "juridical_persons.xml": 12054,
+      "people.xml": 17496,
+      "places.xml": 31137,
+      "thesaurus.xml": 1001
+    },
+    "parse_errors": [],
+    "reference_tag_counts": {
+      "rs": 7662,
+      "name": 19310,
+      "orgName": 5427,
+      "placeName": 12238,
+      "persName": 8640
+    },
+    "date_attribute_present": 2550,
+    "index_sha256": "f1bce3e89d6e23b1a481f603a8b66512326f91fabe61a91a070b5eb44cc1945a"
+  },
+  "concordance": {
+    "earlier_candidates": 43,
+    "later_attestations": 41,
+    "omitted_unresolved": [
+      "Gollahgevui",
+      "Uueringeuui"
+    ],
+    "coverage": 0.9534883720930233,
+    "leave_one_out_earlier_candidate_inclusion": {
+      "included": 41,
+      "trials": 41
+    },
+    "interpretation": "Candidate retrieval using known historical concordance; not blind entity resolution, prediction of lost text, or proof of extinguishment."
+  }
+}

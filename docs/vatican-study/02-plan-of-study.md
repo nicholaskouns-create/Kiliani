@@ -27,3 +27,7 @@ Finalize annotated translation, permissions and corrections; send host report an
 
 ## Assessment
 Weekly memo: sources consulted, location and date, readings verified, uncertainties, changes, next questions. No quotas for historical discoveries. Aim for independent checking of a sample by a Latin/paleography specialist, with reviewer consent and attribution. The host may advise; the independent repository remains under applicant control.
+
+## Optional companion study · Restitutio Iuris (18 December 2026)
+
+[Living research extension](https://nicholaskouns-create.github.io/Kiliani/patrimonium.html#restitutio): follow Ingelheim rights from charters to cartulary, court and revenue records, secularization and compensation instruments, keeping legal rights, holders and physical parcels distinct. The Apostolic Archive and Apostolic Library are separate acquisition routes. This supplement records work underway; it is not a change to any submitted or approved proposal.
