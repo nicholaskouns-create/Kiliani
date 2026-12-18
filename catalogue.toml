@@ -1053,6 +1053,15 @@ added = "2026-12-17"
 commit = "—"
 
 [[file]]
+path = "docs/domus-david-babylon.html"
+section = "Site"
+class = "site"
+status = "Comparative Babylonian royal chronology, covenant and exile, Judah and Benjamin, Cyrus, and sacred kingship; source register and linked facsimiles."
+hands = "N. S. Kouns; ChatGPT (research deposit)"
+added = "2026-12-17"
+commit = "—"
+
+[[file]]
 path = "docs/sf-continuity.css"
 section = "Site"
 class = "site"
