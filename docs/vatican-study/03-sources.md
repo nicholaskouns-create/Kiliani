@@ -36,3 +36,16 @@ Bibliographic entries verified against [Heid's institutional bibliography](https
 
 ## Vatican and Rome catalogue strategy
 Search BAV catalogue for Kilianus/Kylianus/Chilianus, BHL 4660/4661, Passio Kiliani, Burchardus, Bonifatius and Würzburg/Herbipolis; record negative searches, collection and exact shelfmarks. No Vatican medieval Kilian witness asserted here. Search local RIGG library and archive via custodian; request related confraternity statutes, correspondence, pilgrimage and devotional material only if identified. [BAV manuscripts](https://bav.vatican.va/en/administration/manuscript-department.html); [admission](https://bav.vatican.va/en/admission-in-bav/admission-criteria.html). A reader's pass does not itself authorize manuscript access.
+
+## Apostolic documentary corroboration · 18 December 2026
+
+| Witness | Locator | Access status |
+|---|---|---|
+| Nieder-Ingelheim parish vicariate | [RG V 02839](https://rg-online.dhi-roma.it/RG/5/2839) · S 296 f.148r, 7 July 1434 | Regest inspected; original pending |
+| Würzburg Saviour and St Kilian cathedral | [Germania Pontificia III](https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume=), pp.186–187 nos.1–6; 1118–1195 | Six entries identified; complete acts pending |
+| Liber censuum | [Vat. lat. 8486](https://digi.vatlib.it/view/MSS_Vat.lat.8486) | Digital viewer located; relevant folios uncollated |
+| Roman registers and judicial/finance records | [AAV 2026 index](https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf) | Series and finding aids identified; on-site inspection pending |
+| Archival dispersal and destruction | [Mainz diocesan archive](https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html) | Official descriptive history inspected |
+| Settlement and compensation | [1801 Concordat](https://fr.wikisource.org/wiki/Concordat_de_1801); [1933 Reichskonkordat](https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19330720_santa-sede-germania_ge.html) | Published texts inspected; case applicability unestablished |
+
+Complete [machine-readable catalogue](../assets/patrimonium/testimonium-apostolicum.json) records all seven regesta, six cathedral locators, six archival fates, seven documentary/normative witnesses and seven AAV finding-aid paths. [CSV](../assets/patrimonium/testimonium-apostolicum.csv).

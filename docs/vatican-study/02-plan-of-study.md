@@ -31,3 +31,9 @@ Weekly memo: sources consulted, location and date, readings verified, uncertaint
 ## Optional companion study · Restitutio Iuris (18 December 2026)
 
 [Living research extension](https://nicholaskouns-create.github.io/Kiliani/patrimonium.html#restitutio): follow Ingelheim rights from charters to cartulary, court and revenue records, secularization and compensation instruments, keeping legal rights, holders and physical parcels distinct. The Apostolic Archive and Apostolic Library are separate acquisition routes. This supplement records work underway; it is not a change to any submitted or approved proposal.
+
+### Testimonium Apostolicum · bounded acquisition sequence
+1. Pre-arrival: read seven RG regesta (eight matching subentries), six Würzburg regesta and the AAV index; prepare exact shelfmarks.
+2. On site if access is granted: request S 296 f.148r, related papal instrument/annates and Vat. lat. 8486 Mainz/Würzburg entries; distinguish petition, approval and actual execution.
+3. Compare the 1434 vicariate endowment with St. Stephan cartulary, Mainz Dotation and parish files; recover any suppression and compensation schedule. The extension remains optional and does not displace the core Kiliani collation.
+4. Deliver a folio-linked comparative ledger with actual inspection status. [All archival locators and access limits](../patrimonium.html#testimonium-apostolicum).

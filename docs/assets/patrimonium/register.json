@@ -101,6 +101,14 @@
       "source": "liber"
     },
     {
+      "year": 1434,
+      "date": "1434-07-07",
+      "event": "Nieder-Ingelheim parish vicariate",
+      "relation": "institution",
+      "description": "Henricus Helle petitions to exchange an existing vicariate; Roman administration attested, no St. Stephan tithe linkage established.",
+      "source": "rg1434"
+    },
+    {
       "year": 1803,
       "date": "1802–1803",
       "event": "Secularization of Würzburg",
@@ -1118,6 +1126,11 @@
       "title": "Vatican News · APSA 2025",
       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-07/apsa-2025-financial-statements-stronger-net-assets-service-holy.html",
       "description": "Reporting on annual disclosure, published July 2026"
+    },
+    "rg1434": {
+      "title": "RG V 02839 · Nieder-Ingelheim parish vicariate",
+      "url": "https://rg-online.dhi-roma.it/RG/5/2839",
+      "description": "Published regest, S 296 fol. 148r; original not inspected."
     }
   }
 }

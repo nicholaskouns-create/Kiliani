@@ -44,3 +44,7 @@ This directory is additive. It does not replace the existing textual corpus or c
 ### Connected comparative research · Domus David
 
 [Domus David](https://nicholaskouns-create.github.io/Kiliani/domus-david.html) links the Vatican canonical texts, verified IIIF manifests, Babylonian king lists and chronicles, Davidic and Benjaminite traditions, and papal Carolingian correspondence. It is a separate research extension; the existing application documents are not amended or resubmitted.
+
+### Connected comparative research · Testimonium Apostolicum
+
+[Patrimonium · Memoria Iuris](../patrimonium.html#testimonium-apostolicum) corroborates the historical institutional inquiry with Roman papal register records and precise Vatican retrieval paths. The 1434 Nieder-Ingelheim petition, six Würzburg cathedral records, documented Mainz archive losses, and published compensation provisions are integrated into the proposal's optional archival companion study. [Full source receipts](../assets/patrimonium/testimonium-apostolicum.json) · [CSV](../assets/patrimonium/testimonium-apostolicum.csv).

@@ -720,6 +720,19 @@
     },
     {
       "corridor": "Ingelheim",
+      "date": "1434-07-07",
+      "right_kind": "ecclesiastical benefice / vicariate",
+      "classification": "petition for exchange; office attested",
+      "holder": "Henricus Helle, priest of Mainz diocese",
+      "object": "Vicariate held at the parish church of Nieder-Ingelheim",
+      "evidence": "RG V 02839, S 296, fol. 148r (published regest)",
+      "scope_limit": "Petition not proof of granted or executed exchange; no identified linkage to the St. Stephan Bergzehnt or 889 fiscal tribute.",
+      "sources": [
+        "rg1434"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
       "date": "1469 (before 17 July heading)",
       "right_kind": "lease of Bergzehnt",
       "classification": "exercise attested in dispute",
@@ -1041,6 +1054,10 @@
     "census1803": {
       "label": "Handschriftencensus RLP, Mainz Best. 13/370, dissolution 9 June 1803",
       "url": "https://www.hss-census-rlp.ub.uni-mainz.de/best-13370/"
+    },
+    "rg1434": {
+      "label": "RG V 02839 · 7 July 1434 · S 296 f.148r (published regest)",
+      "url": "https://rg-online.dhi-roma.it/RG/5/2839"
     }
   }
 }

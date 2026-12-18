@@ -5,6 +5,19 @@
   "events_added": [
     {
       "corridor": "Ingelheim",
+      "date": "1434-07-07",
+      "right_kind": "ecclesiastical benefice / vicariate",
+      "classification": "petition for exchange; office attested",
+      "holder": "Henricus Helle, priest of Mainz diocese",
+      "object": "Vicariate held at the parish church of Nieder-Ingelheim",
+      "evidence": "RG V 02839, S 296, fol. 148r (published regest)",
+      "scope_limit": "Petition not proof of granted or executed exchange; no identified linkage to the St. Stephan Bergzehnt or 889 fiscal tribute.",
+      "sources": [
+        "rg1434"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
       "date": "1469 (before 17 July heading)",
       "right_kind": "lease of Bergzehnt",
       "classification": "exercise attested in dispute",
@@ -59,6 +72,30 @@
     "census1803": {
       "label": "Handschriftencensus RLP, Mainz Best. 13/370, dissolution 9 June 1803",
       "url": "https://www.hss-census-rlp.ub.uni-mainz.de/best-13370/"
+    },
+    "rg1434": {
+      "label": "RG V 02839 · 7 July 1434 · S 296 f.148r (published regest)",
+      "url": "https://rg-online.dhi-roma.it/RG/5/2839"
+    },
+    "gpWurzburg": {
+      "label": "Germania Pontificia III pp.186–187 nos.1–6, 1118–1195 (published index)",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume="
+    },
+    "mainzArchive": {
+      "label": "Mainz diocesan archive holdings, dispersion and destruction",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html"
+    },
+    "concordat1801": {
+      "label": "Concordat 1801, arts. XII–XIV (published historical transcription)",
+      "url": "https://fr.wikisource.org/wiki/Concordat_de_1801"
+    },
+    "reich1933": {
+      "label": "Reichskonkordat 1933, arts. 17–18 (Holy See publication)",
+      "url": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19330720_santa-sede-germania_ge.html"
+    },
+    "aavIndex": {
+      "label": "AAV September 2026 collection index",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf"
     }
   },
   "acquisitions": [
@@ -138,6 +175,34 @@
       "goal": "923 charter catalogue record",
       "status": "Four CEI records acquired and parsed (DArn.66–68; DH.I.6); bulk images not downloaded",
       "url": "https://data.mgh.de/databases/abbildungsverzeichnis/abbver_db_search.xql?date=923.04.08"
+    },
+    {
+      "id": "R12",
+      "locator": "AAV Registra Supplicationum S 296, fol. 148r · RG V 02839",
+      "goal": "Full petition, any disposition and endowment; verify original register notation",
+      "status": "published regest inspected; original folio and related grant pending",
+      "url": "https://rg-online.dhi-roma.it/RG/5/2839"
+    },
+    {
+      "id": "R13",
+      "locator": "Germania Pontificia III pp.186–187 nos.1–6; JL 16411, 17201, 17253",
+      "goal": "Collate Würzburg cathedral documents against 889/923 rights",
+      "status": "published indices located; texts pending",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume="
+    },
+    {
+      "id": "R14",
+      "locator": "BAV Vat.lat.8486 Liber censuum",
+      "goal": "Locate Würzburg/Mainz dues, exemptions and privileges",
+      "status": "digital viewer located; folios not transcribed",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8486"
+    },
+    {
+      "id": "R15",
+      "locator": "Mainz diocesan archive · Dotation, Alte Kästen, Pfarrarchive",
+      "goal": "Suppression acts, financial files, vicariate endowment and successor rights",
+      "status": "public holdings and destruction history inspected; actual documents pending",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html"
     }
   ],
   "native_images": [
@@ -256,8 +321,8 @@
       "authority": "1283–1284",
       "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
       "bit": 1,
-      "receipt": "889 and 923 fiscal charter editions and a surviving royal confirmation; Mainz cartulary witness and fol. 46",
-      "scope": "Preservation of some records demonstrated; not completeness.",
+      "receipt": "889 and 923 fiscal charter editions and a surviving royal confirmation; Mainz cartulary witness and fol. 46; Mainz's own archival history documents dispersed holdings, destruction in WWII and sale/destruction of chapter files in 1835.",
+      "scope": "Preservation of some records demonstrated; not completeness. Preservation is partial; no specific Ingelheim document destruction or responsible ecclesiastical actor established.",
       "proven_violation": false
     },
     {
@@ -266,8 +331,8 @@
       "authority": "1256",
       "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
       "bit": 1,
-      "receipt": "889/923 Würzburg basilica; 1270/1273 reported St. Stephan acquisition; 1469 and 1787 attest St. Stephan",
-      "scope": "Institutional identity is distinguished from lineage; original alienation not yet collated.",
+      "receipt": "889/923 Würzburg basilica; 1270/1273 reported St. Stephan acquisition; 1469 and 1787 attest St. Stephan; Germania Pontificia III pp.186–187 nos.1–6 identifies the Saviour and St Kilian cathedral in 1118–1195; RG V 02839 records Nieder-Ingelheim parish vicariate in 1434.",
+      "scope": "Institutional identity is distinguished from lineage; original alienation not yet collated. Roman record corroborates parish administration but not specific St. Stephan tithe title or the 889 right.",
       "proven_violation": false
     },
     {
@@ -306,8 +371,8 @@
       "authority": "123",
       "authority_url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann96-123_en.html",
       "bit": 0,
-      "receipt": "Dissolution dated 1802 vs 9 June 1803; records dispersed",
-      "scope": "Need suppression act, liquidation, successors, assigned assets and liabilities.",
+      "receipt": "Dissolution dated 1802 vs 9 June 1803; records dispersed; Mainz diocesan reorganization 1801 and 1821 independently documented.",
+      "scope": "Need suppression act, liquidation, successors, assigned assets and liabilities. The Concordat settlement and new cathedral chapter do not identify the juridic successor to St. Stephan's rights and duties.",
       "proven_violation": false
     },
     {
@@ -336,8 +401,8 @@
       "authority": "CCC 2412, 1459; canon 128",
       "authority_url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.index.html",
       "bit": 0,
-      "receipt": "No parcel-specific compensation receipt recovered; state payments in Mainz budget are aggregate",
-      "scope": "Need loss, entitlement, obligor, settlement, redemption or restitution instrument.",
+      "receipt": "No parcel-specific compensation receipt recovered; state payments in Mainz budget are aggregate; 1801 Concordat arts.12–14 and 1933 Reichskonkordat arts.17–18 identify comparative settlement and compensation mechanisms.",
+      "scope": "Need loss, entitlement, obligor, settlement, redemption or restitution instrument. Neither general agreement establishes a parcel-specific settlement; the 1933 article addresses redemption of established state payments.",
       "proven_violation": false
     },
     {
@@ -393,6 +458,14 @@
     {
       "source": "https://www.vaticanstate.va/phocadownload/laws-decrees/LateranTreaty.pdf",
       "description": "1929 treaty separately recognizes properties; financial convention 750 million lire cash and 1 billion nominal government bonds; not Ingelheim compensation"
+    },
+    {
+      "source": "https://fr.wikisource.org/wiki/Concordat_de_1801",
+      "description": "Art. 12 unalienated churches necessary for worship made available to bishops; art. 13 protection of purchasers of alienated church property and successors; art. 14 remuneration of bishops and parish priests."
+    },
+    {
+      "source": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19330720_santa-sede-germania_ge.html",
+      "description": "Article 17 guarantees ecclesiastical property rights under general state laws; article 18 requires appropriate compensation for redemption of established state payments. The provision concerns state payments, not an automatic parcel restitution entitlement."
     }
   ],
   "import": {
@@ -537,5 +610,36 @@
       }
     ],
     "scope": "923 D H I 6 and 889 same-day catalogue cohort; catalogue data not charter text; three 889 records are kept separate."
+  },
+  "apostolic_survey": {
+    "date": "2026-12-18",
+    "register": "testimonium-apostolicum.json",
+    "csv": "testimonium-apostolicum.csv",
+    "search_receipt": {
+      "interface": "https://rg-online.dhi-roma.it/denqRG/index.htm",
+      "query": "Ingelheim",
+      "mode": "exact entered term; full-text index",
+      "total_subentries": 8,
+      "RG_IV_Martin_V": 7,
+      "RG_V_Eugene_IV": 1,
+      "RPG": 0,
+      "unique_regesta": 7,
+      "method": "Result overview and both volume lists examined; four entries share S 188, 174 or associated Peter of Ingelheim succession context; no assumption that occurrences are independent transactions.",
+      "limit": "Indexed published regesta, not all Vatican records; spelling variants and additional Italian/Latin place names may return more. No original folio images examined."
+    },
+    "assessment": {
+      "existing_vector_count": 13,
+      "affirmative": 5,
+      "not_established": 8,
+      "proven_case_violations": 0,
+      "updated_receipts": [
+        "A01",
+        "A02",
+        "A06",
+        "A09"
+      ],
+      "documented_archive_loss": true,
+      "interpretation": "Historical loss/destruction is independently documented in Mainz archive history, but no specific violation by an identified ecclesiastical actor in the narrow Ingelheim case is thereby established. No change to existing binary thresholds."
+    }
   }
 }

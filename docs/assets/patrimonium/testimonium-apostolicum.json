@@ -1,0 +1,372 @@
+{
+  "schema": "patrimonium-testimonium-apostolicum-v1",
+  "survey_date": "2026-12-18",
+  "title": "Testimonium Apostolicum · Memoria Iuris",
+  "search_receipt": {
+    "interface": "https://rg-online.dhi-roma.it/denqRG/index.htm",
+    "query": "Ingelheim",
+    "mode": "exact entered term; full-text index",
+    "total_subentries": 8,
+    "RG_IV_Martin_V": 7,
+    "RG_V_Eugene_IV": 1,
+    "RPG": 0,
+    "unique_regesta": 7,
+    "method": "Result overview and both volume lists examined; four entries share S 188, 174 or associated Peter of Ingelheim succession context; no assumption that occurrences are independent transactions.",
+    "limit": "Indexed published regesta, not all Vatican records; spelling variants and additional Italian/Latin place names may return more. No original folio images examined."
+  },
+  "rg": [
+    {
+      "id": "RG IV 03080",
+      "date": "1429-12-04",
+      "person": "Fredericus de inferiori Ingelheim",
+      "locator": "S 250, 32",
+      "summary": "Revalidation and confirmation of canonry and prebend at St Mary and St George, Frankfurt, Mainz diocese; person from Nieder-Ingelheim.",
+      "url": "https://rg-online.dhi-roma.it/RG/4/3080",
+      "matching_subentries": 1,
+      "status": "published regest inspected; original folio not acquired",
+      "scope": "No demonstrated connection to the St. Stephan Bergzehnt or 889 fiscal tribute."
+    },
+    {
+      "id": "RG IV 04754",
+      "date": "1425-07-04; 1425-09-19",
+      "person": "Henricus Maiszheim (de Homberg); Petrus de Ingelheim",
+      "locator": "S 188, 174; A 2, 92v",
+      "summary": "Canonry, prebend and scholastership of St Victor outside Mainz, vacant on death of Peter of Ingelheim; obligation for annates.",
+      "url": "https://rg-online.dhi-roma.it/RG/4/4754",
+      "matching_subentries": 2,
+      "status": "published regest inspected; original folio not acquired",
+      "scope": "No demonstrated connection to the St. Stephan Bergzehnt or 889 fiscal tribute."
+    },
+    {
+      "id": "RG IV 06247",
+      "date": "1425-07-04",
+      "person": "Johannes [name incomplete]; Petrus de Ingelheim",
+      "locator": "S 188, 174",
+      "summary": "Canonry and prebend in Speyer, vacant on Peter's death.",
+      "url": "https://rg-online.dhi-roma.it/RG/4/6247",
+      "matching_subentries": 1,
+      "status": "published regest inspected; original folio not acquired",
+      "scope": "No demonstrated connection to the St. Stephan Bergzehnt or 889 fiscal tribute."
+    },
+    {
+      "id": "RG IV 07884",
+      "date": "1425-07-04",
+      "person": "Johannes Hobeher alias Stalberg; Petrus de Ingelheim",
+      "locator": "S 188, 174",
+      "summary": "Confirmation of canonry/prebend at St Peter outside Mainz, vacant on Peter's death; another benefice mentioned.",
+      "url": "https://rg-online.dhi-roma.it/RG/4/7884",
+      "matching_subentries": 1,
+      "status": "published regest inspected; original folio not acquired",
+      "scope": "No demonstrated connection to the St. Stephan Bergzehnt or 889 fiscal tribute."
+    },
+    {
+      "id": "RG IV 09363",
+      "date": "1425-08-20",
+      "person": "Johannes Stalberg; Petrus de Ingelheim",
+      "locator": "A 2, 87v",
+      "summary": "Annates obligation for Speyer canonry/prebend vacant upon Peter's death.",
+      "url": "https://rg-online.dhi-roma.it/RG/4/9363",
+      "matching_subentries": 1,
+      "status": "published regest inspected; original folio not acquired",
+      "scope": "No demonstrated connection to the St. Stephan Bergzehnt or 889 fiscal tribute."
+    },
+    {
+      "id": "RG IV 10692",
+      "date": "1426-12-11; 1426-12-16",
+      "person": "Maternus Fechenhemmer; Franco de Ingelnheym (Ingelheim)",
+      "locator": "S 208, 288v; S 206, 12v",
+      "summary": "Frankfurt altar benefice linked to promotion of Franco of Ingelheim, scholaster of St Bartholomew; additional Mainz vicariate noted.",
+      "url": "https://rg-online.dhi-roma.it/RG/4/10692",
+      "matching_subentries": 1,
+      "status": "published regest inspected; original folio not acquired",
+      "scope": "No demonstrated connection to the St. Stephan Bergzehnt or 889 fiscal tribute."
+    },
+    {
+      "id": "RG V 02839",
+      "date": "1434-07-07",
+      "person": "Henricus Helle",
+      "locator": "S 296, fol. 148r",
+      "summary": "Priest of Mainz diocese petitions for permission to exchange a vicariate he holds in the parish church of Nieder-Ingelheim. Direct locality/benefice witness, not proof of grant or executed exchange.",
+      "url": "https://rg-online.dhi-roma.it/RG/5/2839",
+      "matching_subentries": 1,
+      "status": "published regest inspected; original folio not acquired",
+      "scope": "No demonstrated connection to the St. Stephan Bergzehnt or 889 fiscal tribute."
+    }
+  ],
+  "germania_pontificia": [
+    {
+      "id": "GP-01",
+      "date": "1118-07-28",
+      "issuer": "Cuno, bishop of Palestrina, apostolic legate (Paschal II)",
+      "locator": "III p.186 no.1",
+      "parallel": "",
+      "incipit": "",
+      "recipient": "Ecclesia cathedralis s. Salvatoris et s. Kiliani (Würzburg)",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume=",
+      "status": "published catalogue entry inspected; complete diplomatic text not collated",
+      "scope": "Institutional identity corroborated, not continuity of particular fiscal rights."
+    },
+    {
+      "id": "GP-02",
+      "date": "1126 (March–June?)",
+      "issuer": "Gerhard, cardinal priest of Santa Croce, apostolic legate (Honorius II)",
+      "locator": "III p.186 no.2",
+      "parallel": "",
+      "incipit": "Quantis et quam",
+      "recipient": "Ecclesia cathedralis s. Salvatoris et s. Kiliani (Würzburg)",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume=",
+      "status": "published catalogue entry inspected; complete diplomatic text not collated",
+      "scope": "Institutional identity corroborated, not continuity of particular fiscal rights."
+    },
+    {
+      "id": "GP-03",
+      "date": "1151-09 (Würzburg)",
+      "issuer": "Octavian, cardinal priest, apostolic legate (Eugene III)",
+      "locator": "III p.187 no.3",
+      "parallel": "",
+      "incipit": "",
+      "recipient": "Ecclesia cathedralis s. Salvatoris et s. Kiliani (Würzburg)",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume=",
+      "status": "published catalogue entry inspected; complete diplomatic text not collated",
+      "scope": "Institutional identity corroborated, not continuity of particular fiscal rights."
+    },
+    {
+      "id": "GP-04",
+      "date": "1189-04-29",
+      "issuer": "Clement III",
+      "locator": "III p.187 no.4",
+      "parallel": "JL 16411",
+      "incipit": "",
+      "recipient": "Ecclesia cathedralis s. Salvatoris et s. Kiliani (Würzburg)",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume=",
+      "status": "published catalogue entry inspected; complete diplomatic text not collated",
+      "scope": "Institutional identity corroborated, not continuity of particular fiscal rights."
+    },
+    {
+      "id": "GP-05",
+      "date": "1195-03-18",
+      "issuer": "Celestine III",
+      "locator": "III p.187 no.5",
+      "parallel": "JL 17201",
+      "incipit": "",
+      "recipient": "Ecclesia cathedralis s. Salvatoris et s. Kiliani (Würzburg)",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume=",
+      "status": "published catalogue entry inspected; complete diplomatic text not collated",
+      "scope": "Institutional identity corroborated, not continuity of particular fiscal rights."
+    },
+    {
+      "id": "GP-06",
+      "date": "1195-06-07",
+      "issuer": "Celestine III",
+      "locator": "III p.187 no.6",
+      "parallel": "JL 17253",
+      "incipit": "Incumbit nobis",
+      "recipient": "Ecclesia cathedralis s. Salvatoris et s. Kiliani (Würzburg)",
+      "url": "https://www.papsturkunden.de/EditMOM/showPreReleasedCharters.do?direction=descending&idno=&orderby=idno&page=3&recepit_inst=&supplier=&volume=",
+      "status": "published catalogue entry inspected; complete diplomatic text not collated",
+      "scope": "Institutional identity corroborated, not continuity of particular fiscal rights."
+    }
+  ],
+  "archival_fates": [
+    {
+      "id": "MA-1",
+      "material": "Imperial chancellery archive",
+      "fate": "Vienna, Haus-, Hof- und Staatsarchiv",
+      "status": "transferred",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html",
+      "scope": "Diocese's official archival history; does not identify the Ingelheim instruments among losses or establish Holy See responsibility."
+    },
+    {
+      "id": "MA-2",
+      "material": "Electoral Mainz administrative generalia",
+      "fate": "Staatsarchiv Würzburg; local files divided among successors",
+      "status": "transferred/distributed",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html",
+      "scope": "Diocese's official archival history; does not identify the Ingelheim instruments among losses or establish Holy See responsibility."
+    },
+    {
+      "id": "MA-3",
+      "material": "General spiritual administration records",
+      "fate": "Würzburg episcopal ordinariate; destroyed in World War II",
+      "status": "destroyed",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html",
+      "scope": "Diocese's official archival history; does not identify the Ingelheim instruments among losses or establish Holy See responsibility."
+    },
+    {
+      "id": "MA-4",
+      "material": "Cathedral chapter charters and registers",
+      "fate": "Staatsarchiv Würzburg",
+      "status": "preserved",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html",
+      "scope": "Diocese's official archival history; does not identify the Ingelheim instruments among losses or establish Holy See responsibility."
+    },
+    {
+      "id": "MA-5",
+      "material": "Cathedral chapter administrative files",
+      "fate": "Sold from Würzburg to a cardboard factory in Ochsenfurt in 1835 and destroyed",
+      "status": "destroyed",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html",
+      "scope": "Diocese's official archival history; does not identify the Ingelheim instruments among losses or establish Holy See responsibility."
+    },
+    {
+      "id": "MA-6",
+      "material": "Parish files",
+      "fate": "Distributed among successor dioceses",
+      "status": "distributed",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html",
+      "scope": "Diocese's official archival history; does not identify the Ingelheim instruments among losses or establish Holy See responsibility."
+    }
+  ],
+  "documentary_witnesses": [
+    {
+      "id": "BAV-LC",
+      "date": "1192; later manuscript additions",
+      "title": "Liber censuum Romanae Ecclesiae",
+      "locator": "BAV Vat. lat. 8486",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8486",
+      "related_url": "https://www.persee.fr/doc/mefr_0223-5110_1984_num_96_1_2745",
+      "summary": "Cencius Camerarius's financial register, recording ecclesiastical dues, exemptions and privileges. Candidate for collation of Mainz and Würzburg; no specific entry confirmed.",
+      "status": "digitized manuscript viewer located; relevant folios not transcribed"
+    },
+    {
+      "id": "CON-1801",
+      "date": "1801-07-15",
+      "title": "Concordat of Pius VII with the French government",
+      "locator": "Articles XII–XIV",
+      "url": "https://fr.wikisource.org/wiki/Concordat_de_1801",
+      "summary": "Art. 12 unalienated churches necessary for worship made available to bishops; art. 13 protection of purchasers of alienated church property and successors; art. 14 remuneration of bishops and parish priests.",
+      "status": "published historical transcription inspected; applicability and specific settlement unverified"
+    },
+    {
+      "id": "MZ-1801-1821",
+      "date": "1801; 1821; cathedral chapter installed 1830",
+      "title": "Mainz diocesan reorganization",
+      "locator": "Official diocesan archive / chapter history; Provida solersque, 16 August 1821",
+      "url": "https://bistummainz.de/kunst-gebaeude-geschichte/dom-und-dioezesanarchiv/nutzung/bestaende/index.html",
+      "related_url": "https://bistummainz.de/organisation/domkapitel/",
+      "summary": "French Mainz diocese established in 1801; a new Mainz cathedral chapter created under Pius VII in 1821. Institutional reorganization does not establish succession to the distinct St. Stephan chapter's property.",
+      "status": "official institutional histories inspected; instruments pending"
+    },
+    {
+      "id": "CON-1933",
+      "date": "1933-07-20",
+      "title": "Reichskonkordat",
+      "locator": "Articles 17–18",
+      "url": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19330720_santa-sede-germania_ge.html",
+      "summary": "Article 17 guarantees ecclesiastical property rights under general state laws; article 18 requires appropriate compensation for redemption of established state payments. The provision concerns state payments, not an automatic parcel restitution entitlement.",
+      "status": "Holy See's published German treaty text inspected"
+    },
+    {
+      "id": "LEO-1887",
+      "date": "1887-12-22",
+      "title": "Officio Sanctissimo, Leo XIII",
+      "locator": "Paragraph 3",
+      "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_22121887_officio-sanctissimo.html",
+      "summary": "Papal retrospective account of Boniface's legatine authority under Gregory II, Gregory III and Zachary and ecclesiastical organization in Bavaria; corroborates general Roman authority, not the specific Würzburg/Ingelheim grants.",
+      "status": "official Holy See text inspected"
+    },
+    {
+      "id": "NORM-CCC",
+      "date": "current comparative norm",
+      "title": "Catechism §2412",
+      "locator": "Commutative justice and restitution",
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html",
+      "summary": "Restitution for unjust appropriation includes legitimate lost benefits; claimant, unjust taking, responsibility and remedy must be established.",
+      "status": "official text inspected"
+    },
+    {
+      "id": "NORM-CIC",
+      "date": "1983 Code; current comparative norm",
+      "title": "Canon law 123, 1283–1284",
+      "locator": "Succession of rights/obligations, inventories and preservation",
+      "url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "related_url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann96-123_en.html",
+      "summary": "Separate founding intentions and acquired rights, successor entity, inventories, proper recordkeeping and preservation. Not applied retroactively.",
+      "status": "official text inspected"
+    }
+  ],
+  "aav_finding_aids": [
+    {
+      "id": "AAV-1",
+      "series": "Registra Supplicationum",
+      "finding_aids": "195, 431–436, 967",
+      "goal": "Inspect S 296 f.148r and other identified petitions; confirm S abbreviation in repertory source key.",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+      "status": "public collection-index locator; underlying inventories and documents not inspected"
+    },
+    {
+      "id": "AAV-2",
+      "series": "Registra Vaticana",
+      "finding_aids": "133, 240–289, 964, 969, 1037–1038; Garampi",
+      "goal": "Corresponding instruments/confirmations",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+      "status": "public collection-index locator; underlying inventories and documents not inspected"
+    },
+    {
+      "id": "AAV-3",
+      "series": "Registra Lateranensia",
+      "finding_aids": "319A, 320–430, 685, 690, 705, 970, 1039, 1040; Garampi",
+      "goal": "Compare provisions/benefices",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+      "status": "public collection-index locator; underlying inventories and documents not inspected"
+    },
+    {
+      "id": "AAV-4",
+      "series": "Camera Apostolica — Annatae",
+      "finding_aids": "1043 (I–III), 1112",
+      "goal": "Annates and payments against RG records",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+      "status": "public collection-index locator; underlying inventories and documents not inspected"
+    },
+    {
+      "id": "AAV-5",
+      "series": "Sacra Romana Rota — Causae",
+      "finding_aids": "1299, 1299A",
+      "goal": "Locate litigation over named rights",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+      "status": "public collection-index locator; underlying inventories and documents not inspected"
+    },
+    {
+      "id": "AAV-6",
+      "series": "Nunciature of Cologne",
+      "finding_aids": "1083 (I–IV)",
+      "goal": "Relevant German ecclesiastical correspondence, date scope to verify",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+      "status": "public collection-index locator; underlying inventories and documents not inspected"
+    },
+    {
+      "id": "AAV-7",
+      "series": "Secretariat of State — Cologne",
+      "finding_aids": "134, 1027; Garampi",
+      "goal": "Diplomatic / institutional records; date scope to verify",
+      "url": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+      "status": "public collection-index locator; underlying inventories and documents not inspected"
+    }
+  ],
+  "access": {
+    "public_index": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Collection%20Index%20and%20related%20description%20and%20research%20resources.pdf",
+    "policy": "https://www.archivioapostolicovaticano.va/content/aav/en/attivita/ricerca-e-conservazione/acquisizioni-digitali.html",
+    "description": "Vatican Apostolic Archive states that digitized inventories and Garampi index are on its internal network accessible from designated reading-room workstations. Public catalogue survey not exhaustive; no restricted data copied."
+  },
+  "assessment": {
+    "existing_vector_count": 13,
+    "affirmative": 5,
+    "not_established": 8,
+    "proven_case_violations": 0,
+    "updated_receipts": [
+      "A01",
+      "A02",
+      "A06",
+      "A09"
+    ],
+    "documented_archive_loss": true,
+    "interpretation": "Historical loss/destruction is independently documented in Mainz archive history, but no specific violation by an identified ecclesiastical actor in the narrow Ingelheim case is thereby established. No change to existing binary thresholds."
+  },
+  "next_work": [
+    "Inspect the full 1434 petition and any issued papal letter; distinguish petition, grant and performance.",
+    "Identify the benefice's endowment and any St. Stephan revenue linkage in Mainz Dotation, Alte Kästen, parish and vicarial records.",
+    "Collate six referenced Würzburg papal/legatine documents against 889/923 charters.",
+    "Identify exact Mainz suppression and liquidation acts, compensation schedules and successor (1802/1803).",
+    "Seek permissions for original folios and lawful publication of derivatives."
+  ]
+}
