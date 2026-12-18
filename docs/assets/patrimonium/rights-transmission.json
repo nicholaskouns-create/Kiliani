@@ -733,6 +733,19 @@
     },
     {
       "corridor": "Ingelheim",
+      "date": "1747 / early modern period",
+      "right_kind": "tithe and linked upkeep obligations",
+      "classification": "reported confirmation and disputed scope",
+      "holder": "St. Stephan, Mainz; local churches and communities",
+      "object": "Crop-tithe rights at Nieder-Ingelheim and Frei-Weinheim; reciprocal duties to maintain church choirs and Nieder-Ingelheim rectory; 1747 privilege reported",
+      "evidence": "Geißler after Burger, historical account of court disputes and local tithe obligations",
+      "scope_limit": "1747 privilege, court file, maintenance accounts and exact parcel boundaries not yet inspected. Separate claimant and recipient; no actual dereliction established.",
+      "sources": [
+        "earlymodern1747"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
       "date": "1787",
       "right_kind": "major and minor tithes",
       "classification": "revenue attested",
@@ -1016,6 +1029,10 @@
     "hader1469": {
       "label": "Nieder-Ingelheimer Haderbuch 1468–1485, Stadtarchiv Ingelheim 5895, fol. 46",
       "url": "https://www.haderbuecher.de/baende/1468-1485-nieder-ingelheim/blatt/band-2-ni-1468-1485-bl-046/pagination/5/"
+    },
+    "earlymodern1747": {
+      "label": "Geißler after Burger, tithe disputes and reciprocal obligations; surviving 1747 privilege reported",
+      "url": "https://www.ingelheimer-geschichte.de/index.php?id=176"
     },
     "widder1787": {
       "label": "Widder, Geographisch-historische Beschreibung der Kurpfalz III (1787), pp. 303ff, local transcription",

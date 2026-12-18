@@ -18,6 +18,19 @@
     },
     {
       "corridor": "Ingelheim",
+      "date": "1747 / early modern period",
+      "right_kind": "tithe and linked upkeep obligations",
+      "classification": "reported confirmation and disputed scope",
+      "holder": "St. Stephan, Mainz; local churches and communities",
+      "object": "Crop-tithe rights at Nieder-Ingelheim and Frei-Weinheim; reciprocal duties to maintain church choirs and Nieder-Ingelheim rectory; 1747 privilege reported",
+      "evidence": "Geißler after Burger, historical account of court disputes and local tithe obligations",
+      "scope_limit": "1747 privilege, court file, maintenance accounts and exact parcel boundaries not yet inspected. Separate claimant and recipient; no actual dereliction established.",
+      "sources": [
+        "earlymodern1747"
+      ]
+    },
+    {
+      "corridor": "Ingelheim",
       "date": "1787",
       "right_kind": "major and minor tithes",
       "classification": "revenue attested",
@@ -34,6 +47,10 @@
     "hader1469": {
       "label": "Nieder-Ingelheimer Haderbuch 1468–1485, Stadtarchiv Ingelheim 5895, fol. 46",
       "url": "https://www.haderbuecher.de/baende/1468-1485-nieder-ingelheim/blatt/band-2-ni-1468-1485-bl-046/pagination/5/"
+    },
+    "earlymodern1747": {
+      "label": "Geißler after Burger, tithe disputes and reciprocal obligations; surviving 1747 privilege reported",
+      "url": "https://www.ingelheimer-geschichte.de/index.php?id=176"
     },
     "widder1787": {
       "label": "Widder, Geographisch-historische Beschreibung der Kurpfalz III (1787), pp. 303ff, local transcription",
@@ -107,6 +124,13 @@
       "goal": "Matched parcel and current right/holder",
       "status": "legitimate interest access required; not acquired",
       "url": "https://www.gesetze-im-internet.de/gbo/__12.html"
+    },
+    {
+      "id": "R11",
+      "locator": "1747 Kurpfalz privilege; Frei-Weinheim tithe court file; church fabric accounts",
+      "goal": "Reciprocal maintenance obligations, dispute resolution and performance",
+      "status": "secondary account recovered; instruments and ledgers pending",
+      "url": "https://www.ingelheimer-geschichte.de/index.php?id=176"
     },
     {
       "id": "R10",
@@ -222,8 +246,8 @@
     "0": "Affirmative evidence not established; not a proven violation",
     "no_retroactivity": "Current canons are comparative standards (canon 9); historical legal applicability requires verification",
     "proven_violation_count": 0,
-    "passed": 4,
-    "tested": 11
+    "passed": 5,
+    "tested": 13
   },
   "vectors": [
     {
@@ -334,6 +358,26 @@
       "bit": 1,
       "receipt": "Mainz 2025 plan lists Staatsleistungen; Lateran financial agreement is a separate bilateral settlement",
       "scope": "Disclosure exists; no demonstrated Ingelheim-specific financial continuity.",
+      "proven_violation": false
+    },
+    {
+      "id": "A12",
+      "test": "Reciprocal duties tied to tithe rights identified",
+      "authority": "1284 §2 (3–4); CCC 2410",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 1,
+      "receipt": "Geißler after Burger: St. Stephan owed choir and rectory upkeep in Nieder-Ingelheim and choir upkeep at Frei-Weinheim; 1747 privilege reported",
+      "scope": "Secondary historical witness to obligation, not proof of performance; request original privilege, repairs and payment ledgers.",
+      "proven_violation": false
+    },
+    {
+      "id": "A13",
+      "test": "Performance of reciprocal upkeep duties established",
+      "authority": "1284 §2 (3–4, 7–9); CCC 2410",
+      "authority_url": "https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib5-cann1254-1310_en.html",
+      "bit": 0,
+      "receipt": "Reported maintenance duties and disputed crop-tithe scope; Hofgericht proceedings reported at Frei-Weinheim",
+      "scope": "Obtain fabric accounts, visitation reports, maintenance receipts and full court record before deciding whether obligations were fulfilled.",
       "proven_violation": false
     }
   ],
