@@ -163,11 +163,30 @@
       "locus": "ff. 80v–81r; sixteenth-century copy of work dated 840–869",
       "url": "https://digi.vatlib.it/view/MSS_Reg.lat.637",
       "secondary": "https://geschichtsquellen.de/werk/5330",
-      "relation": "Claimed Merovingian ancestry of Carolingians; copy of St Petersburg witness. Viewer not verified.",
-      "status": "Repertory verified; scans not acquired",
+      "relation": "Claimed Merovingian ancestry of Carolingians; copy of St Petersburg witness. IIIF manifest and ff.80v/81r canvases verified 17 December 2026.",
+      "status": "Repertory, manifest and exact canvases verified; institutional viewer links only; no new BAV binaries copied.",
       "local_file": null,
       "sha256": null,
-      "rights": "Very high-resolution and specified publication uses require advance approval; https://www.vaticanlibrary.va/en/information-for-readers/photographic-reproductions.html"
+      "rights": "Very high-resolution and specified publication uses require advance approval; https://www.vaticanlibrary.va/en/information-for-readers/photographic-reproductions.html",
+      "manifest": "https://digi.vatlib.it/iiif/MSS_Reg.lat.637/manifest.json",
+      "canvases": [
+        {
+          "label": "f.80v",
+          "canvas": "p0166",
+          "width": 1404,
+          "height": 2030,
+          "canvas_uri": "https://digi.vatlib.it/iiif/MSS_Reg.lat.637/canvas/p0166",
+          "viewer": "https://digi.vatlib.it/view/MSS_Reg.lat.637/0166"
+        },
+        {
+          "label": "f.81r",
+          "canvas": "p0167",
+          "width": 1403,
+          "height": 2030,
+          "canvas_uri": "https://digi.vatlib.it/iiif/MSS_Reg.lat.637/canvas/p0167",
+          "viewer": "https://digi.vatlib.it/view/MSS_Reg.lat.637/0167"
+        }
+      ]
     },
     {
       "id": "DM05",
@@ -332,7 +351,8 @@
     "vatican.html",
     "family.html",
     "engravers.html",
-    "vatican-study/"
+    "vatican-study/",
+    "domus-david.html"
   ],
   "acquisition": {
     "new_binary_scans": 0,
@@ -598,5 +618,10 @@
     ],
     "method": "Compare independent genres, diplomatic acts, material witnesses, editions and later narratives. Maintain separate event and witness dates. Record item license, attribution, manifest/canvas URI, exact folio, pixel dimensions, SHA-256 and retrieval date only for actual downloads. Do not equate public viewing and open reuse. New scans acquired in this pass: zero.",
     "limitations": "Thornborough PDF text consulted; screenshot requests failed. Existing acquisition ledger records BnF HTTP 403 and Commons HTTP 429; no new binaries acquired. Some item-level rights and folio locators require inspection."
+  },
+  "domus_david": {
+    "article": "domus-david.html",
+    "source_register": "assets/domus-david.json",
+    "scope": "Abraham, Babylon, Cyrus, House of David and Benjamin, sacred kingship and Carolingian reception"
   }
 }

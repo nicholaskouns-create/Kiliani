@@ -104,6 +104,7 @@ where no author was recorded, it says that too.
 | `scholarship/citation-concordance.md` | E4 | Generated from citation-concordance.csv. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `scholarship/web-survey-2026-10.md` | E5 | Index of the October 2026 research pass: what it resolved, added, and could not do. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `scholarship/dynastic-memory.md` | E5 | Research seed: Hedenid patronage, Kilian cult, dynastic memory and source register. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
+| `scholarship/domus-david.md` | E5 | Comparative source-linked research: Davidic and Benjaminite genealogies, Babylonian king lists and Cyrus, Nimrod motif, Carolingian sacred kingship. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-17 |
 
 ### Volume I · Saints
 
@@ -187,8 +188,10 @@ where no author was recorded, it says that too.
 | `docs/spectral-folio.css` | site | Spectral Folio typography, paper palette and responsive layout for the dossier. | OpenAI Codex | 2026-12-13 |
 | `docs/dynastic-memory.html` | site | Research article, searchable artefact register and Spectral Folio metadata. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
 | `docs/quantum-theology.html` | site | Existing Quantum Theology page; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
+| `docs/domus-david.html` | site | Domus David dossier, exact Vatican IIIF locators, typed graph, original-resolution image deposit and source links. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-17 |
+| `docs/sf-continuity.css` | site | Existing Spectral Folio continuity navigation stylesheet; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (56 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (67 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -216,7 +219,7 @@ where no author was recorded, it says that too.
 | `integrations/sensorium.js` | tool | Existing Sensorium site integration. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 | `tools/make_lineage_plates.mjs` | tool | Generates the shared and extended maternal genealogy SVGs from the current source table. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 
-*237 files; every one is listed above, individually or under a pattern.*
+*251 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
@@ -290,3 +293,4 @@ accommodation, or formal application asserted.
 
 The full record of what changed and why is in
 [recensions/CHANGES.md](recensions/CHANGES.md).
+

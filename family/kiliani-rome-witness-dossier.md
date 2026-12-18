@@ -171,3 +171,8 @@ Source: https://opac.bibliotecabraidense.org/opac_braidense/opaclib?db=solr_brai
 The National Library of Peru records a signed Wolfgang Kilian engraved title in Johann Bissel SJ's Argonauticon Americanorum (Munich, Lukas Straub and Johann Wagner, 1647), a literary account based on Pedro de Victoria's travels. Its catalogue transcribes the signature 'Wolfg. Kilian. 1647 scul.' and records the copy as Peruvian national patrimony (RD 041-2005-BNP), with identifiers X910/V62/1647 and MFN 506652. The object is held in Lima. A separate Braidense copy is OO. 06. 0071, BVEE046051. This is an additional independently catalogued Jesuit collaboration predating Atlas Marianus by a decade; authorship of the accompanying map is not inferred from the signed title.
 
 Source: https://catalogocolectivo.bnp.gob.pe/catologo-colectivo/argonauticon-americanorum-sive-historia-periculorum-petri-de-victoria-ac-sociorum-eius-libri-xv-11276
+
+
+## Comparative iconography · Domus David
+
+[Domus David](https://nicholaskouns-create.github.io/Kiliani/domus-david.html) joins the Sistine genealogy, Philipp Andreas Kilian’s 1758 Bible and the historical research on sacred kingship. The [source and scan register](https://nicholaskouns-create.github.io/Kiliani/assets/domus-david.json) records nine unmodified licensed public images with original dimensions and SHA-256. No biological link between the House of David and the Augsburg family is asserted by this comparison.

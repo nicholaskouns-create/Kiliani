@@ -258,3 +258,8 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 
 
 [Sanctification of Succession](https://nicholaskouns-create.github.io/Kiliani/dynastic-memory.html#sanctification-of-succession) · [Digital humanities archive register](https://nicholaskouns-create.github.io/Kiliani/dynastic-memory.html#digital-archives) — Hedenid charter texts, property transfer, comparative hagiography and twenty acquisition resources. Existing source and scan ledgers retained.
+
+
+## Domus David · 17 December 2026
+
+[Domus David — Bloodline, Anointing and the Transmission of Sacred Kingship](https://nicholaskouns-create.github.io/Kiliani/domus-david.html) · [Research text](scholarship/domus-david.md) · [Source and image ledger](docs/assets/domus-david.json). Abraham, Nimrod, the Babylonian king lists, Cyrus, Judah and Benjamin, the canonical Christ genealogies and the Carolingian reception of Davidic kingship. Independent comparative research; the family pedigree is retained unchanged.

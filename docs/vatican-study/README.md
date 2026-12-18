@@ -39,3 +39,8 @@ This directory is additive. It does not replace the existing textual corpus or c
 ### Connected dynastic-memory research
 
 [Dynastic Memory and Relational Invariance](../dynastic-memory.html) adds BAV Reg. lat. 637, ff. 80v–81r (sixteenth-century copy of the medieval genealogy), to the research targets. See the [artefact register](../assets/dynastic-memory.json) for its earlier St Petersburg witness and comparative sources. High-resolution publication permissions remain subject to the holding libraries.
+
+
+### Connected comparative research · Domus David
+
+[Domus David](https://nicholaskouns-create.github.io/Kiliani/domus-david.html) links the Vatican canonical texts, verified IIIF manifests, Babylonian king lists and chronicles, Davidic and Benjaminite traditions, and papal Carolingian correspondence. It is a separate research extension; the existing application documents are not amended or resubmitted.

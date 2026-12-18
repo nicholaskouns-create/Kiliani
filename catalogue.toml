@@ -1033,3 +1033,29 @@ status = "Generates the shared and extended maternal genealogy SVGs from the cur
 hands = "N. S. Kouns; ChatGPT (repository maintenance)"
 added = "2026-12-16"
 commit = "—"
+
+[[file]]
+path = "scholarship/domus-david.md"
+section = "Volume I · Scholarship"
+class = "E5"
+status = "Comparative source-linked research: Davidic and Benjaminite genealogies, Babylonian king lists and Cyrus, Nimrod motif, Carolingian sacred kingship."
+hands = "N. S. Kouns; ChatGPT (research deposit)"
+added = "2026-12-17"
+commit = "—"
+
+[[file]]
+path = "docs/domus-david.html"
+section = "Site"
+class = "site"
+status = "Domus David dossier, exact Vatican IIIF locators, typed graph, original-resolution image deposit and source links."
+hands = "N. S. Kouns; ChatGPT (research deposit)"
+added = "2026-12-17"
+commit = "—"
+
+[[file]]
+path = "docs/sf-continuity.css"
+section = "Site"
+class = "site"
+status = "Existing Spectral Folio continuity navigation stylesheet; catalogue coverage restored."
+hands = "Existing file; original attribution not reaudited"
+commit = "—"
