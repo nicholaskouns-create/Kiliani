@@ -1,0 +1,33 @@
+source_id,title,url,description
+wub822,WUB I 87 · Louis the Pious · 19 Dec 822,https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf,"Critical charter edition, pp. I–III"
+wub889,WUB I 165 · Arnulf · 21 Nov 889,https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf,"Critical charter edition, pp. I–III"
+mgh,MGH · Die Urkunden Arnolfs,https://www.dmgh.de/mgh_dd_arnulf/pdf/mgh_dd_arnulf.pdf,Critical edition · deperdita 86–87; royal diploma register
+heden,Heden charter · 716/717,https://www.hammelburger-geschichte.de/index.php/urkunde-716/urkunde-von-716-text,Transcription and local historical presentation
+gotha,Gotha charter tradition · manuscript catalogue,https://earlymedievaleurope.org/source.php?sourceid=6,"Catalogue, not image of original"
+boniface,Letters of Boniface · papal correspondence,https://sourcebooks.web.fordham.edu/basis/boniface-letters.asp,Translation · Fordham Sourcebook
+leptines,Council of Lestines · 743,https://sourcebooks.fordham.edu/source/743Lestines.asp,Translation of capitulary concerning church property
+fulda,Hammelburg grant · 777,https://www.hammelburger-geschichte.de/index.php/urkunde-jan-777/urkundentext-in-latein,Charter transcription
+donations,Treccani · formation of Patrimonium Petri,https://www.treccani.it/enciclopedia/le-donazioni-e-la-formazione-del-patrimonium-petri_%28Enciclopedia-Costantiniana%29/,Historical study of donations and territorial claims
+wurzburg,"Historisches Lexikon Bayerns · Würzburg, Hochstift","https://www.historisches-lexikon-bayerns.de/Lexikon/W%C3%BCrzburg,_Hochstift:_Territorium_und_Struktur",Territorial and institutional history
+liber,Treccani · Liber Censuum,https://www.treccani.it/enciclopedia/liber-censuum/,Reference to 1192 register
+vat,BAV · Vat. lat. 8486 · Liber censuum,https://digi.vatlib.it/view/MSS_Vat.lat.8486,Manuscript viewer; opening folios 1r–4v locally collected
+iiif,BAV · Vat. lat. 8486 · IIIF,https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/manifest.json,Complete manifest; image rights retained
+greg,Archivio di Stato di Roma · Catasto Gregoriano,https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/gregoriano_intro.html,"Cadastre introduction, cadastral maps and brogliardi"
+gregidx,Catasto Gregoriano · digital index,https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/gregoriano_digit.html,Archive navigation to map and register collections
+roman,PATRIMONIVM · Roman imperial landed estates,https://patrimonium.huma-num.fr/,"Comparative project on Roman imperial property, distinct from the Kiliani dossier"
+fiscus,FISCUS · fiscal estate in medieval Italy,https://disci.unibo.it/en/research/research-projects/completed-projects/national-projects/fiscal-estate-in-medieval-italy-continuity-and-change-9th-12th-centuries,Existing comparative digital project; 9th–12th centuries
+fiscusdata,FISCUS · dataset repository,https://cris.unibo.it/handle/11585/821118,Dataset access was blocked during retrieval
+chartae,e-chartae · original charters,https://www.e-chartae.ch/en/about-website,"Digital charter project, comparative model"
+minor,Passio Kiliani minor · Geschichtsquellen,https://geschichtsquellen.de/werk/5445?s=en,Catalogue
+maior,Passio Kiliani maior · Geschichtsquellen,https://geschichtsquellen.de/werk/5446?s=en,Catalogue
+burchard,Vita Burchardi · Geschichtsquellen,https://geschichtsquellen.de/werk/5444,Catalogue
+thorn,Thornborough · Saint Kilian research,https://research-repository.st-andrews.ac.uk/handle/10023/6953,Doctoral dissertation
+heid,RIGG · Würzburg regional historians in Rome,https://www.goerres-gesellschaft-rom.de/de/news-termine/roemische-notizen/1907-wuerzburger-landeshistoriker-am-campo-santo-teutonico,Institutional research context
+archive,Vatican Apostolic Archive · holdings,https://www.archivioapostolicovaticano.va/content/aav/en/patrimonio.html,Archive inventory entry point
+access,Vatican Apostolic Archive · consultation,https://www.archivioapostolicovaticano.va/content/aav/en/consultazione/accesso-e-consultazione.html,Access and consultation
+lateran,Lateran Treaty · 1929,https://www.vaticanstate.va/phocadownload/laws-decrees/LateranTreaty.pdf,"Treaty; state boundaries, extraterritorial properties and legal distinctions"
+extra,Vatican City State · extraterritoriality,https://www.vaticanstate.va/en/state-and-government/general-informations/extraterritoriality.html,Official legal context
+apsa22,APSA · 2022 financial summary,https://www.vaticannews.va/content/dam/vaticannews/cem/documenti/APSA-Sintesi-Bilancio-2022.pdf,"Official summary; Italy units administered, not all owned"
+apsa23,Vatican News · APSA 2023,https://www.vaticannews.va/sl/vatikan/news/2024-07/uprava-premozenja-apostolskega-sedeza-objavila-letno-porocilo.html,Reporting on annual disclosure
+apsa24,Vatican News · APSA 2024,https://www.vaticannews.va/en/vatican-city/news/2025-07/apsa-budget-shows-increased-profits-support-for-holy-see.html,Reporting on annual disclosure
+apsa25,Vatican News · APSA 2025,https://www.vaticannews.va/en/vatican-city/news/2026-07/apsa-2025-financial-statements-stronger-net-assets-service-holy.html,"Reporting on annual disclosure, published July 2026"

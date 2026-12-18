@@ -1,0 +1,1123 @@
+{
+  "schema": "patrimonium-v1",
+  "author": "Nicholas Shane Kouns",
+  "date": "2026-12-18",
+  "scope": "Documentary relations; mentions are not identified modern parcels.",
+  "events": [
+    {
+      "year": 716,
+      "date": "716/717",
+      "event": "Hedenid donation",
+      "relation": "property",
+      "description": "Heden’s charter names gifts before the Carolingian royal accession; verify the copied witness and its textual transmission.",
+      "source": "heden"
+    },
+    {
+      "year": 742,
+      "date": "742–747",
+      "event": "Burchard and the early diocese",
+      "relation": "institution",
+      "description": "Early grants associated with Carloman and Pippin survive by later documentary confirmation; originals lost for relevant deperdita.",
+      "source": "mgh"
+    },
+    {
+      "year": 743,
+      "date": "743",
+      "event": "Lestines and church revenues",
+      "relation": "revenue",
+      "description": "Council regulates temporary use of church property for military necessity and rent; not a universal confiscation ledger.",
+      "source": "leptines"
+    },
+    {
+      "year": 743,
+      "date": "743",
+      "event": "Boniface and papal organization",
+      "relation": "institution",
+      "description": "Papal letters witness the organization of new bishoprics; jurisdiction is not the same thing as landed title.",
+      "source": "boniface"
+    },
+    {
+      "year": 751,
+      "date": "751",
+      "event": "Carolingian accession",
+      "relation": "institution",
+      "description": "Pippin’s accession marks the dynastic transition; it does not itself document a parcel transfer.",
+      "source": "donations"
+    },
+    {
+      "year": 754,
+      "date": "754–756",
+      "event": "Pippin and papal territorial claims",
+      "relation": "jurisdiction",
+      "description": "Promises and transfers form part of the development of papal territorial power in Italy; extent and execution must be distinguished.",
+      "source": "donations"
+    },
+    {
+      "year": 774,
+      "date": "774",
+      "event": "Charlemagne and papal claims",
+      "relation": "jurisdiction",
+      "description": "Renewed papal territorial promises, distinct from a cadastral register and from the Würzburg charters.",
+      "source": "donations"
+    },
+    {
+      "year": 777,
+      "date": "777",
+      "event": "Hammelburg to Fulda",
+      "relation": "property",
+      "description": "Royal grant to Fulda provides a distinct beneficiary and opportunity to compare earlier Würzburg interests.",
+      "source": "fulda"
+    },
+    {
+      "year": 822,
+      "date": "822",
+      "event": "Louis confirms Würzburg grants",
+      "relation": "property",
+      "description": "Confirmation of earlier royal grants of named churches, appendages and monastery; corrected date 19 December 822.",
+      "source": "wub822"
+    },
+    {
+      "year": 889,
+      "date": "889",
+      "event": "Arnulf confirms Würzburg tithe rights",
+      "relation": "revenue",
+      "description": "One-tenth of specified district tribute and estate produce to Würzburg’s basilica where Kilian rests.",
+      "source": "wub889"
+    },
+    {
+      "year": 1168,
+      "date": "1168",
+      "event": "Würzburg’s territorial jurisdiction",
+      "relation": "jurisdiction",
+      "description": "Golden Freedom of Frederick Barbarossa; judicial authority must be distinguished from property.",
+      "source": "wurzburg"
+    },
+    {
+      "year": 1192,
+      "date": "1192",
+      "event": "Liber censuum",
+      "relation": "revenue",
+      "description": "Cencius’s register organizes revenues and obligations payable to the Roman Church; not an inventory of deeded fee-simple land.",
+      "source": "liber"
+    },
+    {
+      "year": 1803,
+      "date": "1802–1803",
+      "event": "Secularization of Würzburg",
+      "relation": "jurisdiction",
+      "description": "Territorial episcopal state secularized; subsequent titles require specific transfer evidence.",
+      "source": "wurzburg"
+    },
+    {
+      "year": 1816,
+      "date": "1816–1835",
+      "event": "Gregorian cadastre",
+      "relation": "property",
+      "description": "Papal cadastral survey established from 1816 and operating from 1835; maps, parcel identifiers and owners/taxpayers must be read together.",
+      "source": "greg"
+    },
+    {
+      "year": 1870,
+      "date": "1870",
+      "event": "End of Papal States",
+      "relation": "jurisdiction",
+      "description": "Loss of territorial sovereignty; later settlements must be analyzed separately from historical papal fiscal rights.",
+      "source": "lateran"
+    },
+    {
+      "year": 1929,
+      "date": "1929",
+      "event": "Lateran Treaty",
+      "relation": "jurisdiction",
+      "description": "Treaty establishes Vatican City sovereignty and enumerates properties with special status; immunity and title are different relations.",
+      "source": "lateran"
+    },
+    {
+      "year": 2022,
+      "date": "2022",
+      "event": "APSA annual reporting",
+      "relation": "portfolio",
+      "description": "4,072 Italian real estate units managed; 2,734 owned by APSA.",
+      "source": "apsa22"
+    },
+    {
+      "year": 2023,
+      "date": "2023",
+      "event": "APSA annual reporting",
+      "relation": "portfolio",
+      "description": "4,249 Italian units managed; about 1,200 abroad.",
+      "source": "apsa23"
+    },
+    {
+      "year": 2024,
+      "date": "2024",
+      "event": "APSA annual reporting",
+      "relation": "portfolio",
+      "description": "4,234 Italian units managed; 2,866 owned by APSA.",
+      "source": "apsa24"
+    },
+    {
+      "year": 2025,
+      "date": "2025",
+      "event": "APSA annual reporting",
+      "relation": "portfolio",
+      "description": "4,281 Italian units managed; about 1,200 abroad; €2.686bn total net assets.",
+      "source": "apsa25"
+    }
+  ],
+  "register": [
+    {
+      "id": "822-church-01",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Würzburg (in castro)",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-02",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Naristagne",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-03",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Hengilonheim",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-04",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Truciniacus",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-05",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Autmundisstat",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-06",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Hlauppa",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-07",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Helibrunna",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-08",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Burchaim",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-09",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Stochamburg",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-10",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Chuningashaoba",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-11",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Soagra",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-12",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Uuinedisheim",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-13",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Gullahaoba",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-14",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Uueolendishaim",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-15",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Tornhaim",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-16",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Kyrchaim",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-17",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Ippihaoba",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-18",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Herilindaim",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-19",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Chuningishaoba (Baddenagaugia)",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-20",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Sunindrinhaoba",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-21",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Achife[l]d",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-22",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Chuningishaoba (Graffeldi)",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-23",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Branda",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-24",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Madalrichistreuua",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-church-25",
+      "year": 822,
+      "type": "Church",
+      "historical_name": "Homolinburg",
+      "right": "Confirmed ecclesiastical gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "822-monastery-01",
+      "year": 822,
+      "type": "Monastery",
+      "historical_name": "Karloburgo",
+      "right": "Confirmed monastery gift with appurtenances",
+      "beneficiary": "Würzburg church",
+      "source": "wub822",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-01",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Uualdsazzi",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-02",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Thubargouue",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-03",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Vuingartuueiba",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-04",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Iagasgeuui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-05",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Mulahgeuui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-06",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Necchargeuui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-07",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Chohangevui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-08",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Rangeuui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-09",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Gollahgevui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-10",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Iphgevui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-11",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Hasagevui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-12",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Grapfeld",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-13",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Dullifeld",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-14",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Salageuvi",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-15",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Uueringeuui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-16",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Gozfeld",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-district-17",
+      "year": 889,
+      "type": "District",
+      "historical_name": "Badanahgeuui",
+      "right": "Tithe of annual fiscal tribute",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-01",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Ingulunheim",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-02",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Reotfeld in Rangevue",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-03",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Rǒudeshof in Folhfeldon",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-04",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Chruzinaha",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-05",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Neristein",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-06",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Omuntesstat",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-07",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Albsteti",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-08",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Chuningeshofa",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-09",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Sundrunhofa",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-10",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Gollahofa",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-11",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Berenheim",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-12",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Ikilenheim",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-13",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Uuielantesheim",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-14",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Rǒmfeld",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-15",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Gouvmheim in Gozfeldon",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-16",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Prozoltesheim",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-17",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Halazesstat in Ratenzgovue",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-18",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Chungeshofe",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-19",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Chuningeshofe",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-20",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Salz",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-21",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Hamulunburcg",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-22",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Iphahofa",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-23",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Thetilabah",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-24",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Blaihfeld",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-25",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Heiligbrunno",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    },
+    {
+      "id": "889-fiscal-estate-26",
+      "year": 889,
+      "type": "Fiscal estate",
+      "historical_name": "Lǒufin",
+      "right": "Tithe of fiscal-estate proceeds",
+      "beneficiary": "Würzburg · basilica of the Saviour",
+      "source": "wub889",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "location_status": "Historical mention; no modern parcel identification"
+    }
+  ],
+  "portfolio": [
+    {
+      "year": 2022,
+      "italy_managed": 4072,
+      "apsa_owned_italy": 2734,
+      "abroad_approx": null,
+      "source": "apsa22"
+    },
+    {
+      "year": 2023,
+      "italy_managed": 4249,
+      "apsa_owned_italy": null,
+      "abroad_approx": 1200,
+      "source": "apsa23"
+    },
+    {
+      "year": 2024,
+      "italy_managed": 4234,
+      "apsa_owned_italy": 2866,
+      "abroad_approx": null,
+      "source": "apsa24"
+    },
+    {
+      "year": 2025,
+      "italy_managed": 4281,
+      "apsa_owned_italy": null,
+      "abroad_approx": 1200,
+      "net_assets_eur": 2686000000,
+      "real_estate_result_eur": 44500000,
+      "source": "apsa25"
+    }
+  ],
+  "sources": {
+    "wub822": {
+      "title": "WUB I 87 · Louis the Pious · 19 Dec 822",
+      "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "description": "Critical charter edition, pp. I–III"
+    },
+    "wub889": {
+      "title": "WUB I 165 · Arnulf · 21 Nov 889",
+      "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "description": "Critical charter edition, pp. I–III"
+    },
+    "mgh": {
+      "title": "MGH · Die Urkunden Arnolfs",
+      "url": "https://www.dmgh.de/mgh_dd_arnulf/pdf/mgh_dd_arnulf.pdf",
+      "description": "Critical edition · deperdita 86–87; royal diploma register"
+    },
+    "heden": {
+      "title": "Heden charter · 716/717",
+      "url": "https://www.hammelburger-geschichte.de/index.php/urkunde-716/urkunde-von-716-text",
+      "description": "Transcription and local historical presentation"
+    },
+    "gotha": {
+      "title": "Gotha charter tradition · manuscript catalogue",
+      "url": "https://earlymedievaleurope.org/source.php?sourceid=6",
+      "description": "Catalogue, not image of original"
+    },
+    "boniface": {
+      "title": "Letters of Boniface · papal correspondence",
+      "url": "https://sourcebooks.web.fordham.edu/basis/boniface-letters.asp",
+      "description": "Translation · Fordham Sourcebook"
+    },
+    "leptines": {
+      "title": "Council of Lestines · 743",
+      "url": "https://sourcebooks.fordham.edu/source/743Lestines.asp",
+      "description": "Translation of capitulary concerning church property"
+    },
+    "fulda": {
+      "title": "Hammelburg grant · 777",
+      "url": "https://www.hammelburger-geschichte.de/index.php/urkunde-jan-777/urkundentext-in-latein",
+      "description": "Charter transcription"
+    },
+    "donations": {
+      "title": "Treccani · formation of Patrimonium Petri",
+      "url": "https://www.treccani.it/enciclopedia/le-donazioni-e-la-formazione-del-patrimonium-petri_%28Enciclopedia-Costantiniana%29/",
+      "description": "Historical study of donations and territorial claims"
+    },
+    "wurzburg": {
+      "title": "Historisches Lexikon Bayerns · Würzburg, Hochstift",
+      "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/W%C3%BCrzburg,_Hochstift:_Territorium_und_Struktur",
+      "description": "Territorial and institutional history"
+    },
+    "liber": {
+      "title": "Treccani · Liber Censuum",
+      "url": "https://www.treccani.it/enciclopedia/liber-censuum/",
+      "description": "Reference to 1192 register"
+    },
+    "vat": {
+      "title": "BAV · Vat. lat. 8486 · Liber censuum",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8486",
+      "description": "Manuscript viewer; opening folios 1r–4v locally collected"
+    },
+    "iiif": {
+      "title": "BAV · Vat. lat. 8486 · IIIF",
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/manifest.json",
+      "description": "Complete manifest; image rights retained"
+    },
+    "greg": {
+      "title": "Archivio di Stato di Roma · Catasto Gregoriano",
+      "url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/gregoriano_intro.html",
+      "description": "Cadastre introduction, cadastral maps and brogliardi"
+    },
+    "gregidx": {
+      "title": "Catasto Gregoriano · digital index",
+      "url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/gregoriano_digit.html",
+      "description": "Archive navigation to map and register collections"
+    },
+    "roman": {
+      "title": "PATRIMONIVM · Roman imperial landed estates",
+      "url": "https://patrimonium.huma-num.fr/",
+      "description": "Comparative project on Roman imperial property, distinct from the Kiliani dossier"
+    },
+    "fiscus": {
+      "title": "FISCUS · fiscal estate in medieval Italy",
+      "url": "https://disci.unibo.it/en/research/research-projects/completed-projects/national-projects/fiscal-estate-in-medieval-italy-continuity-and-change-9th-12th-centuries",
+      "description": "Existing comparative digital project; 9th–12th centuries"
+    },
+    "fiscusdata": {
+      "title": "FISCUS · dataset repository",
+      "url": "https://cris.unibo.it/handle/11585/821118",
+      "description": "Dataset access was blocked during retrieval"
+    },
+    "chartae": {
+      "title": "e-chartae · original charters",
+      "url": "https://www.e-chartae.ch/en/about-website",
+      "description": "Digital charter project, comparative model"
+    },
+    "minor": {
+      "title": "Passio Kiliani minor · Geschichtsquellen",
+      "url": "https://geschichtsquellen.de/werk/5445?s=en",
+      "description": "Catalogue"
+    },
+    "maior": {
+      "title": "Passio Kiliani maior · Geschichtsquellen",
+      "url": "https://geschichtsquellen.de/werk/5446?s=en",
+      "description": "Catalogue"
+    },
+    "burchard": {
+      "title": "Vita Burchardi · Geschichtsquellen",
+      "url": "https://geschichtsquellen.de/werk/5444",
+      "description": "Catalogue"
+    },
+    "thorn": {
+      "title": "Thornborough · Saint Kilian research",
+      "url": "https://research-repository.st-andrews.ac.uk/handle/10023/6953",
+      "description": "Doctoral dissertation"
+    },
+    "heid": {
+      "title": "RIGG · Würzburg regional historians in Rome",
+      "url": "https://www.goerres-gesellschaft-rom.de/de/news-termine/roemische-notizen/1907-wuerzburger-landeshistoriker-am-campo-santo-teutonico",
+      "description": "Institutional research context"
+    },
+    "archive": {
+      "title": "Vatican Apostolic Archive · holdings",
+      "url": "https://www.archivioapostolicovaticano.va/content/aav/en/patrimonio.html",
+      "description": "Archive inventory entry point"
+    },
+    "access": {
+      "title": "Vatican Apostolic Archive · consultation",
+      "url": "https://www.archivioapostolicovaticano.va/content/aav/en/consultazione/accesso-e-consultazione.html",
+      "description": "Access and consultation"
+    },
+    "lateran": {
+      "title": "Lateran Treaty · 1929",
+      "url": "https://www.vaticanstate.va/phocadownload/laws-decrees/LateranTreaty.pdf",
+      "description": "Treaty; state boundaries, extraterritorial properties and legal distinctions"
+    },
+    "extra": {
+      "title": "Vatican City State · extraterritoriality",
+      "url": "https://www.vaticanstate.va/en/state-and-government/general-informations/extraterritoriality.html",
+      "description": "Official legal context"
+    },
+    "apsa22": {
+      "title": "APSA · 2022 financial summary",
+      "url": "https://www.vaticannews.va/content/dam/vaticannews/cem/documenti/APSA-Sintesi-Bilancio-2022.pdf",
+      "description": "Official summary; Italy units administered, not all owned"
+    },
+    "apsa23": {
+      "title": "Vatican News · APSA 2023",
+      "url": "https://www.vaticannews.va/sl/vatikan/news/2024-07/uprava-premozenja-apostolskega-sedeza-objavila-letno-porocilo.html",
+      "description": "Reporting on annual disclosure"
+    },
+    "apsa24": {
+      "title": "Vatican News · APSA 2024",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2025-07/apsa-budget-shows-increased-profits-support-for-holy-see.html",
+      "description": "Reporting on annual disclosure"
+    },
+    "apsa25": {
+      "title": "Vatican News · APSA 2025",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-07/apsa-2025-financial-statements-stronger-net-assets-service-holy.html",
+      "description": "Reporting on annual disclosure, published July 2026"
+    }
+  }
+}

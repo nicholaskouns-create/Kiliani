@@ -1,0 +1,547 @@
+{
+  "schema": "patrimonium-resource-manifest-v1",
+  "as_of": "2026-12-18",
+  "scope": "Selected documentary sources and eight opening folios. Native downloadable files retained without upscaling or recompression. The full IIIF manifest is included; the full codex is not downloaded.",
+  "files": [
+    {
+      "file": "primary/777-german.html",
+      "source_url": "https://www.hammelburger-geschichte.de/index.php/urkunde-jan-777/urkundentext-in-deutsch",
+      "bytes": 59725,
+      "sha256": "322a83f93ae33e341f12a688389dce6a1339e4bc4bf4d38e43b7cf386fba760d",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/777-index.html",
+      "source_url": "https://www.hammelburger-geschichte.de/index.php/urkunde-jan-777",
+      "bytes": 35288,
+      "sha256": "cd27d201c9c78fcb89634d8079d316bd6d22b61f47fdda10e474e068c01fea1f",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/777-latin.html",
+      "source_url": "https://www.hammelburger-geschichte.de/index.php/urkunde-jan-777/urkundentext-in-latein",
+      "bytes": 58325,
+      "sha256": "782ac7ea8c34d25ae309cb70b31abd81d91c37ef5fa2eece76b1968ed78fff37",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/777-preview.jpg",
+      "source_url": "https://www.hammelburger-geschichte.de/images/urkunden/Urkunde-777-01-07-a-600px.jpg",
+      "bytes": 97063,
+      "sha256": "94b45d98aa6f6756c0e4386bbb26de23cd70cef78d3cc48a599144eb79b4e475",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        600,
+        289
+      ],
+      "note": "Source-published 600px preview; not archival-resolution original"
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0005_1r.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0005_fa_0001r.jp2/full/full/0/default.jpg",
+      "bytes": 1179526,
+      "sha256": "2655d07331487c60658d637a19e36b213032a6507514348cf110a252da55ae8a",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0005",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0006_1v.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0006_fa_0001v.jp2/full/full/0/default.jpg",
+      "bytes": 1175278,
+      "sha256": "3acc13c5b39c9ab3bcc9dc4ce2c743df2d1c58a774adde41100984686b72b3b8",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0006",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0007_2r.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0007_fa_0002r.jp2/full/full/0/default.jpg",
+      "bytes": 1192259,
+      "sha256": "743087dfc80734255a56fdb3a47ebe48f23a55ea8eb967dba797cba57791e29c",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0007",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0008_2v.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0008_fa_0002v.jp2/full/full/0/default.jpg",
+      "bytes": 1374235,
+      "sha256": "ea9709f4824d09a4d3dbf6117b0f668634be1751fb0102e33e7f2bf7020cf33f",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0008",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0009_3r.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0009_fa_0003r.jp2/full/full/0/default.jpg",
+      "bytes": 1697055,
+      "sha256": "a1818806aa8c36284f7259277b18d725dd3f8170b11aa8aa63916552617db604",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0009",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0010_3v.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0010_fa_0003v.jp2/full/full/0/default.jpg",
+      "bytes": 1182250,
+      "sha256": "a904e2a0785a28f82e092da5c810bc7dfd1a41b624770da9fc175478c17280f1",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0010",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0011_4r.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0011_fa_0004r.jp2/full/full/0/default.jpg",
+      "bytes": 1190360,
+      "sha256": "6f526a57f1baef0b908adc7a7f153608e1b13cc149bb31b892e59d26f8f11a68",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0011",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/Vat.lat.8486_p0012_4v.jpg",
+      "source_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8486/Vat.lat.8486_0012_fa_0004v.jp2/full/full/0/default.jpg",
+      "bytes": 1792919,
+      "sha256": "5dde45eac25827dfb00289afb076c081f0b8561e203c3bc16c8c375d1fa28a53",
+      "retrieved": "2026-12-18",
+      "format": "jpg",
+      "distribution": "Local study copy; consult custodian for publication rights",
+      "dimensions": [
+        2317,
+        3147
+      ],
+      "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/canvas/p0012",
+      "native_dimensions": [
+        2317,
+        3147
+      ],
+      "native_match": true
+    },
+    {
+      "file": "primary/apsa2022-summary.pdf",
+      "source_url": "https://www.vaticannews.va/content/dam/vaticannews/cem/documenti/APSA-Sintesi-Bilancio-2022.pdf",
+      "bytes": 710971,
+      "sha256": "467a054413e99600a81d7165dd478f667c72b27a524563c7b19ae5997aac32b7",
+      "retrieved": "2026-12-18",
+      "format": "pdf",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/apsa2022.pdf",
+      "source_url": "https://www.vaticannews.va/content/dam/vaticannews/cem/documenti/APSA-Relazione-Bilancio-2022.pdf",
+      "bytes": 4738091,
+      "sha256": "7db466198112c53d911e3579afa7c5b73c13f66ef0867e8df5c4a43693bf953b",
+      "retrieved": "2026-12-18",
+      "format": "pdf",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/apsa2023.html",
+      "source_url": "https://www.vaticannews.va/sl/vatikan/news/2024-07/uprava-premozenja-apostolskega-sedeza-objavila-letno-porocilo.html",
+      "bytes": 71927,
+      "sha256": "fcf54b5f0cb41d1e929cf6af22b35c9d143fafe466eb5f190b0309459b028b39",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/apsa2024.html",
+      "source_url": "https://www.vaticannews.va/en/vatican-city/news/2025-07/apsa-budget-shows-increased-profits-support-for-holy-see.html",
+      "bytes": 98912,
+      "sha256": "98c7ad4817cdd72f6e0f194cd848facc938fd14287e5461cbafbd4541a16fff8",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/apsa2025.html",
+      "source_url": "https://www.vaticannews.va/en/vatican-city/news/2026-07/apsa-2025-financial-statements-stronger-net-assets-service-holy.html",
+      "bytes": 92287,
+      "sha256": "801ba5f2700fef71fdfd7c289454a345591b8a6a446d8c3f4514135bbd5497ee",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/boniface-letters.html",
+      "source_url": "https://sourcebooks.web.fordham.edu/basis/boniface-letters.asp",
+      "bytes": 227531,
+      "sha256": "aeeb785876161472b6edceeafc04691f190c46a1a6328d6f18b0f90c3bcdc9c9",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/burchard-catalogue.html",
+      "source_url": "https://geschichtsquellen.de/werk/5444",
+      "bytes": 23034,
+      "sha256": "cc4b3898dbc3f07c1f7921240d5aa8b163afcef687104c07172c24b8a3a9c68a",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/e-chartae.html",
+      "source_url": "https://www.e-chartae.ch/en/about-website",
+      "bytes": 11086,
+      "sha256": "0aa3716cd00581991123733d6fa7ece78a7fdc8ecd7fa01e5a30b0a6b93907f6",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/fiscus.html",
+      "source_url": "https://disci.unibo.it/en/research/research-projects/completed-projects/national-projects/fiscal-estate-in-medieval-italy-continuity-and-change-9th-12th-centuries",
+      "bytes": 46512,
+      "sha256": "ae70a2b2d281c6a6056e8b27ec86c092380a37c1068a9a5af5ec384554d9716a",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gotha-catalogue.html",
+      "source_url": "https://earlymedievaleurope.org/source.php?sourceid=6",
+      "bytes": 25811,
+      "sha256": "8e2cd87d65f36850d203585963d12942b8e49e1fe7ff2e2df57dbb09d6f58f16",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gregoriano-comarca-browse.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Comarca/sfoglia_comarca.php?Path=Comarca&r=&lar=1440&alt=900",
+      "bytes": 1744,
+      "sha256": "3fe0b5e69666ec343b174655c77dc4c16f934ebdf3c4b023a3d5bae2c2c28210",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gregoriano-comarca-index.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Comarca/sfoglia_comarca.php",
+      "bytes": 1567,
+      "sha256": "9d280628ae433bbf9cdcf9778305ce559b4eda3e364075d0ad9b81a824567e42",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gregoriano-docs.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/gregoriano_docs.html",
+      "bytes": 11986,
+      "sha256": "8dccdb5ce346db615ec58f7d32d757dd0cc0876160277fd09f803d8fa024cef9",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gregoriano-index.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/gregoriano_digit.html",
+      "bytes": 3646,
+      "sha256": "6c9662f31fe639aa255d053cc703e58481b7b71e4e525ef28af7a6feebefa876",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gregoriano-intro.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/gregoriano_intro.html",
+      "bytes": 4252,
+      "sha256": "957290dce499b45c06e1cdbc7a96fc246930c65ff13e5ad5699136a3a7b77f06",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gregoriano-map-menu.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/menu_mappe.php",
+      "bytes": 91597,
+      "sha256": "8f0926a96e84eec197ed7a4e795ece5669b2d245172f7c1c3a442d9ec91f06f1",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/gregoriano-register-menu.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/brogliardi.php",
+      "bytes": 1426,
+      "sha256": "d2e0f5cb27cb0a5eec47c741791f1f1caf91f694594226a6e89c7340612557f3",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/heden-716.html",
+      "source_url": "https://www.hammelburger-geschichte.de/index.php/urkunde-716/urkunde-von-716-text",
+      "bytes": 60511,
+      "sha256": "0b249bd702528502ab935493081ce7d73ab38e2eebb7562a6f89c334eceadcf3",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/heid.html",
+      "source_url": "https://www.goerres-gesellschaft-rom.de/de/news-termine/roemische-notizen/1907-wuerzburger-landeshistoriker-am-campo-santo-teutonico",
+      "bytes": 33856,
+      "sha256": "bb6809b1cb9851f103eaa7179972dafe4b8ccdae85ef5eb808d4f54982ac1e79",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/lateran-context.html",
+      "source_url": "https://www.vaticanstate.va/en/state-and-government/general-informations/extraterritoriality.html",
+      "bytes": 178638,
+      "sha256": "af32bd4745e7c4486f4e4e7efefd5c33b5239f0433cae5ee6ae7bee54b3c9ad8",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/lateran.pdf",
+      "source_url": "https://www.vaticanstate.va/phocadownload/laws-decrees/LateranTreaty.pdf",
+      "bytes": 55040,
+      "sha256": "d9199e9410e0d702fd5ad9981a01ebd079ffc0cdbcabaf68c19efc336325eaf2",
+      "retrieved": "2026-12-18",
+      "format": "pdf",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/leptines-743.html",
+      "source_url": "https://sourcebooks.fordham.edu/source/743Lestines.asp",
+      "bytes": 19504,
+      "sha256": "8cbf07ee73688620f663bbee3087bf7a015f89490a6cb42691002b071fc38d99",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/liber-censuum.html",
+      "source_url": "https://www.treccani.it/enciclopedia/liber-censuum/",
+      "bytes": 157736,
+      "sha256": "623058a5287aa8093cf156447f97a0525620a38c61063f4ba6b50b2fa42801c9",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/maior-catalogue.html",
+      "source_url": "https://geschichtsquellen.de/werk/5446?s=en",
+      "bytes": 26608,
+      "sha256": "9162002958ed7fcff7511f38b998eafc9520556497477830209e99efe10a0969",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/mgh.pdf",
+      "source_url": "https://www.dmgh.de/mgh_dd_arnulf/pdf/mgh_dd_arnulf.pdf",
+      "bytes": 64392496,
+      "sha256": "9d070c7d02571ea135000e4ab833df0956c38742496bf1038ac6b213d48a4a08",
+      "retrieved": "2026-12-18",
+      "format": "pdf",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/minor-catalogue.html",
+      "source_url": "https://geschichtsquellen.de/werk/5445?s=en",
+      "bytes": 21863,
+      "sha256": "7ebe8f37b8573c99ca2a497871b6125d364f2b38bfd27cd42ea18bb9864f62ba",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/papal-access.html",
+      "source_url": "https://www.archivioapostolicovaticano.va/content/aav/en/consultazione/accesso-e-consultazione.html",
+      "bytes": 18015,
+      "sha256": "7cbf5dfba163674267fb0a163cb1657ae43c2fb438ba3fbc729161854902186d",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/papal-archive.html",
+      "source_url": "https://www.archivioapostolicovaticano.va/content/aav/en/patrimonio.html",
+      "bytes": 15139,
+      "sha256": "b6395f50e1c281417b5dd252adb527255c4f4a5cba5543007e335dd302ea2c13",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/papal-donations.html",
+      "source_url": "https://www.treccani.it/enciclopedia/le-donazioni-e-la-formazione-del-patrimonium-petri_%28Enciclopedia-Costantiniana%29/",
+      "bytes": 410854,
+      "sha256": "254f76265ed92eda1566030921970aad0e289048be9474d4624b71a82478327e",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/patrimonium-roman.html",
+      "source_url": "https://patrimonium.huma-num.fr/",
+      "bytes": 21945,
+      "sha256": "f108da7babee32bc06fb4b77c9fb988344f5a617a7fe53c457e3ed4ce6c784d2",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/thornborough.pdf",
+      "source_url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6953/Joanna-Thornborough-PhD-Thesis.pdf?sequence=6",
+      "bytes": 2759761,
+      "sha256": "1d9492f16f40f01007f8f23a67a9fd0691a7823b0ad718bb518a395f77c8b35d",
+      "retrieved": "2026-12-18",
+      "format": "pdf",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/urban-map.html",
+      "source_url": "https://imagoarchiviodistatoroma.cultura.gov.it/Gregoriano/mappe.php",
+      "bytes": 1586,
+      "sha256": "3509be4dd21f72aa9c416ecf8c3729037e74a8b3399ed789a97ad5e9891a156f",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/vat.json",
+      "source_url": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8486/manifest.json",
+      "bytes": 613161,
+      "sha256": "9f30e5f55716e854369b20634269947d86f29a25e7d4b60727e223629e16f448",
+      "retrieved": "2026-12-18",
+      "format": "json",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/wub822.pdf",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-158.pdf",
+      "bytes": 311777,
+      "sha256": "cb5fbfa1d4a0e59120576db4e9bc883b22537bb7cdf04388ec2a29937e94e7c4",
+      "retrieved": "2026-12-18",
+      "format": "pdf",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/wub889.pdf",
+      "source_url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+      "bytes": 295668,
+      "sha256": "d2f2e95eda270c30b890cee1adec7882950a2583c82d0482d16115a82e62edab",
+      "retrieved": "2026-12-18",
+      "format": "pdf",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    },
+    {
+      "file": "primary/wurzburg.html",
+      "source_url": "https://www.historisches-lexikon-bayerns.de/Lexikon/W%C3%BCrzburg,_Hochstift:_Territorium_und_Struktur",
+      "bytes": 68830,
+      "sha256": "979c3abeb20b02bc40674625e87e498e016657c243fef161b9669c96b8ba582b",
+      "retrieved": "2026-12-18",
+      "format": "html",
+      "distribution": "Local study copy; consult custodian for publication rights"
+    }
+  ],
+  "unavailable": [
+    {
+      "resource": "Gotha original manuscript image",
+      "reason": "Digital source returned access challenge; catalogue collected instead"
+    },
+    {
+      "resource": "FISCUS full dataset",
+      "url": "https://cris.unibo.it/handle/11585/821118",
+      "reason": "Download returned HTTP 403; project overview collected"
+    },
+    {
+      "resource": "Gregorian cadastral plot scans and brogliardi for selected Rome properties",
+      "reason": "Navigation and catalogue obtained; relevant plot IDs and associated images not yet resolved"
+    },
+    {
+      "resource": "Hammelburg 777 original high-resolution instrument",
+      "reason": "Published preview and Latin/German transcriptions retrieved; no verified full resolution image link found"
+    },
+    {
+      "resource": "Current Vatican property deeds and parcel-by-parcel titles",
+      "reason": "No public comprehensive deed register located; APSA aggregate disclosures obtained"
+    }
+  ]
+}
