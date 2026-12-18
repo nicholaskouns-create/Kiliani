@@ -1,0 +1,493 @@
+{
+  "schema": "domus-david-babylon-v1",
+  "date": "2026-12-17",
+  "title": "DOMUS DAVID · BABYLON — Ab Nimrod ad Christum",
+  "author": "Nicholas Shane Kouns",
+  "parent": "https://nicholaskouns-create.github.io/Kiliani/domus-david.html",
+  "scope": "Comparative canonical, chronological, genealogical and sacral relations; source-specific links retained.",
+  "canonical_events": [
+    {
+      "event": "Departure from Ur",
+      "witness": "Genesis 11:31",
+      "invariant": "Displacement"
+    },
+    {
+      "event": "Calling of Abraham",
+      "witness": "Genesis 12:1–3",
+      "invariant": "Election"
+    },
+    {
+      "event": "Conflict with eastern kings",
+      "witness": "Genesis 14",
+      "invariant": "Sovereignty"
+    },
+    {
+      "event": "Blessing by Melchizedek",
+      "witness": "Genesis 14:18–20",
+      "invariant": "Sacred kingship"
+    },
+    {
+      "event": "Promise to Abraham and Sarah",
+      "witness": "Genesis 17:6,16",
+      "invariant": "Dynastic generation"
+    },
+    {
+      "event": "Departure recalled before the Sanhedrin",
+      "witness": "Acts 7:2–5",
+      "invariant": "Covenant continuity"
+    }
+  ],
+  "comparative_periods": [
+    {
+      "period": "Early Dynastic",
+      "rulers": "Gilgamesh, Lugalzagesi",
+      "intersection": "Uruk and early royal traditions"
+    },
+    {
+      "period": "Akkadian Empire",
+      "rulers": "Sargon, Rimush, Manishtushu, Naram-Sin",
+      "intersection": "Possible historical substrate of Nimrod"
+    },
+    {
+      "period": "Third Dynasty of Ur",
+      "rulers": "Ur-Nammu, Shulgi, Ibbi-Sin",
+      "intersection": "Mesopotamian geography of Abraham’s ancestral departure"
+    },
+    {
+      "period": "Isin–Larsa",
+      "rulers": "Ishbi-Erra, Lipit-Ishtar, Rim-Sin",
+      "intersection": "Patriarchal narrative’s broader cultural substrate"
+    },
+    {
+      "period": "Old Babylonian",
+      "rulers": "Hammurabi, Samsu-iluna",
+      "intersection": "Shinar and the kings of Genesis 14"
+    },
+    {
+      "period": "Kassite Babylonia",
+      "rulers": "Kurigalzu II, Burnaburiash II",
+      "intersection": "Persistence of Mesopotamian kingship"
+    },
+    {
+      "period": "Second Dynasty of Isin",
+      "rulers": "Nebuchadnezzar I",
+      "intersection": "Babylonian imperial renewal"
+    },
+    {
+      "period": "Neo-Assyrian dominance",
+      "rulers": "Sargon II, Sennacherib, Esarhaddon",
+      "intersection": "Israel and Judah under imperial pressure"
+    },
+    {
+      "period": "Neo-Babylonian Empire",
+      "rulers": "Nabopolassar through Nabonidus",
+      "intersection": "Davidic exile"
+    },
+    {
+      "period": "Achaemenid conquest",
+      "rulers": "Cyrus II",
+      "intersection": "Restoration"
+    }
+  ],
+  "babylonian_kings": [
+    {
+      "sovereign": "Merodach-Baladan II",
+      "reign_bce": "721–710; briefly 703",
+      "intersection": "Embassy to Hezekiah, Isaiah 39"
+    },
+    {
+      "sovereign": "Nabopolassar",
+      "reign_bce": "626–605",
+      "intersection": "Establishment of Neo-Babylonian sovereignty"
+    },
+    {
+      "sovereign": "Nebuchadnezzar II",
+      "reign_bce": "605–562",
+      "intersection": "Captivity of Jeconiah; Jerusalem destroyed in 587/586 BCE"
+    },
+    {
+      "sovereign": "Amel-Marduk",
+      "reign_bce": "562–560",
+      "intersection": "Release of Jeconiah"
+    },
+    {
+      "sovereign": "Neriglissar",
+      "reign_bce": "560–556",
+      "intersection": "Continuation of Babylonian rule during exile"
+    },
+    {
+      "sovereign": "Labashi-Marduk",
+      "reign_bce": "556",
+      "intersection": "Brief dynastic succession"
+    },
+    {
+      "sovereign": "Nabonidus",
+      "reign_bce": "556–539",
+      "intersection": "Last native Babylonian king"
+    },
+    {
+      "sovereign": "Belshazzar",
+      "reign_bce": "Authority under Nabonidus",
+      "intersection": "Daniel 5; not a separately reigning king in the king list"
+    },
+    {
+      "sovereign": "Cyrus II",
+      "reign_bce": "539–530 in Babylon",
+      "intersection": "Authorization of return"
+    }
+  ],
+  "cyrus_comparison": [
+    {
+      "attribute": "Chosen ruler",
+      "canonical": "Cyrus",
+      "cylinder": "Cyrus"
+    },
+    {
+      "attribute": "Divine authorization",
+      "canonical": "God of Israel",
+      "cylinder": "Marduk"
+    },
+    {
+      "attribute": "Called by name",
+      "canonical": "Yes",
+      "cylinder": "Yes"
+    },
+    {
+      "attribute": "Divine taking of the hand",
+      "canonical": "Yes",
+      "cylinder": "Yes"
+    },
+    {
+      "attribute": "Defeat of existing sovereignty",
+      "canonical": "Yes",
+      "cylinder": "Yes"
+    },
+    {
+      "attribute": "Restoration of sacred institutions",
+      "canonical": "Isaiah 44:28; Ezra 1",
+      "cylinder": "Restoration of sanctuaries"
+    },
+    {
+      "attribute": "Return of displaced populations",
+      "canonical": "Ezra 1",
+      "cylinder": "Return of inhabitants"
+    }
+  ],
+  "invariants": [
+    {
+      "invariant": "Geography",
+      "recurrence": "Shinar, Ur, Babylon, Jerusalem, Bethlehem"
+    },
+    {
+      "invariant": "Royal election",
+      "recurrence": "Saul, David, Cyrus"
+    },
+    {
+      "invariant": "Anointing",
+      "recurrence": "Saul → David → Cyrus → Christ (typological comparison)"
+    },
+    {
+      "invariant": "Genealogical identity",
+      "recurrence": "Abraham → Jacob → Judah and Benjamin"
+    },
+    {
+      "invariant": "Displacement",
+      "recurrence": "Abraham → Judean exile → infancy narrative"
+    },
+    {
+      "invariant": "Restoration",
+      "recurrence": "Migration to Canaan, return from Babylon, Second Temple"
+    },
+    {
+      "invariant": "Sacred seal",
+      "recurrence": "Jeconiah → Zerubbabel"
+    },
+    {
+      "invariant": "Priestly kingship",
+      "recurrence": "Melchizedek → Christ"
+    },
+    {
+      "invariant": "Maternal continuity",
+      "recurrence": "Sarah, Rachel, Davidic mothers, Mary"
+    },
+    {
+      "invariant": "Imperial sovereignty",
+      "recurrence": "Nimrod → successive Mesopotamian kings → Cyrus (archetypal comparison)"
+    }
+  ],
+  "manuscript_archaeological_witnesses": [
+    {
+      "witness": "Codex Vaticanus",
+      "identifier": "Vat.gr.1209"
+    },
+    {
+      "witness": "Sumerian King List",
+      "identifier": "AN1923.444"
+    },
+    {
+      "witness": "Babylonian King List A",
+      "identifier": "BM 33332"
+    },
+    {
+      "witness": "Babylonian King List B",
+      "identifier": "BM 38122"
+    },
+    {
+      "witness": "Uruk King List",
+      "identifier": "IM 65066"
+    },
+    {
+      "witness": "Jerusalem Chronicle",
+      "identifier": "BM 21946"
+    },
+    {
+      "witness": "Nabonidus Chronicle",
+      "identifier": "BM 35382"
+    },
+    {
+      "witness": "Cyrus Cylinder",
+      "identifier": "BM 90920"
+    },
+    {
+      "witness": "Tel Dan Stele",
+      "identifier": "IAA 1996-125; 1993-3162"
+    }
+  ],
+  "image_register": "domus-david.json",
+  "scan_deposit_ids": [
+    "DDP09",
+    "DDP06",
+    "DDP01",
+    "DDP07",
+    "DDP08",
+    "DDP02",
+    "DDP04"
+  ],
+  "sources": [
+    {
+      "id": "Canon",
+      "title": "Catechism of the Catholic Church §120",
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
+    },
+    {
+      "id": "Genesis",
+      "title": "Genesis 10–12; 14; 17; 35; 49",
+      "url": "https://www.vatican.va/archive/bible/genesis/documents/bible_genesis_en.html"
+    },
+    {
+      "id": "Judith",
+      "title": "Judith 5:6–9",
+      "url": "https://press.vatican.va/archive/ENG0839/_PCU.HTM"
+    },
+    {
+      "id": "Acts",
+      "title": "Acts 7:2–5",
+      "url": "https://www.vatican.va/archive/ENG0839/_PY1.HTM"
+    },
+    {
+      "id": "Hebrews",
+      "title": "Hebrews 7",
+      "url": "https://press.vatican.va/archive/ENG0839/_P11M.HTM"
+    },
+    {
+      "id": "Micah",
+      "title": "Micah 5",
+      "url": "https://www.vatican.va/archive/ENG0839/_PU5.HTM"
+    },
+    {
+      "id": "Matt2",
+      "title": "Matthew 2",
+      "url": "https://www.vatican.va/archive/ENG0839/_PVB.HTM"
+    },
+    {
+      "id": "Matt1",
+      "title": "Matthew 1",
+      "url": "https://www.vatican.va/archive/ENG0839/_PVA.HTM"
+    },
+    {
+      "id": "Luke3",
+      "title": "Luke 3",
+      "url": "https://www.vatican.va/archive/ENG0839/_PWM.HTM"
+    },
+    {
+      "id": "Luke1",
+      "title": "Luke 1",
+      "url": "https://www.vatican.va/archive/ENG0839/_PWK.HTM"
+    },
+    {
+      "id": "Sam9",
+      "title": "1 Samuel 9",
+      "url": "https://press.vatican.va/archive/ENG0839/_P73.HTM"
+    },
+    {
+      "id": "Sam16",
+      "title": "1 Samuel 16",
+      "url": "https://www.vatican.va/archive/ENG0839/_P7A.HTM"
+    },
+    {
+      "id": "Sam7",
+      "title": "2 Samuel 7",
+      "url": "https://www.vatican.va/archive/ENG0839/_P7W.HTM"
+    },
+    {
+      "id": "Chron11",
+      "title": "2 Chronicles 11",
+      "url": "https://www.vatican.va/archive/ENG0839/_PAV.HTM"
+    },
+    {
+      "id": "Chron3",
+      "title": "1 Chronicles 3",
+      "url": "https://press.vatican.va/archive/ENG0839/_P9T.HTM"
+    },
+    {
+      "id": "Esther",
+      "title": "Esther, Greek Addition A",
+      "url": "https://www.vatican.va/archive/ENG0839/_PD7.HTM"
+    },
+    {
+      "id": "Romans11",
+      "title": "Romans 11:1",
+      "url": "https://press.vatican.va/archive/ENG0839/_PYZ.HTM"
+    },
+    {
+      "id": "Romans1",
+      "title": "Romans 1:3",
+      "url": "https://press.vatican.va/archive/ENG0839/_PYP.HTM"
+    },
+    {
+      "id": "Kings24",
+      "title": "2 Kings 24",
+      "url": "https://www.vatican.va/archive/ENG0839/_P9O.HTM"
+    },
+    {
+      "id": "Jer52",
+      "title": "Jeremiah 52",
+      "url": "https://www.vatican.va/archive/ENG0839/_PQU.HTM"
+    },
+    {
+      "id": "Jer22",
+      "title": "Jeremiah 22:24–30",
+      "url": "https://www.vatican.va/archive/ENG0839/_PQ0.HTM"
+    },
+    {
+      "id": "Jer31",
+      "title": "Jeremiah 31:15–17",
+      "url": "https://press.vatican.va/archive/ENG0839/_PQ9.HTM"
+    },
+    {
+      "id": "Baruch",
+      "title": "Baruch 1",
+      "url": "https://www.vatican.va/archive/ENG0839/_PR2.HTM"
+    },
+    {
+      "id": "Haggai",
+      "title": "Haggai 2:23",
+      "url": "https://www.vatican.va/archive/ENG0839/_PUM.HTM"
+    },
+    {
+      "id": "Isa39",
+      "title": "Isaiah 39",
+      "url": "https://press.vatican.va/archive/ENG0839/_POM.HTM"
+    },
+    {
+      "id": "Isa45",
+      "title": "Isaiah 45",
+      "url": "https://press.vatican.va/archive/ENG0839/_POS.HTM"
+    },
+    {
+      "id": "Ezra1",
+      "title": "Ezra 1",
+      "url": "https://www.vatican.va/archive/ENG0839/_PBM.HTM"
+    },
+    {
+      "id": "Ezra6",
+      "title": "Ezra 6",
+      "url": "https://www.vatican.va/archive/ENG0839/_PBR.HTM"
+    },
+    {
+      "id": "Daniel",
+      "title": "Daniel 5",
+      "url": "https://www.vatican.va/archive/ENG0839/_PSQ.HTM"
+    },
+    {
+      "id": "Pope",
+      "title": "Francis, General Audience · 4 January 2017",
+      "url": "https://www.vatican.va/content/francesco/en/audiences/2017/documents/papa-francesco_20170104_udienza-generale.html"
+    },
+    {
+      "id": "PopeGenealogy",
+      "title": "Francis, General Audience · 18 December 2024",
+      "url": "https://press.vatican.va/content/francesco/en/audiences/2024/documents/20241218-udienza-generale.html"
+    },
+    {
+      "id": "Ashmolean",
+      "title": "Ashmolean · Sumerian King List, AN1923.444",
+      "url": "https://www.ashmolean.org/sumerian-king-list"
+    },
+    {
+      "id": "Levin",
+      "title": "Levin (2002) · Nimrod the Mighty",
+      "url": "https://www.jstor.org/stable/1585058"
+    },
+    {
+      "id": "Jones",
+      "title": "Jones (2021) · Literary-historical memory of Sargon of Akkad",
+      "url": "https://researchportal.helsinki.fi/en/publications/the-literary-historical-memory-of-sargon-of-akkad-in-assyria-as-t/"
+    },
+    {
+      "id": "Met",
+      "title": "Metropolitan Museum of Art · Rulers of Mesopotamia",
+      "url": "https://www.metmuseum.org/it/toah/hd/meru/hd_meru.htm"
+    },
+    {
+      "id": "KingLists",
+      "title": "Babylonian King Lists A and B, scholarly edition",
+      "url": "https://www.austriaca.at/0xc1aa5576_0x00237bba.pdf"
+    },
+    {
+      "id": "Synchronistic",
+      "title": "Synchronistic King List",
+      "url": "https://www.livius.org/sources/content/anet/272-synchronic-king-list/"
+    },
+    {
+      "id": "Uruk",
+      "title": "Uruk King List, IM 65066",
+      "url": "https://www.jhalsey.com/jerusalem-book/standard/im65066.html"
+    },
+    {
+      "id": "Jerusalem",
+      "title": "British Museum · Jerusalem Chronicle and ration tablets",
+      "url": "https://artsandculture.google.com/asset/the-life-and-times-of-nebuchadnezzar-ii/6AFSiGg9EQkQ7Q?hl=en"
+    },
+    {
+      "id": "Rations",
+      "title": "Babylonian ration list: Jehoiachin in exile",
+      "url": "https://cojs.org/babylonian_ration_list-_king_jehoiakhin_in_exile-_592-1_bce/"
+    },
+    {
+      "id": "Nabonidus",
+      "title": "Oxford · Nabonidus Chronicle, BM 35382",
+      "url": "https://www.cabinet.ox.ac.uk/nabonidus-chronicle-bm-1"
+    },
+    {
+      "id": "Cylinder",
+      "title": "British Museum · Cyrus Cylinder, BM 90920",
+      "url": "https://artsandculture.google.com/asset/cyrus-cylinder/4wHjbQnYhZgzVQ?hl=en"
+    },
+    {
+      "id": "CylinderText",
+      "title": "Cyrus Cylinder, translation (Livius), lines 12–14, 20–22, 30–35",
+      "url": "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation"
+    },
+    {
+      "id": "TelDan",
+      "title": "Jewish Museum · Tel Dan Stele",
+      "url": "https://thejewishmuseum.org/exhibitions/tel-dan-stele/"
+    },
+    {
+      "id": "Vaticanus",
+      "title": "DigiVatLib · Vat.gr.1209",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1209"
+    }
+  ]
+}

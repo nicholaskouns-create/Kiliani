@@ -2,7 +2,7 @@
 
 Nicholas Shane Kouns · Kiliani / Ars Sacra · 17 December 2026
 
-[Public dossier](https://nicholaskouns-create.github.io/Kiliani/domus-david.html) · [Research data](../docs/assets/domus-david.json) · [Dynastic memory](dynastic-memory.md)
+[Public dossier](https://nicholaskouns-create.github.io/Kiliani/domus-david.html) · [Ab Nimrod ad Christum — Babylon](https://nicholaskouns-create.github.io/Kiliani/domus-david-babylon.html) · [Research data](../docs/assets/domus-david.json) · [Dynastic memory](dynastic-memory.md)
 
 ## Proposed research extension
 
