@@ -136,7 +136,7 @@
       "id": "R10",
       "locator": "MGH Abbildungsverzeichnis D H I 6",
       "goal": "923 charter catalogue record",
-      "status": "date query acquired; bulk CEI/images not downloaded",
+      "status": "Four CEI records acquired and parsed (DArn.66–68; DH.I.6); bulk images not downloaded",
       "url": "https://data.mgh.de/databases/abbildungsverzeichnis/abbver_db_search.xql?date=923.04.08"
     }
   ],
@@ -242,8 +242,8 @@
     }
   ],
   "audit_definition": {
-    "1": "Positive affirmative evidence for narrowly formulated test",
     "0": "Affirmative evidence not established; not a proven violation",
+    "1": "Positive affirmative evidence for narrowly formulated test",
     "no_retroactivity": "Current canons are comparative standards (canon 9); historical legal applicability requires verification",
     "proven_violation_count": 0,
     "passed": 5,
@@ -446,5 +446,96 @@
       },
       "interpretation": "Candidate retrieval using known historical concordance; not blind entity resolution, prediction of lost text, or proof of extinguishment."
     }
+  },
+  "mgh_cei": {
+    "schema": "patrimonium-cei-import-v1",
+    "parsed": 4,
+    "records": [
+      {
+        "file": "mgh-darn-66.xml",
+        "identifier": [
+          "DArn.66"
+        ],
+        "issuer": [
+          "Arnulf 887-899"
+        ],
+        "date": [
+          "889.11.21"
+        ],
+        "witness_form": [
+          "orig."
+        ],
+        "location": [
+          "Würzburg"
+        ],
+        "sha256": "5ea36d7a19de2cf54f2fbb2e2540c20e7ff40f6bd79a598cd7f26af8a2bf430d",
+        "license": "CC BY-NC-SA 4.0",
+        "source": "https://data.mgh.de/databases/abbildungsverzeichnis/out.xql?id=darn-66"
+      },
+      {
+        "file": "mgh-darn-67.xml",
+        "identifier": [
+          "DArn.67"
+        ],
+        "issuer": [
+          "Arnulf 887-899"
+        ],
+        "date": [
+          "889.11.21"
+        ],
+        "witness_form": [
+          "orig."
+        ],
+        "location": [
+          "Würzburg"
+        ],
+        "sha256": "c68d117e8e0f9bee8e72acc662921376e597977a02c5e0fe5885c7baf98af709",
+        "license": "CC BY-NC-SA 4.0",
+        "source": "https://data.mgh.de/databases/abbildungsverzeichnis/out.xql?id=darn-67"
+      },
+      {
+        "file": "mgh-darn-68.xml",
+        "identifier": [
+          "DArn.68"
+        ],
+        "issuer": [
+          "Arnulf 887-899"
+        ],
+        "date": [
+          "889.11.21"
+        ],
+        "witness_form": [
+          "orig."
+        ],
+        "location": [
+          "Würzburg"
+        ],
+        "sha256": "7f5759718e895a37fa5b2b94a6600d48e3261d231f542daf91c67f5dcdd33ad8",
+        "license": "CC BY-NC-SA 4.0",
+        "source": "https://data.mgh.de/databases/abbildungsverzeichnis/out.xql?id=darn-68"
+      },
+      {
+        "file": "mgh-dh-i-6.xml",
+        "identifier": [
+          "DH.I.6"
+        ],
+        "issuer": [
+          "Heinrich I. 919-936"
+        ],
+        "date": [
+          "923.04.08"
+        ],
+        "witness_form": [
+          "orig."
+        ],
+        "location": [
+          "Würzburg"
+        ],
+        "sha256": "1e57d3b4ff28b5774a2dae5d3f8b162c4e9ff466d556bc4294b34eddf53400bb",
+        "license": "CC BY-NC-SA 4.0",
+        "source": "https://data.mgh.de/databases/abbildungsverzeichnis/out.xql?id=dh-i-6"
+      }
+    ],
+    "scope": "923 D H I 6 and 889 same-day catalogue cohort; catalogue data not charter text; three 889 records are kept separate."
   }
 }
