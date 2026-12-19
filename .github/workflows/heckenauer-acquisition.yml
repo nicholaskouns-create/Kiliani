@@ -107,7 +107,17 @@ jobs:
         run: |
           git config user.name "Kiliani acquisition"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add family/sources/heckenauer
+          python3 - <<'PY'
+          import pathlib, tomllib
+          p=pathlib.Path('catalogue.toml')
+          s=p.read_text()
+          pattern='family/sources/heckenauer/**'
+          if not any(g['pattern']==pattern for g in tomllib.loads(s).get('group',[])):
+              p.write_text(s+'\n[[group]]\npattern = "'+pattern+'"\nsection = "Volume II · Family (companion)"\nclass = "E4"\nstatus = "Acquired public-domain files and machine provenance; individual relevance recorded separately."\n')
+          PY
+          python3 tools/build_dossier.py
+          python3 -I tools/build_dossier.py --check
+          git add family/sources/heckenauer catalogue.toml STATUS.md
           if ! git diff --cached --quiet; then
             git commit -m "Acquire Heckenauer public-domain originals and provenance"
             git push
