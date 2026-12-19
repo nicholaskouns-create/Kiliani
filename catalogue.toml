@@ -1102,3 +1102,19 @@ class = "site"
 status = "Existing Linguae Continuum artwork; catalogue coverage restored."
 hands = "Existing file; attribution not reaudited"
 commit = "—"
+
+[[file]]
+path = ".github/workflows/heckenauer-acquisition.yml"
+section = "Infrastructure"
+class = "tool"
+status = "Clock-synchronized public witness acquisition."
+hands = "N. S. Kouns / ChatGPT"
+added = "2026-12-19"
+
+[[file]]
+path = "research/heckenauer-orthogonal-witnesses-2026-12-19.md"
+section = "Volume II · Family (companion)"
+class = "E4"
+status = "Published witness register and archival acquisition leads."
+hands = "N. S. Kouns / ChatGPT"
+added = "2026-12-19"
