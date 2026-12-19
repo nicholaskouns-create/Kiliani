@@ -1,0 +1,88 @@
+name: Heckenauer public witness acquisition
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/heckenauer-acquisition.yml'
+permissions:
+  contents: write
+concurrency:
+  group: heckenauer-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Acquire original public-domain files and provenance
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, json, hashlib, pathlib, io, time
+          from PIL import Image
+          root = pathlib.Path('family/sources/heckenauer')
+          root.mkdir(parents=True, exist_ok=True)
+          def get(url, limit=90_000_000):
+              req = urllib.request.Request(url, headers={'User-Agent':'KilianiArchive/1.0 (https://github.com/nicholaskouns-create/Kiliani)'})
+              with urllib.request.urlopen(req, timeout=90) as r:
+                  data = r.read(limit+1)
+                  if len(data)>limit: raise ValueError('size limit exceeded')
+                  return data
+          api='https://commons.wikimedia.org/w/api.php?'
+          report={'images':[], 'errors':[], 'catalogues':[]}
+          seen=set()
+          for p in pathlib.Path('family').rglob('*'):
+              if p.is_file() and p.suffix.lower() in ('.jpg','.jpeg','.png','.tif','.tiff','.webp'):
+                  seen.add(hashlib.sha256(p.read_bytes()).hexdigest())
+          for term in ['Leonhard Heckenauer','Jacob Wilhelm Heckenauer','Jakob Wilhelm Heckenauer','Philipp Heckenauer']:
+              params={'action':'query','format':'json','generator':'search','gsrsearch':term,'gsrnamespace':6,'gsrlimit':50,'prop':'imageinfo','iiprop':'url|size|extmetadata|mime'}
+              try:
+                  while True:
+                      data=json.loads(get(api+urllib.parse.urlencode(params)))
+                      for page in data.get('query',{}).get('pages',{}).values():
+                          try:
+                              info=page['imageinfo'][0]
+                              meta=info.get('extmetadata',{})
+                              license=meta.get('LicenseShortName',{}).get('value','')
+                              if license.lower() not in ('public domain','pd','cc0','cc0 1.0','public domain mark'): continue
+                              if not info.get('mime','').startswith('image/'): continue
+                              raw=get(info['url'])
+                              digest=hashlib.sha256(raw).hexdigest()
+                              with Image.open(io.BytesIO(raw)) as im:
+                                  width,height=im.size
+                                  fmt=im.format
+                                  im.verify()
+                              ext={'JPEG':'jpg','PNG':'png','TIFF':'tif','WEBP':'webp'}.get(fmt)
+                              if not ext: continue
+                              filename=digest+'.'+ext
+                              if digest not in seen:
+                                  (root/filename).write_bytes(raw)
+                                  seen.add(digest)
+                              report['images'].append({'title':page['title'],'pageid':page['pageid'],'original_url':info['url'],'source':info.get('descriptionurl'),'sha256':digest,'width':width,'height':height,'license':license,'metadata':meta,'local_file':filename if (root/filename).exists() else None})
+                              time.sleep(1)
+                          except Exception as e: report['errors'].append({'item':page.get('title'),'error':str(e)})
+                      if 'continue' not in data: break
+                      params.update(data['continue'])
+              except Exception as e: report['errors'].append({'query':term,'error':str(e)})
+          for url in ['https://mmlo.de/17197','https://mmlo.de/17198','https://mmlo.de/17199','https://mmlo.de/13197','https://portraits.hab.de/werk/941','https://id.rijksmuseum.nl/200201751','https://www.hollstein.com/running-research-projects/leonhard-ii-heckenauer.html','https://www.familysearch.org/de/search/catalog/koha:171813','https://www.familysearch.org/de/search/catalog/koha:170883','https://www.familysearch.org/de/search/catalog/koha:203132']:
+              try:
+                  raw=get(url,10_000_000)
+                  report['catalogues'].append({'url':url,'response_sha256':hashlib.sha256(raw).hexdigest(),'status':'HTTP retrieved; content and rights not independently verified'})
+              except Exception as e: report['errors'].append({'url':url,'error':str(e)})
+          report['images']=list({x['pageid']:x for x in report['images']}.values())
+          (root/'acquisition.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print('Image records:',len(report['images']),'Errors:',len(report['errors']))
+          PY
+      - name: Commit acquired witnesses
+        run: |
+          git config user.name "Kiliani acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add family/sources/heckenauer
+          if ! git diff --cached --quiet; then
+            git commit -m "Acquire Heckenauer public-domain originals and provenance"
+            git push
+          fi
