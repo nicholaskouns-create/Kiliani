@@ -182,3 +182,8 @@ The six FamilySearch captures of the same day are transcribed in the [capture re
 ## Family in the margins
 
 [Orthogonal historical evidence](orthogonal-evidence.md) · [Searchable family page](../docs/family.html#orthogonal-evidence). Source-linked encounters with named relatives across art history, music, civil records, migration, church and newspaper material. Retains recorded relationships and source-access distinctions.
+
+
+## Armorial witnesses · 18 December 2026
+
+[Original-resolution scan gallery](../docs/family.html#armorial-witnesses) · [Source dossier](sources/armorial-witnesses-2026-12-18.md) · [SHA-256 image manifest](../docs/assets/family/armorial/manifest.json). Seven archival JPEGs, nine additional orthogonal source records and the linked HAB armorial catalogue sweep. Existing genealogical charts remain unchanged.

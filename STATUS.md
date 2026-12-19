@@ -149,6 +149,7 @@ where no author was recorded, it says that too.
 | `family/plates/README.md` | E4 | The family's own charts and source webpages, kept as issued, with their errors listed. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/sources/three-uploaded-lineage-sources-2026-11-22.md` | E4 | Register of three supplied lineage documents with SHA-256 digests and claim boundaries. Moved from research/history/ in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-11-22 |
 | `family/orthogonal-evidence.md` | E6 | Source-linked biographical and collateral evidence across eras; candidate links distinguished. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-16 |
+| `family/sources/armorial-witnesses-2026-12-18.md` | E6 | Armorial, civic and genealogical witness supplement; seven original-resolution IIIF images, source locators and SHA-256 register. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-18 |
 | `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 
@@ -192,8 +193,10 @@ where no author was recorded, it says that too.
 | `docs/domus-david-babylon.html` | site | Comparative Babylonian royal chronology, covenant and exile, Judah and Benjamin, Cyrus, and sacred kingship; source register and linked facsimiles. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-17 |
 | `docs/sf-continuity.css` | site | Existing Spectral Folio continuity navigation stylesheet; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `docs/patrimonium.html` | site | Interactive historical time slices, 69 charter entries, APSA disclosures and source-provenance manifest; private study scans are not redistributed. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-18 |
+| `docs/linguae/index.html` | site | Existing Linguae page; catalogue coverage restored. | Existing file; attribution not reaudited |  |
+| `docs/linguae/continuum.svg` | site | Existing Linguae Continuum artwork; catalogue coverage restored. | Existing file; attribution not reaudited |  |
 | `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
-| `docs/assets/**` (82 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (93 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 
 ### Residency dossier
 
@@ -221,7 +224,7 @@ where no author was recorded, it says that too.
 | `integrations/sensorium.js` | tool | Existing Sensorium site integration. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 | `tools/make_lineage_plates.mjs` | tool | Generates the shared and extended maternal genealogy SVGs from the current source table. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 
-*268 files; every one is listed above, individually or under a pattern.*
+*282 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

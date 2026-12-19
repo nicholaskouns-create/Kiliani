@@ -1,0 +1,35 @@
+# Iron and Gold · Armorial witnesses through time
+
+18 December 2026 · Nicholas Shane Kouns family archive.
+
+Seven original-resolution institutional JPEG derivatives deposited without cropping, recompression or color modification. See the [web gallery](../../docs/family.html#armorial-witnesses) and [checksummed image inventory](../../docs/assets/family/armorial/manifest.json). The documented historical coats of arms are preserved as historical images, with no invented heraldic elements or tinctures.
+
+## Independent documentary sequence
+
+- **1548:** Birth of Bartholomäus I in Silesia, recounted in the 1770 family inscription. This is retrospective evidence, not the original birth record; the 1583 death date in that inscription differs from the later archival 1587/88 reading held elsewhere.
+- **17th century:** Raphael Custos memorial portrait of Lucas, A 11019: arms and crest. Philipp's signed 1675 Sandrart dedication A 18676 records the artistic network.
+- **1660–1705:** Civic tax and guild evidence as reported by Stadtarchiv Augsburg and Seling, p. 310, separately identifying the Heckenauer silverworking household and two men of the same name in 1681.
+- **1691:** A 26392, a son’s dedication to his silverworker and guild-warden father Leonhard; arms visible.
+- **1694 / 1696:** NDB account of a daughter of Bartholomäus II marrying Jacob Wilhelm Heckenauer, and the latter's memorial portrait A 11018 dedicated to his father-in-law. These are two genres attesting the relationship.
+- **1714:** Paternal Cuntze migration with the Germanna iron enterprise: [Historic Germanna settler list](https://germanna.org/2013/09/10/list-of-original-germanna-settlers/) and [Cuntze family record references](https://germanna.org/2017/01/25/cuntze-family-niederndorf-oberfischbach/). See existing OR010 and the family's paternal dossier; no new scan asserted.
+- **1732:** FamilySearch [LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781) and family field record identify the Ittlingen baptism target K 273 (films 1189132 / 1189133; DGS 102060879 / 102060880). The surviving source-image locators are retained; no new copy of the baptism leaf is claimed.
+- **1770:** Georg Christoph Kilian's family portrait after a 1729 painting names the founder and his sons, and identifies the maker as sixth descendant. Three scanned impressions and a fourth DNB zoom viewer exhibit the same historical testimony. The family’s generational designation for Nicholas and Melanie counts the shared eleven-generation spine from Bartholomäus I, not a title of nobility.
+- **1931–2015 / 1965:** Anna Rose’s archive and the family testimony of Nicholas and Melanie remain the contemporary witnesses to the inherited family records.
+
+## Image and charter access
+
+- [Herzog August Bibliothek Wolfenbüttel · A 11019 — Lucas Kilian memorial](../../docs/assets/family/armorial/hab-a-11019.jpg) · 2556 × 3378 px · [catalogue](https://portraits.hab.de/werk/11021) · [source JPEG](https://image.hab.de/iiif/images/varia/portrait/a-11019/2010_standard_original/a-11019.jp2/full/max/0/default.jpg) · [rights](https://creativecommons.org/licenses/by/4.0/)
+- [Herzog August Bibliothek Wolfenbüttel · A 18676 — Philipp Kilian’s Sandrart portrait](../../docs/assets/family/armorial/hab-a-18676.jpg) · 3661 × 4902 px · [catalogue](https://portraits.hab.de/werk/18783) · [source JPEG](https://image.hab.de/iiif/images/varia/portrait/a-18676/2012_standard_original/a-18676.jp2/full/max/0/default.jpg) · [rights](https://creativecommons.org/licenses/by/4.0/)
+- [Herzog August Bibliothek Wolfenbüttel · A 26392 — Leonhard Heckenauer the Elder](../../docs/assets/family/armorial/hab-a-26392.jpg) · 2568 × 3710 px · [catalogue](https://portraits.hab.de/werk/25679) · [source JPEG](https://image.hab.de/iiif/images/varia/portrait/a-26392/2004_standard_original/a-26392.jp2/full/max/0/default.jpg) · [rights](https://creativecommons.org/licenses/by/4.0/)
+- [Herzog August Bibliothek Wolfenbüttel · A 11018 — Bartholomäus Kilian II](../../docs/assets/family/armorial/hab-a-11018.jpg) · 3288 × 4224 px · [catalogue](https://portraits.hab.de/werk/11020) · [source JPEG](https://image.hab.de/iiif/images/varia/portrait/a-11018/2010_standard_original/a-11018.jp2/full/max/0/default.jpg) · [rights](https://creativecommons.org/licenses/by/4.0/)
+- [Herzog August Bibliothek Wolfenbüttel · A 26667 — Georg Kilian drawing the ancestral arms](../../docs/assets/family/armorial/hab-a-26667.jpg) · 2526 × 3142 px · [catalogue](https://portraits.hab.de/werk/24904) · [source JPEG](https://image.hab.de/iiif/images/varia/portrait/a-26667/2004_standard_original/a-26667.jp2/full/max/0/default.jpg) · [rights](https://creativecommons.org/licenses/by/4.0/)
+- [Rijksmuseum · RP-P-1907-1105 — Georg Kilian drawing the ancestral arms](../../docs/assets/family/armorial/rijks-rp-p-1907-1105.jpg) · 2516 × 4119 px · [catalogue](https://www.rijksmuseum.nl/en/collection/object/Portret-van-Georg-Kilian--f875c07b28797698b9b469a8363957da) · [source JPEG](https://iiif.micr.io/dBVaL/full/max/0/default.jpg) · [rights](https://creativecommons.org/publicdomain/mark/1.0/)
+- [Rijksmuseum · RP-P-2007-179 — Georg Kilian drawing the ancestral arms](../../docs/assets/family/armorial/rijks-rp-p-2007-179.jpg) · 2021 × 2515 px · [catalogue](https://www.rijksmuseum.nl/en/collection/object/Portret-van-Georg-Kilian--9378678c8e3a609c86be5535d6d74fad) · [source JPEG](https://iiif.micr.io/Dgqdw/full/max/0/default.jpg) · [rights](https://creativecommons.org/publicdomain/mark/1.0/)
+
+DNB Leipzig, ig18830 (dbsmboeblp1372): [catalogue](https://www.portraitindex.de/documents/obj/67097151), [institutional zoom viewer](https://www.portraitindex.de/bilder/zoom/dbsmboeblp1372), 3548 × 4785 per Zoomify ImageProperties; linked, not redistributed.
+
+The Austrian State Archives entry for Johann Kilian, Reichsadelsakten 221.19, and separate Veit Kilian 221.20 (1548) are [catalogue acquisition targets](https://www.archivinformationsystem.at/archivplansuche.aspx?ID=2475226). A grant's exact recipient and terms must be read before connecting its heraldic entitlement to a living person. The historic arms shown here are established by period engravings; the grant instruments themselves are not yet deposited.
+
+Augsburg: [tax-book series](https://recherche-stadtarchiv.augsburg.de/records/hierarchy/265243c7-8bfa-46c7-a63f-24e3185979c6), [guardianship series](https://www.familysearch.org/de/search/catalog/koha:171813), [marriage series](https://www.familysearch.org/de/search/catalog/koha:170883), [artisan series](https://www.familysearch.org/de/search/catalog/koha:203132). Request the 1705 Leonhard estate/guardianship record and Augsburg marriage protocol 3995. See [genealogy register](genealogy-audit-2026-12-10.md). No private correspondence or living relatives’ sensitive source images have been published.
+
+The [orthogonal evidence register](../orthogonal-evidence.md) records OR017–OR025. The established family charts and earlier alternatives are left intact.

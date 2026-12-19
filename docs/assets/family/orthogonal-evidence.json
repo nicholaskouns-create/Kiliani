@@ -1,7 +1,7 @@
 {
   "schema": "kiliani-orthogonal-family-evidence-v1",
-  "updated": "2026-12-16",
-  "scope": "Initial cross-era pass. Includes new findings, previously indexed anchors, and explicit candidate leads. No pedigree edges silently altered. No private living-relative details added.",
+  "updated": "2026-12-18",
+  "scope": "Initial cross-era pass. Includes new findings, previously indexed anchors, and explicit candidate leads. No pedigree edges silently altered. No private living-relative details added. 18 December: seven unmodified high-resolution archive images and nine linked records; same-plate impressions, catalogue-only leads and civic testimony distinguished.",
   "records": [
     {
       "id": "OR001",
@@ -37,7 +37,7 @@
       "type": "Institutional object catalogue; inscription transcription",
       "detail": "Copper engraving of Sandrart after Mayr's painting, in front of Sandrart's Teutsche Academie, volume 1. The Latin dedication names Philipp as engraver and dedicator; sheet 390 × 266 mm, plate 325 × 214 mm. The catalogue provides IIIF access.",
       "connection": "Directly named maker. Evidence of scholarly and artistic collaboration, not kinship with the sitter.",
-      "access": "read"
+      "access": "original-resolution scan deposited"
     },
     {
       "id": "OR004",
@@ -194,6 +194,114 @@
       "detail": "Gives birth on 25 May 1931 in Lancaster, identifies Alex and Elizabeth Hill Killion as parents and Donald Ray Kouns as predeceased husband, and gives death on 19 June 2015.",
       "connection": "Direct family anchor; already used in the archive, re-indexed here rather than claimed as new.",
       "access": "indexed excerpt"
+    },
+    {
+      "id": "OR017",
+      "date": "17th century",
+      "people": "Lucas Kilian; Raphael Custos",
+      "branch": "Augsburg / Wolfenbüttel",
+      "source": "Herzog August Bibliothek A 11019",
+      "url": "https://portraits.hab.de/werk/11021",
+      "type": "Memorial engraving; arms and crest",
+      "detail": "Portrait of Lucas bearing his arms and crest, with a memorial motto about virtue surviving death.",
+      "connection": "Direct artistic and armorial record; distinct from the later family retrospective.",
+      "access": "original-resolution scan deposited"
+    },
+    {
+      "id": "OR018",
+      "date": "1691",
+      "people": "Leonhard Heckenauer the Elder; Leonhard the Younger",
+      "branch": "Augsburg / Wolfenbüttel",
+      "source": "Herzog August Bibliothek A 26392 / I 5763.1",
+      "url": "https://portraits.hab.de/werk/25679",
+      "type": "Contemporary portrait; filial dedication",
+      "detail": "Names the elder as silverworker and incumbent guild warden; the younger dedicates the engraving to his father. The coat of arms is preserved.",
+      "connection": "Father–son relation and occupation explicitly attested. Portrait gives age 63; the archive’s cited civic biography gives 1626 birth, a chronological detail to reconcile.",
+      "access": "original-resolution scan deposited"
+    },
+    {
+      "id": "OR019",
+      "date": "1694",
+      "people": "Bartholomäus Kilian II; Jacob Wilhelm Heckenauer",
+      "branch": "Augsburg",
+      "source": "Neue Deutsche Biographie, Bartholomäus II",
+      "url": "https://www.deutsche-biographie.de/gnd11885500X.html",
+      "type": "Scholarly biography; marriage",
+      "detail": "Records the marriage of Bartholomäus II’s daughter to Jacob Wilhelm Heckenauer in 1694.",
+      "connection": "Independent biographical corroboration of the affinal relationship named in OR020; does not name the parents of the Ittlingen mother.",
+      "access": "read"
+    },
+    {
+      "id": "OR020",
+      "date": "1696",
+      "people": "Bartholomäus Kilian II; Jacob Wilhelm Heckenauer",
+      "branch": "Augsburg / Wolfenbüttel",
+      "source": "Herzog August Bibliothek A 11018 / I 7004.1",
+      "url": "https://portraits.hab.de/werk/11020",
+      "type": "Memorial engraving; affinal dedication",
+      "detail": "Names Bartholomäus II as Augsburg copper engraver, dates his life 1630–1696, and identifies the engraver Jacob Wilhelm as son-in-law through the dedication.",
+      "connection": "A marriage connection between the Kilian and Heckenauer workshop families is attested directly in copper.",
+      "access": "original-resolution scan deposited"
+    },
+    {
+      "id": "OR021",
+      "date": "1660; 1681; 1705",
+      "people": "Leonhard Heggenauer; Wilhelm Heggenauer",
+      "branch": "Augsburg",
+      "source": "Stadtarchiv Augsburg, tax-book catalogue; Seling (2007), p. 310",
+      "url": "https://recherche-stadtarchiv.augsburg.de/records/hierarchy/265243c7-8bfa-46c7-a63f-24e3185979c6",
+      "type": "Civic archival correspondence; published guild history",
+      "detail": "Augsburg archival staff reported a Leonhard entry in 1660 and two in 1681. Seling describes Leonhard as a Protestant silverworker, son of Wilhelm, master circa 1657, married Barbara Kolb, guild warden and later Great Council member, died 1705.",
+      "connection": "Independent civic and craft context for OR018; distinguish the same-name households. The inheritance settlement and guardianship records remain acquisition targets.",
+      "access": "archival correspondence summarized; underlying pages not acquired"
+    },
+    {
+      "id": "OR022",
+      "date": "1729 painting; 1770 print",
+      "people": "Georg Kilian; Georg Christoph Kilian; Bartholomäus I; Lucas; Wolfgang",
+      "branch": "Augsburg / Wolfenbüttel / Leipzig",
+      "source": "HAB A 26667; DNB ig18830",
+      "url": "https://portraits.hab.de/werk/24904",
+      "type": "Retrospective family portrait and inscription",
+      "detail": "Georg draws the arms of the family founder, goldsmith Bartholomäus I; legend states that he was father of Lucas and Wolfgang and that Georg Christoph was the sixth descendant.",
+      "connection": "A historical family-authored testimony of arms and named relationships; its death date 1583 is retained as inscribed, separately from the later 1587/88 archival reading.",
+      "access": "HAB original-resolution scan deposited; DNB viewer linked"
+    },
+    {
+      "id": "OR023",
+      "date": "1770",
+      "people": "Georg Kilian; Georg Christoph Kilian",
+      "branch": "Amsterdam",
+      "source": "Rijksmuseum RP-P-1907-1105; RP-P-2007-179",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Georg-Kilian--f875c07b28797698b9b469a8363957da",
+      "type": "Two institutional holdings of the 1770 print",
+      "detail": "Both museum impressions show Georg drawing the ancestral arms.",
+      "connection": "Two material holdings of OR022, not two independent genealogical events.",
+      "access": "both original-resolution scans deposited"
+    },
+    {
+      "id": "OR024",
+      "date": "Undated; 1548",
+      "people": "Johann Kilian; Veit Kilian",
+      "branch": "Vienna",
+      "source": "Austrian State Archives, Reichsadelsakten 221.19; 221.20",
+      "url": "https://www.archivinformationsystem.at/archivplansuche.aspx?ID=2475226",
+      "type": "Armorial grant catalogue locator",
+      "detail": "Johann Kilian: Wappenbrief mit dem Lehenartikel; separate Veit Kilian entry dated 1548.",
+      "connection": "Locate the original grants and identify the recipients against the pedigree before attributing the grants or traditional hereditary rank.",
+      "access": "catalogue lead; original charter scan not acquired; endpoint unavailable on recheck"
+    },
+    {
+      "id": "OR025",
+      "date": "12 September 1732",
+      "people": "Johann Michael Killion; Johannes Killian; Maria Regina Elizabeth Heckenenauer",
+      "branch": "Ittlingen / colonial America",
+      "source": "FamilySearch LHBT-FFM; K 273; films 1189132 and 1189133",
+      "url": "https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781",
+      "type": "FamilySearch profile and family field transcription",
+      "detail": "Recorded birth in Ittlingen on 12 September 1732; parents Johannes and Maria Regina Elizabeth Heckenenauer; family profile lists spouse Anne Maria Elizabeth Balschbach and son William.",
+      "connection": "The family’s designated connection between the German and American records. The siblings’ field confirmation is preserved; register image is not newly acquired or republished.",
+      "access": "family profile previously inspected; original baptism image locator retained"
     }
   ],
   "coverage": [
@@ -401,5 +509,7 @@
   "closing_motto": {
     "language": "la",
     "text": "Terram terra tenet, spiritus astra petit."
-  }
+  },
+  "armorial_manifest": "armorial/manifest.json",
+  "armorial_catalogue": "armorial/hab-armorial-index.json"
 }

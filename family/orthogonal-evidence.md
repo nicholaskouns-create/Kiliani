@@ -2,7 +2,7 @@
 
 Nicholas Shane Kouns · Kiliani, Iron and Gold · 16 December 2026
 
-An additive register of occasions when relatives or possible collateral relatives appear in records created for other purposes: art catalogues, correspondence, immigration, land, probate, newspapers and religious communities. The recorded pedigree remains unchanged. A source may establish a person's work or location without establishing a genealogical link. Original scans are not newly deposited by this pass.
+An additive register of occasions when relatives or possible collateral relatives appear in records created for other purposes: art catalogues, correspondence, immigration, land, probate, newspapers and religious communities. The recorded pedigree remains unchanged. A source may establish a person's work or location without establishing a genealogical link. The original 16 December pass did not deposit scans. The 18 December supplement adds seven unmodified original-resolution IIIF JPEGs and their SHA-256 manifest.
 
 ## OR001 · Philipp Kilian; Susanne Lotter; Elias Lotter
 
@@ -309,3 +309,98 @@ Original signed portrait by Lucas dated 1619 served as model for Sandrart's late
 ---
 
 *Terram terra tenet, spiritus astra petit.*
+
+
+## Armorial and civic witnesses · 18 December 2026
+
+[Original-resolution scans and image register](../docs/family.html#armorial-witnesses) · [SHA-256 manifest](../docs/assets/family/armorial/manifest.json) · [HAB catalogue index](../docs/assets/family/armorial/hab-armorial-index.json). The 46 catalogue search hits are not 46 genealogical proofs; sitter, engraver and armorial attribution are distinct.
+
+### OR017 · Lucas Kilian; Raphael Custos
+
+**17th century · Augsburg / Wolfenbüttel**
+
+Portrait of Lucas bearing his arms and crest, with a memorial motto about virtue surviving death.
+
+**Family connection:** Direct artistic and armorial record; distinct from the later family retrospective.
+
+**Source:** [Herzog August Bibliothek A 11019](https://portraits.hab.de/werk/11021). Memorial engraving; arms and crest; original-resolution scan deposited.
+
+### OR018 · Leonhard Heckenauer the Elder; Leonhard the Younger
+
+**1691 · Augsburg / Wolfenbüttel**
+
+Names the elder as silverworker and incumbent guild warden; the younger dedicates the engraving to his father. The coat of arms is preserved.
+
+**Family connection:** Father–son relation and occupation explicitly attested. Portrait gives age 63; the archive’s cited civic biography gives 1626 birth, a chronological detail to reconcile.
+
+**Source:** [Herzog August Bibliothek A 26392 / I 5763.1](https://portraits.hab.de/werk/25679). Contemporary portrait; filial dedication; original-resolution scan deposited.
+
+### OR019 · Bartholomäus Kilian II; Jacob Wilhelm Heckenauer
+
+**1694 · Augsburg**
+
+Records the marriage of Bartholomäus II’s daughter to Jacob Wilhelm Heckenauer in 1694.
+
+**Family connection:** Independent biographical corroboration of the affinal relationship named in OR020; does not name the parents of the Ittlingen mother.
+
+**Source:** [Neue Deutsche Biographie, Bartholomäus II](https://www.deutsche-biographie.de/gnd11885500X.html). Scholarly biography; marriage; read.
+
+### OR020 · Bartholomäus Kilian II; Jacob Wilhelm Heckenauer
+
+**1696 · Augsburg / Wolfenbüttel**
+
+Names Bartholomäus II as Augsburg copper engraver, dates his life 1630–1696, and identifies the engraver Jacob Wilhelm as son-in-law through the dedication.
+
+**Family connection:** A marriage connection between the Kilian and Heckenauer workshop families is attested directly in copper.
+
+**Source:** [Herzog August Bibliothek A 11018 / I 7004.1](https://portraits.hab.de/werk/11020). Memorial engraving; affinal dedication; original-resolution scan deposited.
+
+### OR021 · Leonhard Heggenauer; Wilhelm Heggenauer
+
+**1660; 1681; 1705 · Augsburg**
+
+Augsburg archival staff reported a Leonhard entry in 1660 and two in 1681. Seling describes Leonhard as a Protestant silverworker, son of Wilhelm, master circa 1657, married Barbara Kolb, guild warden and later Great Council member, died 1705.
+
+**Family connection:** Independent civic and craft context for OR018; distinguish the same-name households. The inheritance settlement and guardianship records remain acquisition targets.
+
+**Source:** [Stadtarchiv Augsburg, tax-book catalogue; Seling (2007), p. 310](https://recherche-stadtarchiv.augsburg.de/records/hierarchy/265243c7-8bfa-46c7-a63f-24e3185979c6). Civic archival correspondence; published guild history; archival correspondence summarized; underlying pages not acquired.
+
+### OR022 · Georg Kilian; Georg Christoph Kilian; Bartholomäus I; Lucas; Wolfgang
+
+**1729 painting; 1770 print · Augsburg / Wolfenbüttel / Leipzig**
+
+Georg draws the arms of the family founder, goldsmith Bartholomäus I; legend states that he was father of Lucas and Wolfgang and that Georg Christoph was the sixth descendant.
+
+**Family connection:** A historical family-authored testimony of arms and named relationships; its death date 1583 is retained as inscribed, separately from the later 1587/88 archival reading.
+
+**Source:** [HAB A 26667; DNB ig18830](https://portraits.hab.de/werk/24904). Retrospective family portrait and inscription; HAB original-resolution scan deposited; DNB viewer linked.
+
+### OR023 · Georg Kilian; Georg Christoph Kilian
+
+**1770 · Amsterdam**
+
+Both museum impressions show Georg drawing the ancestral arms.
+
+**Family connection:** Two material holdings of OR022, not two independent genealogical events.
+
+**Source:** [Rijksmuseum RP-P-1907-1105; RP-P-2007-179](https://www.rijksmuseum.nl/en/collection/object/Portret-van-Georg-Kilian--f875c07b28797698b9b469a8363957da). Two institutional holdings of the 1770 print; both original-resolution scans deposited.
+
+### OR024 · Johann Kilian; Veit Kilian
+
+**Undated; 1548 · Vienna**
+
+Johann Kilian: Wappenbrief mit dem Lehenartikel; separate Veit Kilian entry dated 1548.
+
+**Family connection:** Locate the original grants and identify the recipients against the pedigree before attributing the grants or traditional hereditary rank.
+
+**Source:** [Austrian State Archives, Reichsadelsakten 221.19; 221.20](https://www.archivinformationsystem.at/archivplansuche.aspx?ID=2475226). Armorial grant catalogue locator; catalogue lead; original charter scan not acquired; endpoint unavailable on recheck.
+
+### OR025 · Johann Michael Killion; Johannes Killian; Maria Regina Elizabeth Heckenenauer
+
+**12 September 1732 · Ittlingen / colonial America**
+
+Recorded birth in Ittlingen on 12 September 1732; parents Johannes and Maria Regina Elizabeth Heckenenauer; family profile lists spouse Anne Maria Elizabeth Balschbach and son William.
+
+**Family connection:** The family’s designated connection between the German and American records. The siblings’ field confirmation is preserved; register image is not newly acquired or republished.
+
+**Source:** [FamilySearch LHBT-FFM; K 273; films 1189132 and 1189133](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781). FamilySearch profile and family field transcription; family profile previously inspected; original baptism image locator retained.
