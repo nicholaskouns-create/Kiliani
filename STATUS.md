@@ -153,7 +153,7 @@ where no author was recorded, it says that too.
 | `research/heckenauer-orthogonal-witnesses-2026-12-19.md` | E4 | Published witness register and archival acquisition leads. | N. S. Kouns / ChatGPT | 2026-12-19 |
 | `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
-| `family/sources/heckenauer/**` (108 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
+| `family/sources/heckenauer/**` (296 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
 
 ### Interpretive layer
 
@@ -227,7 +227,7 @@ where no author was recorded, it says that too.
 | `tools/make_lineage_plates.mjs` | tool | Generates the shared and extended maternal genealogy SVGs from the current source table. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 | `.github/workflows/heckenauer-acquisition.yml` | tool | Clock-synchronized public witness acquisition. | N. S. Kouns / ChatGPT | 2026-12-19 |
 
-*394 files; every one is listed above, individually or under a pattern.*
+*582 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
