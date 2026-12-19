@@ -1,0 +1,109 @@
+{
+  "schema": "kiliani.findings.v1",
+  "entries": [
+    {
+      "id": "K1-1",
+      "track": 1,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "Dating the Passio minor",
+      "evidence": "Editorial comparison",
+      "finding": "The repertory dates Vienna Cod. 552 to the mid-ninth century. Emmerich placed the copy in the early tenth. The date of the copy and the date of composition are separate questions. The repertory records a proposal of 788 for composition, while the study at notes 154–155 points to Levison’s later dating argument.",
+      "sources": [
+        "https://geschichtsquellen.de/werk/5445?s=de",
+        "https://www.mgh-bibliothek.de/dokumente/z/zsn2a033235.pdf#page=28",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/witness-concordance.json"
+      ]
+    },
+    {
+      "id": "K1-2",
+      "track": 2,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "Who mediates the raising?",
+      "evidence": "Printed apparatus",
+      "finding": "In Emmerich’s apparatus on page 10, M² and Ad omit the clause naming Burchard. The apparatus records no corresponding omission of Boniface there. The Worms accounts describe disclosure of the bodies, a different action from their elevation.",
+      "sources": [
+        "https://www.mgh-bibliothek.de/dokumente/z/zsn2a033235.pdf#page=28",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/boniface-discovery-and-raising.md",
+        "https://nicholaskouns-create.github.io/Kiliani/data/variants.json"
+      ]
+    },
+    {
+      "id": "K1-3",
+      "track": 3,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "The opening on page 366",
+      "evidence": "Provisional image reading",
+      "finding": "Vat. lat. 8565, scan 0373. The rubric names the martyrs. The opening below reads “[S]anctorum certamina [elevated writing unclear] / quotiens ad memoriam / redeunt totiens ment[em?] / ardore compunctionis / tangunt.” Slashes mark line breaks. The elevated writing still needs comparison with the full-resolution image.",
+      "sources": [
+        "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0373",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7160.jpeg"
+      ]
+    },
+    {
+      "id": "K1-4",
+      "track": 4,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "The Kilian bequest in Augsburg",
+      "evidence": "Institutional history",
+      "finding": "Augsburg’s library records Georg Christoph Kilian’s bequest of engravings, many by members of his family. A separate reference in Babin points to a biography of an ancestor. The shelfmark of the family chronicle remains open.",
+      "sources": [
+        "https://www.sustb-augsburg.de/ueber-uns/bibliotheksportraet/geschichte/",
+        "https://ubt.opus.hbz-nrw.de/files/1243/Babin_Das_deutsche_Selbstbildnis_im_%2B17.Jahrhundert_28.09.2019.pdf#page=160"
+      ]
+    },
+    {
+      "id": "K1-5",
+      "track": 5,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "The 1705 household search",
+      "evidence": "Archive guide",
+      "finding": "The Augsburg city archive lists guardianship books for 1435–1780 with gaps. The next question is whether a surviving volume covers 1705 and identifies the Heckenauer household.",
+      "sources": [
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/201908_Familienforschung_Flyer.pdf#page=2",
+        "https://www.familysearch.org/de/search/catalog/koha:171813"
+      ]
+    },
+    {
+      "id": "K1-6",
+      "track": 6,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "Two Kilian armorial files",
+      "evidence": "Catalogue distinction",
+      "finding": "The Austrian State Archives catalogue assigns the undated grant to Johann Kilian under 221.19. The date 16 May 1548 belongs to Veit Kilian’s separate entry, 221.20. The terms of Johann’s grant require the instrument itself.",
+      "sources": [
+        "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=2475256"
+      ]
+    },
+    {
+      "id": "K1-7",
+      "track": 7,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "Two Dragon entries in 1749",
+      "evidence": "Printed index",
+      "finding": "Pennsylvania German Pioneers lists the Dragon on 26 September at page 465 and again on 17 October at page 481. The September list should be compared with the oath facsimile before attributing a signature.",
+      "sources": [
+        "https://books.google.com/books/about/Pennsylvania_German_Pioneers.html?id=yjV5AAAAMAAJ"
+      ]
+    },
+    {
+      "id": "K1-8",
+      "track": 8,
+      "tick": 1,
+      "date": "2026-12-19",
+      "title": "Two districts absent in 923",
+      "evidence": "Document comparison",
+      "finding": "The Kiliani concordance retains 41 of 43 fiscal mentions from 889. Regnum Francorum indexes the two omitted names, Gollahgevui and Uueringeuui, as Gollachgau and Werngau. Their later disposition remains open.",
+      "sources": [
+        "https://francia.ahlfeldt.se/page/documents/433",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/patrimonium/rights-transmission.json"
+      ]
+    }
+  ]
+}
