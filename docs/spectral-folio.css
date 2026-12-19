@@ -82,3 +82,20 @@
 @media screen {
   body:has(>a[style*="position:fixed"][style*="right:12px"][style*="top:12px"]) .sf-imprint{padding-right:max(0px,calc(90px - (100vw - min(1180px,100vw - 36px))/2))}
 }
+
+/* De Memoria Sacra */
+.dms{max-width:68rem;margin:2rem auto;min-width:0;overflow-wrap:anywhere;border-top:1px solid var(--sf-rule,#b5c0b7);padding-top:1rem}
+.dms :is(input:not([type=checkbox]),select,button){max-width:100%;font:inherit;color:inherit;background:#f6f4ed;border:1px solid #b5c0b7;padding:.4rem;border-radius:.25rem}
+.dms summary,.dms button{cursor:pointer}
+.dms details{padding:.7rem 0}
+.dms .dms-scroll{overflow:auto;max-width:100%}
+.dms .dms-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.dms .dms-pair>div{min-width:0}
+.dms .dms-pane{height:48vh;overflow:auto;background:#103b3c;margin:.6rem 0;position:relative}
+.dms .dms-sheet{position:relative;line-height:0}
+.dms .dms-sheet img{display:block;margin:0!important;max-width:none!important;width:100%!important;height:auto!important}
+.dms .dms-sheet span{position:absolute;outline:2px solid #ffad68;background:#ffad6826;pointer-events:none}
+.dms .dms-pane p{color:white!important;padding:1rem}
+.dms .dms-pair select{width:100%}
+.dms [hidden]{display:none!important}
+@media(max-width:760px){.dms .dms-pair{grid-template-columns:1fr}.dms .dms-pane{height:40vh}}

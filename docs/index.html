@@ -256,6 +256,38 @@
      repository’s <a href="https://github.com/nicholaskouns-create/Kiliani/tree/main/interpretive">interpretive layer</a>.</p>
 </section>
 
+
+<section class="dms" id="de-memoria-sacra">
+<p class="lbl">From Mission to Manuscript · Comparative studies</p><h2>De Memoria Sacra</h2>
+<p><em>The Transmission of Sacred Memory through Language, Kingship, Calendar and Image</em></p>
+<p>On one line of the <i>Passio minor</i>, a choice between <i>i</i> and <i>y</i> changes the spelling of Kilian’s name. On one page of the <i>Passio maior</i>, the reader crosses from the martyrs to the life of a bishop. One act of transmission leaves a trace in a word, the other in the placement of texts within a book.</p>
+<p>Follow the <a href="vatican.html#sacred-boundary">change of text on p. 375</a> or compare <a href="domus-david.html#sacred-memory">the language of kingship</a> with <a href="domus-david-babylon.html#sacred-babylon">Babylonian observations</a>. Read <a href="vatican.html#sacred-pico">Mithridates’ Latin</a>, test <a href="dynastic-memory.html#sacred-calendar">the return of 8 July</a> and examine <a href="engravers.html#sacred-plates">the Kilian engraving</a>.</p>
+<details id="sacred-concordance"><summary>Concordance · Search 361 readings and compare names across languages</summary>
+<p>Emmerich, p. 3, lemma 5 gives <i>Kilianus</i> in V, M¹ and W, and <i>Kylianus</i> in Ad and P. See the witness spellings together at the same locus.</p>
+<label>Word, witness or record ID <input type="search" id="dms-q" value="Kylianus"></label> <label><input type="checkbox" id="dms-broad" checked> Include related forms</label>
+<p>Try Kilian, Würzburg, David, داود, מלכות or Pentecost. Comparative vocabulary appears separately from attested Latin readings.</p>
+<div id="dms-terms"></div><p id="dms-count" role="status"></p><div id="dms-matches" style="max-height:24rem;overflow:auto"></div>
+</details>
+<script>
+(()=>{
+const root=document.getElementById('sacred-concordance'),by=x=>document.getElementById('dms-'+x),q=by('q'),b=by('broad');
+const words=[{"id": "kilian", "forms": ["Kilian", "Kilianus", "Kylianus", "Killena", "Kyllena", "Cilianus", "Kiliano"], "note": "Name forms to compare at the same lemma."}, {"id": "wurzburg", "forms": ["Würzburg", "Wirziburg", "Wirciburg", "Wirziburgensis", "Wirciburch", "uuirziburg"], "note": "Place names and adjectives."}, {"id": "david", "forms": ["David", "Dauid", "דוד", "داود", "Dāwūd", "Δαυίδ"], "note": "David in Jewish, Christian and Islamic texts."}, {"id": "king", "forms": ["מלך", "melech", "melekh", "ملك", "malik", "rex", "βασιλεύς"], "note": "Royal title. Compare Semitic cognates and translated terms."}, {"id": "realm", "forms": ["מלכות", "malkhut", "malkuth", "mulk", "regnum", "βασιλεία"], "note": "Kingship or realm. Check each context for the intended sense."}, {"id": "god", "forms": ["El", "Elyon", "Elohim", "אל", "אלהים", "إله", "الله", "Allāh", "θεός", "Deus"], "note": "Divine designations. Translation, number and reference vary by passage."}, {"id": "pentecost", "forms": ["Pentecost", "Pentecostes", "Πεντηκοστή", "Shavuot", "שבועות"], "note": "Feast of Weeks and Christian reception in Acts 2."}, {"id": "sef-Keter", "forms": ["כתר", "Keter", "corona", "Crown"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Chokhmah", "forms": ["חכמה", "Chokhmah", "sapientia", "Wisdom"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Binah", "forms": ["בינה", "Binah", "intelligentia", "Understanding"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Chesed", "forms": ["חסד", "Chesed", "misericordia", "Lovingkindness"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Gevurah", "forms": ["גבורה", "Gevurah", "fortitudo", "Strength"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Tiferet", "forms": ["תפארת", "Tiferet", "pulchritudo", "Beauty"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Netzach", "forms": ["נצח", "Netzach", "victoria", "Victory"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Hod", "forms": ["הוד", "Hod", "gloria", "Splendour"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Yesod", "forms": ["יסוד", "Yesod", "fundamentum", "Foundation"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Malkhut", "forms": ["מלכות", "Malkhut", "regnum", "Kingdom"], "note": "Sefirot · Latin search term. See the image readings for attestation."}];let rows=null;
+const norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
+function render(){
+ const a=norm(q.value),keys=words.filter(w=>a&&w.forms.some(t=>norm(t).includes(a)));
+ by('terms').replaceChildren();
+ for(const w of keys){const p=document.createElement('p');p.textContent=w.forms.join(' · ')+' — '+w.note;by('terms').append(p)}
+ if(!rows)return;
+ const out=by('matches');out.replaceChildren();let n=0;
+ for(const r of rows){const str=norm([r.variant_id,r.verbatim,r.reading,...r.witnesses].join(' '));if(!str.includes(a)&&!(b.checked&&keys.some(w=>r.concordance?.includes(w.id))))continue;
+ const p=document.createElement('p'),t=document.createElement('strong');t.textContent=r.variant_id+' · '+r.witnesses.join(', ')+' · ';p.append(t,document.createTextNode(r.verbatim||r.reading||'Unparsed'));out.append(p);n++}
+ by('count').textContent=n+' reading records · Emmerich 1896, Passio minor';
+}
+root.addEventListener('toggle',async()=>{if(!root.open)return;if(!rows){by('count').textContent='Loading readings…';try{const r=await fetch('data/variants.json');if(!r.ok)throw Error();rows=await r.json()}catch{by('count').textContent='Readings unavailable. Use the downloadable JSON below.'}}render()});
+q.oninput=b.onchange=render;
+})();
+</script></section>
+
 <section id="domus-david"><h2>Domus David · Bloodline, Anointing and the Transmission of Sacred Kingship</h2><p>The connected research dossier traces the canonical Abrahamic, Davidic and Benjaminite lines from Shinar through the Babylonian kings and Cyrus, and sacred kingship into Carolingian memory.</p><p><a href="domus-david.html">Explore Domus David</a> · <a href="domus-david.html#witnesses">Manuscript register</a> · <a href="domus-david.html#scans">Original-resolution images</a>.</p></section>
 <section id="patrimonium"><h2>Patrimonium · Land, Law and the Transmission of Authority</h2><p>A comparative documentary branch of Kiliani and Domus David: Merovingian–Carolingian transfers, Würzburg’s fiscal rights, papal revenue registers, cadastral evidence and modern APSA reporting.</p><p><a href="patrimonium.html">Explore Patrimonium</a> · <a href="patrimonium.html#register">Charter register</a> · <a href="patrimonium.html#sources">Sources and provenance</a> · <a href="patrimonium.html#testimonium-apostolicum">Apostolic corroboration · 1434, Würzburg and Vatican records</a>.</p></section><section id="kiliani-findings" data-tracks="12345678" aria-labelledby="findings-title" style="max-width:68rem;margin:2rem auto;padding:1.15rem;border:1px solid #b5c0b7;overflow-wrap:anywhere">
 <h2 id="findings-title">Research notes</h2>

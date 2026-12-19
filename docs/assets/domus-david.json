@@ -858,5 +858,2785 @@
     "Samsu-ditana"
   ],
   "early_chronology_note": "First Dynasty approx. nineteenth–sixteenth centuries BCE; Middle Chronology is conventional and alternative chronologies shift absolute dates. Genesis 14 names Amraphel king of Shinar, but no secure equivalence with Hammurabi. Later succession includes Kassite Babylon, Second Dynasty of Isin, successive regional dynasties and periods of Assyrian rule before Nabopolassar; no biblical date assigned to Abraham from the lists.",
-  "ancient_invariant": "Sumerian King List AN1923.444 transfers kingship between cities and records flood as narrative rupture. Genesis 10–11 moves from flood and differentiated ancestries to Babel and city-centered power. Compare the royal-city and succession relations, not identity of named people or floods."
+  "ancient_invariant": "Sumerian King List AN1923.444 transfers kingship between cities and records flood as narrative rupture. Genesis 10–11 moves from flood and differentiated ancestries to Babel and city-centered power. Compare the royal-city and succession relations, not identity of named people or floods.",
+  "de_memoria_sacra": {
+    "graph": {
+      "title": "De Memoria Sacra",
+      "graph_scope": "Read each arrow as an inquiry. Its class defines the evidence. Shared subjects alone cannot establish a chain of descent or copying.",
+      "nodes": {
+        "A": "Ancient Near Eastern kingship",
+        "B": "El, Elohim and divine authority",
+        "C": "Davidic succession",
+        "D": "Jewish reception and Kabbalah",
+        "E": "Christian scripture",
+        "F": "Islamic reception",
+        "G": "Hebrew–Latin transmission",
+        "H": "Carolingian sacred kingship",
+        "I": "Kilian and Würzburg",
+        "J": "Renaissance manuscript culture",
+        "K": "Liturgical and institutional memory",
+        "L": "Augsburg engraving",
+        "M": "Material and family memory"
+      },
+      "sources": {
+        "EL": {
+          "title": "Ugaritic El and biblical epithets",
+          "url": "https://thetorah.com/article/el-elohei-yisrael-an-el-epithet-that-passes-to-yhwh"
+        },
+        "GE": {
+          "title": "Genesis 14:18–22",
+          "url": "https://www.sefaria.org/Genesis.14.18"
+        },
+        "PS": {
+          "title": "Psalm 82",
+          "url": "https://www.sefaria.org/Psalms.82"
+        },
+        "PK": {
+          "title": "Psalm 72:1–4",
+          "url": "https://bible.usccb.org/bible/psalms/72"
+        },
+        "AV": {
+          "title": "Avot 1:1",
+          "url": "https://www.sefaria.org/Pirkei_Avot.1.1"
+        },
+        "ZO": {
+          "title": "Zohar III 103b–104a · Daniel Matt",
+          "url": "https://www.myjewishlearning.com/article/spiritual-guests-in-the-sukkah/"
+        },
+        "MT": {
+          "title": "Matthew 1:6",
+          "url": "https://bible.usccb.org/bible/matthew/1"
+        },
+        "AC": {
+          "title": "Acts 2:1–13, 25–36",
+          "url": "https://bible.usccb.org/bible/acts/2"
+        },
+        "ML": {
+          "title": "University of Iowa · Melekh",
+          "url": "https://bam.sites.uiowa.edu/RTL/melek"
+        },
+        "Q2": {
+          "title": "Qur’an 2:251",
+          "url": "https://quran.com/al-baqarah/251"
+        },
+        "Q38": {
+          "title": "Qur’an 38:26",
+          "url": "https://quran.com/sad/26"
+        },
+        "Q59": {
+          "title": "Qur’an 59:23",
+          "url": "https://quran.com/al-hashr/23"
+        },
+        "CA": {
+          "title": "Vatican Hebrew catalogue · 189–191",
+          "url": "https://www.nli.org.il/media/26037/vaticanhebmss.pdf#page=162"
+        },
+        "PI": {
+          "title": "Pico translation project",
+          "url": "https://www.pico-kabbalah.eu/first_page.html"
+        },
+        "BO": {
+          "title": "Boshoff · Charlemagne as David revisited",
+          "url": "https://www.scielo.org.za/scielo.php?pid=S2305-08532023000100025&script=sci_arttext"
+        },
+        "GO": {
+          "title": "Godescalc calendar · published report",
+          "url": "https://www.persee.fr/doc/ahess_0395-2649_1958_num_13_1_2725_t1_0188_0000_2"
+        },
+        "KI": {
+          "title": "Vat. lat. 8565 · p. 375",
+          "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382"
+        },
+        "KM": {
+          "title": "Würzburg · Neumünster",
+          "url": "https://personendatenbank.germania-sacra.de/files/books/NF%2026%20Wendehorst%20Stift%20Neum%C3%BCnster%20W%C3%BCrzburg.pdf#page=83"
+        },
+        "KO": {
+          "title": "Koch issue · bilingual contents, scan 295",
+          "url": "https://www.digitale-sammlungen.de/en/view/bsb11198795?page=295"
+        },
+        "KN": {
+          "title": "National Gallery of Art · 1758",
+          "url": "https://www.nga.gov/artworks/149506-picturae-chalcographicae-historiam-veteris-et-novi-testamenti"
+        },
+        "FA": {
+          "title": "Family dossier",
+          "url": "engravers.html#family-continuity"
+        },
+        "EM": {
+          "title": "Emmerich 1896 · p. 3, lemma 5",
+          "url": "data/variants.json"
+        },
+        "PL": {
+          "title": "DDP05 · deposited file",
+          "url": "assets/domus-david/kilian-bible-1758-title.jpg"
+        }
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "type": "comparative correspondence",
+          "claim": "Compare the divine council with the human court. A shared image leaves the route of borrowing open.",
+          "sources": [
+            "EL",
+            "PS"
+          ]
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "type": "comparative correspondence",
+          "claim": "Psalm 72 places the judicial duty of a king and his son under divine judgment. Compare Psalm 82’s demand to defend the poor.",
+          "sources": [
+            "PS",
+            "PK"
+          ]
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "type": "textual reception",
+          "claim": "The Sukkot guest tradition remembers David as king and associates him with Malkhut.",
+          "sources": [
+            "ZO"
+          ]
+        },
+        {
+          "from": "C",
+          "to": "E",
+          "type": "genealogical descent",
+          "claim": "Matthew names Solomon as David’s son. This edge records the relationship asserted in Matthew 1:6.",
+          "sources": [
+            "MT"
+          ]
+        },
+        {
+          "from": "C",
+          "to": "F",
+          "type": "textual reception",
+          "claim": "The Qur’an gives David kingship and wisdom and directs him to judge fairly.",
+          "sources": [
+            "Q2",
+            "Q38"
+          ]
+        },
+        {
+          "from": "D",
+          "to": "G",
+          "type": "documented transmission",
+          "claim": "Mithridates translated Jewish mystical works into Latin. The Hebrew exemplar of the anonymous commentary remains to be identified.",
+          "sources": [
+            "CA"
+          ]
+        },
+        {
+          "from": "E",
+          "to": "H",
+          "type": "textual reception",
+          "claim": "Papal and court writers applied Davidic imagery to Frankish rulers. The epithet alone supplies no ancestry.",
+          "sources": [
+            "BO"
+          ]
+        },
+        {
+          "from": "H",
+          "to": "I",
+          "type": "documented transmission",
+          "claim": "Scholarship reports Kilian’s feast in a royal calendar. Inspection of the entry’s hand remains open.",
+          "sources": [
+            "GO"
+          ]
+        },
+        {
+          "from": "G",
+          "to": "J",
+          "type": "documented transmission",
+          "claim": "Pico commissioned the Latin translations in 1486. Manuscripts survive at the Vatican.",
+          "sources": [
+            "PI",
+            "CA"
+          ]
+        },
+        {
+          "from": "I",
+          "to": "K",
+          "type": "documented transmission",
+          "claim": "Local liturgical observance extended from the vigil through the octave. Compare the manuscript transition to Burchard.",
+          "sources": [
+            "KM",
+            "KI"
+          ]
+        },
+        {
+          "from": "J",
+          "to": "L",
+          "type": "comparative correspondence",
+          "claim": "Compare translation into Latin with the use of Latin and German on a printed title. A direct path from Pico to Kilian remains unestablished.",
+          "sources": [
+            "PI",
+            "KN"
+          ]
+        },
+        {
+          "from": "K",
+          "to": "L",
+          "type": "comparative correspondence",
+          "claim": "A recurring feast and a printed scene can both present Pentecost. Their common subject permits comparison across media.",
+          "sources": [
+            "KM",
+            "AC",
+            "KO"
+          ]
+        },
+        {
+          "from": "L",
+          "to": "M",
+          "type": "documented transmission",
+          "claim": "A museum record identifies the engraver and the family archive preserves his work digitally. The pedigree has separate documentary sources.",
+          "sources": [
+            "KN",
+            "PL",
+            "FA"
+          ]
+        },
+        {
+          "from": "E",
+          "to": "L",
+          "type": "textual reception",
+          "claim": "The Augsburg contents identify Acts 2:1–4 as the subject of New Testament entry 45.",
+          "sources": [
+            "AC",
+            "KO"
+          ]
+        },
+        {
+          "from": "B",
+          "to": "L",
+          "type": "textual reception",
+          "claim": "Old Testament entry 7 selects Genesis 14:17–22, the episode of Melchizedek, under the heading of Abraham’s refusal of spoils.",
+          "sources": [
+            "GE",
+            "KO"
+          ]
+        }
+      ],
+      "fields": {
+        "N": "name",
+        "L": "language",
+        "T": "time",
+        "R": "ritual or relationship",
+        "A": "authority",
+        "M": "material medium",
+        "P": "provenance"
+      },
+      "witnesses": [
+        {
+          "N": "Kilianus / Kylianus",
+          "L": "Latin",
+          "T": "1896 edition",
+          "R": "orthographic variant",
+          "A": "Emmerich p. 3",
+          "M": "printed apparatus",
+          "P": "EM"
+        },
+        {
+          "N": "David / Dāwūd",
+          "L": "Hebrew and Arabic",
+          "T": "textual comparison",
+          "R": "king and judge",
+          "A": "Qur’an 38:26",
+          "M": "scriptural text",
+          "P": "Q38"
+        },
+        {
+          "N": "Melekh / malik",
+          "L": "Hebrew and Arabic",
+          "T": "lexical comparison",
+          "R": "royal title",
+          "A": "Psalm 72 and Qur’an 59:23",
+          "M": "scriptural text",
+          "P": "ML PK Q59"
+        },
+        {
+          "N": "Malkhut",
+          "L": "Hebrew and Latin",
+          "T": "1486 commission",
+          "R": "translation question",
+          "A": "Mithridates",
+          "M": "Vat. ebr. 191, ff. 29r–34v",
+          "P": "CA PI"
+        },
+        {
+          "N": "Kilian",
+          "L": "Latin",
+          "T": "1583-07-08 Julian",
+          "R": "annual memorial",
+          "A": "Würzburg clergy",
+          "M": "calendar model",
+          "P": "KM GO"
+        },
+        {
+          "N": "Abraham",
+          "L": "Latin and German",
+          "T": "Koch issue",
+          "R": "Genesis 14:17–22",
+          "A": "OT 7",
+          "M": "printed index",
+          "P": "KO GE"
+        },
+        {
+          "N": "Philipp Andreas Kilian",
+          "L": "Latin and German",
+          "T": "1758",
+          "R": "title attribution",
+          "A": "National Gallery of Art",
+          "M": "engraving and JPEG",
+          "P": "KN PL"
+        }
+      ],
+      "tests": [
+        {
+          "transformation": "Kilianus → Kylianus",
+          "invariant": "Textual locus",
+          "status": "computed",
+          "finding": "PMK-3-5-11 and PMK-3-5-12 share page 3, lemma 5. The common referent is an editorial inference.",
+          "sources": [
+            "EM"
+          ]
+        },
+        {
+          "transformation": "David → Dāwūd",
+          "invariant": "Scriptural person",
+          "status": "textual alignment",
+          "finding": "Kingship and the defeat of Goliath identify the figure across traditions.",
+          "sources": [
+            "Q2",
+            "MT"
+          ]
+        },
+        {
+          "transformation": "Melekh → malik",
+          "invariant": "Royal vocabulary",
+          "status": "lexical alignment",
+          "finding": "Both retain m–l–k and a royal sense. The ruler can be human or divine.",
+          "sources": [
+            "ML",
+            "PK",
+            "Q59"
+          ]
+        },
+        {
+          "transformation": "Hebrew → Latin",
+          "invariant": "Meaning of malkhut",
+          "status": "open",
+          "finding": "Test regnum against the identified Hebrew source once it has been located.",
+          "sources": [
+            "CA"
+          ]
+        },
+        {
+          "transformation": "Julian → Gregorian",
+          "invariant": "Same civil day",
+          "status": "computed",
+          "finding": "8 July 1583 Julian and 18 July Gregorian have the same noon Julian day number 2299437.",
+          "sources": [
+            "KM"
+          ]
+        },
+        {
+          "transformation": "Manuscript → engraving",
+          "invariant": "Scriptural episode",
+          "status": "partial",
+          "finding": "The Augsburg OT 7 entry names Genesis 14:17–22. No exemplar-to-plate descent follows from that match.",
+          "sources": [
+            "KO",
+            "GE"
+          ]
+        },
+        {
+          "transformation": "Engraving → digital facsimile",
+          "invariant": "Deposited digital image",
+          "status": "computed",
+          "finding": "DDP05 matches its recorded SHA-256. This checks the digital bytes. Assess line work and colour separately against the impression.",
+          "sources": [
+            "KN",
+            "PL"
+          ],
+          "sha256": "bdb475abd8bcbf4deafa2bb939d0b68328cd02ffdb67b5c7500a408101f2baa2"
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "id": "kilian",
+        "forms": [
+          "Kilian",
+          "Kilianus",
+          "Kylianus",
+          "Killena",
+          "Kyllena",
+          "Cilianus",
+          "Kiliano"
+        ],
+        "note": "Name forms to compare at the same lemma."
+      },
+      {
+        "id": "wurzburg",
+        "forms": [
+          "Würzburg",
+          "Wirziburg",
+          "Wirciburg",
+          "Wirziburgensis",
+          "Wirciburch",
+          "uuirziburg"
+        ],
+        "note": "Place names and adjectives."
+      },
+      {
+        "id": "david",
+        "forms": [
+          "David",
+          "Dauid",
+          "דוד",
+          "داود",
+          "Dāwūd",
+          "Δαυίδ"
+        ],
+        "note": "David in Jewish, Christian and Islamic texts."
+      },
+      {
+        "id": "king",
+        "forms": [
+          "מלך",
+          "melech",
+          "melekh",
+          "ملك",
+          "malik",
+          "rex",
+          "βασιλεύς"
+        ],
+        "note": "Royal title. Compare Semitic cognates and translated terms."
+      },
+      {
+        "id": "realm",
+        "forms": [
+          "מלכות",
+          "malkhut",
+          "malkuth",
+          "mulk",
+          "regnum",
+          "βασιλεία"
+        ],
+        "note": "Kingship or realm. Check each context for the intended sense."
+      },
+      {
+        "id": "god",
+        "forms": [
+          "El",
+          "Elyon",
+          "Elohim",
+          "אל",
+          "אלהים",
+          "إله",
+          "الله",
+          "Allāh",
+          "θεός",
+          "Deus"
+        ],
+        "note": "Divine designations. Translation, number and reference vary by passage."
+      },
+      {
+        "id": "pentecost",
+        "forms": [
+          "Pentecost",
+          "Pentecostes",
+          "Πεντηκοστή",
+          "Shavuot",
+          "שבועות"
+        ],
+        "note": "Feast of Weeks and Christian reception in Acts 2."
+      },
+      {
+        "id": "sef-Keter",
+        "forms": [
+          "כתר",
+          "Keter",
+          "corona",
+          "Crown"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Chokhmah",
+        "forms": [
+          "חכמה",
+          "Chokhmah",
+          "sapientia",
+          "Wisdom"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Binah",
+        "forms": [
+          "בינה",
+          "Binah",
+          "intelligentia",
+          "Understanding"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Chesed",
+        "forms": [
+          "חסד",
+          "Chesed",
+          "misericordia",
+          "Lovingkindness"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Gevurah",
+        "forms": [
+          "גבורה",
+          "Gevurah",
+          "fortitudo",
+          "Strength"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Tiferet",
+        "forms": [
+          "תפארת",
+          "Tiferet",
+          "pulchritudo",
+          "Beauty"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Netzach",
+        "forms": [
+          "נצח",
+          "Netzach",
+          "victoria",
+          "Victory"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Hod",
+        "forms": [
+          "הוד",
+          "Hod",
+          "gloria",
+          "Splendour"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Yesod",
+        "forms": [
+          "יסוד",
+          "Yesod",
+          "fundamentum",
+          "Foundation"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      },
+      {
+        "id": "sef-Malkhut",
+        "forms": [
+          "מלכות",
+          "Malkhut",
+          "regnum",
+          "Kingdom"
+        ],
+        "note": "Sefirot · Latin search term. See the image readings for attestation."
+      }
+    ],
+    "translation": {
+      "shelfmark": "Biblioteca Apostolica Vaticana, Vat. ebr. 191",
+      "scope": "ff. 29r–34v, selected image observations. Coordinates in native pixels from upper left. No surviving Hebrew leaf has been aligned to this passage.",
+      "terms": [
+        {
+          "hebrew": "כתר",
+          "transliteration": "Keter",
+          "latin_search": "corona",
+          "english": "Crown"
+        },
+        {
+          "hebrew": "חכמה",
+          "transliteration": "Chokhmah",
+          "latin_search": "sapientia",
+          "english": "Wisdom"
+        },
+        {
+          "hebrew": "בינה",
+          "transliteration": "Binah",
+          "latin_search": "intelligentia",
+          "english": "Understanding"
+        },
+        {
+          "hebrew": "חסד",
+          "transliteration": "Chesed",
+          "latin_search": "misericordia",
+          "english": "Lovingkindness"
+        },
+        {
+          "hebrew": "גבורה",
+          "transliteration": "Gevurah",
+          "latin_search": "fortitudo",
+          "english": "Strength"
+        },
+        {
+          "hebrew": "תפארת",
+          "transliteration": "Tiferet",
+          "latin_search": "pulchritudo",
+          "english": "Beauty"
+        },
+        {
+          "hebrew": "נצח",
+          "transliteration": "Netzach",
+          "latin_search": "victoria",
+          "english": "Victory"
+        },
+        {
+          "hebrew": "הוד",
+          "transliteration": "Hod",
+          "latin_search": "gloria",
+          "english": "Splendour"
+        },
+        {
+          "hebrew": "יסוד",
+          "transliteration": "Yesod",
+          "latin_search": "fundamentum",
+          "english": "Foundation"
+        },
+        {
+          "hebrew": "מלכות",
+          "transliteration": "Malkhut",
+          "latin_search": "regnum",
+          "english": "Kingdom"
+        }
+      ],
+      "term_status": "Editorial search equivalents only. Unaligned.",
+      "zones": [
+        {
+          "scan": "Vat.ebr.191_0031.jpg",
+          "folio": "29r",
+          "xywh": [
+            835,
+            467,
+            680,
+            158
+          ],
+          "feature": "Opening and margin",
+          "comment": "After <i>finis</i>, a fresh opening incorporates a line of numerals and a separate calculation at right. The Vatican catalogue places an anonymous commentary on the ten sefirot here.",
+          "sha256": "9c797c223c7b6d357336689aa69c332fa9800e35962aaa04ec77ddc2375f5403",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ebr.191/0031"
+        },
+        {
+          "scan": "Vat.ebr.191_0032.jpg",
+          "folio": "29v",
+          "xywh": [
+            24,
+            303,
+            131,
+            129
+          ],
+          "feature": "Names at left",
+          "comment": "Provisional normalized readings are Abram, Isaac, Iacob and Dauid. The adjacent figures appear to read 4, 5, 6 and 7. The second figure is uncertain. The annotator and date remain unidentified.",
+          "sha256": "9518ae3f51e908e620a146ed263680a3c4cca185448f47aef5991dc7e1dc96ce",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ebr.191/0032"
+        },
+        {
+          "scan": "Vat.ebr.191_0033.jpg",
+          "folio": "31r",
+          "xywh": [
+            806,
+            279,
+            665,
+            294
+          ],
+          "feature": "Letter and number sequences",
+          "comment": "Rows of numbers precede a new heading. Preserve the line order and distinguish the left-hand labels from the numerical text before attempting an interpretation.",
+          "sha256": "c3b0a40ac66dafa8b941f38b307141ac187d4d263613488e95ac5b4877fac14f",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ebr.191/0033"
+        },
+        {
+          "scan": "Vat.ebr.191_0036.jpg",
+          "folio": "34r",
+          "xywh": [
+            835,
+            130,
+            640,
+            160
+          ],
+          "feature": "A possible royal phrase",
+          "comment": "The second line appears to read <i>coronam regni</i>, “the crown of the kingdom.” These are inflected Latin forms. Identifying them with two individual sefirot requires the matching Hebrew text.",
+          "sha256": "f043c8c8b3a357fe14564ef5babaaeaaad89fc5511c9f9b862ef28765f66bd45",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ebr.191/0036"
+        },
+        {
+          "scan": "Vat.ebr.191_0037.jpg",
+          "folio": "34v",
+          "xywh": [
+            160,
+            718,
+            610,
+            133
+          ],
+          "feature": "Closing formula",
+          "comment": "The left page ends in a large <i>finis</i> and a further flourish of writing. The facing recto, numbered 35, is blank apart from the foliation and reproduction marks.",
+          "sha256": "ba90c41bf36f0aa595c8b5b5a575828c777e313890df87153b024a08b92601c6",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ebr.191/0037"
+        }
+      ],
+      "comparisons": [
+        {
+          "text": "Zohar III 103b, Emor 43 §276",
+          "observation": "Soncino 1933 retains David and leaves the Aramaic royal title implicit."
+        },
+        {
+          "text": "Zohar III 104a, Emor 43 §279",
+          "observation": "Soncino gives King David explicitly."
+        }
+      ],
+      "classification": "Comparison of reception. Direct dependence of the Latin manuscript on these Zohar passages has not been established.",
+      "sources": {
+        "catalogue": "https://www.nli.org.il/media/26037/vaticanhebmss.pdf#page=162",
+        "commission": "https://www.pico-kabbalah.eu/first_page.html",
+        "Emor_276": "https://www.sefaria.org/Zohar%2C_Emor.43.276",
+        "Emor_279": "https://www.sefaria.org/Zohar%2C_Emor.43.279",
+        "commentary": "https://www.myjewishlearning.com/article/spiritual-guests-in-the-sukkah/",
+        "chronicles": "https://www.sefaria.org/I_Chronicles.29.11",
+        "yetzirah": "https://www.sefaria.org/Sefer_Yetzirah.1",
+        "Murano2020": "https://www.academia.edu/48944161/La_collezione_arabo_ebraica_di_Giovanni_Pico_della_Mirandola_in_Materia_giudaica_25_2020_291_301"
+      },
+      "inventory_reconstruction": {
+        "source": "Murano 2020, pp. 296–298",
+        "historical_identifiers": [
+          "Pico 364_8",
+          "Grimani Hebr. 35"
+        ],
+        "opening": "Vat. ebr. 191 f. 29r line 13",
+        "related": "Vat. ebr. 190 ff. 165r–173v",
+        "status": "Inventory reconstruction. Surviving Hebrew text not collated."
+      }
+    },
+    "babylon": {
+      "title": "Who gives a year its name?",
+      "date": "2026-12-19",
+      "links": [
+        "https://oracc.museum.upenn.edu/saao/knpp/downloads/robson_time.pdf#page=14",
+        "dynastic-memory.html#sacred-calendar",
+        "https://www.caeno.org/pdf/F002B_Diary%20Full%20Photo.pdf",
+        "https://www.caeno.org/pdf/F019_Translation.pdf",
+        "https://www.britishmuseum.org/collection/object/W_1880-0617-496",
+        "https://commons.wikimedia.org/wiki/File:Astronomical_Diary_331_330_BC_BM_36761.jpg",
+        "https://www.britishmuseum.org/collection/object/W_1881-0706-403",
+        "https://www.britishmuseum.org/sites/default/files/2023-04/Luxury_and_power_large_print_guide.pdf#page=79",
+        "https://commons.wikimedia.org/wiki/File:Astronomical_diary_141_BC_from_Babylon.jpg",
+        "domus-david.html#sacred-memory",
+        "https://digi.vatlib.it/view/MSS_Vat.gr.1209/1239",
+        "https://digi.vatlib.it/view/MSS_Vat.ar.13/0005",
+        "https://arca.irht.cnrs.fr/ark:/63955/md46qz20wg60",
+        "https://digi.vatlib.it/view/MSS_Vat.ar.14/0005",
+        "vatican.html#sacred-reader"
+      ],
+      "acquisitions": [
+        {
+          "file": "Vat.ar.13_0005.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0005_fa_0001r.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0005",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0005",
+          "folio": "1r",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 1r",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "5b534d5d6942a31168af240e4b3856e3cffcddb8bcaf652ef6a493dce287f08d",
+          "bytes": 626604,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0006.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0006_fa_0001v.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0006",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0006",
+          "folio": "1v",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 1v",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "4d247fa2aeed49a75cfa6c49d2a8414f80bda337712d628de677f36b2aacc89b",
+          "bytes": 780023,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0007.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0007_fa_0002r.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0007",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0007",
+          "folio": "2r",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 2r",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "33395076ccc479555d91ff52710bd025d93d11cfa2aedbdec710fa25b7a7b2b8",
+          "bytes": 775658,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0008.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0008_fa_0002v.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0008",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0008",
+          "folio": "2v",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 2v",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "454a472419162c81d960088691c17b10069f1d1fe9623051edaeca7552bbf457",
+          "bytes": 651060,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0009.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0009_fa_0003r.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0009",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0009",
+          "folio": "3r",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 3r",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "4dca9808613d82fb20075857b25d80fb74bca06f23165aa85d66768bf7af961e",
+          "bytes": 667004,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0010.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0010_fa_0003v.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0010",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0010",
+          "folio": "3v",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 3v",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "88ba8c647c881ddce1ceae222fb05eb683fbc094d4f18e79b94ded8dc281786e",
+          "bytes": 759877,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0095.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0095_fa_0046r.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0095",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0095",
+          "folio": "46r",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 46r",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "8b9c3b817e18fd32e979749172ffcb1663f819c4130e51c1885e6e6b196731b1",
+          "bytes": 646251,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0096.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0096_fa_0046v.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0096",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0096",
+          "folio": "46v",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 46v",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "14305c3ed275bb5192e7db7104e2ecddbf10c0441c83676b37c3b0fa7350083b",
+          "bytes": 667599,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0133.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0133_fa_0065r.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0133",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0133",
+          "folio": "65r",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 65r",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "6969fdbdf4ed7847ed7c26a1a6cdf99b18e318ff3c6a2c87567c5e715509530a",
+          "bytes": 627030,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.13_0134.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.13/Vat.ar.13_0134_fa_0065v.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.13/0134",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.13/canvas/p0134",
+          "folio": "65v",
+          "shelfmark": "Vat.ar.13",
+          "title": "Vat.ar.13 · f. 65v",
+          "width": 1737,
+          "height": 2647,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "e1435c885c9edf86b0cfe8f41f58da5ae70463dc0e7498a1e65ac7563ebd7969",
+          "bytes": 676402,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.14_0005.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.14/Vat.ar.14_0005_fa_0001r.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.14/0005",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.14/canvas/p0005",
+          "folio": "1r",
+          "shelfmark": "Vat.ar.14",
+          "title": "Vat.ar.14 · f. 1r",
+          "width": 1570,
+          "height": 2302,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "ed5a655dedb2a4851cda515fb6392117d3066493d44b709a0b32dae4a52a4dbf",
+          "bytes": 614751,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.14_0006.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.14/Vat.ar.14_0006_fa_0001v.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.14/0006",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.14/canvas/p0006",
+          "folio": "1v",
+          "shelfmark": "Vat.ar.14",
+          "title": "Vat.ar.14 · f. 1v",
+          "width": 1570,
+          "height": 2302,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "1559d25cc4539e17f71422e5cbc97d7dc5defdf98fa4f3b1d7db27fe1a3eb8fc",
+          "bytes": 619376,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.14_0007.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.14/Vat.ar.14_0007_fa_0002r.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.14/0007",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.14/canvas/p0007",
+          "folio": "2r",
+          "shelfmark": "Vat.ar.14",
+          "title": "Vat.ar.14 · f. 2r",
+          "width": 1570,
+          "height": 2302,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "9e80dbfbd079f10e5c66f174581de25f12e2b703ffe8786545b2619ad5ba0cb0",
+          "bytes": 594904,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "Vat.ar.14_0008.jpg",
+          "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ar.14/Vat.ar.14_0008_fa_0002v.jp2/full/full/0/default.jpg",
+          "viewer": "https://digi.vatlib.it/view/MSS_Vat.ar.14/0008",
+          "canvas": "https://digi.vatlib.it/iiif/MSS_Vat.ar.14/canvas/p0008",
+          "folio": "2v",
+          "shelfmark": "Vat.ar.14",
+          "title": "Vat.ar.14 · f. 2v",
+          "width": 1570,
+          "height": 2302,
+          "rights": "Biblioteca Apostolica Vaticana. Private study. Retain institutional marks.",
+          "credit": "Biblioteca Apostolica Vaticana",
+          "group": "Arabic Christian manuscripts",
+          "sha256": "e7605f198e2c0ffbbf2db4bed259f2da804edf9d03c47ffd754db89e5450585b",
+          "bytes": 628348,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "BM36761.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Astronomical_Diary_331_330_BC_BM_36761.jpg",
+          "viewer": "https://commons.wikimedia.org/wiki/File:Astronomical_Diary_331_330_BC_BM_36761.jpg",
+          "group": "Babylonian diaries",
+          "title": "BM 36761 · Gaugamela and entry into Babylon",
+          "rights": "CC BY-SA 4.0",
+          "credit": "Zunkir",
+          "width": 2371,
+          "height": 2493,
+          "sha256": "417edb4fe14dbbbcd90223c3a7ad017c602150bd5a1b8404c11b55fad1346ffc",
+          "bytes": 1239049,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "BM45962.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Babylonian_astronomical_diary_recording_the_death_of_Alexander_the_Great_(British_Museum).jpg",
+          "viewer": "https://commons.wikimedia.org/wiki/File:Babylonian_astronomical_diary_recording_the_death_of_Alexander_the_Great_(British_Museum).jpg",
+          "group": "Babylonian diaries",
+          "title": "BM 45962 · Death of Alexander",
+          "rights": "Public domain, released by the photographer",
+          "credit": "Shaunnol",
+          "width": 2272,
+          "height": 1704,
+          "sha256": "c17debfb0e35df54731fc6376e4fc11216b53daeb1ad16842a3055ce856931ad",
+          "bytes": 1095100,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "BM45703.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Astronomical_diary_141_BC_from_Babylon.jpg",
+          "viewer": "https://commons.wikimedia.org/wiki/File:Astronomical_diary_141_BC_from_Babylon.jpg",
+          "group": "Babylonian diaries",
+          "title": "BM 45703 · Parthian conquest, joined fragments 45703, 45741 and 45748",
+          "rights": "CC BY-SA 4.0",
+          "credit": "Zunkir",
+          "width": 4983,
+          "height": 2685,
+          "sha256": "57ecd583d7df6aeb472ddecf1a4e51fbf3c6b57a5689acad2342b772e4144f01",
+          "bytes": 2271847,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "VAT4956.pdf",
+          "source": "https://www.caeno.org/pdf/F002B_Diary%20Full%20Photo.pdf",
+          "viewer": "https://www.caeno.org/pdf/F002B_Diary%20Full%20Photo.pdf",
+          "group": "Babylonian diaries",
+          "title": "VAT 4956 · photographic plate",
+          "rights": "Private study. No publication permission inferred.",
+          "credit": "CAENO",
+          "sha256": "b5a5581a4a093c0db6bfac55d2d640615506a8470e0b928fd4ebafe27e5bdf62",
+          "bytes": 317805,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        },
+        {
+          "file": "VAT4956-translation.pdf",
+          "source": "https://www.caeno.org/pdf/F019_Translation.pdf",
+          "viewer": "https://www.caeno.org/pdf/F019_Translation.pdf",
+          "group": "Babylonian diaries",
+          "title": "VAT 4956 · translation after Sachs and Hunger",
+          "rights": "Private study. No publication permission inferred.",
+          "credit": "CAENO",
+          "sha256": "4a99dfa0b611fc2ba6a5062056fa43702ef4be0c52e4b548f37d9deac1ac215a",
+          "bytes": 21677,
+          "inspected": "2026-12-19",
+          "changes": "Unmodified file"
+        }
+      ],
+      "study": [
+        {
+          "id": "SM-B01",
+          "type": "ritual question",
+          "date": "Mari-larim, Nisannu 23 (668 BCE)",
+          "source": "Robson p. 70 citing Starr 1990 p. 262",
+          "subject": "Ashurbanipal",
+          "recipient": "Shamash",
+          "proposed": "Shamash-shumu-ukin takes the hand of Marduk",
+          "limit": "Proposed rite. Performance requires independent evidence."
+        },
+        {
+          "id": "SM-B02",
+          "type": "regnal year and observation",
+          "source": "VAT 4956, obverse 1–2 and apparatus",
+          "date": "Nebuchadnezzar II, year 37, month I, day 1",
+          "observation": "Moon visible behind the Bull of Heaven",
+          "limit": "Opening restored in the edition. Keep astronomical reconstruction distinct."
+        },
+        {
+          "id": "SM-B03",
+          "type": "title resolved by chronology",
+          "source": "BM 45962",
+          "literal": "king",
+          "identification": "Alexander the Great",
+          "date": "323 BCE"
+        },
+        {
+          "id": "SM-B04",
+          "type": "joined object",
+          "source": [
+            "BM 45703",
+            "BM 45741",
+            "BM 45748"
+          ],
+          "witness_count": 1
+        },
+        {
+          "id": "SM-B05",
+          "type": "textual alignment",
+          "passage": "Matthew 1:1",
+          "invariant": [
+            "Jesus",
+            "David",
+            "Abraham"
+          ],
+          "limit": "Same textual sequence. Direct manuscript descent untested.",
+          "regions": [
+            {
+              "file": "DD01_p1239.jpg",
+              "locus": "Vat. gr. 1209, p. 1235",
+              "xywh": [
+                190,
+                360,
+                660,
+                300
+              ],
+              "normalized": "υἱοῦ Δαυίδ"
+            },
+            {
+              "file": "Vat.ar.13_0005.jpg",
+              "locus": "Vat. ar. 13, f. 1r",
+              "xywh": [
+                210,
+                650,
+                1290,
+                260
+              ],
+              "normalized": "ابن داود"
+            }
+          ]
+        }
+      ]
+    },
+    "engravings": {
+      "witness": "Augsburg, Staats- und Stadtbibliothek, 2 Kst 220",
+      "urn": "urn:nbn:de:bvb:12-bsb11198795-8",
+      "source": "https://www.digitale-sammlungen.de/en/view/bsb11198795?page=291",
+      "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11198795/manifest",
+      "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+      "publication": "Augsburg. Issue with a Johann Philipp Koch index. Preface dated 29 December 1770. The catalogue suggests 1758 or 1750 for the work. Plate dates require separate evidence.",
+      "other_copy": "National Gallery of Art, Washington, 2009.80.1, dated 1758, associated with Johann Michael Wagner. Only the title sheet is held here as DDP05.",
+      "other_source": "https://www.nga.gov/artworks/149506-picturae-chalcographicae-historiam-veteris-et-novi-testamenti",
+      "description": "Numbering follows the two-part index. English titles summarize index entries. Passage references preserve apparent printed discrepancies. Models are credited in the alphabetical list on scans 301–302, which contains duplicate and unmatched numbers. A series attribution is distinct from a signed plate. Image numbers refer to the Augsburg digitization.",
+      "series_credit": "Philipp Andreas Kilian",
+      "plates": [
+        {
+          "id": "OT1",
+          "subject": "Title of Scripture through the prophets",
+          "index_passage": null,
+          "model": "Johann Gottfried Eichler the Younger",
+          "index_scan": 295,
+          "scans": [
+            7
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT2",
+          "subject": "Main title of the Old and New Testaments",
+          "index_passage": null,
+          "model": "Bernard Picart",
+          "index_scan": 295,
+          "scans": [
+            5
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT3",
+          "subject": "Paradise as the glorious work of God",
+          "index_passage": "Gen 1:20,25",
+          "model": "Unassigned in model index",
+          "index_scan": 295,
+          "scans": [
+            9
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT4",
+          "subject": "The first parents’ wrongful desire",
+          "index_passage": "Gen 3:6",
+          "model": "Pompeo Girolamo Batoni",
+          "index_scan": 295,
+          "scans": [
+            11
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT5",
+          "subject": "Cain flees from God after killing his brother",
+          "index_passage": "Gen 4:3–16",
+          "model": "Benedetto Luti / Jean-François de Troy (duplicate 5 as printed)",
+          "index_scan": 295,
+          "scans": [
+            13
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT6",
+          "subject": "The world destroyed by the Flood",
+          "index_passage": "Gen 7:11,12",
+          "model": "Adam Elsheimer",
+          "index_scan": 295,
+          "scans": [
+            15
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT7",
+          "subject": "Abraham refuses the spoils",
+          "index_passage": "Gen 14:17–22",
+          "model": "Jacob Jordaens",
+          "index_scan": 295,
+          "scans": [
+            17
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "Qui iurat proximo suo, et non decipit (normalized excerpt, Psalm XIV)"
+        },
+        {
+          "id": "OT8",
+          "subject": "Abraham receives the angels",
+          "index_passage": "Gen 18:1",
+          "model": "Johann Holzer",
+          "index_scan": 295,
+          "scans": [
+            19,
+            21
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT9",
+          "subject": "Lot’s hospitality",
+          "index_passage": "Gen 19:1–4",
+          "model": "Unassigned in model index",
+          "index_scan": 295,
+          "scans": [
+            23
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT10",
+          "subject": "Lot and his daughters",
+          "index_passage": "Gen 19:30",
+          "model": "Domenichino",
+          "index_scan": 295,
+          "scans": [
+            25
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT11",
+          "subject": "Hagar and Ishmael expelled",
+          "index_passage": "Gen 21:9–14",
+          "model": "G. Zuchi",
+          "index_scan": 295,
+          "scans": [
+            27
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT12",
+          "subject": "The sacrifice of Isaac",
+          "index_passage": "Gen 22:9",
+          "model": "Giovanni Battista Piazzetta",
+          "index_scan": 295,
+          "scans": [
+            29
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT13",
+          "subject": "Abraham’s servant seeks a wife for Isaac",
+          "index_passage": "Gen 24:17",
+          "model": "Paolo Veronese",
+          "index_scan": 295,
+          "scans": [
+            31
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT14",
+          "subject": "Jacob receives his father’s blessing",
+          "index_passage": "Gen 27:26",
+          "model": "François Boucher",
+          "index_scan": 295,
+          "scans": [
+            33
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT15",
+          "subject": "Jacob’s guardian angels",
+          "index_passage": "Gen 28:11,12",
+          "model": "Louis Dorigny",
+          "index_scan": 295,
+          "scans": [
+            35
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT16",
+          "subject": "Rebecca meets Jacob for the first time (as printed)",
+          "index_passage": "Gen 29:12",
+          "model": "Carlo Maratti",
+          "index_scan": 295,
+          "scans": [
+            37
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT17",
+          "subject": "Jacob rebukes Laban",
+          "index_passage": "Gen 31:36",
+          "model": "Sebastiano Ricci",
+          "index_scan": 295,
+          "scans": [
+            39,
+            41
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT18",
+          "subject": "Jacob reconciled with Esau",
+          "index_passage": "Gen 33:4–7",
+          "model": "Peter Paul Rubens",
+          "index_scan": 295,
+          "scans": [
+            43
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT19",
+          "subject": "Joseph sold by his brothers",
+          "index_passage": "Gen 37:28",
+          "model": "G. Zuchi",
+          "index_scan": 295,
+          "scans": [
+            45
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT20",
+          "subject": "Joseph’s chastity triumphs",
+          "index_passage": "Gen 39:7,12",
+          "model": "Carlo Cignani",
+          "index_scan": 295,
+          "scans": [
+            47
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT21",
+          "subject": "Joseph reveals himself to his brothers",
+          "index_passage": "Gen 45:1–5",
+          "model": "Gérard de Lairesse",
+          "index_scan": 296,
+          "scans": [
+            49
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT22",
+          "subject": "Moses drawn from the water",
+          "index_passage": "Exod 2:4–6",
+          "model": "Unassigned in model index",
+          "index_scan": 296,
+          "scans": [
+            51
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT23",
+          "subject": "Moses rescues Jethro’s daughters",
+          "index_passage": "Exod 2:16–17",
+          "model": "Charles Le Brun",
+          "index_scan": 296,
+          "scans": [
+            53,
+            55
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT24",
+          "subject": "Moses marries Zipporah",
+          "index_passage": "Exod 2:21–22",
+          "model": "Charles Le Brun",
+          "index_scan": 296,
+          "scans": [
+            57
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT25",
+          "subject": "An angel appears to Moses in the burning bush",
+          "index_passage": "Exod 3:1–5",
+          "model": "G. Zuchi",
+          "index_scan": 296,
+          "scans": [
+            59
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT26",
+          "subject": "The Israelites eat the Passover",
+          "index_passage": "Exod 12:3–28",
+          "model": "Gerard Hoet",
+          "index_scan": 296,
+          "scans": [
+            61
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT27",
+          "subject": "Bread from heaven in the wilderness",
+          "index_passage": "Exod 16:14",
+          "model": "Antonio Bellucci",
+          "index_scan": 296,
+          "scans": [
+            63
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT28",
+          "subject": "Moses strikes water from the rock",
+          "index_passage": "Exod 17:5,6",
+          "model": "Nicolas Poussin",
+          "index_scan": 296,
+          "scans": [
+            65
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT29",
+          "subject": "The Law given in fire",
+          "index_passage": "Exod 19:16",
+          "model": "Jan Luyken",
+          "index_scan": 296,
+          "scans": [
+            67
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT30",
+          "subject": "The mercy seat above the Ark of the Covenant",
+          "index_passage": "Exod 25:10",
+          "model": "Johann Justin Preissler",
+          "index_scan": 296,
+          "scans": [
+            69
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT31",
+          "subject": "The Tabernacle in the wilderness",
+          "index_passage": "Exod 26–27",
+          "model": "David Reich",
+          "index_scan": 296,
+          "scans": [
+            71
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT32",
+          "subject": "The high priest in the sanctuary",
+          "index_passage": "Exod 40:22",
+          "model": "Johann Gottfried Eichler the Younger",
+          "index_scan": 296,
+          "scans": [
+            73
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT33",
+          "subject": "The bronze serpent raised in the wilderness",
+          "index_passage": "Num 21:6–9",
+          "model": "Charles Le Brun",
+          "index_scan": 296,
+          "scans": [
+            75
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT34",
+          "subject": "Joshua commands the sun and moon",
+          "index_passage": "Josh 10:12–14",
+          "model": "François Lemoyne",
+          "index_scan": 296,
+          "scans": [
+            77,
+            79
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT35",
+          "subject": "Jael kills Sisera",
+          "index_passage": "Judg 4:21",
+          "model": "François Lemoyne",
+          "index_scan": 296,
+          "scans": [
+            81
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT36",
+          "subject": "Delilah overcomes Samson by deceit",
+          "index_passage": "Judg 16:18",
+          "model": "Anthony van Dyck",
+          "index_scan": 296,
+          "scans": [
+            83,
+            85
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT37",
+          "subject": "David’s harp drives the evil spirit from Saul",
+          "index_passage": "1 Sam 16:22",
+          "model": "Carle Vanloo",
+          "index_scan": 296,
+          "scans": [
+            87
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "Resistite diabolo, et fugiet a vobis (normalized excerpt, James 4)."
+        },
+        {
+          "id": "OT38",
+          "subject": "David defeats the giant",
+          "index_passage": "1 Sam 17:49,50",
+          "model": "Antonio Balestra",
+          "index_scan": 296,
+          "scans": [
+            89
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT39",
+          "subject": "David’s triumph after defeating Goliath",
+          "index_passage": "1 Sam 17:53–57",
+          "model": "Jean-François de Troy",
+          "index_scan": 296,
+          "scans": [
+            91,
+            93
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT40",
+          "subject": "Saul summons Samuel’s ghost",
+          "index_passage": "1 Sam 28:14–15",
+          "model": "Unassigned in model index",
+          "index_scan": 296,
+          "scans": [
+            95
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT41",
+          "subject": "Saul takes his life",
+          "index_passage": "1 Sam 31:4,5",
+          "model": "Abraham Bloemaert",
+          "index_scan": 296,
+          "scans": [
+            97,
+            99
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT42",
+          "subject": "David dances before the Ark",
+          "index_passage": "2 Sam 6:14,15",
+          "model": "Domenichino",
+          "index_scan": 296,
+          "scans": [
+            101
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "David rex ante arcam foederis tripudians (normalized heading)."
+        },
+        {
+          "id": "OT43",
+          "subject": "Amnon’s incest punished by death",
+          "index_passage": "2 Sam 13:28",
+          "model": "Jean-François de Troy",
+          "index_scan": 297,
+          "scans": [
+            103
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT44",
+          "subject": "Solomon crowned king",
+          "index_passage": "1 Kgs 1:39,40",
+          "model": "Gérard de Lairesse",
+          "index_scan": 297,
+          "scans": [
+            105
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT45",
+          "subject": "Solomon’s just judgment",
+          "index_passage": "1 Kgs 3:16",
+          "model": "Alessandro Marchesini",
+          "index_scan": 297,
+          "scans": [
+            107
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT46",
+          "subject": "The Temple of Israel",
+          "index_passage": "1 Kgs 6:1–38",
+          "model": "Johann Ulrich Kraus",
+          "index_scan": 297,
+          "scans": [
+            109
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "Tabernaculum Israeliticum (normalized heading), compared with the index reference to 1 Kings 6."
+        },
+        {
+          "id": "OT47",
+          "subject": "The avenging angel delivers Israel from Assyria",
+          "index_passage": "2 Kgs 19:35",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            111
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT48",
+          "subject": "Hezekiah’s prayer on his sickbed",
+          "index_passage": "2 Kgs 20:1–3",
+          "model": "Etlingers",
+          "index_scan": 297,
+          "scans": [
+            113
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT49",
+          "subject": "Josiah destroys idolatry",
+          "index_passage": "2 Kgs 23:20",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            115
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT50",
+          "subject": "Manasseh repents in prison",
+          "index_passage": "2 Chr 33:11–13",
+          "model": "Bernard Picart / Raphael Sanzio (duplicate 50 as printed)",
+          "index_scan": 297,
+          "scans": [
+            117
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT51",
+          "subject": "Esther faints before the king",
+          "index_passage": "Esth 3:7,8",
+          "model": "Domenichino",
+          "index_scan": 297,
+          "scans": [
+            119
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT52",
+          "subject": "Mordecai receives royal honors",
+          "index_passage": "Esth 13:2",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            121
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT53",
+          "subject": "Job laments the reproaches of his wife and kin",
+          "index_passage": "Job 2:7–10",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            123
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT54",
+          "subject": "King David as divine psalmist",
+          "index_passage": "Ps 90:15",
+          "model": "Carlo Cignani",
+          "index_scan": 297,
+          "scans": [
+            125
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT55",
+          "subject": "Isaiah sees divine glory",
+          "index_passage": "Isa 6:1–7",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            127
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT56",
+          "subject": "Jeremiah released from confinement",
+          "index_passage": "Jer 39:11–14",
+          "model": "Sébastien Bourdon",
+          "index_scan": 297,
+          "scans": [
+            129
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT57",
+          "subject": "Ezekiel sees the glory of the Lord",
+          "index_passage": "Ezek 1:4–28",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            131
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT58",
+          "subject": "Ezekiel sees a figure of the resurrection",
+          "index_passage": "Ezek 37:1",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            133
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT59",
+          "subject": "Daniel’s companions rescued from the flames",
+          "index_passage": "Dan 2 and 4",
+          "model": "Raffaellino Motta da Reggio",
+          "index_scan": 297,
+          "scans": [
+            135
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending.",
+          "note": "Printed chapter references for the dreams and furnace appear interchanged."
+        },
+        {
+          "id": "OT60",
+          "subject": "Daniel interprets dreams",
+          "index_passage": "Dan 3:21–25",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            137
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending.",
+          "note": "Printed chapter references for the dreams and furnace appear interchanged."
+        },
+        {
+          "id": "OT61",
+          "subject": "Nebuchadnezzar among the beasts",
+          "index_passage": "Dan 4:29",
+          "model": "Etlingers",
+          "index_scan": 297,
+          "scans": [
+            139
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT62",
+          "subject": "Belshazzar’s profane banquet",
+          "index_passage": "Dan 5:1",
+          "model": "Johann Sigismund Müller",
+          "index_scan": 297,
+          "scans": [
+            141
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT63",
+          "subject": "Daniel delivered from the lions",
+          "index_passage": "Dan 6:16–22",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            143
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT64",
+          "subject": "Jonah cast into the sea",
+          "index_passage": "Jonah 1:15",
+          "model": "Johann Wolfgang Baumgartner",
+          "index_scan": 297,
+          "scans": [
+            145
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT65",
+          "subject": "Jonah preaches repentance",
+          "index_passage": "Jonah 3:3–5",
+          "model": "Bernard Picart",
+          "index_scan": 297,
+          "scans": [
+            147
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT66",
+          "subject": "Jonah in the shade of the plant",
+          "index_passage": "Jonah 4:5–6",
+          "model": "Bernard Picart",
+          "index_scan": 298,
+          "scans": [
+            149,
+            151
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT67",
+          "subject": "Judith beheads Holofernes",
+          "index_passage": "Jdt 13:18–19",
+          "model": "Domenichino",
+          "index_scan": 298,
+          "scans": [
+            153
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT68",
+          "subject": "Tobit buries the dead",
+          "index_passage": "Tob 2:2",
+          "model": "Sébastien Bourdon",
+          "index_scan": 298,
+          "scans": [
+            155,
+            157
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT69",
+          "subject": "Tobias travels with an angel",
+          "index_passage": "Tob 6:1–18",
+          "model": "Unassigned in model index",
+          "index_scan": 298,
+          "scans": [
+            159
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT70",
+          "subject": "Tobit’s son restores his sight",
+          "index_passage": "Tob 11:13–15",
+          "model": "Sebastiano Conty",
+          "index_scan": 298,
+          "scans": [
+            161
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT71",
+          "subject": "Eleazar’s courage in death",
+          "index_passage": "1 Macc 6:43",
+          "model": "Bernard Picart",
+          "index_scan": 298,
+          "scans": [
+            163
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT72",
+          "subject": "Heaven punishes Heliodorus",
+          "index_passage": "2 Macc 3:25–27",
+          "model": "Bernard Picart",
+          "index_scan": 298,
+          "scans": [
+            165
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT73",
+          "subject": "Eleazar remains steadfast",
+          "index_passage": "2 Macc 6:18–28",
+          "model": "Bernard Picart",
+          "index_scan": 298,
+          "scans": [
+            167
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT74",
+          "subject": "The steadfast innocence of the seven brothers",
+          "index_passage": "2 Macc 7:1–41",
+          "model": "Bernard Picart",
+          "index_scan": 298,
+          "scans": [
+            169
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT75",
+          "subject": "Susanna’s chastity tested",
+          "index_passage": "Add Dan 13:19–23",
+          "model": "Carle Vanloo",
+          "index_scan": 298,
+          "scans": [
+            171
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT76",
+          "subject": "Susanna falsely accused of adultery",
+          "index_passage": "Add Dan 13:30–41",
+          "model": "Unassigned in model index",
+          "index_scan": 298,
+          "scans": [
+            173
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "OT77",
+          "subject": "Susanna’s accusers bring punishment on themselves",
+          "index_passage": "Add Dan 14:62",
+          "model": "Unassigned in model index",
+          "index_scan": 298,
+          "scans": [
+            175
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT1",
+          "subject": "Nativity of the Prince of Peace",
+          "index_passage": "Matthew 1:25",
+          "model": "Johann Heinrich Roos",
+          "index_scan": 298,
+          "scans": [
+            177
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT2",
+          "subject": "Adoration of the Magi",
+          "index_passage": "Matthew 2:10–11",
+          "model": "Paolo Veronese",
+          "index_scan": 298,
+          "scans": [
+            179
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT3",
+          "subject": "Flight into Egypt",
+          "index_passage": "Matthew 2:14",
+          "model": "Carl Wilhelm von Hamilton / Jacob Jordaens",
+          "index_scan": 298,
+          "scans": [
+            181
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT4",
+          "subject": "Baptism of Christ",
+          "index_passage": "Matthew 3:13–16",
+          "model": "Tintoretto",
+          "index_scan": 298,
+          "scans": [
+            183
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT5",
+          "subject": "Temptation of Christ",
+          "index_passage": "Matthew 4:8–11",
+          "model": "Bernard Picart",
+          "index_scan": 298,
+          "scans": [
+            185
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT6",
+          "subject": "Calling Peter and Andrew",
+          "index_passage": "Matthew 4:18,20",
+          "model": "Nicola Grassi",
+          "index_scan": 298,
+          "scans": [
+            187
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT7",
+          "subject": "Centurion of Capernaum",
+          "index_passage": "Matthew 8:5–8",
+          "model": "Paolo Veronese",
+          "index_scan": 298,
+          "scans": [
+            189
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT8",
+          "subject": "Christ defends the Temple",
+          "index_passage": "Matthew 21:12",
+          "model": "Jean Jouvenet",
+          "index_scan": 298,
+          "scans": [
+            191
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT9",
+          "subject": "Last Judgment",
+          "index_passage": "Matthew 25:31–46",
+          "model": "Francesco Solimena",
+          "index_scan": 298,
+          "scans": [
+            193
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT10",
+          "subject": "Resurrection",
+          "index_passage": "Matthew 28:1–4",
+          "model": "Isaac Fisches the Elder",
+          "index_scan": 298,
+          "scans": [
+            195
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT11",
+          "subject": "John preaches in the wilderness",
+          "index_passage": "Mark 1:4–8",
+          "model": "Sebastiano Ricci",
+          "index_scan": 299,
+          "scans": [
+            197
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT12",
+          "subject": "Expulsion of the demon",
+          "index_passage": "Mark 1:23–26",
+          "model": "Bernard Picart",
+          "index_scan": 299,
+          "scans": [
+            199
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT13",
+          "subject": "Jesus asleep in the storm",
+          "index_passage": "Mark 4:36–38",
+          "model": "Bernard Picart",
+          "index_scan": 299,
+          "scans": [
+            201
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT14",
+          "subject": "Raising Jairus’s daughter",
+          "index_passage": "Mark 5:40–43",
+          "model": "Charles de La Fosse",
+          "index_scan": 299,
+          "scans": [
+            203
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT15",
+          "subject": "Beheading of John the Baptist",
+          "index_passage": "Mark 6:27–28",
+          "model": "Francesco Zuccarelli",
+          "index_scan": 299,
+          "scans": [
+            205
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT16",
+          "subject": "Transfiguration",
+          "index_passage": "Mark 9:2",
+          "model": "Johann Justin Preissler",
+          "index_scan": 299,
+          "scans": [
+            207
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT17",
+          "subject": "Entry into Jerusalem",
+          "index_passage": "Mark 11:2–9",
+          "model": "Nicolas Vleughels",
+          "index_scan": 299,
+          "scans": [
+            209
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT18",
+          "subject": "Institution of the Eucharist",
+          "index_passage": "Mark 14:22",
+          "model": "Gottfried Eichler the Elder",
+          "index_scan": 299,
+          "scans": [
+            211
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT19",
+          "subject": "Prayer on the Mount of Olives",
+          "index_passage": "Mark 14:35",
+          "model": "Correggio",
+          "index_scan": 299,
+          "scans": [
+            213
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT20",
+          "subject": "Angel witnesses the resurrection",
+          "index_passage": "Mark 16:6",
+          "model": "Giovanni Battista Piazzetta",
+          "index_scan": 299,
+          "scans": [
+            215
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT21",
+          "subject": "Annunciation",
+          "index_passage": "Luke 1:28–38",
+          "model": "Carlo Maratti",
+          "index_scan": 299,
+          "scans": [
+            217
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT22",
+          "subject": "Visitation",
+          "index_passage": "Luke 1:39–41",
+          "model": "Bernardo Strozzi",
+          "index_scan": 299,
+          "scans": [
+            219
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT23",
+          "subject": "Manifestation in the flesh",
+          "index_passage": "Luke 2:16–18",
+          "model": "Giuseppe Maria Crespi",
+          "index_scan": 299,
+          "scans": [
+            221
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT24",
+          "subject": "Joy at the Temple",
+          "index_passage": "Luke 2:22–28",
+          "model": "No secure index match",
+          "index_scan": 299,
+          "scans": [
+            223
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT25",
+          "subject": "Jesus receives the sinful woman",
+          "index_passage": "Luke 7:37–48",
+          "model": "Benedetto Luti",
+          "index_scan": 299,
+          "scans": [
+            225
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT26",
+          "subject": "Good Samaritan",
+          "index_passage": "Luke 10:30–34",
+          "model": "Jacopo Bassano",
+          "index_scan": 299,
+          "scans": [
+            227
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT27",
+          "subject": "Conversion of Zacchaeus",
+          "index_passage": "Luke 19:4–5",
+          "model": "Eustache Le Sueur",
+          "index_scan": 299,
+          "scans": [
+            229,
+            231
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT28",
+          "subject": "Agony in the garden",
+          "index_passage": "Luke 22:43",
+          "model": "Antonio Balestra",
+          "index_scan": 299,
+          "scans": [
+            233
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT29",
+          "subject": "Herod sends Christ back to Pilate",
+          "index_passage": "Luke 23:8",
+          "model": "Bernard Picart",
+          "index_scan": 299,
+          "scans": [
+            235
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT30",
+          "subject": "Jesus led to crucifixion",
+          "index_passage": "Luke 23:27–32",
+          "model": "Peter Paul Rubens",
+          "index_scan": 299,
+          "scans": [
+            237
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT31",
+          "subject": "Meal at Emmaus",
+          "index_passage": "Luke 24:30–31",
+          "model": "Peter Paul Rubens",
+          "index_scan": 299,
+          "scans": [
+            239,
+            241
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT32",
+          "subject": "Jesus and Nicodemus",
+          "index_passage": "John 3:1–2",
+          "model": "Johann Justin Preissler",
+          "index_scan": 299,
+          "scans": [
+            243
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT33",
+          "subject": "Samaritan woman",
+          "index_passage": "John 4:6–27",
+          "model": "Bernardo Strozzi",
+          "index_scan": 299,
+          "scans": [
+            245
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT34",
+          "subject": "Man ill for thirty-eight years",
+          "index_passage": "John 5:2–8",
+          "model": "Jean Restout",
+          "index_scan": 300,
+          "scans": [
+            247
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT35",
+          "subject": "Feeding the five thousand",
+          "index_passage": "John 6:9–10",
+          "model": "Tintoretto",
+          "index_scan": 300,
+          "scans": [
+            249
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT36",
+          "subject": "Woman taken in adultery",
+          "index_passage": "John 8:1–7",
+          "model": "Tintoretto",
+          "index_scan": 300,
+          "scans": [
+            251,
+            253
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT37",
+          "subject": "Christ before Caiaphas",
+          "index_passage": "John 18:22–27",
+          "model": "Jacob Jordaens",
+          "index_scan": 300,
+          "scans": [
+            255
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT38",
+          "subject": "Scourging",
+          "index_passage": "John 19:1",
+          "model": "Francesco Trevisani",
+          "index_scan": 300,
+          "scans": [
+            257,
+            259
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT39",
+          "subject": "Pilate shows Jesus to the crowd",
+          "index_passage": "John 19:4–5",
+          "model": "Johann Holzer",
+          "index_scan": 300,
+          "scans": [
+            261
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT40",
+          "subject": "Piercing of Christ’s side",
+          "index_passage": "John 19:32",
+          "model": "Peter Paul Rubens / Joseph Werner",
+          "index_scan": 300,
+          "scans": [
+            263
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT41",
+          "subject": "Descent from the cross",
+          "index_passage": "John 19:38",
+          "model": "Carlo Carlone",
+          "index_scan": 300,
+          "scans": [
+            265
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT42",
+          "subject": "The risen Christ mistaken for a gardener",
+          "index_passage": "John 20:15–17",
+          "model": "Bernardo Strozzi",
+          "index_scan": 300,
+          "scans": [
+            267
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT43",
+          "subject": "Doubting Thomas",
+          "index_passage": "John 20:27–29",
+          "model": "Gérard de Lairesse",
+          "index_scan": 300,
+          "scans": [
+            269
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT44",
+          "subject": "Ascension",
+          "index_passage": "Acts 1:9–11",
+          "model": "Bernard Picart",
+          "index_scan": 300,
+          "scans": [
+            271
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT45",
+          "subject": "Pentecost",
+          "index_passage": "Acts 2:1–4",
+          "model": "Eugenio Caxés",
+          "index_scan": 300,
+          "scans": [
+            273
+          ],
+          "engraver_evidence": "P. A. Kilian in the lower-right inscription. Caxes at lower left.",
+          "inscription": "Effundam de spiritu meo super omnem carnem (Joel II.28). The cartouche refers to Acts II. The German couplet opens with Gott gießt den Gnadengeist (normalized)."
+        },
+        {
+          "id": "NT46",
+          "subject": "Peter and John heal the lame man",
+          "index_passage": "Acts 3:1–7",
+          "model": "Eugenio Caxés",
+          "index_scan": 300,
+          "scans": [
+            275
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT47",
+          "subject": "Angel releases the apostles",
+          "index_passage": "Acts 5:19–20",
+          "model": "Joachim von Sandrart",
+          "index_scan": 300,
+          "scans": [
+            277
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT48",
+          "subject": "Philip baptizes the Ethiopian official",
+          "index_passage": "Acts 8:27",
+          "model": "Nicolas Bertin",
+          "index_scan": 300,
+          "scans": [
+            279
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT49",
+          "subject": "Conversion of Paul",
+          "index_passage": "Acts 9:3–8",
+          "model": "Laurent de La Hyre",
+          "index_scan": 300,
+          "scans": [
+            281
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT50",
+          "subject": "Paul and Barnabas taken for gods",
+          "index_passage": "Acts 14:11–15",
+          "model": "No secure index match",
+          "index_scan": 300,
+          "scans": [
+            283
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT51",
+          "subject": "Destruction of magical books",
+          "index_passage": "Acts 19:19–20",
+          "model": "Eustache Le Sueur",
+          "index_scan": 300,
+          "scans": [
+            285
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT52",
+          "subject": "Christ appears to John",
+          "index_passage": "Revelation 1:12–16",
+          "model": "Bernard Picart",
+          "index_scan": 300,
+          "scans": [
+            287
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        },
+        {
+          "id": "NT53",
+          "subject": "Dragon cast into the abyss",
+          "index_passage": "Revelation 20:1–3",
+          "model": "Guido Reni",
+          "index_scan": 300,
+          "scans": [
+            289
+          ],
+          "engraver_evidence": "Kilian series credit. Individual signature uncollated.",
+          "inscription": "See original plate at the listed scan. Diplomatic transcription pending."
+        }
+      ]
+    }
+  }
 }
