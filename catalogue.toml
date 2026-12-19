@@ -1118,3 +1118,9 @@ class = "E4"
 status = "Published witness register and archival acquisition leads."
 hands = "N. S. Kouns / ChatGPT"
 added = "2026-12-19"
+
+[[group]]
+pattern = "family/sources/heckenauer/**"
+section = "Volume II · Family (companion)"
+class = "E4"
+status = "Acquired public-domain files and machine provenance; individual relevance recorded separately."

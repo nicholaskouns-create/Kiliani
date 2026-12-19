@@ -150,8 +150,10 @@ where no author was recorded, it says that too.
 | `family/sources/three-uploaded-lineage-sources-2026-11-22.md` | E4 | Register of three supplied lineage documents with SHA-256 digests and claim boundaries. Moved from research/history/ in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-11-22 |
 | `family/orthogonal-evidence.md` | E6 | Source-linked biographical and collateral evidence across eras; candidate links distinguished. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-16 |
 | `family/sources/armorial-witnesses-2026-12-18.md` | E6 | Armorial, civic and genealogical witness supplement; seven original-resolution IIIF images, source locators and SHA-256 register. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-18 |
+| `research/heckenauer-orthogonal-witnesses-2026-12-19.md` | E4 | Published witness register and archival acquisition leads. | N. S. Kouns / ChatGPT | 2026-12-19 |
 | `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
+| `family/sources/heckenauer/**` (88 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
 
 ### Interpretive layer
 
@@ -223,8 +225,9 @@ where no author was recorded, it says that too.
 | `.github/workflows/dynastic-memory-acquisition.yml` | tool | Single push-triggered or manually invoked acquisition of public research facsimiles. | ChatGPT for N. S. Kouns | 2026-12-15 |
 | `integrations/sensorium.js` | tool | Existing Sensorium site integration. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 | `tools/make_lineage_plates.mjs` | tool | Generates the shared and extended maternal genealogy SVGs from the current source table. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
+| `.github/workflows/heckenauer-acquisition.yml` | tool | Clock-synchronized public witness acquisition. | N. S. Kouns / ChatGPT | 2026-12-19 |
 
-*284 files; every one is listed above, individually or under a pattern.*
+*374 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
