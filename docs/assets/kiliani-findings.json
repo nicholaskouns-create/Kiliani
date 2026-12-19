@@ -104,6 +104,25 @@
         "https://francia.ahlfeldt.se/page/documents/433",
         "https://nicholaskouns-create.github.io/Kiliani/assets/patrimonium/rights-transmission.json"
       ]
+    },
+    {
+      "id": "RAA-20261219",
+      "track": 6,
+      "tick": 2,
+      "date": "2026-12-19",
+      "title": "Habsburg grants and the Custos–Kilian imperial privilege",
+      "evidence": "Archival catalogue (user-supplied transcription); independent scholarly and object-catalogue corroboration",
+      "finding": "RAA 221.19 Johann: undated arms with feudal clause; 221.20 Veit: arms, Augsburg, 16 May 1548; 221.21 Caspar of Bozen: arms with feudal clause, 22 May 1600; 221.22 Johann Chrysostomus and Bernhard: knightly nobility and feudal eligibility, 25 September 1606; 221.23 Johann Chrysostomus: personal palatinate, Prague, 23 August 1610. Göttingen Academy cites Ferdinand I's 1545 tariff (HHStA Mainzer Erzkanzlerarchiv, Reichskanzlei und Taxamt Fasz. 1, pp. 4–5): ordinary arms 20, arms with feudal clause 32, nobility with crowned jousting helmet 60 or tournament helmet 100, lord 200, baron 300, count 400 gulden. These are tariff rates, not receipts. Kawakami's published table corroborates the ten-year privilege of 16 January 1608 and names Dominicus Custos, Lucas and Wolfgang Kilian, and Raphael Custos; archival lead HHStA RHR Grat Feud Impressoria 12-33. Rijksmuseum RP-P-OB-56.440 and Bergamo C0060-00763 independently document workshop collaboration. Original RAA files not acquired; catalogue fields Wappen: nein and Siegel: nein retained without interpretation. No identity equivalence or hereditary entitlement inferred from surname alone.",
+      "sources": [
+        "https://www.archivinformationssystem.at/detail.aspx?ID=2604982",
+        "https://www.archivinformationssystem.at/detail.aspx?ID=2475234",
+        "https://www.archivinformationssystem.at/detail.aspx?ID=2475236",
+        "https://adw-goe.de/digitale-bibliothek/hoefe-und-residenzen-im-spaetmittelalterlichen-reich/id/rf15_III-614/",
+        "https://researchmap.jp/kawakami_eri/published_papers/49259926/attachment_file.pdf",
+        "https://id.rijksmuseum.nl/200211638",
+        "https://www.lombardiabeniculturali.it/stampe/schede-complete/C0060-00763/",
+        "https://www.hollstein.com/file/upload/doc/hollstein-journal-june-2021-custos-newsletter.pdf"
+      ]
     }
   ]
 }
