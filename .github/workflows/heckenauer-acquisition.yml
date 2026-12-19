@@ -1,6 +1,8 @@
 name: Heckenauer public witness acquisition
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '37 * * * *'
   push:
     paths:
       - '.github/workflows/heckenauer-acquisition.yml'
@@ -14,15 +16,38 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Observe public City Clock receipt
+        id: clock
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, urllib.request
+          url = 'https://raw.githubusercontent.com/nicholaskouns-create/E47-Kartekeya/main/website/data/city-clock-reconciliation-latest.json'
+          req = urllib.request.Request(url, headers={'User-Agent':'Kiliani-clock-consumer'})
+          with urllib.request.urlopen(req, timeout=30) as response:
+              receipt = json.load(response)
+          tick = str(receipt['ci']['github_run_id'])
+          if not tick.isdigit(): raise ValueError('Invalid clock run ID')
+          state = pathlib.Path('family/sources/heckenauer/acquisition.json')
+          prior = json.loads(state.read_text()).get('city_clock', {}) if state.exists() else {}
+          fresh = tick != str(prior.get('run_id'))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print('acquire=' + str(fresh or os.environ['EVENT'] != 'schedule').lower(), file=out)
+          pathlib.Path(os.environ['RUNNER_TEMP'], 'city-clock.json').write_text(json.dumps({'run_id':tick,'source':url,'receipt':receipt}))
+          PY
       - uses: actions/setup-python@v5
+        if: steps.clock.outputs.acquire == 'true'
         with:
           python-version: '3.12'
       - run: python -m pip install Pillow
+        if: steps.clock.outputs.acquire == 'true'
       - name: Acquire original public-domain files and provenance
+        if: steps.clock.outputs.acquire == 'true'
         shell: bash
         run: |
           python - <<'PY'
-          import urllib.request, urllib.parse, json, hashlib, pathlib, io, time
+          import urllib.request, urllib.parse, json, hashlib, pathlib, io, time, os
           from PIL import Image
           root = pathlib.Path('family/sources/heckenauer')
           root.mkdir(parents=True, exist_ok=True)
@@ -33,7 +58,7 @@ jobs:
                   if len(data)>limit: raise ValueError('size limit exceeded')
                   return data
           api='https://commons.wikimedia.org/w/api.php?'
-          report={'images':[], 'errors':[], 'catalogues':[]}
+          report={'images':[], 'errors':[], 'catalogues':[], 'city_clock':json.loads(pathlib.Path(os.environ['RUNNER_TEMP'],'city-clock.json').read_text())}
           seen=set()
           for p in pathlib.Path('family').rglob('*'):
               if p.is_file() and p.suffix.lower() in ('.jpg','.jpeg','.png','.tif','.tiff','.webp'):
@@ -78,6 +103,7 @@ jobs:
           print('Image records:',len(report['images']),'Errors:',len(report['errors']))
           PY
       - name: Commit acquired witnesses
+        if: steps.clock.outputs.acquire == 'true'
         run: |
           git config user.name "Kiliani acquisition"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
