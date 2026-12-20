@@ -1204,3 +1204,27 @@ class = "site"
 status = "Native apparatus evidence resolver and rerender-safe links."
 hands = "N. S. Kouns; ChatGPT (implementation)"
 added = "2026-12-20"
+
+[[file]]
+path = "tools/acquire_witnesses.py"
+section = "Infrastructure"
+class = "tool"
+status = "Incremental witness acquisition and candidate alignment tooling."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
+
+[[file]]
+path = "tools/index_manuscript_lines.py"
+section = "Infrastructure"
+class = "tool"
+status = "Incremental witness acquisition and candidate alignment tooling."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
+
+[[file]]
+path = "tools/align_apparatus.py"
+section = "Infrastructure"
+class = "tool"
+status = "Incremental witness acquisition and candidate alignment tooling."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
