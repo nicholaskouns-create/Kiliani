@@ -11,6 +11,11 @@ Emits, in out/:
   stemma_signal.json           normalised agreement, ranked
   apparatus_tei.xml            TEI P5 <app>/<rdg> fragment
   VERIFICATION.md              what was read from plate, what is derived
+
+Also reads de-memoria-sacra/, the De Memoria Sacra deposit of 19 December 2026,
+kept verbatim: concordance.json (concordance tags on 24 readings, each checked
+against its reading), facsimile.xml (the TEI <facsimile> surfaces and zones) and
+back.xml (the TEI <back> supplement of expansions and readings).
 """
 from __future__ import annotations
 import csv, json, re, sys, itertools
@@ -26,6 +31,25 @@ ORDER = ["Sg","V","M1","M2","Ad","W","P"]              # chronological
 CENTURY = {w["id"]: w["century"] for w in WITNESSES}
 
 SIG_TAIL = re.compile(r"((?:Sg|Ad|M¹|M²|[WPV])+)\s*$")
+MEMORIA = Path(__file__).parent / "de-memoria-sacra"
+
+def apply_concordance(variants):
+    """Attach the deposited concordance tags. A tag whose reading no longer matches
+    its row stops the build, so an edit to the apparatus cannot misplace one."""
+    src = MEMORIA / "concordance.json"
+    if not src.exists():
+        return
+    by_id = {v["variant_id"]: v for v in variants}
+    for tag in json.loads(src.read_text(encoding="utf-8")):
+        v = by_id.get(tag["variant_id"])
+        if v is None or v["reading"] != tag["reading"]:
+            sys.exit(f"de-memoria-sacra/concordance.json: {tag['variant_id']} "
+                     f"({tag['reading']!r}) no longer matches the apparatus")
+        v["concordance"] = tag["concordance"]
+
+def fragment(name):
+    p = MEMORIA / name
+    return p.read_text(encoding="utf-8") if p.exists() else ""
 
 def split_sigla(run: str):
     out, i = [], 0
@@ -100,6 +124,7 @@ def main():
         for v, s in zip(group, skels):
             if v["type"] == "variant" and sum(1 for t in skels if t == s) > 1:
                 v["type"] = "orthographic"
+    apply_concordance(variants)
 
     # ---- witness citation counts
     cites = defaultdict(int)
@@ -122,7 +147,8 @@ def main():
     with open(out/"witnesses.csv","w",newline="") as f:
         wr = csv.DictWriter(f, fieldnames=list(WITNESSES[0])); wr.writeheader()
         for w in WITNESSES: wr.writerow(w)
-    json.dump(variants, open(out/"variants.json","w"), indent=2, ensure_ascii=False)
+    (out/"variants.json").write_text(json.dumps(variants, indent=2, ensure_ascii=False) + "\n",
+                                     encoding="utf-8")
     with open(out/"variants.csv","w",newline="") as f:
         wr = csv.writer(f)
         wr.writerow(["variant_id","page_printed","lemma_no","type","reading","witnesses","marginal_note","verbatim"])
@@ -158,7 +184,10 @@ def main():
                    f'<repository>{w["repository"]}</repository><idno>{w["shelfmark"]}</idno>'
                    f'</msIdentifier><history><origin>{w["century"]}</origin></history>'
                    f'<physDesc><p>{w["locus"]}</p></physDesc></msDesc></witness>')
-    tei += ['  </listWit></sourceDesc></fileDesc></teiHeader>','  <text><body>']
+    tei += ['  </listWit></sourceDesc></fileDesc></teiHeader>']
+    if fragment("facsimile.xml"):
+        tei.append(fragment("facsimile.xml").rstrip("\n"))
+    tei += ['  <text><body>']
     for (page, lemma), group in sorted(bylem.items(), key=lambda kv:(kv[0][0], int(re.sub(r"\D","",kv[0][1]) or 0))):
         tei.append(f'    <app n="{page}.{lemma}">')
         for v in group:
@@ -166,8 +195,8 @@ def main():
             r = (v["reading"] or "").replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")
             tei.append(f'      <rdg wit="{wits}" type="{v["type"]}">{r}</rdg>')
         tei.append('    </app>')
-    tei += ['  </body></text>','</TEI>']
-    open(out/"apparatus_tei.xml","w").write("\n".join(tei))
+    tei += ['  </body>' + fragment("back.xml") + '</text>', '</TEI>']
+    (out/"apparatus_tei.xml").write_text("\n".join(tei), encoding="utf-8")
 
     # report
     n_ok = sum(1 for v in variants if v["parsed"])

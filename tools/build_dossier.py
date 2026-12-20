@@ -12,6 +12,8 @@ Each derived file has exactly one master, so the copies cannot drift apart:
     family/discrepancies.md (its D-xx headings)  -> its own scorecard (between markers)
     family/hinges.json                           -> family/hinges.md
     texts/passio-minor/collation/data/           -> docs/data/ (byte-identical copy)
+    texts/passio-minor/collation/emmerich-chapter-15.md
+                                                 -> docs/emmerich-chapter-15.html (between markers)
 
 It also fails if any file in the repository is missing from catalogue.toml, or
 listed there without existing.
@@ -19,8 +21,10 @@ listed there without existing.
 from __future__ import annotations
 
 import csv
+import html
 import io
 import json
+import posixpath
 import re
 import subprocess
 import sys
@@ -363,6 +367,100 @@ def build_hinges() -> None:
 
 
 # ------------------------------------------------------------- the site's data
+CH15_MASTER = "texts/passio-minor/collation/emmerich-chapter-15.md"
+CH15_PAGE = "docs/emmerich-chapter-15.html"
+REPO_BLOB = "https://github.com/nicholaskouns-create/Kiliani/blob/main/"
+
+
+def md_inline(text: str, base: str) -> str:
+    """The inline Markdown the collation notes use: links, *** / ** / * emphasis.
+    A relative link points at the file in the repository, and must exist."""
+    out = html.escape(text, quote=False)
+
+    def link(m: re.Match) -> str:
+        label, target = m.group(1), m.group(2)
+        if not re.match(r"[a-z]+:", target):
+            path = posixpath.normpath(posixpath.join(base, target))
+            if not (ROOT / path).is_file():
+                PROBLEMS.append(f"{CH15_MASTER}: the link to {target} names no file in the repository")
+            target = REPO_BLOB + path
+        return f'<a href="{target}">{label}</a>'
+
+    out = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, out)
+    out = re.sub(r"\*\*\*(?=\S)(.+?)(?<=\S)\*\*\*", r"<strong><em>\1</em></strong>", out)
+    out = re.sub(r"\*\*(?=\S)(.+?)(?<=\S)\*\*", r"<strong>\1</strong>", out)
+    return re.sub(r"(?<!\*)\*(?=\S)(.+?)(?<=\S)\*(?!\*)", r"<em>\1</em>", out)
+
+
+def md_page(md: str, base: str, label: str) -> str:
+    """Render a collation note as page sections: a new section at every '## '
+    heading and every '---' rule. The first section, with the '# ' title, becomes
+    the page header under a fixed label."""
+    lines = md.split("\n")
+    sections: list[list[str]] = [[]]
+    starts = (">", "|", "#", "---")
+    i = 0
+    while i < len(lines):
+        line = lines[i].rstrip()
+        if not line:
+            i += 1
+        elif line == "---":
+            sections.append([])
+            i += 1
+        elif m := re.match(r"(#{1,6}) (.+)", line):
+            level, text = len(m.group(1)), m.group(2)
+            if level <= 2 and sections[-1]:
+                sections.append([])
+            slug = re.sub(r"[^a-z0-9]+", "-", re.sub(r"<[^>]+>", "", text).lower()).strip("-")
+            sections[-1].append(f'<h{level} id="{slug}">{md_inline(text, base)}</h{level}>')
+            i += 1
+        elif line.startswith(">"):
+            paras, cur = [], []
+            while i < len(lines) and lines[i].startswith(">"):
+                t = lines[i][1:].strip()
+                if t:
+                    cur.append(t)
+                elif cur:
+                    paras.append(cur)
+                    cur = []
+                i += 1
+            if cur:
+                paras.append(cur)
+            sections[-1].append("<blockquote>" + "".join(
+                f"<p>{md_inline(' '.join(p), base)}</p>" for p in paras) + "</blockquote>")
+        elif line.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            if len(rows) < 2 or not all(re.fullmatch(r":?-+:?", c) for c in rows[1]):
+                PROBLEMS.append(f"{CH15_MASTER}: a table needs a header row and a --- row")
+                continue
+            head = "".join(f"<th>{md_inline(c, base)}</th>" for c in rows[0])
+            body = "".join("<tr>" + "".join(f"<td>{md_inline(c, base)}</td>" for c in r) + "</tr>"
+                           for r in rows[2:])
+            sections[-1].append(f'<div class="scroll"><table><thead><tr>{head}</tr></thead>'
+                                f"<tbody>{body}</tbody></table></div>")
+        else:
+            para = []
+            while i < len(lines) and lines[i].strip() and not lines[i].startswith(starts):
+                para.append(lines[i].strip())
+                i += 1
+            sections[-1].append(f"<p>{md_inline(' '.join(para), base)}</p>")
+    sections = [s for s in sections if s]
+    out = ["<header>", f'  <p class="lbl">{html.escape(label)}</p>']
+    out += ["  " + b for b in sections[0]] + ["</header>"]
+    for s in sections[1:]:
+        out += ["<section>"] + ["  " + b for b in s] + ["</section>"]
+    return "\n".join(out) + "\n"
+
+
+def build_chapter15() -> None:
+    body = md_page(read(CH15_MASTER), posixpath.dirname(CH15_MASTER),
+                   "Passio minor · Emmerich 1896 · web edition")
+    splice(CH15_PAGE, "chapter-15", body)
+
+
 def check_site_data() -> None:
     src = ROOT / "texts/passio-minor/collation/data"
     dst = ROOT / "docs/data"
@@ -384,6 +482,7 @@ build_conspectus()
 build_scorecard()
 build_hinges()
 check_site_data()
+build_chapter15()
 build_status()
 
 if PROBLEMS:

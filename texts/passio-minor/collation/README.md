@@ -120,14 +120,15 @@ possessions and becomes their country.
 | [apparatus_verbatim.py](apparatus_verbatim.py) | **the primary datum** — 251 entries transcribed from the plates |
 | [witnesses_data.py](witnesses_data.py) | the seven witnesses, from Emmerich's manuscript list |
 | [build_model.py](build_model.py) | parser; regenerates everything in `data/` |
+| [de-memoria-sacra/](de-memoria-sacra/) | the De Memoria Sacra deposit of 19 Dec 2026, kept verbatim and read by `build_model.py`: concordance tags on 24 readings, TEI facsimile zones, TEI back supplement |
 | [make_plate.py](make_plate.py) | regenerates the figure |
-| [emmerich-chapter-15.md](emmerich-chapter-15.md) | the closing chapter, printed in full, with its apparatus |
+| [emmerich-chapter-15.md](emmerich-chapter-15.md) | the closing chapter, printed in full, with its apparatus; its [web edition](https://nicholaskouns-create.github.io/Kiliani/emmerich-chapter-15.html) is generated from it |
 | `data/witnesses.json` · `.csv` | repository, shelfmark, date, format, extent, locus, incipit, explicit |
 | `data/variants.json` · `.csv` | 361 readings: verbatim source, witnesses, type, marginal notes |
 | `data/agreement_matrix.csv` | pairwise shared readings |
 | `data/opposition_matrix.csv` | pairwise disagreement at the same lemma |
 | `data/stemma_signal.json` | citation counts and ranked affinities |
-| `data/apparatus_tei.xml` | TEI P5 `<listWit>` and `<app>`/`<rdg>` encoding |
+| `data/apparatus_tei.xml` | TEI P5 `<listWit>` and `<app>`/`<rdg>` encoding, with the deposit's `<facsimile>` and `<back>` |
 | `passio_minor_collation.png` | the figure |
 
 ## Separate manuscript pilot
