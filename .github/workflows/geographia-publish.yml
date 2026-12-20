@@ -1,0 +1,47 @@
+name: Publish geographical index
+on:
+  push:
+    paths:
+      - '.github/workflows/geographia-publish.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -fL --retry 3 --max-time 600 https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz -o /tmp/places.gz
+      - run: |
+          python - <<'PY'
+          import gzip,json,pathlib,hashlib
+          p=pathlib.Path('/tmp/places.gz')
+          with gzip.open(p,'rt') as f: d=json.load(f)
+          places=d if isinstance(d,list) else d.get('features',d.get('places'))
+          assert isinstance(places,list) and len(places)>40000
+          out=pathlib.Path('docs/data/geographia');out.mkdir(exist_ok=True)
+          rows=[]
+          for item in places:
+              x=item.get('properties',item)
+              ident=str(x.get('id') or item.get('id') or '').rstrip('/').split('/')[-1]
+              assert ident
+              c=x.get('reprPoint') or item.get('reprPoint') or []
+              if len(c)!=2:c=[None,None]
+              names=[n.get('attested') or n.get('romanized') or '' if isinstance(n,dict) else str(n) for n in x.get('names',[])]
+              rows.append(dict(id=ident,label=x.get('title') or item.get('title') or ident,description=x.get('description',''),names=names,longitude=c[0],latitude=c[1],uri='https://pleiades.stoa.org/places/'+ident))
+          assert len({x['id'] for x in rows})==len(rows)
+          files=[]
+          for i in range(0,len(rows),5000):
+              name=f'places-{i//5000:02}.json'
+              (out/name).write_text(json.dumps(rows[i:i+5000],ensure_ascii=False,separators=(',',':')))
+              files.append(name)
+          (out/'manifest.json').write_text(json.dumps(dict(records=len(rows),files=files,source='Pleiades',license='CC BY 3.0',source_sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest())))
+          PY
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add docs/data/geographia
+          git diff --cached --quiet || git commit -m "Publish complete searchable Pleiades index"
+          git pull --rebase
+          git push
