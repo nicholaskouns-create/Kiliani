@@ -1,47 +1,48 @@
-// External script that injects "Open zone" links into the apparatus browser
-// Loads apparatus_zone_links.json and adds links to lemmas that have matching app_n
-// Does not modify collation.html; include via <script src="assets/zone-links.js" defer></script>
-
-(function() {
-  function injectLinks() {
-    fetch('data/apparatus_zone_links.json')
-      .then(r => r.json())
-      .then(data => {
-        const appToZone = {};
-        (data.links || []).forEach(link => {
-          (link.app_n || []).forEach(n => {
-            if (!appToZone[n]) appToZone[n] = [];
-            appToZone[n].push(link.zone_id);
-          });
-        });
-
-        document.querySelectorAll('.lemma').forEach(lemma => {
-          const loc = lemma.querySelector('.loc');
-          if (!loc) return;
-          const text = loc.textContent || '';
-          const match = text.match(/p\. (\d+) · lemma (\S+)/);
-          if (!match) return;
-          const page = match[1];
-          const lemmaNo = match[2];
-          const appN = page + '.' + lemmaNo;
-          const zones = appToZone[appN];
-          if (zones && zones.length) {
-            const a = document.createElement('a');
-            a.href = 'regions.html#region=' + zones[0];
-            a.textContent = 'Open zone';
-            a.className = 'chip';
-            a.style.marginLeft = '0.75rem';
-            a.style.fontSize = '0.7rem';
-            loc.appendChild(a);
-          }
-        });
-      })
-      .catch(() => {});
+// Reattach evidence links after every apparatus render; never equate cross-work zones with witness evidence.
+(async function () {
+  const response = await fetch('data/variant-witness-resolver.json');
+  if (!response.ok) return;
+  const data = await response.json();
+  const byLemma = new Map();
+  for (const row of data.readings) {
+    if (!byLemma.has(row.lemma)) byLemma.set(row.lemma, []);
+    byLemma.get(row.lemma).push(row);
   }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', injectLinks);
-  } else {
-    injectLinks();
+  const zones = new Map();
+  for (const link of data.proposed_zone_links) for (const n of link.app_n || []) {
+    if (!zones.has(n)) zones.set(n, []);
+    zones.get(n).push(link.zone_id);
   }
-})();
+  function refresh() {
+    for (const article of document.querySelectorAll('.lemma')) {
+      if (article.querySelector('[data-evidence-links]')) continue;
+      const loc = article.querySelector('.loc');
+      const m = loc && loc.textContent.match(/p\. (\d+) · lemma (\S+)/);
+      if (!m) continue;
+      const n = m[1]+'.'+m[2];
+      article.id = 'lemma-'+n;
+      const box = document.createElement('details');
+      box.dataset.evidenceLinks = 'true';
+      const summary = document.createElement('summary');
+      const rows = byLemma.get(n) || [];
+      summary.textContent = 'Witness evidence · '+rows.length+' printed attributions';
+      box.append(summary);
+      for (const row of rows) {
+        const w = data.witnesses.find(x=>x.siglum===row.witness);
+        const p = document.createElement('p');
+        p.textContent = row.reading+' — '+w.siglum+' · '+w.shelfmark+' · '+w.locus+' (printed attribution; exact region not localized)';
+        box.append(p);
+      }
+      for (const id of zones.get(n)||[]) {
+        const a = document.createElement('a');
+        a.href = 'regions.html#region='+encodeURIComponent(id);
+        a.textContent = 'Proposed cross-reference: '+id;
+        a.className = 'chip';
+        box.append(a,document.createTextNode(' '));
+      }
+      article.append(box);
+    }
+  }
+  refresh();
+  new MutationObserver(refresh).observe(document.body,{childList:true,subtree:true});
+})().catch(console.error);
