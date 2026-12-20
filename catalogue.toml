@@ -1288,3 +1288,111 @@ path = "texts/passio-minor/collation/ALIGNMENT_SEQUENCE_STATUS.md"
 section = "Volume I · Texts"
 class = "notes"
 status = "Status of the TEI and Comparatio alignment sequence."
+
+[[file]]
+path = "IMG_7640.png"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Uploaded photograph of a family-chart page (p. 44) showing the Broadus–Campbell–Smallwood–Kouns descent. Not referenced by any other file; kept pending review."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "9b6bb19"
+
+[[file]]
+path = "atlas-absentiae/analyze.py"
+section = "Infrastructure"
+class = "tool"
+status = "Read-only ETNS incidence analysis over the witness concordance and variants.json."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "245f754"
+
+[[file]]
+path = "atlas-absentiae/index.html"
+section = "Infrastructure"
+class = "tool"
+status = "Atlas Absentiae: ETNS documentary constellation and acquisition simulator page, outside the published docs/ site."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "c2f958e"
+
+[[file]]
+path = "docs/family-archive-kit.html"
+section = "Site"
+class = "site"
+status = "Family Archive Kit: self-contained offline family archive viewer with portable HTML export."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "40955c4"
+
+[[file]]
+path = "docs/genealogia-aperta.html"
+section = "Site"
+class = "site"
+status = "Genealogia Aperta: free genealogy research desk linking public library and archive searches; saved records stay on the device."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "0f7b4c4"
+
+[[file]]
+path = "scholarship/doxologia.md"
+section = "Volume I · Scholarship"
+class = "notes"
+status = "Documentary note on the doxology in Vat. lat. 8565 p. 375 (V375b22–V375b24) and the local sequence-alignment observation, with its limits stated."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "8d85720"
+
+[[file]]
+path = "texts/passio-minor/collation/corpora/manifest.json"
+section = "Volume I · Texts"
+class = "E4"
+status = "Corpus provenance manifest for the Latin corpus alignment, with explicit acquisition gaps."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "b5c626b"
+
+[[file]]
+path = "texts/passio-minor/collation/corpora/minor15.txt"
+section = "Volume I · Texts"
+class = "E4"
+status = "Recovered closing sentence of Emmerich's Passio minor, kept as a separate UTF-8 corpus."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "38d068e"
+
+[[file]]
+path = "tools/align_latin_corpora.py"
+section = "Infrastructure"
+class = "tool"
+status = "Dependency-free UTF-8 corpus fingerprinting and token alignment with TEI export."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "92add09"
+
+[[file]]
+path = "tools/export_annotations.py"
+section = "Infrastructure"
+class = "tool"
+status = "Reproduces the W3C Web Annotation exports in docs/data from the TEI region alignment index."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "127ed9a"
+
+[[file]]
+path = "tools/test_interoperability.py"
+section = "Infrastructure"
+class = "tool"
+status = "Opt-in public HTTP checks of IIIF and annotation resources; no writes."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "2ccd63b"
+
+[[file]]
+path = "tools/validate_iiif.py"
+section = "Infrastructure"
+class = "tool"
+status = "Read-only structural audit of local IIIF Presentation 3 resources under docs/"
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "547fc3b"
