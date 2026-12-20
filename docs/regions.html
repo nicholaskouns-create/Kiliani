@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/kiliani.css">
+<title>Region Explorer — Kiliani</title>
+<style>
+  .region-list button{font-family:var(--mono);font-size:.75rem;margin:.2rem}
+</style>
+</head><body>
+<div class="wrap">
+<nav class="site">
+  <a class="brand" href="./">Kiliani</a>
+  <a href="collation.html">Apparatus</a>
+  <a href="regions.html" aria-current="page">Regions</a>
+  <a href="witnesses.html">Witnesses</a>
+</nav>
+<header>
+  <h1>TEI Region Explorer</h1>
+  <p>Exact zone alignments from the TEI facsimile, mapped to IIIF Image API region requests and coordinate overlays. Distinct from manuscript-level witness associations.</p>
+</header>
+<section id="region-container"></section>
+</div>
+<script src="assets/region-explorer.js"></script>
+<script>
+  initRegionExplorer('region-container');
+</script>
+</body></html>
