@@ -1180,3 +1180,21 @@ class = "site"
 status = "Native Bibliotheca catalogue and IIIF reader with Spectral Folio cover and share metadata."
 hands = "N. S. Kouns; ChatGPT (implementation)"
 added = "2026-12-20"
+
+[[file]]
+path = "docs/iter-romanum.html"
+section = "Residency dossier"
+class = "E4/E5 · planning"
+status = "Independent Iter Romanum research workspace for the 2027 Rome visit: records entered stay in the browser, and private records are excluded from public exports. Marked noindex."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "40f407b"
+
+[[file]]
+path = "docs/sitemap.xml"
+section = "Site"
+class = "site"
+status = "Sitemap listing the public pages of the published site."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "080051c"

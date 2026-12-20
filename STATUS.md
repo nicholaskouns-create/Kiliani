@@ -201,15 +201,17 @@ where no author was recorded, it says that too.
 | `docs/patrimonium.html` | site | Interactive historical time slices, 69 charter entries, APSA disclosures and source-provenance manifest; private study scans are not redistributed. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-18 |
 | `docs/linguae/index.html` | site | Existing Linguae page; catalogue coverage restored. | Existing file; attribution not reaudited |  |
 | `docs/linguae/continuum.svg` | site | Existing Linguae Continuum artwork; catalogue coverage restored. | Existing file; attribution not reaudited |  |
-| `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
 | `docs/bibliotheca.html` | site | Native Bibliotheca catalogue and IIIF reader with Spectral Folio cover and share metadata. | N. S. Kouns; ChatGPT (implementation) | 2026-12-20 |
-| `docs/assets/**` (100 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/sitemap.xml` | site | Sitemap listing the public pages of the published site. | N. S. Kouns | 2026-12-20 |
+| `docs/data/*` (8 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
+| `docs/assets/**` (109 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 
 ### Residency dossier
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
+| `docs/iter-romanum.html` | E4/E5 · planning | Independent Iter Romanum research workspace for the 2027 Rome visit: records entered stay in the browser, and private records are excluded from public exports. Marked noindex. | N. S. Kouns | 2026-12-20 |
 | `docs/vatican-study/**` (14 files) | E4/E5 · planning | Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning). No award or inspection asserted. | | |
 
 ### Infrastructure
@@ -234,7 +236,7 @@ where no author was recorded, it says that too.
 | `tools/make_lineage_plates.mjs` | tool | Generates the shared and extended maternal genealogy SVGs from the current source table. | N. S. Kouns; ChatGPT (repository maintenance) | 2026-12-16 |
 | `.github/workflows/heckenauer-acquisition.yml` | tool | Clock-synchronized public witness acquisition. | N. S. Kouns / ChatGPT | 2026-12-19 |
 
-*602 files; every one is listed above, individually or under a pattern.*
+*613 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
