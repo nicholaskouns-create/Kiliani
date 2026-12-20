@@ -1,0 +1,122 @@
+{
+  "schema": "bibliotheca.kiliani.catalogue.v1",
+  "date": "2026-12-20T16:02:31.193168+00:00",
+  "records": [
+    {
+      "identifier": "BSB-bsb00033096",
+      "institution": "Bayerische Staatsbibliothek",
+      "shelfmark": "Clm 4585",
+      "title": "Vitae et passiones sanctorum",
+      "manifest_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00033096/manifest",
+      "canvas_count": 349,
+      "manifest_bytes": 333373,
+      "manifest_sha256": "8edae39b5860523bc29248f52f51464bb33bfe52a33a4b8781c1ad091a3c41f5",
+      "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_note": "Public Domain Mark 1.0",
+      "acquired": true,
+      "drive_readback_verified": true
+    },
+    {
+      "identifier": "HAB-11021",
+      "institution": "Herzog August Bibliothek",
+      "shelfmark": "Porträt A 11019",
+      "title": "Lucas Kilian, engraved by Raphael Custos",
+      "manifest_url": "https://portraits.hab.de/werk/11021/iiif/",
+      "canvas_count": 1,
+      "manifest_bytes": 8252,
+      "manifest_sha256": "48979ab2af98ebf8c010a67d29935c990ed47e10711f435c7fd796a261e97ea8",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_note": "CC BY 4.0",
+      "acquired": true,
+      "drive_readback_verified": true
+    },
+    {
+      "identifier": "Pal.lat.439",
+      "institution": "Biblioteca Apostolica Vaticana",
+      "shelfmark": "Pal.lat.439",
+      "title": "Palatine manuscript",
+      "manifest_url": "https://digi.vatlib.it/iiif/MSS_Pal.lat.439/manifest.json",
+      "canvas_count": 422,
+      "manifest_bytes": 533107,
+      "manifest_sha256": "ec763759ab36e385a29dfe6c8dee76277b13b4fc1772565aef0036f20cdc4fe6",
+      "rights": null,
+      "rights_note": "private study only",
+      "acquired": true,
+      "drive_readback_verified": true
+    },
+    {
+      "identifier": "Pal.lat.477",
+      "institution": "Biblioteca Apostolica Vaticana",
+      "shelfmark": "Pal.lat.477",
+      "title": "Palatine manuscript",
+      "manifest_url": "https://digi.vatlib.it/iiif/MSS_Pal.lat.477/manifest.json",
+      "canvas_count": 584,
+      "manifest_bytes": 737534,
+      "manifest_sha256": "fea1b3113e972911012548fc0d0d054202c8b74d8c79f63a617be3878de8dd38",
+      "rights": null,
+      "rights_note": "private study only",
+      "acquired": true,
+      "drive_readback_verified": true
+    },
+    {
+      "identifier": "Pal.lat.863",
+      "institution": "Biblioteca Apostolica Vaticana",
+      "shelfmark": "Pal.lat.863",
+      "title": "Palatine manuscript",
+      "manifest_url": "https://digi.vatlib.it/iiif/MSS_Pal.lat.863/manifest.json",
+      "canvas_count": 219,
+      "manifest_bytes": 280398,
+      "manifest_sha256": "5af3f8893f8ac06ed7f49a350ce237dccc737f7850d76f9c09247612f3de97b0",
+      "rights": null,
+      "rights_note": "private study only",
+      "acquired": true,
+      "drive_readback_verified": true
+    },
+    {
+      "identifier": "Vat.lat.8565",
+      "institution": "Biblioteca Apostolica Vaticana",
+      "shelfmark": "Vat.lat.8565",
+      "title": "Latin manuscript; Kiliani witness",
+      "manifest_url": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/manifest.json",
+      "canvas_count": 594,
+      "manifest_bytes": 735676,
+      "manifest_sha256": "f0053e73d7ebb358c2f946397951e2bcb5b6aab174ded9227084b21694a01e38",
+      "rights": null,
+      "rights_note": "private study only",
+      "acquired": true,
+      "drive_readback_verified": true
+    },
+    {
+      "identifier": "e-codices-csg-0566",
+      "institution": "Stiftsbibliothek St. Gallen / e-codices",
+      "shelfmark": "Cod. Sang. 566",
+      "title": "Lives of early Roman and early German saints",
+      "manifest_url": "https://e-codices.ch/metadata/iiif/csg-0566/manifest.json",
+      "canvas_count": 353,
+      "manifest_bytes": 258719,
+      "manifest_sha256": "010d7d5bfe4ce6a59130a75f04fc871860291a83bd6edd7e42ca7f3e51ca3994",
+      "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "rights_note": "CC BY-NC 4.0; private study in pilot",
+      "acquired": true,
+      "drive_readback_verified": true
+    }
+  ],
+  "counts": {
+    "manifests": 7,
+    "canvases": 2522,
+    "downloaded_jpegs": 38
+  },
+  "notes": [
+    "Canvas counts are metadata references, not local image downloads.",
+    "Drive packages verified; the public-reusable package is not yet publicly shared.",
+    "Vatican study images are private and excluded from public copies.",
+    "No Drive private IDs or links exposed."
+  ],
+  "pending": [
+    "Continue BSB Clm 4585 coverage and exact folio alignment for ff.115r–119v",
+    "Acquire other rights-verified German collections via official package or permitted APIs",
+    "Resolve St. Gallen TEI 503 on next independent route",
+    "Heidelberg item page unavailable (access denied); do not bypass access control",
+    "Verify Drive capacity before substantial bulk growth; pilot below 1 GB"
+  ]
+}
