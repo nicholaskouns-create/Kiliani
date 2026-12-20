@@ -2,6 +2,7 @@
 // Loads tei_regions_alignment_index.json and apparatus_zone_links.json
 // Includes one-click export of selected zone as IIIF Web Annotation
 // Auto-opens zone from URL hash (e.g. #region=V375a1)
+// Linked lemma numbers are live links back to the apparatus page
 
 function initRegionExplorer(containerId) {
   const container = document.getElementById(containerId);
@@ -89,7 +90,11 @@ function initRegionExplorer(containerId) {
       };
 
       if (currentLink && currentLink.app_n && currentLink.app_n.length) {
-        info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${currentLink.app_n.join(', ')} (p. ${currentLink.apparatus_pages.join(', ')})`;
+        const links = currentLink.app_n.map(n => {
+          const [page, lemma] = n.split('.');
+          return `<a href="collation.html?page=${page}#lemma-${n}">${n}</a>`;
+        }).join(', ');
+        info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${links} (p. ${currentLink.apparatus_pages.join(', ')})`;
       } else {
         info.innerHTML = `<strong>${reg.id}</strong> — no linked lemmas`;
       }
