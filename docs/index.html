@@ -105,6 +105,7 @@
     <a class="card" href="quantum-theology.html"><h3>Quantum Theology · Χαρμολύπη</h3><p>Joy-bearing sorrow, patristic philology, Pentecost and the exact mathematics of relational coherence. Interpretive companion.</p></a>
     <a class="card" href="engravers.html"><h3>The Kilian workshop</h3><p>Eight chapters, 19 annotated works, and 20 sources on engraving, anatomy, cartography and artistic memory.</p></a>
     <a class="card" href="vatican.html"><h3>Vatican manuscript archive</h3><p>Four codices, seven direct manuscript captures, original source links and a self-contained offline reader.</p></a>
+    <a class="card" href="plates-viewer.html"><h3>Augsburg plates · IIIF</h3><p>Deep-zoom viewer for the Kilian workshop plates. Search within the object and selectable transcription overlays. Spectral Folio palette.</p></a>
     <a class="card" href="collation.html">
       <h3>The apparatus, searchable</h3>
       <p>251 lemma entries and 361 readings from Emmerich's 1896 apparatus criticus,
@@ -251,63 +252,7 @@
     </tbody>
   </table></div>
   <p style="font-size:.9rem;color:var(--muted)">Beside the dossier, and not part of it:
-     <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/interpretive/e47/docs/e47-spectral-kernel/E47-spectral-kernel.svg">the E₄₇ spectral kernel
-     publication plate</a> and <!-- LRCR-20261125 --><a href="https://nicholaskouns-create.github.io/levinthal/">the E₄₇ formalism on Levinthal’s paradox</a><!-- /LRCR-20261125 --> — the mathematics that shares the Killion name, kept in the
-     repository’s <a href="https://github.com/nicholaskouns-create/Kiliani/tree/main/interpretive">interpretive layer</a>.</p>
+     <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/interpretive/e47/doc">interpretive/e47/</a></p>
 </section>
-
-
-<section class="dms" id="de-memoria-sacra">
-<p class="lbl">From Mission to Manuscript · Comparative studies</p><h2>De Memoria Sacra</h2>
-<p><em>The Transmission of Sacred Memory through Language, Kingship, Calendar and Image</em></p>
-<p>On one line of the <i>Passio minor</i>, a choice between <i>i</i> and <i>y</i> changes the spelling of Kilian’s name. On one page of the <i>Passio maior</i>, the reader crosses from the martyrs to the life of a bishop. One act of transmission leaves a trace in a word, the other in the placement of texts within a book.</p>
-<p>Follow the <a href="vatican.html#sacred-boundary">change of text on p. 375</a> or compare <a href="domus-david.html#sacred-memory">the language of kingship</a> with <a href="domus-david-babylon.html#sacred-babylon">Babylonian observations</a>. Read <a href="vatican.html#sacred-pico">Mithridates’ Latin</a>, test <a href="dynastic-memory.html#sacred-calendar">the return of 8 July</a> and examine <a href="engravers.html#sacred-plates">the Kilian engraving</a>.</p>
-<details id="sacred-concordance"><summary>Concordance · Search 361 readings and compare names across languages</summary>
-<p>Emmerich, p. 3, lemma 5 gives <i>Kilianus</i> in V, M¹ and W, and <i>Kylianus</i> in Ad and P. See the witness spellings together at the same locus.</p>
-<label>Word, witness or record ID <input type="search" id="dms-q" value="Kylianus"></label> <label><input type="checkbox" id="dms-broad" checked> Include related forms</label>
-<p>Try Kilian, Würzburg, David, داود, מלכות or Pentecost. Comparative vocabulary appears separately from attested Latin readings.</p>
-<div id="dms-terms"></div><p id="dms-count" role="status"></p><div id="dms-matches" style="max-height:24rem;overflow:auto"></div>
-</details>
-<script>
-(()=>{
-const root=document.getElementById('sacred-concordance'),by=x=>document.getElementById('dms-'+x),q=by('q'),b=by('broad');
-const words=[{"id": "kilian", "forms": ["Kilian", "Kilianus", "Kylianus", "Killena", "Kyllena", "Cilianus", "Kiliano"], "note": "Name forms to compare at the same lemma."}, {"id": "wurzburg", "forms": ["Würzburg", "Wirziburg", "Wirciburg", "Wirziburgensis", "Wirciburch", "uuirziburg"], "note": "Place names and adjectives."}, {"id": "david", "forms": ["David", "Dauid", "דוד", "داود", "Dāwūd", "Δαυίδ"], "note": "David in Jewish, Christian and Islamic texts."}, {"id": "king", "forms": ["מלך", "melech", "melekh", "ملك", "malik", "rex", "βασιλεύς"], "note": "Royal title. Compare Semitic cognates and translated terms."}, {"id": "realm", "forms": ["מלכות", "malkhut", "malkuth", "mulk", "regnum", "βασιλεία"], "note": "Kingship or realm. Check each context for the intended sense."}, {"id": "god", "forms": ["El", "Elyon", "Elohim", "אל", "אלהים", "إله", "الله", "Allāh", "θεός", "Deus"], "note": "Divine designations. Translation, number and reference vary by passage."}, {"id": "pentecost", "forms": ["Pentecost", "Pentecostes", "Πεντηκοστή", "Shavuot", "שבועות"], "note": "Feast of Weeks and Christian reception in Acts 2."}, {"id": "sef-Keter", "forms": ["כתר", "Keter", "corona", "Crown"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Chokhmah", "forms": ["חכמה", "Chokhmah", "sapientia", "Wisdom"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Binah", "forms": ["בינה", "Binah", "intelligentia", "Understanding"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Chesed", "forms": ["חסד", "Chesed", "misericordia", "Lovingkindness"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Gevurah", "forms": ["גבורה", "Gevurah", "fortitudo", "Strength"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Tiferet", "forms": ["תפארת", "Tiferet", "pulchritudo", "Beauty"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Netzach", "forms": ["נצח", "Netzach", "victoria", "Victory"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Hod", "forms": ["הוד", "Hod", "gloria", "Splendour"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Yesod", "forms": ["יסוד", "Yesod", "fundamentum", "Foundation"], "note": "Sefirot · Latin search term. See the image readings for attestation."}, {"id": "sef-Malkhut", "forms": ["מלכות", "Malkhut", "regnum", "Kingdom"], "note": "Sefirot · Latin search term. See the image readings for attestation."}];let rows=null;
-const norm=s=>String(s??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
-function render(){
- const a=norm(q.value),keys=words.filter(w=>a&&w.forms.some(t=>norm(t).includes(a)));
- by('terms').replaceChildren();
- for(const w of keys){const p=document.createElement('p');p.textContent=w.forms.join(' · ')+' — '+w.note;by('terms').append(p)}
- if(!rows)return;
- const out=by('matches');out.replaceChildren();let n=0;
- for(const r of rows){const str=norm([r.variant_id,r.verbatim,r.reading,...r.witnesses].join(' '));if(!str.includes(a)&&!(b.checked&&keys.some(w=>r.concordance?.includes(w.id))))continue;
- const p=document.createElement('p'),t=document.createElement('strong');t.textContent=r.variant_id+' · '+r.witnesses.join(', ')+' · ';p.append(t,document.createTextNode(r.verbatim||r.reading||'Unparsed'));out.append(p);n++}
- by('count').textContent=n+' reading records · Emmerich 1896, Passio minor';
-}
-root.addEventListener('toggle',async()=>{if(!root.open)return;if(!rows){by('count').textContent='Loading readings…';try{const r=await fetch('data/variants.json');if(!r.ok)throw Error();rows=await r.json()}catch{by('count').textContent='Readings unavailable. Use the downloadable JSON below.'}}render()});
-q.oninput=b.onchange=render;
-})();
-</script></section>
-
-<section id="domus-david"><h2>Domus David · Bloodline, Anointing and the Transmission of Sacred Kingship</h2><p>The connected research dossier traces the canonical Abrahamic, Davidic and Benjaminite lines from Shinar through the Babylonian kings and Cyrus, and sacred kingship into Carolingian memory.</p><p><a href="domus-david.html">Explore Domus David</a> · <a href="domus-david.html#witnesses">Manuscript register</a> · <a href="domus-david.html#scans">Original-resolution images</a>.</p></section>
-<section id="patrimonium"><h2>Patrimonium · Land, Law and the Transmission of Authority</h2><p>A comparative documentary branch of Kiliani and Domus David: Merovingian–Carolingian transfers, Würzburg’s fiscal rights, papal revenue registers, cadastral evidence and modern APSA reporting.</p><p><a href="patrimonium.html">Explore Patrimonium</a> · <a href="patrimonium.html#register">Charter register</a> · <a href="patrimonium.html#sources">Sources and provenance</a> · <a href="patrimonium.html#testimonium-apostolicum">Apostolic corroboration · 1434, Würzburg and Vatican records</a>.</p></section><section id="kiliani-findings" data-tracks="12345678" aria-labelledby="findings-title" style="max-width:68rem;margin:2rem auto;padding:1.15rem;border:1px solid #b5c0b7;overflow-wrap:anywhere">
-<h2 id="findings-title">Research notes</h2>
-<div data-results>Open the source register below for the findings and references.</div>
-<p><a href="assets/kiliani-findings.json">Source register · JSON</a> · <a href="https://github.com/nicholaskouns-create/Kiliani/commits/main/docs/assets/kiliani-findings.json">Revision history</a></p>
-</section><script defer src="assets/kiliani-findings.js"></script>
-<footer>
-  <p>Source for the collation: Franz Emmerich, <em>Der heilige Kilian, Regionarbischof
-     und Martyrer</em> (Würzburg 1896), pp. 3–10. The standard edition remains
-     Krusch–Levison, <em>MGH SS rer. Merov.</em> 5 (1910), pp. 722–728.</p>
-  <p>Manuscript images are served by the holding libraries under their own terms and are
-     not redistributed here.</p>
-  <p><a href="linguae/">Linguae Kiliani · Comparative philology &amp; multilingual corpus ↗</a></p>
-  <p>Original material © Nicholas Shane Kouns. All rights reserved; no new license is granted.
-     See the repository <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/LICENSE">LICENSE</a>.</p>
-</footer>
 </div>
-<!-- KKP-GRID-DOOR-1 · doorway to Grid, the live U.S. power-grid monitor (Identity/tools/grid/install_door.py) -->
-<a id="kkp-grid-door" href="https://nicholaskouns-create.github.io/Identity/grid/" title="Grid · live U.S. power-grid monitor with a certified spectral auditor" aria-label="Open Grid, the live U.S. power-grid monitor" style="position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(9,11,13,.86);border:1px solid rgba(110,223,212,.38);color:#6edfd4;font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.16em;text-decoration:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(0,0,0,.35)">GRID</a>
-<script src="https://nicholaskouns-create.github.io/Identity/grid/door.js" defer></script>
-<!-- /KKP-GRID-DOOR-1 -->
-<!-- sf-continuity:start --><section class="sf-continuity" aria-label="Continue the inquiry" data-sf-node="kil"><div class="sf-continuity-head"><div><div class="sf-continuity-kicker">Mathematical City · Spectral Folio</div><div class="sf-continuity-title">Continue the inquiry</div></div><a class="sf-continuity-atlas" href="https://nicholaskouns-create.github.io/continuity/">Continuity Atlas ↗</a></div><div class="sf-continuity-links"><a data-sf-edge="vat" href="https://nicholaskouns-create.github.io/Kiliani/vatican.html">Vatican Archive ↗<small>Manuscript witnesses</small></a><a data-sf-edge="engr" href="https://nicholaskouns-create.github.io/Kiliani/engravers.html">Kilian engravers ↗<small>Copper and visual transmission</small></a><a data-sf-edge="qt" href="https://nicholaskouns-create.github.io/Kiliani/quantum-theology.html">Quantum Theology ↗<small>Theological philology</small></a><a data-sf-edge="ars" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/">Ars Sacra ↗<small>Comparative scriptural corpus</small></a><a data-sf-edge="city" href="https://nicholaskouns-create.github.io/">Mathematical City ↗<small>Return to the City</small></a></div><p class="sf-continuity-foot">Nicholas Shane Kouns · AIMS Research Institute · Independent research instruments</p></section><!-- sf-continuity:end --></body></html>
-
+</body></html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiliani · Plates Viewer</title>
+  <link rel="stylesheet" href="spectral-folio.css">
+  <style>
+    body { margin: 0; background: var(--sf-paper, #f6f4ed); color: var(--sf-ink, #152727); }
+    header {
+      padding: 1.25rem 2rem;
+      border-bottom: 1px solid var(--sf-rule, #b5c0b7);
+      font-family: Palatino, "Palatino Linotype", serif;
+    }
+    header h1 { margin: 0; font-size: 1.4rem; font-weight: normal; }
+    header p { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--sf-teal, #103b3c); }
+    #kiliani-mirador {
+      height: calc(100vh - 90px);
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kiliani · Augsburg Plates</h1>
+    <p>IIIF viewer · Spectral Folio</p>
+  </header>
+  <div id="kiliani-mirador"></div>
+
+  <script src="https://unpkg.com/mirador@4/dist/mirador.min.js"></script>
+  <script>
+    Mirador.viewer({
+      id: "kiliani-mirador",
+      windows: [{
+        manifestId: "exports/manifest.json",
+        panels: { search: true }
+      }],
+      window: {
+        panels: { search: true }
+      },
+      theme: {
+        palette: {
+          primary: { main: "#103b3c" },
+          background: { default: "#f6f4ed" }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
