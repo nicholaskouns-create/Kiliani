@@ -939,7 +939,7 @@ status = "The De Memoria Sacra deposit of 19 Dec 2026 (commit 099a6f2), first ma
 pattern = "docs/data/*"
 section = "Site"
 class = "site"
-status = "Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ."
+status = "Verified copies of the collation data alongside viewer documentation and annotation files."
 
 [[group]]
 pattern = "docs/assets/**"

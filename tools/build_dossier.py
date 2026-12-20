@@ -11,7 +11,7 @@ Each derived file has exactly one master, so the copies cannot drift apart:
     scholarship/citation-concordance.csv         -> scholarship/citation-concordance.md
     family/discrepancies.md (its D-xx headings)  -> its own scorecard (between markers)
     family/hinges.json                           -> family/hinges.md
-    texts/passio-minor/collation/data/           -> docs/data/ (byte-identical copy)
+    texts/passio-minor/collation/data/           -> docs/data/ (byte-identical copies alongside site-only files)
     texts/passio-minor/collation/emmerich-chapter-15.md
                                                  -> docs/emmerich-chapter-15.html (between markers)
 
@@ -75,10 +75,13 @@ def cell(s: str) -> str:
 def repository_files() -> list[str]:
     try:
         out = subprocess.run(
-            ["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+            ["git", "ls-files", "-t", "--cached", "--others", "--exclude-standard"],
             cwd=ROOT, capture_output=True, text=True, check=True,
         ).stdout
-        files = [f for f in out.splitlines() if f and (ROOT / f).is_file()]
+        # Git marks tracked paths intentionally omitted by sparse checkout with S.
+        # Include them in the catalogue without counting local deletions.
+        files = [line[2:] for line in out.splitlines()
+                 if line.startswith("S ") or (ROOT / line[2:]).is_file()]
     except (OSError, subprocess.CalledProcessError):
         files = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
                  if p.is_file() and ".git" not in p.parts]
@@ -465,8 +468,18 @@ def check_site_data() -> None:
     src = ROOT / "texts/passio-minor/collation/data"
     dst = ROOT / "docs/data"
     names = sorted(p.name for p in src.iterdir() if p.is_file())
-    if sorted(p.name for p in dst.iterdir() if p.is_file()) != names:
-        PROBLEMS.append("docs/data/ and texts/passio-minor/collation/data/ hold different files")
+    # These viewer resources have their own sources. Keep the collation mirror
+    # strict and report any other extra files or missing site resources.
+    site_only = {
+        "DRIVE_STUDY_IMAGES.md", "LOCAL_CANTALOUPE.md", "LOCAL_MIRADOR.md",
+        "STERLING_PASS_2026-12-20.md", "apparatus_zone_links.json",
+        "spatial-annotations.json", "variant-witness-resolver.json",
+    }
+    present = {p.name for p in dst.iterdir() if p.is_file()}
+    for name in sorted(present - set(names) - site_only):
+        PROBLEMS.append(f"docs/data/{name} has no master")
+    for name in sorted(site_only - present):
+        PROBLEMS.append(f"docs/data/{name} is missing")
     for n in names:
         a, b = (src / n).read_bytes(), (dst / n).read_bytes() if (dst / n).exists() else None
         if a != b:

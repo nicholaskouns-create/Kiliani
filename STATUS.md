@@ -212,7 +212,7 @@ where no author was recorded, it says that too.
 | `docs/sitemap.xml` | site | Public site map including Bibliotheca and the family image archive. |  |  |
 | `docs/iter-romanum.html` | site | Local workspace for planning archival research visits. |  |  |
 | `docs/regions.html` | site | Region explorer for the manuscript facsimiles. |  |  |
-| `docs/data/*` (14 files) | site | Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ. | | |
+| `docs/data/*` (15 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
 | `docs/assets/**` (316 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 
@@ -249,7 +249,7 @@ where no author was recorded, it says that too.
 | `tools/recognize_witnesses.py` | tool | Bounded Kraken pilot with image and model provenance. | N. S. Kouns; ChatGPT (implementation) | 2026-12-20 |
 | `tools/build_genealogy.py` | tool | Builds and verifies the image registers, Bibliotheca records and IIIF family facsimiles. | Codex (OpenAI) |  |
 
-*841 files; every one is listed above, individually or under a pattern.*
+*842 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
