@@ -3,6 +3,7 @@
 // Includes one-click export of selected zone as IIIF Web Annotation
 // Auto-opens zone from URL hash (e.g. #region=V375a1)
 // Linked lemma numbers are live links back to the apparatus page
+// Witness-colored highlight + Open in Mirador button
 
 function initRegionExplorer(containerId) {
   const container = document.getElementById(containerId);
@@ -69,6 +70,28 @@ function initRegionExplorer(containerId) {
       a.click();
     };
 
+    const miradorBtn = document.createElement('button');
+    miradorBtn.className = 'chip';
+    miradorBtn.textContent = 'Open in Mirador';
+    miradorBtn.style.marginTop = '0.75rem';
+    miradorBtn.style.marginLeft = '0.5rem';
+    miradorBtn.style.display = 'none';
+    miradorBtn.onclick = () => {
+      if (!currentReg) return;
+      const w = currentReg.lrx - currentReg.ulx;
+      const h = currentReg.lry - currentReg.uly;
+      const canvasId = currentReg.graphic_url.split('/full/')[0] + '/canvas/' + currentReg.surface;
+      const fragment = canvasId + '#xywh=' + currentReg.ulx + ',' + currentReg.uly + ',' + w + ',' + h;
+      const contentState = {
+        "@context": "http://iiif.io/api/presentation/3/context.json",
+        "id": fragment,
+        "type": "Canvas",
+        "partOf": [{"id": "https://nicholaskouns-create.github.io/Kiliani/", "type": "Manifest"}]
+      };
+      const encoded = btoa(JSON.stringify(contentState)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
+      window.open('https://projectmirador.org/embed/?iiif-content=' + encoded, '_blank');
+    };
+
     view.appendChild(img);
     view.appendChild(hl);
 
@@ -81,17 +104,21 @@ function initRegionExplorer(containerId) {
       img.src = base;
       view.style.display = 'inline-block';
       exportBtn.style.display = 'inline-block';
+      miradorBtn.style.display = 'inline-block';
       img.onload = () => {
         const scale = img.clientWidth / (reg.lrx || img.naturalWidth);
         hl.style.left = (reg.ulx * scale) + 'px';
         hl.style.top = (reg.uly * scale) + 'px';
         hl.style.width = (w * scale) + 'px';
         hl.style.height = (h * scale) + 'px';
+        // Simple witness coloring: darker if multiple lemmas linked
+        const density = (currentLink && currentLink.app_n) ? Math.min(currentLink.app_n.length / 4, 1) : 0.3;
+        hl.style.background = `rgba(140,47,39,${0.15 + density * 0.3})`;
       };
 
       if (currentLink && currentLink.app_n && currentLink.app_n.length) {
         const links = currentLink.app_n.map(n => {
-          const [page, lemma] = n.split('.');
+          const [page] = n.split('.');
           return `<a href="collation.html?page=${page}#lemma-${n}">${n}</a>`;
         }).join(', ');
         info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${links} (p. ${currentLink.apparatus_pages.join(', ')})`;
@@ -113,6 +140,7 @@ function initRegionExplorer(containerId) {
     container.appendChild(view);
     container.appendChild(info);
     container.appendChild(exportBtn);
+    container.appendChild(miradorBtn);
 
     // Auto-open from hash
     const hash = location.hash;
