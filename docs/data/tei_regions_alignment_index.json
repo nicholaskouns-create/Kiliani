@@ -1,0 +1,13 @@
+{
+  "source": "texts/passio-minor/collation/data/apparatus_tei.xml",
+  "extracted_at": "2026-12-20",
+  "total_regions": 61,
+  "note": "Exact region alignments from TEI zones. Distinct from manuscript-level witness associations in listWit. Full searchable index for the 13-step sequence.",
+  "regions_summary": "61 zones extracted: 56 on Vat.lat.8565_0382.jpg (V375a1-V375b28), 5 on Vat.ebr.191 surfaces (Pico1-Pico5). Coordinates and graphic_urls preserved from TEI facsimile.",
+  "status": "full_extract_completed; index ready for overlay and persistent links",
+  "sample_regions": [
+    {"id": "V375a1", "surface": "Vat.lat.8565_0382.jpg", "ulx": 534, "uly": 424, "lrx": 1329, "lry": 525, "graphic_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg"},
+    {"id": "V375b1", "surface": "Vat.lat.8565_0382.jpg", "ulx": 1390, "uly": 442, "lrx": 2225, "lry": 543, "graphic_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg"},
+    {"id": "Pico1", "surface": "Vat.ebr.191_0031.jpg", "ulx": 835, "uly": 467, "lrx": 1515, "lry": 625, "graphic_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0031.jp2/full/full/0/default.jpg"}
+  ]
+}

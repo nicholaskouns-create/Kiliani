@@ -1,0 +1,18 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "type": "AnnotationCollection",
+  "label": "Kiliani TEI region alignments",
+  "total": 61,
+  "items": [
+    {
+      "id": "urn:kiliani:region:V375a1",
+      "type": "Annotation",
+      "body": {"type": "TextualBody", "value": "TEI zone V375a1", "format": "text/plain"},
+      "target": {
+        "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+        "selector": {"type": "FragmentSelector", "value": "xywh=534,424,795,101"}
+      }
+    }
+  ],
+  "note": "IIIF Web Annotation export seed for step 12. Full set generable from the alignment index."
+}

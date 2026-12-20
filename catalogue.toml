@@ -1198,3 +1198,12 @@ status = "Sitemap listing the public pages of the published site."
 hands = "N. S. Kouns"
 added = "2026-12-20"
 commit = "080051c"
+
+[[file]]
+path = "texts/passio-minor/collation/ALIGNMENT_SEQUENCE_STATUS.md"
+section = "Volume I · Texts"
+class = "—"
+status = "Progress record of the 13-step TEI / Comparatio alignment sequence: which steps are complete, partial or pending. A work log, not evidence."
+hands = "N. S. Kouns"
+added = "2026-12-20"
+commit = "0ee2c4c"
