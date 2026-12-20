@@ -1,0 +1,31 @@
+{
+  "note": "Additive linkage between apparatus readings and TEI facsimile zones. Exact zone-to-reading alignment is partial; most zones are line-level on the Vatican surface while readings are page-level from Emmerich.",
+  "total_zones": 61,
+  "links": [
+    {
+      "zone_id": "V375a1",
+      "surface": "Vat.lat.8565_0382.jpg",
+      "apparatus_pages": [3],
+      "note": "Left-column line; corresponds to early lemmas on printed p. 3"
+    },
+    {
+      "zone_id": "V375a2",
+      "surface": "Vat.lat.8565_0382.jpg",
+      "apparatus_pages": [3],
+      "note": "Left-column line; continued p. 3 lemmas"
+    },
+    {
+      "zone_id": "V375b1",
+      "surface": "Vat.lat.8565_0382.jpg",
+      "apparatus_pages": [3],
+      "note": "Right-column line; p. 3"
+    },
+    {
+      "zone_id": "Pico1",
+      "surface": "Vat.ebr.191_0031.jpg",
+      "apparatus_pages": [],
+      "note": "Separate surface; no direct apparatus page link established"
+    }
+  ],
+  "status": "Seed linkage. Full 61-zone mapping can be extended where documentary evidence permits."
+}
