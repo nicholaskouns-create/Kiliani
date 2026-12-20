@@ -1172,3 +1172,11 @@ pattern = "family/sources/heckenauer/**"
 section = "Volume II · Family (companion)"
 class = "E4"
 status = "Acquired public-domain files and machine provenance; individual relevance recorded separately."
+
+[[file]]
+path = "docs/bibliotheca.html"
+section = "Site"
+class = "site"
+status = "Native Bibliotheca catalogue and IIIF reader with Spectral Folio cover and share metadata."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
