@@ -18,7 +18,11 @@ jobs:
           import gzip,json,pathlib,hashlib
           p=pathlib.Path('/tmp/places.gz')
           with gzip.open(p,'rt') as f: d=json.load(f)
-          places=d if isinstance(d,list) else d.get('features',d.get('places'))
+          places=d if isinstance(d,list) else d.get('features',d.get('places',d.get('@graph')))
+          if isinstance(places,dict): places=list(places.values())
+          if places is None and isinstance(d,dict):
+              print('Root keys:',list(d)[:20]); places=[v for v in d.values() if isinstance(v,dict) and ('id' in v or 'title' in v)]
+          print('Record count:',len(places) if places is not None else None)
           assert isinstance(places,list) and len(places)>40000
           out=pathlib.Path('docs/data/geographia');out.mkdir(exist_ok=True)
           rows=[]
@@ -39,9 +43,23 @@ jobs:
           (out/'manifest.json').write_text(json.dumps(dict(records=len(rows),files=files,source='Pleiades',license='CC BY 3.0',source_sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest())))
           PY
       - run: |
+          curl -fL --retry 3 'https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json' -o /tmp/unesco.json
+          python - <<'PY'
+          import json,pathlib
+          d=json.load(open('/tmp/unesco.json'))
+          if isinstance(d,dict):d=d['results']
+          assert len(d)>1200
+          rows=[]
+          for x in d:
+              p=x.get('geo_point_2d') or {}
+              lat,lon=(p.get('lat'),p.get('lon')) if isinstance(p,dict) else p
+              rows.append(dict(id=str(x['id_no']),label=x['name_en'],latitude=lat,longitude=lon,uri='https://whc.unesco.org/en/list/'+str(x['id_no'])+'/',geometry=x.get('coordinates'),source='UNESCO CC BY-SA 4.0'))
+          pathlib.Path('docs/geographia/unesco.json').write_text(json.dumps(rows,ensure_ascii=False))
+          PY
+      - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add docs/data/geographia
+          git add docs/data/geographia docs/geographia/unesco.json
           git diff --cached --quiet || git commit -m "Publish complete searchable Pleiades index"
           git pull --rebase
           git push
