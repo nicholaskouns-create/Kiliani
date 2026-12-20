@@ -1,0 +1,89 @@
+{
+  "source": "Pleiades gazetteer, CC BY 3.0",
+  "records": 42464,
+  "located": 34886,
+  "drive": "https://drive.google.com/drive/folders/1nSlekzzOkQgXEn2Vnvn3HAJTnfZ0Msg7",
+  "shards": [
+    {
+      "name": "pleiades-index-00.json",
+      "url": "https://drive.google.com/file/d/1iNTY8TsRY0z17qYUj9VaaabUwK1eviAI/view"
+    },
+    {
+      "name": "pleiades-index-01.json",
+      "url": "https://drive.google.com/file/d/1KcdXNgtlvasPLcSq6EHIuIDWjJeU-cah/view"
+    },
+    {
+      "name": "pleiades-index-02.json",
+      "url": "https://drive.google.com/file/d/1Qi1kw8UNa0_vrJRUPnyOwVxsPK4n3A5g/view"
+    },
+    {
+      "name": "pleiades-index-03.json",
+      "url": "https://drive.google.com/file/d/1zU1oq5YH7lG--FwYTrLFLGGL6XYdj9cj/view"
+    },
+    {
+      "name": "pleiades-index-04.json",
+      "url": "https://drive.google.com/file/d/1alXnFPgAzGVfLNPWsqTsorX6Ufmbue3u/view"
+    },
+    {
+      "name": "pleiades-index-05.json",
+      "url": "https://drive.google.com/file/d/1r5C963GXNIikt1QR7pz_jv7LcGF0YE1m/view"
+    },
+    {
+      "name": "pleiades-index-06.json",
+      "url": "https://drive.google.com/file/d/1RHMWYYFzgNxwiCf-ZlbsGTidQIw5oQ-b/view"
+    },
+    {
+      "name": "pleiades-index-07.json",
+      "url": "https://drive.google.com/file/d/1AmAuYY2G_VIczLQkhDl7o9a2QO8vI2EB/view"
+    },
+    {
+      "name": "pleiades-index-08.json",
+      "url": "https://drive.google.com/file/d/1rBwOkrMJwOlibbkL5-2iTkV-k2d98Ph_/view"
+    }
+  ],
+  "anchors": [
+    {
+      "label": "Babylon",
+      "id": "893951",
+      "longitude": 44.42497815,
+      "latitude": 32.53729695,
+      "uri": "https://pleiades.stoa.org/places/893951"
+    },
+    {
+      "label": "Jerusalem",
+      "id": "687928",
+      "longitude": 35.234978,
+      "latitude": 31.7771895,
+      "uri": "https://pleiades.stoa.org/places/687928"
+    },
+    {
+      "label": "Augsburg",
+      "id": "118580",
+      "longitude": 10.894765,
+      "latitude": 48.365463,
+      "uri": "https://pleiades.stoa.org/places/118580"
+    },
+    {
+      "label": "Tarsus",
+      "id": "648789",
+      "longitude": 34.89646665905669,
+      "latitude": 36.914043133485954,
+      "uri": "https://pleiades.stoa.org/places/648789"
+    },
+    {
+      "label": "Nineveh",
+      "id": "874621",
+      "longitude": 43.159936889690734,
+      "latitude": 36.36076152375775,
+      "uri": "https://pleiades.stoa.org/places/874621"
+    },
+    {
+      "label": "Bethlehem",
+      "id": "687856",
+      "longitude": 35.20315257930402,
+      "latitude": 31.70699866360772,
+      "uri": "https://pleiades.stoa.org/places/687856"
+    }
+  ],
+  "note": "Geographical anchors only; no assertion of personal descent or travel. Drive public access not verified."
+}
