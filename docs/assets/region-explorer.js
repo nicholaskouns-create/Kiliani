@@ -1,6 +1,7 @@
 // Region explorer connecting TEI zones to IIIF Image API and external apparatus links
 // Loads tei_regions_alignment_index.json and apparatus_zone_links.json
 // Includes one-click export of selected zone as IIIF Web Annotation
+// Auto-opens zone from URL hash (e.g. #region=V375a1)
 
 function initRegionExplorer(containerId) {
   const container = document.getElementById(containerId);
@@ -70,34 +71,36 @@ function initRegionExplorer(containerId) {
     view.appendChild(img);
     view.appendChild(hl);
 
+    function showRegion(reg) {
+      currentReg = reg;
+      currentLink = linkMap[reg.id];
+      const w = reg.lrx - reg.ulx;
+      const h = reg.lry - reg.uly;
+      const base = reg.graphic_url.replace('/full/full/', `/xywh:${reg.ulx},${reg.uly},${w},${h}/full/`);
+      img.src = base;
+      view.style.display = 'inline-block';
+      exportBtn.style.display = 'inline-block';
+      img.onload = () => {
+        const scale = img.clientWidth / (reg.lrx || img.naturalWidth);
+        hl.style.left = (reg.ulx * scale) + 'px';
+        hl.style.top = (reg.uly * scale) + 'px';
+        hl.style.width = (w * scale) + 'px';
+        hl.style.height = (h * scale) + 'px';
+      };
+
+      if (currentLink && currentLink.app_n && currentLink.app_n.length) {
+        info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${currentLink.app_n.join(', ')} (p. ${currentLink.apparatus_pages.join(', ')})`;
+      } else {
+        info.innerHTML = `<strong>${reg.id}</strong> — no linked lemmas`;
+      }
+      history.replaceState(null, '', '#region=' + reg.id);
+    }
+
     (idx.regions || []).forEach(reg => {
       const b = document.createElement('button');
       b.className = 'chip';
       b.textContent = reg.id;
-      b.onclick = () => {
-        currentReg = reg;
-        currentLink = linkMap[reg.id];
-        const w = reg.lrx - reg.ulx;
-        const h = reg.lry - reg.uly;
-        const base = reg.graphic_url.replace('/full/full/', `/xywh:${reg.ulx},${reg.uly},${w},${h}/full/`);
-        img.src = base;
-        view.style.display = 'inline-block';
-        exportBtn.style.display = 'inline-block';
-        img.onload = () => {
-          const scale = img.clientWidth / (reg.lrx || img.naturalWidth);
-          hl.style.left = (reg.ulx * scale) + 'px';
-          hl.style.top = (reg.uly * scale) + 'px';
-          hl.style.width = (w * scale) + 'px';
-          hl.style.height = (h * scale) + 'px';
-        };
-
-        if (currentLink && currentLink.app_n && currentLink.app_n.length) {
-          info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${currentLink.app_n.join(', ')} (p. ${currentLink.apparatus_pages.join(', ')})`;
-        } else {
-          info.innerHTML = `<strong>${reg.id}</strong> — no linked lemmas`;
-        }
-        history.replaceState(null, '', '#region=' + reg.id);
-      };
+      b.onclick = () => showRegion(reg);
       list.appendChild(b);
     });
 
@@ -105,6 +108,14 @@ function initRegionExplorer(containerId) {
     container.appendChild(view);
     container.appendChild(info);
     container.appendChild(exportBtn);
+
+    // Auto-open from hash
+    const hash = location.hash;
+    if (hash && hash.startsWith('#region=')) {
+      const id = hash.slice(8);
+      const reg = (idx.regions || []).find(r => r.id === id);
+      if (reg) showRegion(reg);
+    }
   }).catch(() => {
     container.textContent = 'Region index unavailable';
   });
