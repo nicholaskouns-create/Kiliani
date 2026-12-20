@@ -14,7 +14,28 @@
       "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
       "rights_note": "Public Domain Mark 1.0",
       "acquired": true,
-      "drive_readback_verified": true
+      "drive_readback_verified": true,
+      "language": "Latin",
+      "century": "9th–10th centuries",
+      "source_url": "https://mdz-nbn-resolving.de/details:bsb00033096",
+      "topics": [
+        "Passio minor",
+        "BHL 4660",
+        "ff. 115r–119v",
+        "Regensburg",
+        "Würzburg"
+      ],
+      "initial_canvas": 235,
+      "preview": {
+        "id": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00033096/canvas/236",
+        "label": "(0236)",
+        "image_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00033096_00236/full/full/0/default.jpg",
+        "service_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00033096_00236",
+        "preview_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00033096_00236/full/900,/0/default.jpg"
+      },
+      "package_ids": [
+        "german-heritage-pilot-001"
+      ]
     },
     {
       "identifier": "HAB-11021",
@@ -28,7 +49,27 @@
       "rights": "https://creativecommons.org/licenses/by/4.0/",
       "rights_note": "CC BY 4.0",
       "acquired": true,
-      "drive_readback_verified": true
+      "drive_readback_verified": true,
+      "language": null,
+      "century": null,
+      "source_url": "https://portraits.hab.de/werk/11021/",
+      "topics": [
+        "Lucas Kilian",
+        "Raphael Custos",
+        "copper engraving",
+        "portrait"
+      ],
+      "initial_canvas": 0,
+      "preview": {
+        "id": "https://portraits.hab.de/werk/11021/canvas/p1",
+        "label": "Vorderseite",
+        "image_url": "https://image.hab.de/iiif/images/varia/portrait/a-11019/2010_standard_original/a-11019.jp2/full/max/0/default.jpg",
+        "service_url": "https://image.hab.de/iiif/images/varia/portrait/a-11019/2010_standard_original/a-11019.jp2",
+        "preview_url": "https://image.hab.de/iiif/images/varia/portrait/a-11019/2010_standard_original/a-11019.jp2/full/900,/0/default.jpg"
+      },
+      "package_ids": [
+        "german-heritage-pilot-001"
+      ]
     },
     {
       "identifier": "Pal.lat.439",
@@ -42,7 +83,22 @@
       "rights": null,
       "rights_note": "private study only",
       "acquired": true,
-      "drive_readback_verified": true
+      "drive_readback_verified": true,
+      "language": null,
+      "century": null,
+      "source_url": "https://digi.vatlib.it/mss/detail/Pal.lat.439",
+      "topics": [
+        "Lectionarium de tempore et de sanctis",
+        "Palatine manuscript"
+      ],
+      "initial_canvas": 2,
+      "preview": {
+        "id": "https://digi.vatlib.it/iiif/MSS_Pal.lat.439/canvas/p0003",
+        "label": "1r",
+        "image_url": null,
+        "service_url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.439/Pal.lat.439_0003_cy_0001r.jp2",
+        "preview_url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.439/Pal.lat.439_0003_cy_0001r.jp2/full/900,/0/default.jpg"
+      }
     },
     {
       "identifier": "Pal.lat.477",
@@ -56,7 +112,22 @@
       "rights": null,
       "rights_note": "private study only",
       "acquired": true,
-      "drive_readback_verified": true
+      "drive_readback_verified": true,
+      "language": null,
+      "century": null,
+      "source_url": "https://digi.vatlib.it/mss/detail/Pal.lat.477",
+      "topics": [
+        "Lectiones in officiis matutinalibus de sanctis per circulum anni legende",
+        "Palatine manuscript"
+      ],
+      "initial_canvas": 2,
+      "preview": {
+        "id": "https://digi.vatlib.it/iiif/MSS_Pal.lat.477/canvas/p0003",
+        "label": "1r",
+        "image_url": null,
+        "service_url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.477/Pal.lat.477_0003_cy_0001r.jp2",
+        "preview_url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.477/Pal.lat.477_0003_cy_0001r.jp2/full/900,/0/default.jpg"
+      }
     },
     {
       "identifier": "Pal.lat.863",
@@ -70,7 +141,22 @@
       "rights": null,
       "rights_note": "private study only",
       "acquired": true,
-      "drive_readback_verified": true
+      "drive_readback_verified": true,
+      "language": null,
+      "century": null,
+      "source_url": "https://digi.vatlib.it/mss/detail/Pal.lat.863",
+      "topics": [
+        "Sammelband",
+        "Palatine manuscript"
+      ],
+      "initial_canvas": 2,
+      "preview": {
+        "id": "https://digi.vatlib.it/iiif/MSS_Pal.lat.863/canvas/p0003",
+        "label": "1r",
+        "image_url": null,
+        "service_url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.863/Pal.lat.863_0003_cy_0001r.jp2",
+        "preview_url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.863/Pal.lat.863_0003_cy_0001r.jp2/full/900,/0/default.jpg"
+      }
     },
     {
       "identifier": "Vat.lat.8565",
@@ -84,7 +170,24 @@
       "rights": null,
       "rights_note": "private study only",
       "acquired": true,
-      "drive_readback_verified": true
+      "drive_readback_verified": true,
+      "language": "Latin",
+      "century": null,
+      "source_url": "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0373",
+      "topics": [
+        "Passio maior",
+        "BHL 4661",
+        "pp. 366–375",
+        "Vita Burchardi"
+      ],
+      "initial_canvas": 372,
+      "preview": {
+        "id": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0373",
+        "label": "366",
+        "image_url": null,
+        "service_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0373_pa_0366.jp2",
+        "preview_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0373_pa_0366.jp2/full/900,/0/default.jpg"
+      }
     },
     {
       "identifier": "e-codices-csg-0566",
@@ -98,7 +201,24 @@
       "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
       "rights_note": "CC BY-NC 4.0; private study in pilot",
       "acquired": true,
-      "drive_readback_verified": true
+      "drive_readback_verified": true,
+      "language": "Latin",
+      "century": "9th–10th centuries",
+      "source_url": "https://e-codices.ch/en/list/one/csg/0566",
+      "topics": [
+        "Kilian",
+        "Lives of saints",
+        "St. Gall",
+        "hagiography"
+      ],
+      "initial_canvas": 3,
+      "preview": {
+        "id": "https://e-codices.ch/metadata/iiif/csg-0566/canvas/csg-0566_002.json",
+        "label": "2",
+        "image_url": "https://www.e-codices.ch/iip/csg/csg-0566/csg-0566_002.jp2/full/full/0/default.jpg",
+        "service_url": "https://www.e-codices.ch/iip/csg/csg-0566/csg-0566_002.jp2",
+        "preview_url": "https://www.e-codices.ch/iip/csg/csg-0566/csg-0566_002.jp2/full/900,/0/default.jpg"
+      }
     }
   ],
   "counts": {
@@ -107,10 +227,10 @@
     "downloaded_jpegs": 38
   },
   "notes": [
-    "Canvas counts are metadata references, not local image downloads.",
-    "Drive packages verified; the public-reusable package is not yet publicly shared.",
-    "Vatican study images are private and excluded from public copies.",
-    "No Drive private IDs or links exposed."
+    "Canvas counts are catalogue references, not downloaded images.",
+    "Public package: 28 reusable German images. Source-streamed institutional IIIF images are not locally mirrored.",
+    "Ten Vatican study images remain private and have no public Drive links.",
+    "No private Drive IDs or links exposed."
   ],
   "pending": [
     "Continue BSB Clm 4585 coverage and exact folio alignment for ff.115r–119v",
@@ -118,5 +238,18 @@
     "Resolve St. Gallen TEI 503 on next independent route",
     "Heidelberg item page unavailable (access denied); do not bypass access control",
     "Verify Drive capacity before substantial bulk growth; pilot below 1 GB"
+  ],
+  "packages": [
+    {
+      "id": "german-heritage-pilot-001",
+      "title": "German heritage pilot · Clm 4585 and Lucas Kilian",
+      "url": "https://drive.google.com/file/d/1xlB9FfD1z9AhqMsEgYStFVMikntMKGQJ/view?usp=drivesdk",
+      "bytes": 18255742,
+      "sha256": "12bd2cc761432233d4c3f3ffda5843f7e261621dbf4ac4546de5815bb52c3fb0",
+      "image_count": 28,
+      "rights": "BSB Clm 4585: Public Domain Mark 1.0; HAB Porträt A 11019: CC BY 4.0",
+      "access": "anyone-with-link / reader",
+      "access_verified": true
+    }
   ]
 }

@@ -44,6 +44,7 @@
 <nav class="site">
   <a class="brand" href="./">Kiliani</a>
   <a href="./" aria-current="page">Overview</a>
+  <a href="#bibliotheca">Bibliotheca</a>
   <a href="#kiliani-findings">Research notes</a>
   <a href="reader.html">Read and search</a>
   <a href="collation.html">Apparatus</a>
@@ -235,6 +236,28 @@
   </div>
 </section>
 
+<section id="bibliotheca" aria-labelledby="bib-title" data-base="./" data-catalogue="assets/bibliotheca-catalogue.json">
+  <h2 id="bib-title">Bibliotheca Kiliani</h2>
+  <p>Search manuscript and artwork collections; open the holding institution's IIIF images on demand, or retrieve rights-cleared research packages.</p>
+  <p id="bib-metrics" aria-live="polite">Loading catalogue…</p>
+  <div class="bib-tools">
+    <div><label for="bib-search">Search by shelfmark, title, language, century or subject</label><input type="search" id="bib-search" placeholder="Kilian, Clm 4585, Vatican…"></div>
+    <div><label for="bib-institution">Institution</label><select id="bib-institution"><option value="">All institutions</option></select></div>
+  </div>
+  <p id="bib-status" role="status"></p><div class="bib-results" id="bib-results"></div>
+  <div id="bib-viewer" hidden>
+    <div class="bib-controls"><h3 id="bib-view-title"></h3><button id="bib-close" type="button">Close viewer</button></div>
+    <p id="bib-view-rights" class="bib-meta"></p><div id="bib-view-links"></div><p id="bib-view-status" role="status" class="bib-meta"></p>
+    <div class="bib-controls"><button type="button" id="bib-prev">Previous</button><label for="bib-page">Canvas</label><input type="number" min="1" value="1" id="bib-page"><button type="button" id="bib-next">Next</button><button type="button" id="bib-zoom">Deep zoom</button><span id="bib-page-label" class="bib-meta"></span></div>
+    <div id="bib-image"></div><div id="bib-source-image"></div>
+  </div>
+  <h3>Reusable downloads</h3><div id="bib-packages"></div>
+  <p class="bib-meta">Private study packages are not linked. Source images retain institutional attribution and reuse conditions. Indexed canvases are not downloaded-image counts.</p>
+  <p><a href="assets/bibliotheca-catalogue.json" id="bib-catalogue-link">Machine-readable catalogue (JSON)</a></p>
+  <noscript><p>JavaScript enables searching and viewing. Open the catalogue JSON for manifest links.</p></noscript>
+</section>
+
+<link rel="stylesheet" href="assets/bibliotheca.css"><script defer src="assets/bibliotheca.js"></script>
 <section id="kiliani-findings" data-tracks="12345678" aria-labelledby="findings-title" class="note">
   <h2 id="findings-title">Research notes</h2>
   <div data-results>Open the source register below for the findings, facsimiles and references.</div>

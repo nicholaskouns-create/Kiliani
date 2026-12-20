@@ -65,6 +65,7 @@
   <a href="engravers.html">Engravers · monograph</a>
   <a href="plates-viewer.html" aria-current="page">Plates</a>
   <a href="https://github.com/nicholaskouns-create/Kiliani">Repository</a>
+<a href="index.html#bibliotheca">Bibliotheca · manuscript search</a>
 </nav>
 
 <header>
@@ -102,9 +103,27 @@
 
 <script src="https://unpkg.com/mirador@4.3.0/dist/mirador.min.js"></script>
 <script>
-(function () {
+(async function () {
   var el = document.getElementById("kiliani-mirador");
+  var manifestId="exports/manifest.json";
+  var requested=new URLSearchParams(location.search).get("bibliotheca");
+  if(requested){
+    try{
+      var response=await fetch("assets/bibliotheca-catalogue.json");if(!response.ok)throw Error("Catalogue unavailable");
+      var records=(await response.json()).records;var record=records.find(function(x){return x.identifier===requested;});
+      if(!record||!/^https:\/\//.test(record.manifest_url))throw Error("Unknown collection");
+      manifestId=record.manifest_url;
+      var header=document.querySelector(".plates header");header.querySelector("h1").textContent=record.shelfmark+" · "+record.title;
+      var ps=header.querySelectorAll("p");ps[0].textContent="Bibliotheca Kiliani · institutional IIIF";ps[1].textContent=record.institution+" · "+record.rights_note+". Images stream from the holding institution.";
+      ps[2].textContent="Pinch or scroll to zoom. Source rights and attribution remain in the IIIF manifest.";
+      var src=document.createElement("a");src.href=record.source_url||manifestId;src.textContent="Open holding institution";src.rel="noopener";src.target="_blank";header.append(src);
+      var back=document.createElement("a");back.href="index.html?bibliotheca="+encodeURIComponent(record.identifier)+"#bibliotheca";back.textContent="Return to Bibliotheca search";header.append(document.createElement("br"),back);
+      document.title=record.shelfmark+" · Bibliotheca Kiliani";
+      var footer=document.querySelector(".plates footer");footer.hidden=true;
+    }catch(error){el.textContent="Collection unavailable. Return to Bibliotheca to open its source manifest.";return;}
+  }
   if (!window.Mirador || typeof window.Mirador.viewer !== "function") {
+    if(requested){var fallback=document.createElement("a");fallback.href=manifestId;fallback.textContent="Open institutional manifest";el.replaceChildren(document.createTextNode("Mirador did not load. "),fallback);return;}
     el.innerHTML = '<p class="msg">The viewer library (Mirador, served by unpkg.com) did not load. ' +
       'The same seven plates are in the <a href="family.html#armorial-witnesses">family gallery</a>, ' +
       'and the <a href="exports/manifest.json">IIIF manifest</a> opens in any IIIF viewer.</p>';
@@ -114,7 +133,7 @@
   Mirador.viewer({
     id: "kiliani-mirador",
     language: "en",
-    windows: [{ manifestId: "exports/manifest.json" }],
+    windows: [{ manifestId: manifestId }],
     window: {
       allowClose: false,
       allowMaximize: false,
