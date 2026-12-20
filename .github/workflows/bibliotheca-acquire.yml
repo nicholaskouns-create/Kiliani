@@ -1,0 +1,39 @@
+name: Bibliotheca initial acquisition
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/bibliotheca-acquire.yml'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: pleiades
+            url: https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz
+            file: pleiades-places-latest.json.gz
+          - name: met
+            url: https://raw.githubusercontent.com/metmuseum/openaccess/master/MetObjects.csv
+            file: MetObjects.csv
+    steps:
+      - name: Acquire public dataset
+        env:
+          SOURCE: ${{ matrix.url }}
+          FILE: ${{ matrix.file }}
+        run: |
+          mkdir -p acquisition
+          curl --fail --location --retry 3 --max-time 600 --max-filesize 1000000000 "$SOURCE" -o "acquisition/$FILE"
+          test -s "acquisition/$FILE"
+          cd acquisition
+          sha256sum "$FILE" > "$FILE.sha256"
+          printf '%s\n' "$SOURCE" > "$FILE.source"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bibliotheca-${{ matrix.name }}
+          path: acquisition/
+          retention-days: 3
