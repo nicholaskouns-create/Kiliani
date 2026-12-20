@@ -1,0 +1,28 @@
+{
+  "corpora": [
+    {
+      "id": "minor4",
+      "status": "missing",
+      "source": "Levison 1910, chapter 4; abridged local reading has lacuna",
+      "path": null
+    },
+    {
+      "id": "tangl80",
+      "status": "missing",
+      "source": "Tangl no. 80, p. 172 ff.; Migne parallel located, not substituted",
+      "path": null
+    },
+    {
+      "id": "minor15",
+      "status": "excerpt",
+      "source": "Emmerich 1896 pp. 9–10; closing sentence only; source blob dc7675c61a91b80a65b0827feae50e26b7b1c0ac",
+      "path": "minor15.txt"
+    },
+    {
+      "id": "maior",
+      "status": "missing",
+      "source": "Emmerich 1896 pp. 11–25; complete transcription not retrieved",
+      "path": null
+    }
+  ]
+}
