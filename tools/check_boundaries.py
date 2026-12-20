@@ -240,6 +240,10 @@ MATH_PATH = re.compile(
     r"(?i)(^|/)[^/]*(e47|e₄₇|kkp|omega-ba|ωba|heron|monorail|qsp|lcu)[^/]*(/|$)"
 )
 PROOF_SOURCE = {".lean", ".v"}
+# A content-addressed file name (a hex digest, as the Heckenauer acquisition writes)
+# names no mathematics even when the digest happens to contain "e47", so such names
+# are set aside before the path is tested. Every other name is tested as before.
+DIGEST_NAME = re.compile(r"^[0-9a-f]{32,}(\.[A-Za-z0-9]+)?$")
 ALLOWED_OUTSIDE = ("interpretive/", ".github/", "tools/check_boundaries.py")
 stray = []
 for p in sorted(ROOT.rglob("*")):
@@ -248,7 +252,8 @@ for p in sorted(ROOT.rglob("*")):
     rel = p.relative_to(ROOT).as_posix()
     if rel.startswith(ALLOWED_OUTSIDE):
         continue
-    if MATH_PATH.search(rel) or p.suffix in PROOF_SOURCE:
+    named = "/".join(part for part in rel.split("/") if not DIGEST_NAME.match(part))
+    if MATH_PATH.search(named) or p.suffix in PROOF_SOURCE:
         stray.append(rel)
 FRONT_PAGE_MATH = re.compile(
     r"<!--\s*(E47|ΩBA|FUN-WITH-EINSTEIN|LRCR)|Φ₄|E₄₇\s*·|E47 repositories"
