@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Page 8"
+    ]
+  },
+  "width": 1152,
+  "height": 1536,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p008.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1152,
+            "height": 1536
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Stories of Creek John Reynolds recall his Pollard farm, the family graveyard, a gift of a milk cow and a courthouse protest in Nicholasville."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p008-221556781d11.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 270,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "IMG_7514.jpeg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family-supplied public reading facsimile. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "671862"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "221556781d116bb4190dedc2999acc7f4bf8bbe1676c684663d9ab44ed1f8d82"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=8",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The John Wesley Reynolds and Francena — Baker Reynolds Family History"
+        ]
+      }
+    }
+  ]
+}

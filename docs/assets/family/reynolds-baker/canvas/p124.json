@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Page 124"
+    ]
+  },
+  "width": 1152,
+  "height": 1536,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p124.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1152,
+            "height": 1536
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "The burial list locates Reynolds and Hill graves at Pollard, Poosey Ridge and other Kentucky cemeteries (page number inferred from sequence)."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p124-480644452f9e.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 270,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Capture note"
+        ]
+      },
+      "value": {
+        "en": [
+          "Burial register; page number not visible, assigned from sequence."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "IMG_7632.jpeg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family-supplied public reading facsimile. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "580004"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "480644452f9eb8e7122c00cc554f6c2f9cd3903bbc245ce95edb36e27ac4f7d3"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=51",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The John Wesley Reynolds and Francena — Baker Reynolds Family History"
+        ]
+      }
+    }
+  ]
+}

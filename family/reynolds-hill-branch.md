@@ -19,7 +19,7 @@ family photographs.
 | Generation | Person | Dates | Spouse |
 |---|---|---|---|
 | 1 | **Henry Reynolds** | 1737–1824 | Elizabeth McClain (d. 1826) |
-| 2 | **Henry Reynolds Jr.** | 1771–1856 *(earlier reading here: 1774)* | Elizabeth Willis |
+| 2 | **Henry Reynolds Jr.** | 1771 or 1774–1856 *(D-16, open)* | Elizabeth Willis |
 | 3 | **Henry A. Reynolds** | 1801–1865 | Patsy Goins Reynolds |
 | 4 | **John Wesley "Creek John" Reynolds** | 1833–1921 | Francena Baker Reynolds (1834–1899) |
 
@@ -31,9 +31,9 @@ ten children, and are buried in the Reynolds Graveyard.
 A photographed page of the family's own papers (November 2026) adds detail to
 generations 1 and 2 that no plate carries:
 
-- **Henry Reynolds Jr.** was born **1771 in North Carolina** and died **1856 in
-  Jessamine County, Kentucky**. This archive had given 1774; the family's own
-  typescript is the better source and 1771 stands — see
+- **Henry Reynolds Jr.** was born in **North Carolina** and died in **1856 in
+  Jessamine County, Kentucky**. [Page 7 of KRF-001](../docs/assets/family/reynolds-baker/images/p007.jpg)
+  gives 1774. The earlier transcription gives 1771. See
   [discrepancies.md](discrepancies.md) D-16.
 - He married **Elizabeth Willis**, daughter of **Sherod and Mary Ann Willis**, on
   **25 November 1797 in Madison County, Kentucky**. Elizabeth was born at Abilene,
@@ -243,7 +243,7 @@ Melvin Reynolds (1882–1954) married Pearl Walker (1892–1976) on 30 August 19
 
 *Begun by Anna Rose. Continued by her children, Nicholas and Melanie. Preserved for those who come after us.*
 
-Nicholas attests that his mother collected and preserved these papers over time and was proud of them. The title page supplied on 12 December 2026 reads *The John Wesley Reynolds and Francena — Baker Reynolds Family History*. The compiler and publication date are not visible on the supplied pages. Anna Rose is credited as custodian and collector, not presumed author of the typescript. [Dedicated web section](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive).
+Nicholas attests that his mother collected and preserved these papers over time and was proud of them. The title page supplied on 12 December 2026 reads *The John Wesley Reynolds and Francena — Baker Reynolds Family History*. The later [KRF-001 facsimile](https://nicholaskouns-create.github.io/Kiliani/genealogy.html?record=KRF-001) names compiler Paul Welch Watts on [page 3](../docs/assets/family/reynolds-baker/images/p003.jpg). The publication date remains undetermined. Anna Rose is credited as custodian and collector, not presumed author of the typescript. [Dedicated web section](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive).
 
 ### Photographs and captions
 

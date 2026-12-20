@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Page 24"
+    ]
+  },
+  "width": 1152,
+  "height": 1536,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p024.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1152,
+            "height": 1536
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "The Blakeman family group includes Jesse Walden and Alice Frances Brumfield Blakeman, with separate portraits of Charles Elliott Blakeman and Wanza Blakeman Staley."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p024-fdea15d7f35e.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 270,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "IMG_7530.jpeg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family-supplied public reading facsimile. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "749327"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "fdea15d7f35e39fa9fd14e4fd6cddfc6e585abf68d6e240f9e7e9d373daae710"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=22",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The John Wesley Reynolds and Francena — Baker Reynolds Family History"
+        ]
+      }
+    }
+  ]
+}

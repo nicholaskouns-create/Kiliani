@@ -1,0 +1,1523 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Family trees and surname research"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Current and historical charts and web captures. Earlier readings and disputed relationships are retained. See the family notes."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Preserved as issued. Reuse rights unspecified."
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "en": [
+        "Kouns–Killion Family Archive"
+      ]
+    }
+  },
+  "behavior": [
+    "individuals"
+  ],
+  "viewingDirection": "left-to-right",
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/family.html#family-plates",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Family history and source context"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/image-register.json",
+      "type": "Dataset",
+      "label": {
+        "en": [
+          "Image integrity inventory"
+        ]
+      },
+      "format": "application/json"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-expanded.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Expanded Kouns family tree"
+        ]
+      },
+      "width": 1055,
+      "height": 1491,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-expanded.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-expanded.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/kouns-family-tree-expanded.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 1055,
+                "height": 1491
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-expanded.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Four photographs including the 1952 Reynolds reunion, both lines and Hill–Reynolds–Killion burials. The printed birth years for Alex Killion and George Thomas Hill are disputed."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/kouns-family-tree-expanded-ad6a96f0adbf.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 255,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "kouns-family-tree-expanded.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "2921556"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "ad6a96f0adbfda5bcfda4850fdba592fdadfa97f9535973e5b49932a5eb83daa"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=1",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-2026.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Linea Familiae · shared maternal pedigree"
+        ]
+      },
+      "width": 1440,
+      "height": 1595,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-2026.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-2026.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/linea-familiae-2026.svg",
+                "type": "Image",
+                "format": "image/svg+xml",
+                "width": 1440,
+                "height": 1595
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-2026.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Eleven generations from Bartholomäus Kilian I to Melanie and Nicholas Kouns, 1548–1965. December 2026 FamilySearch transcription."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/linea-familiae-2026.svg",
+          "type": "Image",
+          "format": "image/svg+xml",
+          "width": 1440,
+          "height": 1595
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "linea-familiae-2026.svg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "7252"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "611b8214ab8bea4a28c48f6bdcd07a15dcb6b598fefcac615e21e0a59950efff"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=2",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-extended-2026.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Linea Familiae · extended maternal pedigree"
+        ]
+      },
+      "width": 1440,
+      "height": 2015,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-extended-2026.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-extended-2026.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/linea-familiae-extended-2026.svg",
+                "type": "Image",
+                "format": "image/svg+xml",
+                "width": 1440,
+                "height": 2015
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/linea-familiae-extended-2026.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Fifteen generations of the Klein–Kilian–Killion–Kouns line, 1429–1965. December 2026 FamilySearch transcription."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/linea-familiae-extended-2026.svg",
+          "type": "Image",
+          "format": "image/svg+xml",
+          "width": 1440,
+          "height": 2015
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "linea-familiae-extended-2026.svg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "9434"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "a13bdd191ab363fcc7134be2c18da830866ce601d599ccb77a9d0622af721dff"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=3",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Killion–Kouns family tree"
+        ]
+      },
+      "width": 2200,
+      "height": 3910,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/killion-kouns-full-tree.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 2200,
+                "height": 3910
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "November 2026 historical edition of the two family lines."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/killion-kouns-full-tree-1804c4f065c0.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 203,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "killion-kouns-full-tree.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "573827"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "1804c4f065c0452809476d5ee79df22d97f76eecae87cbee28a8a15ca3f668ed"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=4",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-two-column.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Maternal and paternal lines"
+        ]
+      },
+      "width": 1122,
+      "height": 1402,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-two-column.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-two-column.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/kouns-family-tree-two-column.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 1122,
+                "height": 1402
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-family-tree-two-column.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Fourteen generations side by side. The Hill identification and Francena Baker’s birth year conflict with other records."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/kouns-family-tree-two-column-2b0b494095bc.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 288,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "kouns-family-tree-two-column.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "2865025"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "2b0b494095bc9aeb5318d83a56daa44f8577214aea8a8e7c67a3a58eb4117830"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=5",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-reynolds-hill-killion-tree.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "The Reynolds branch"
+        ]
+      },
+      "width": 1055,
+      "height": 1491,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-reynolds-hill-killion-tree.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-reynolds-hill-killion-tree.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/kouns-reynolds-hill-killion-tree.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 1055,
+                "height": 1491
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kouns-reynolds-hill-killion-tree.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The Reynolds line from 1737, the ten children of Creek John and Francena, and the Hill and Killion families."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/kouns-reynolds-hill-killion-tree-4d3be00f0375.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 255,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "kouns-reynolds-hill-killion-tree.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "2988558"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "4d3be00f0375489e418e0d202775df3f65870e420662a5b0589b88fb87475232"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=6",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/our-family-story.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Our family story"
+        ]
+      },
+      "width": 1094,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/our-family-story.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/our-family-story.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/our-family-story.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 1094,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/our-family-story.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A narrative in seven eras from Ireland to Augsburg and Appalachia. The connection to Saint Kilian is devotional."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/our-family-story-a52f425f7b5f.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 256,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "our-family-story.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "2249719"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "a52f425f7b5f1d6dd5cbaacbb0849de24278ef054e8d1e39fbb8d7fb9388c751"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=7",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "A family tree for children"
+        ]
+      },
+      "width": 1221,
+      "height": 1288,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/nicks-family-tree-kid-friendly.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 1221,
+                "height": 1288
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Illustrated version of the family lines for nieces and nephews."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/nicks-family-tree-kid-friendly-7bb929cb0046.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 320,
+          "height": 338
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "nicks-family-tree-kid-friendly.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "3678936"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "7bb929cb0046d0257dcf5245d953480aa3416362be412eaaafa4c4e3274c4060"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=8",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Killion lineage"
+        ]
+      },
+      "width": 1055,
+      "height": 1491,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/killion-lineage-text-chain.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 1055,
+                "height": 1491
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Fourteen generations in plain text. Retains superseded readings, including Clegwallabog and Hans Killian."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/killion-lineage-text-chain-15edd1d42070.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 255,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "killion-lineage-text-chain.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "2121063"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "15edd1d42070d099137a9b8824ea1902dd4510f03ec1e1a8ad563f7b0d97c923"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=9",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Alternate paternal tree"
+        ]
+      },
+      "width": 1284,
+      "height": 1917,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/documented-family-tree-alternate-paternal.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1284,
+                "height": 1917
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Superseded paternal reconstruction with conflicting dates for Donald Ray Kouns. See discrepancy D-00."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/documented-family-tree-alternate-paternal-3f6cde164e9d.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 241,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "documented-family-tree-alternate-paternal.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "684719"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "3f6cde164e9d1dcdb83dcead5c3c9b7e3aa872c06efc42aff766ec5e2e8dc327"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=10",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-second-saint.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Surname research · Kilian of Aubigny"
+        ]
+      },
+      "width": 1284,
+      "height": 1515,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-second-saint.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-second-saint.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/kilian-webpage-second-saint.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1284,
+                "height": 1515
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-second-saint.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Web capture of speculative claims about Heilbronn and the origin of the surname."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/kilian-webpage-second-saint-c98521d50353.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 305,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "kilian-webpage-second-saint.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "213863"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "c98521d50353f714ca3b0f83ab41105d8a5742ab8bbe051e4e2c5d8ec15557ae"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=11",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Surname research · fictional bearers"
+        ]
+      },
+      "width": 1284,
+      "height": 2778,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/kilian-webpage-fictional-bearers.png",
+                "type": "Image",
+                "format": "image/png",
+                "width": 1284,
+                "height": 2778
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Web capture of Killian characters in film and television, Kilian’s Chronicle and Der Freischütz."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/kilian-webpage-fictional-bearers-3f29b19033e9.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 166,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "kilian-webpage-fictional-bearers.png"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Kouns–Killion Family Archive"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Preserved as issued. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "2851724"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "3f29b19033e9bbc7653fa522280ba39ebd370219674c1a6ca09645656d7ffd07"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=12",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Killion–Kouns family tree"
+    ]
+  },
+  "width": 2200,
+  "height": 3910,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/killion-kouns-full-tree.png",
+            "type": "Image",
+            "format": "image/png",
+            "width": 2200,
+            "height": 3910
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-kouns-full-tree.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "November 2026 historical edition of the two family lines."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/killion-kouns-full-tree-1804c4f065c0.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 203,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "killion-kouns-full-tree.png"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Preserved as issued. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "573827"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "1804c4f065c0452809476d5ee79df22d97f76eecae87cbee28a8a15ca3f668ed"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=4",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Family trees and surname research"
+        ]
+      }
+    }
+  ]
+}

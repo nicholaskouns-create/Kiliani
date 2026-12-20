@@ -61,6 +61,42 @@ Used identically everywhere in this directory.
 | **likely** | consistent derivative reconstruction; the underlying record has not been inspected |
 | **speculative** | uncorroborated, or in tension with stronger evidence |
 
+## Family image register
+
+[Browse the archive](https://nicholaskouns-create.github.io/Kiliani/genealogy.html) or use the
+[CSV](../docs/assets/family/image-register.csv) and [JSON](../docs/assets/family/image-register.json)
+registers. Select a collection or search the descriptions, then save an offline HTML
+edition of the results. The browser checks every selected original against its
+SHA-256 before including it. Reuse terms remain specific to each item.
+
+| Shelfmark | Images | Scope |
+|---|---:|---|
+| [KRF-001](../docs/assets/family/reynolds-baker/manifest.json) | 52 | Reynolds–Baker typescript from Anna Rose Killion Kouns’s collection |
+| [KRF-002](../docs/assets/family/plates/manifest.json) | 12 | Ten [plates and web captures](plates/README.md) as issued, plus the two current SVG pedigrees |
+| [KRF-003](../docs/assets/family/migration/manifest.json) | 4 | Passenger oath and Moravian record reproductions |
+| [KRF-004](../docs/exports/manifest.json) | 7 | Augsburg prints, including three impressions of W05 |
+
+KRF-001 is partial. The [inventory](../docs/assets/family/reynolds-baker/inventory.json)
+lists gaps, the inserted 33A, inferred labels and the crop on page 45.
+The earlier [ten-file bundle](reynolds-hill-branch.md#the-anna-rose-killion-kouns-family-archive)
+is documented separately. Search descriptions are editorial aids, not complete
+transcriptions. Cite the shelfmark and printed page or item label. The reader uses
+one-based positions among available images, so page 33A is canvas 32. The register
+maps the original fragment identifiers to distinct IIIF canvas URLs because
+Mirador treats fragment-only differences as the same page.
+
+### Rebuilding
+
+From the repository root with Python 3.11+ and Pillow 10+, run
+`python3 tools/build_genealogy.py` and then `python3 tools/build_genealogy.py --check`.
+Edit [page descriptions](reynolds-baker-pages.json) or the [plate list](plates/catalogue.json)
+at source. Migration entries come from K2-7A and K2-7C in the findings register.
+For Augsburg changes run `python3 tools/make_plates_manifest.py` first.
+Keep the deposited originals and checksum lists intact. The build copies the
+original plates verbatim for Pages and makes small navigation thumbnails.
+Legacy JPEG previews do not count as separate images. The family catalogue
+is independent of the manuscript collation and of private study packages.
+
 ## Contents
 
 | File | Holds |

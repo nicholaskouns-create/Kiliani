@@ -939,7 +939,7 @@ status = "The De Memoria Sacra deposit of 19 Dec 2026 (commit 099a6f2), first ma
 pattern = "docs/data/*"
 section = "Site"
 class = "site"
-status = "Copy of texts/passio-minor/collation/data/ for the site; the build fails if the two differ."
+status = "Verified copies of the collation data alongside viewer documentation and annotation files."
 
 [[group]]
 pattern = "docs/assets/**"
@@ -1236,3 +1236,55 @@ class = "tool"
 status = "Bounded Kraken pilot with image and model provenance."
 hands = "N. S. Kouns; ChatGPT (implementation)"
 added = "2026-12-20"
+
+[[file]]
+path = "docs/genealogy.html"
+section = "Site"
+class = "site"
+status = "Searchable family image register with verified offline editions and links to Bibliotheca, Comparatio and Mirador."
+hands = "Codex (OpenAI)"
+
+[[file]]
+path = "family/reynolds-baker-pages.json"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Editorial descriptions of the 52 photographed pages of KRF-001 for discovery."
+hands = "Codex (OpenAI)"
+
+[[file]]
+path = "family/plates/catalogue.json"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Titles and notes on the current and historical charts and web captures."
+hands = "Codex (OpenAI)"
+
+[[file]]
+path = "tools/build_genealogy.py"
+section = "Infrastructure"
+class = "tool"
+status = "Builds and verifies the image registers, Bibliotheca records and IIIF family facsimiles."
+hands = "Codex (OpenAI)"
+
+[[file]]
+path = "docs/sitemap.xml"
+section = "Site"
+class = "site"
+status = "Public site map including Bibliotheca and the family image archive."
+
+[[file]]
+path = "docs/iter-romanum.html"
+section = "Site"
+class = "site"
+status = "Local workspace for planning archival research visits."
+
+[[file]]
+path = "docs/regions.html"
+section = "Site"
+class = "site"
+status = "Region explorer for the manuscript facsimiles."
+
+[[file]]
+path = "texts/passio-minor/collation/ALIGNMENT_SEQUENCE_STATUS.md"
+section = "Volume I · Texts"
+class = "notes"
+status = "Status of the TEI and Comparatio alignment sequence."

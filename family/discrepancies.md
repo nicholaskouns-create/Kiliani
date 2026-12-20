@@ -221,15 +221,14 @@ paternal problem — the predicted same-name confusion arriving with a date
 attached. The Kentucky death certificate would confirm it — see
 [open-questions.md](open-questions.md) item 7.
 
-## D-16 · Henry Reynolds Jr.'s birth year — resolved
+## D-16 · Henry Reynolds Jr.'s birth year — open
 
-**1771, in North Carolina**, as the family's own Reynolds typescript gives it.
-The family's papers are this archive's own record rather than a derivative tree,
-and are the better source where the two disagree; FamilySearch is not involved
-in this generation.
-
-*Superseded note, November 2026.* [reynolds-hill-branch.md](reynolds-hill-branch.md)
-had given **1774**. Three years, recorded so it is not silently smoothed.
+[Photographed page 7 of KRF-001](../docs/assets/family/reynolds-baker/images/p007.jpg)
+prints **1774** in North Carolina and names Elizabeth Willis as his wife.
+The earlier family transcription gave **1771**, previously preferred here
+over the 1774 reading in [the Reynolds branch](reynolds-hill-branch.md).
+The photograph establishes the reading of this copy. The actual birth year
+remains open pending independent evidence.
 
 ## D-17 · Susanna Lotter as Johannes Killian's mother — open
 
@@ -294,9 +293,9 @@ parentage, is the likelier error. The 1742 marriage record would bound it.
 <!-- BEGIN GENERATED: scorecard (tools/build_dossier.py) -->
 | Status | Items |
 |---|---|
-| open | D-02, D-12, D-17, D-19, D-20 |
+| open | D-02, D-12, D-16, D-17, D-19, D-20 |
 | recorded in FamilySearch | D-00, D-01, D-11, D-14, D-15 |
-| resolved | D-03, D-04, D-05, D-09, D-16, D-18 |
+| resolved | D-03, D-04, D-05, D-09, D-18 |
 | partly resolved | D-08 |
 | reversed against this archive | D-06, D-13 |
 | not an error | D-07, D-10 |

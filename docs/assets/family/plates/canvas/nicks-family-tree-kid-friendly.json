@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "A family tree for children"
+    ]
+  },
+  "width": 1221,
+  "height": 1288,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/nicks-family-tree-kid-friendly.png",
+            "type": "Image",
+            "format": "image/png",
+            "width": 1221,
+            "height": 1288
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/nicks-family-tree-kid-friendly.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Illustrated version of the family lines for nieces and nephews."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/nicks-family-tree-kid-friendly-7bb929cb0046.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "nicks-family-tree-kid-friendly.png"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Preserved as issued. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "3678936"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "7bb929cb0046d0257dcf5245d953480aa3416362be412eaaafa4c4e3274c4060"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=8",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Family trees and surname research"
+        ]
+      }
+    }
+  ]
+}
