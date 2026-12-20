@@ -1,0 +1,88 @@
+{
+  "driveFolder": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI",
+  "collections": [
+    {
+      "success": true,
+      "id": "1hBpoAcx9OAcDQJX5EqhF4Z3gvT_AKqbI",
+      "url": "https://drive.google.com/drive/folders/1hBpoAcx9OAcDQJX5EqhF4Z3gvT_AKqbI",
+      "title": "Manuscripta",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1CbhZ59rMwaWd4DzZCHw1zpQFxPChj68_",
+      "url": "https://drive.google.com/drive/folders/1CbhZ59rMwaWd4DzZCHw1zpQFxPChj68_",
+      "title": "Scriptura",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1ViwO1DPTtHVmruS8XaGlVijhRgpaYcfb",
+      "url": "https://drive.google.com/drive/folders/1ViwO1DPTtHVmruS8XaGlVijhRgpaYcfb",
+      "title": "Babylonica",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1gluoK1XGyEbxCZlgmx8OgcWtF7Uar_Un",
+      "url": "https://drive.google.com/drive/folders/1gluoK1XGyEbxCZlgmx8OgcWtF7Uar_Un",
+      "title": "Patristica",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "19wjrFEQqYdjehZy4nKqDPM1THG-mv4Xs",
+      "url": "https://drive.google.com/drive/folders/19wjrFEQqYdjehZy4nKqDPM1THG-mv4Xs",
+      "title": "Iconographia",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1y2rk87GC4ZuGdt8G1xMXEIh2dnmWeKKr",
+      "url": "https://drive.google.com/drive/folders/1y2rk87GC4ZuGdt8G1xMXEIh2dnmWeKKr",
+      "title": "Chalcographia",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1xmxvoPnYlv7Rwp8ezdfRj5l30Xhel1tL",
+      "url": "https://drive.google.com/drive/folders/1xmxvoPnYlv7Rwp8ezdfRj5l30Xhel1tL",
+      "title": "Armorialia",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1Y0JFdEyMogBFpbfm4gsbNYK5zeDtu3yD",
+      "url": "https://drive.google.com/drive/folders/1Y0JFdEyMogBFpbfm4gsbNYK5zeDtu3yD",
+      "title": "Genealogia",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1nSlekzzOkQgXEn2Vnvn3HAJTnfZ0Msg7",
+      "url": "https://drive.google.com/drive/folders/1nSlekzzOkQgXEn2Vnvn3HAJTnfZ0Msg7",
+      "title": "Geographia",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    },
+    {
+      "success": true,
+      "id": "1boz20KqWSewUWgVtPbBdLaRudcPP8u8H",
+      "url": "https://drive.google.com/drive/folders/1boz20KqWSewUWgVtPbBdLaRudcPP8u8H",
+      "title": "Musica",
+      "parent_id": "1NiHRdLygHji-Du6-90Iv5FQ4KLZ1GKeI"
+    }
+  ],
+  "sources": [
+    {
+      "collection": "Geographia",
+      "url": "https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz",
+      "file": "pleiades-places-latest.json.gz"
+    },
+    {
+      "collection": "Iconographia",
+      "url": "https://raw.githubusercontent.com/metmuseum/openaccess/master/MetObjects.csv",
+      "file": "MetObjects.csv"
+    }
+  ],
+  "status": "folders created; downloads pending"
+}
