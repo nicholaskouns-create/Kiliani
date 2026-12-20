@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Page 22"
+    ]
+  },
+  "width": 1152,
+  "height": 1536,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p022.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1152,
+            "height": 1536
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Portraits show Sophrona “Fronie” Reynolds Brumfield, Newton Jasper Brumfield, Alice Frances Brumfield Blakeman and Tulia Brumfield Watts."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p022-90f1a9ea7660.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 270,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "IMG_7528.jpeg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family-supplied public reading facsimile. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "953391"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "90f1a9ea7660eb7a13c32e5893150eaf63e03751e6413552a436e849bb56a85a"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=21",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The John Wesley Reynolds and Francena — Baker Reynolds Family History"
+        ]
+      }
+    }
+  ]
+}

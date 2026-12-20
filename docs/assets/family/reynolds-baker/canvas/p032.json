@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Page 32"
+    ]
+  },
+  "width": 1152,
+  "height": 1536,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p032.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1152,
+            "height": 1536
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Elva Mae Jennings Miller and Charles Marion Miller celebrate their 50th wedding anniversary above a portrait of Mahalia Jane Reynolds Jennings."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p032-c31470b0658d.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 270,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "IMG_7537.jpeg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family-supplied public reading facsimile. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "1033339"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "c31470b0658def7221bb0a3f4174beaf183c3c159f4135fe5c132c1f9f15164a"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=30",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The John Wesley Reynolds and Francena — Baker Reynolds Family History"
+        ]
+      }
+    }
+  ]
+}

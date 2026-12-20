@@ -138,7 +138,7 @@
     127,
     128
   ],
-  "note": "Unmodified incoming JPEG photographs; duplicates removed by SHA-256. Page numbers 47 and 124 are assigned from sequence because their printed numbers are not visible. Missing pages are not represented by placeholders.",
+  "note": "Unmodified incoming JPEG photographs; duplicates removed by SHA-256. Page numbers 9, 10, 47 and 124 are assigned from sequence because their printed numbers are not visible. Missing pages are not represented by placeholders.",
   "images": [
     {
       "page": "1",
@@ -239,7 +239,8 @@
       "git_blob_sha": "300001a5f0595db8f1085c994e53049f878e5189",
       "bytes": 787725,
       "width": 1152,
-      "height": 1536
+      "height": 1536,
+      "note": "Page number not visible, assigned from sequence."
     },
     {
       "page": "11",

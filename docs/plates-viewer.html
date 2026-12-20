@@ -22,6 +22,7 @@
      site rule stops at the viewer and Mirador's own class styles still apply. */
   :where(#kiliani-mirador) section{display:block;flex-direction:row;gap:normal;min-width:auto}
   .plates footer a{color:inherit}
+  .plates footer[hidden]{display:none!important}
 </style>
 <link rel="icon" type="image/svg+xml" href="assets/og/favicon.svg">
 <link rel="stylesheet" href="spectral-folio.css">
@@ -61,6 +62,7 @@
   <a href="vatican.html">Vatican manuscripts</a>
   <a href="verification.html">Verification</a>
   <a href="family.html">Family</a>
+  <a href="genealogy.html">Image archive</a>
   <a href="family.html#armorial-witnesses">Armorial witnesses</a>
   <a href="engravers.html">Engravers · monograph</a>
   <a href="plates-viewer.html" aria-current="page">Plates</a>
@@ -105,26 +107,53 @@
 <script>
 (async function () {
   var el = document.getElementById("kiliani-mirador");
-  var manifestId="exports/manifest.json"; var canvasId=null;
-  var requested=new URLSearchParams(location.search).get("bibliotheca");
-  if(requested){
-    try{
-      var response=await fetch("assets/bibliotheca-catalogue.json");if(!response.ok)throw Error("Catalogue unavailable");
-      var records=(await response.json()).records;var record=records.find(function(x){return x.identifier===requested;});
-      if(!record||!/^https:\/\//.test(record.manifest_url))throw Error("Unknown collection");
-      manifestId=record.manifest_url;
-      canvasId=record.preview&&record.preview.id||null;
-      var header=document.querySelector(".plates header");header.querySelector("h1").textContent=record.shelfmark+" · "+record.title;
-      var ps=header.querySelectorAll("p");ps[0].textContent="Bibliotheca Kiliani · institutional IIIF";ps[1].textContent=record.institution+" · "+record.rights_note+". Images stream from the holding institution.";
-      ps[2].textContent="Pinch or scroll to zoom. Source rights and attribution remain in the IIIF manifest.";
-      var src=document.createElement("a");src.href=record.source_url||manifestId;src.textContent="Open holding institution";src.rel="noopener";src.target="_blank";header.append(src);
-      var back=document.createElement("a");back.href="index.html?bibliotheca="+encodeURIComponent(record.identifier)+"#bibliotheca";back.textContent="Return to Bibliotheca search";header.append(document.createElement("br"),back);
-      document.title=record.shelfmark+" · Bibliotheca Kiliani";
-      var footer=document.querySelector(".plates footer");footer.hidden=true;footer.style.setProperty("display","none","important");
-    }catch(error){el.textContent="Collection unavailable. Return to Bibliotheca to open its source manifest.";return;}
+  const canonical = "https://nicholaskouns-create.github.io/Kiliani/";
+  const site = new URL("./", location.href).href;
+  const hosted = url => url.startsWith(canonical) ? site + url.slice(canonical.length) : url;
+  const params = new URLSearchParams(location.search);
+  const requested = params.get("bibliotheca");
+  let manifestId = site + "exports/manifest.json";
+  const view = {};
+  if (requested) {
+    try {
+      const response = await fetch("assets/bibliotheca-catalogue.json");
+      if (!response.ok) throw Error("Catalogue unavailable");
+      const record = (await response.json()).records.find(r => r.identifier === requested);
+      if (!record || !record.manifest_url.startsWith("https://")) throw Error("Unknown collection");
+      manifestId = hosted(record.manifest_url);
+      const n = Number(params.get("canvas"));
+      if (Number.isInteger(n) && n >= 1 && n <= record.canvas_count) view.canvasIndex = n - 1;
+      else if (record.preview?.id) view.canvasId = hosted(record.preview.id);
+      const header = document.querySelector(".plates header");
+      header.querySelector("h1").textContent = record.shelfmark + " · " + record.title;
+      const ps = header.querySelectorAll("p");
+      ps[0].textContent = "Bibliotheca Kiliani · IIIF";
+      ps[1].textContent = record.institution + " · " + record.rights_note;
+      ps[2].textContent = "Pinch or scroll to zoom. See the information panel for source details.";
+      const links = document.createElement("p");
+      function addLink(label, href) {
+        const a = document.createElement("a");
+        a.href = href;
+        a.textContent = label;
+        if (links.childNodes.length) links.append(" · ");
+        links.append(a);
+      }
+      addLink("Source", hosted(record.source_url || record.manifest_url));
+      addLink("IIIF manifest", manifestId);
+      if (record.register_url) addLink("Image register", hosted(record.register_url));
+      addLink("Read in Bibliotheca", "bibliotheca.html?" + new URLSearchParams({
+        bibliotheca: requested, canvas: (view.canvasIndex ?? record.initial_canvas ?? 0) + 1
+      }) + "#bib-viewer");
+      header.append(links);
+      document.title = record.shelfmark + " · Bibliotheca Kiliani";
+      document.querySelector(".plates footer").hidden = true;
+    } catch (error) {
+      el.textContent = "Collection unavailable. Return to Bibliotheca to open its source manifest.";
+      return;
+    }
   }
   if (!window.Mirador || typeof window.Mirador.viewer !== "function") {
-    if(requested){var fallback=document.createElement("a");fallback.href=manifestId;fallback.textContent="Open institutional manifest";el.replaceChildren(document.createTextNode("Mirador did not load. "),fallback);return;}
+    if(requested){var fallback=document.createElement("a");fallback.href=manifestId;fallback.textContent="Open IIIF manifest";el.replaceChildren(document.createTextNode("Mirador did not load. "),fallback);return;}
     el.innerHTML = '<p class="msg">The viewer library (Mirador, served by unpkg.com) did not load. ' +
       'The same seven plates are in the <a href="family.html#armorial-witnesses">family gallery</a>, ' +
       'and the <a href="exports/manifest.json">IIIF manifest</a> opens in any IIIF viewer.</p>';
@@ -134,7 +163,14 @@
   Mirador.viewer({
     id: "kiliani-mirador",
     language: "en",
-    windows: [canvasId ? { manifestId: manifestId, canvasId: canvasId } : { manifestId: manifestId }],
+    windows: [{manifestId, ...view}],
+    // Mirador 4 receives absolute IIIF identifiers. On a mirror, resolve the local
+    // manifest and its images together without changing the published identifiers.
+    requests: {postprocessors: [function(url, action) {
+      if (site === canonical || !url.startsWith(site)) return action;
+      return JSON.parse(JSON.stringify(action), (key, value) =>
+        typeof value === "string" ? hosted(value) : value);
+    }]},
     window: {
       allowClose: false,
       allowMaximize: false,

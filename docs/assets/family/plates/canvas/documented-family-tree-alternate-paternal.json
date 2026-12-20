@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Alternate paternal tree"
+    ]
+  },
+  "width": 1284,
+  "height": 1917,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/documented-family-tree-alternate-paternal.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1284,
+            "height": 1917
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/documented-family-tree-alternate-paternal.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Superseded paternal reconstruction with conflicting dates for Donald Ray Kouns. See discrepancy D-00."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/documented-family-tree-alternate-paternal-3f6cde164e9d.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 241,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "documented-family-tree-alternate-paternal.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Preserved as issued. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "684719"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "3f6cde164e9d1dcdb83dcead5c3c9b7e3aa872c06efc42aff766ec5e2e8dc327"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=10",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Family trees and surname research"
+        ]
+      }
+    }
+  ]
+}

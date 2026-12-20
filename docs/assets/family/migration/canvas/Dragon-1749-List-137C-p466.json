@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "List 137 C · p. 466 · continuation"
+    ]
+  },
+  "width": 1962,
+  "height": 3325,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p466.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1962,
+            "height": 3325
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Dragon, Philadelphia, 26 September 1749. The cross on p. 467 is a mark. Identification with Michael of Ittlingen remains open."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/Dragon-1749-List-137C-p466-63909af435e0.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 212,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "Dragon-1749-List-137C-p466.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Pennsylvania German Pioneers, facsimile volume, List 137 C"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Facsimile of a 1749 public historical government record; unchanged saved page image."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "932054"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "63909af435e0e4bf6dadcebe48cfcf0e9953228b83daa81fb182c0821288b36e"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-003&canvas=2",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Migration and Moravian records"
+        ]
+      }
+    }
+  ]
+}

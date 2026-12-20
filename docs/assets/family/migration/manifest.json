@@ -1,0 +1,563 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Migration and Moravian records"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Printed reproductions of the passenger oath and the Moravian diary entry."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Historical facsimiles. See individual records."
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "en": [
+        "See individual editions"
+      ]
+    }
+  },
+  "behavior": [
+    "individuals"
+  ],
+  "viewingDirection": "left-to-right",
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/family.html#kiliani-findings",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Family history and source context"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/image-register.json",
+      "type": "Dataset",
+      "label": {
+        "en": [
+          "Image integrity inventory"
+        ]
+      },
+      "format": "application/json"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p465.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "List 137 C · p. 465 · oath heading and first names"
+        ]
+      },
+      "width": 1962,
+      "height": 3325,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p465.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p465.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p465.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1962,
+                "height": 3325
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p465.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Dragon, Philadelphia, 26 September 1749. The cross on p. 467 is a mark. Identification with Michael of Ittlingen remains open."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/Dragon-1749-List-137C-p465-e06af9656b97.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 212,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "Dragon-1749-List-137C-p465.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Pennsylvania German Pioneers, facsimile volume, List 137 C"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Facsimile of a 1749 public historical government record; unchanged saved page image."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "760599"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "e06af9656b9710749c9f843e9995567a53247baf58aac4027d618eb507bd2d6f"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-003&canvas=1",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "List 137 C · p. 466 · continuation"
+        ]
+      },
+      "width": 1962,
+      "height": 3325,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p466.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1962,
+                "height": 3325
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p466.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Dragon, Philadelphia, 26 September 1749. The cross on p. 467 is a mark. Identification with Michael of Ittlingen remains open."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/Dragon-1749-List-137C-p466-63909af435e0.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 212,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "Dragon-1749-List-137C-p466.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Pennsylvania German Pioneers, facsimile volume, List 137 C"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Facsimile of a 1749 public historical government record; unchanged saved page image."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "932054"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "63909af435e0e4bf6dadcebe48cfcf0e9953228b83daa81fb182c0821288b36e"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-003&canvas=2",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p467-Michael-Killian.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "List 137 C · p. 467 · Michael and cross mark"
+        ]
+      },
+      "width": 1962,
+      "height": 3325,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p467-Michael-Killian.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p467-Michael-Killian.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p467-Michael-Killian.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1962,
+                "height": 3325
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Dragon-1749-List-137C-p467-Michael-Killian.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Dragon, Philadelphia, 26 September 1749. The cross on p. 467 is a mark. Identification with Michael of Ittlingen remains open."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/Dragon-1749-List-137C-p467-Michael-Killian-53ec1da54c63.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 212,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "Dragon-1749-List-137C-p467-Michael-Killian.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Pennsylvania German Pioneers, facsimile volume, List 137 C"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Facsimile of a 1749 public historical government record; unchanged saved page image."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "625788"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "53ec1da54c635ae812baa3d24e609afa59124362aa9a5eef3ada5a6005728e1c"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-003&canvas=3",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Moravian records · vol. V, p. 2291 · August 2 entry"
+        ]
+      },
+      "width": 2518,
+      "height": 4099,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Friedland-Diary-1789-p2291.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2518,
+                "height": 4099
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Marriage of Samuel Fockel and the widow Anna Gertraut Kilian. The year and her earlier spouse are unconfirmed on this page."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/Friedland-Diary-1789-p2291-d2a1304a2e60.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 221,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "Friedland-Diary-1789-p2291.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Adelaide L. Fries, Records of the Moravians in North Carolina, vol. V"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Public-domain edition per Digital Library of Georgia/HathiTrust; saved page image."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "319482"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "d2a1304a2e60c3ac25bd0af2dc5035835aa7aca69a3feb8e67afff7b40b67655"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-003&canvas=4",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

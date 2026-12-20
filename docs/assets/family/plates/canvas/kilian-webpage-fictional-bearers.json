@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Surname research · fictional bearers"
+    ]
+  },
+  "width": 1284,
+  "height": 2778,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/kilian-webpage-fictional-bearers.png",
+            "type": "Image",
+            "format": "image/png",
+            "width": 1284,
+            "height": 2778
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/kilian-webpage-fictional-bearers.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Web capture of Killian characters in film and television, Kilian’s Chronicle and Der Freischütz."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/kilian-webpage-fictional-bearers-3f29b19033e9.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 166,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "kilian-webpage-fictional-bearers.png"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Preserved as issued. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "2851724"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "3f29b19033e9bbc7653fa522280ba39ebd370219674c1a6ca09645656d7ffd07"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=12",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Family trees and surname research"
+        ]
+      }
+    }
+  ]
+}

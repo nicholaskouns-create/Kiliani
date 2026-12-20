@@ -23,3 +23,10 @@
 #bibliotheca #bib-page{width:5rem}
 #bibliotheca code{font-size:.75rem;overflow-wrap:anywhere;word-break:break-all}
 @media(max-width:560px){#bibliotheca .bib-tools{grid-template-columns:1fr}}
+#bib-viewer,#bib-compare .compare-image{min-width:0}
+.bib-original,#bib-compare .bib-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:.4rem 0}
+#bibliotheca .bib-jump,#bib-compare .bib-jump{max-width:100%;min-width:0;display:flex;align-items:center;gap:.4rem;white-space:nowrap}
+#bibliotheca .bib-jump select,#bib-compare .bib-jump select{width:auto;max-width:18rem;min-width:0}
+#bib-compare .bib-jump select{max-width:12rem}
+#bibliotheca #bib-image.bib-full,#bib-compare .compare-image.bib-full{display:block;height:65vh;overflow:auto;cursor:grab}
+#bibliotheca #bib-image.bib-full img,#bib-compare .compare-image.bib-full img{display:block;width:auto;height:auto;max-width:none;max-height:none;margin:auto}

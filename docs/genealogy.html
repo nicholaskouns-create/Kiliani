@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Family image archive · Kiliani</title>
+  <link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/genealogy.html">
+  <meta name="description" content="Search the Kouns–Killion family archive by name, place or page. Read the Reynolds–Baker photographs, family trees, migration records and Augsburg plates.">
+  <meta property="og:title" content="Family image archive · Kiliani">
+  <meta property="og:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/og-family.png">
+  <link rel="icon" href="assets/og/favicon.svg">
+  <link rel="stylesheet" href="assets/kiliani.css">
+  <link rel="stylesheet" href="spectral-folio.css">
+  <link rel="stylesheet" href="assets/genealogy.css">
+  <script defer src="assets/genealogy-offline.js"></script>
+  <script defer src="assets/genealogy.js"></script>
+</head>
+<body>
+<main class="wrap">
+  <nav class="site">
+    <a class="brand" href="./">Kiliani</a>
+    <a href="family.html">Family history</a>
+    <a href="genealogy.html" aria-current="page">Image archive</a>
+    <a href="bibliotheca.html">Bibliotheca</a>
+    <a href="vatican.html">Vatican manuscripts</a>
+  </nav>
+  <header>
+    <div>
+      <p class="lbl">Volume II &nbsp; / &nbsp; Iron and Gold</p>
+      <h1>Family image archive</h1>
+      <p>Explore the Kouns–Killion family through the papers <a href="family.html#anna-rose-archive">Anna Rose Killion Kouns</a> kept, family trees, migration records and Augsburg prints.</p>
+      <p class="shortcuts"><a href="bibliotheca.html?bibliotheca=KRF-001&amp;canvas=1#bib-viewer">Read the typescript</a>
+        <a href="bibliotheca.html?a=KRF-001&amp;ap=17&amp;b=KRF-001&amp;bp=26#bib-compare">Compare the 1952 and 1953 reunions</a></p>
+    </div>
+    <a class="papers" href="bibliotheca.html?bibliotheca=KRF-001&amp;canvas=17#bib-viewer">
+      <img src="assets/family/thumbs/p001-ca3f72ac3895.jpg" alt="">
+      <img src="assets/family/thumbs/p017-90b72ae1a105.jpg" alt="Read page 17, the 1952 reunion in Nicholasville">
+    </a>
+  </header>
+  <section aria-label="Search the image register">
+    <div class="filters">
+      <label>Search descriptions, page labels and filenames
+        <input id="search" type="search" placeholder="Try Lizzie Hill, Nicholasville or page 33A">
+      </label>
+      <label>Collection
+        <select id="collection"><option value="">All collections</option></select>
+      </label>
+      <button id="clear" type="button">Clear</button>
+    </div>
+    <div class="summary">
+      <p id="status" role="status">Loading image register…</p>
+      <button type="button" id="save" disabled>Save offline edition</button>
+    </div>
+    <p id="progress" role="status" hidden></p>
+    <details class="scope">
+      <summary>Coverage, credits and data downloads</summary>
+      <p>Paul Welch Watts compiled the Reynolds–Baker typescript. Nicholas Shane Kouns photographed 52 pages, including 33A. Pages 21, 23, 48–119 and 125–128 are absent. Labels 9, 10, 47 and 124 follow the sequence. Page 45 is cropped. Canvas numbers count available images in order.</p>
+      <p>Descriptions are finding aids. Consult the <a href="family.html#family-plates">family notes</a> for disputed readings and superseded charts. Each image retains its own terms. Saving an offline edition verifies and includes the originals in the current results.</p>
+      <p>Image register &nbsp; <a href="assets/family/image-register.csv" download>CSV</a> · <a href="assets/family/image-register.json">JSON</a> &nbsp; / &nbsp;
+        Reynolds–Baker &nbsp; <a href="assets/family/reynolds-baker/inventory.json">Inventory</a> · <a href="assets/family/reynolds-baker/SHA256SUMS.txt">SHA-256</a> · <a href="assets/family/reynolds-baker/manifest.json">IIIF manifest</a></p>
+    </details>
+    <noscript>Search requires JavaScript. Open the CSV or JSON register above for all original image paths.</noscript>
+    <div id="results"></div>
+  </section>
+</main>
+<template id="entry">
+  <article>
+    <a class="preview"><img loading="lazy" alt=""></a>
+    <div class="caption">
+      <p class="lbl"></p>
+      <h2><a></a></h2>
+      <p class="description"></p>
+      <div class="links"><a class="original">Original</a><a class="mirador">Mirador</a><a class="compare">Compare</a></div>
+      <details>
+        <summary>Source and checksum</summary>
+        <p class="credit"></p>
+        <p class="rights"></p>
+        <p class="file"></p>
+        <code></code>
+        <p><a class="source">Source notes</a> · <a class="manifest">IIIF</a> · <a class="permalink">Permalink</a></p>
+      </details>
+    </div>
+  </article>
+</template>
+</body>
+</html>

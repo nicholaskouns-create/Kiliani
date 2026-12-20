@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Killion lineage"
+    ]
+  },
+  "width": 1055,
+  "height": 1491,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/killion-lineage-text-chain.png",
+            "type": "Image",
+            "format": "image/png",
+            "width": 1055,
+            "height": 1491
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/canvas/killion-lineage-text-chain.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Fourteen generations in plain text. Retains superseded readings, including Clegwallabog and Hans Killian."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/killion-lineage-text-chain-15edd1d42070.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 255,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "killion-lineage-text-chain.png"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Preserved as issued. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "2121063"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "15edd1d42070d099137a9b8824ea1902dd4510f03ec1e1a8ad563f7b0d97c923"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=9",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/plates/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Family trees and surname research"
+        ]
+      }
+    }
+  ]
+}

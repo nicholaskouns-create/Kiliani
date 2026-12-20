@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Moravian records · vol. V, p. 2291 · August 2 entry"
+    ]
+  },
+  "width": 2518,
+  "height": 4099,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Friedland-Diary-1789-p2291.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 2518,
+            "height": 4099
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/canvas/Friedland-Diary-1789-p2291.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Marriage of Samuel Fockel and the widow Anna Gertraut Kilian. The year and her earlier spouse are unconfirmed on this page."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/Friedland-Diary-1789-p2291-d2a1304a2e60.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 221,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "Friedland-Diary-1789-p2291.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Adelaide L. Fries, Records of the Moravians in North Carolina, vol. V"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Public-domain edition per Digital Library of Georgia/HathiTrust; saved page image."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "319482"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "d2a1304a2e60c3ac25bd0af2dc5035835aa7aca69a3feb8e67afff7b40b67655"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-003&canvas=4",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Migration and Moravian records"
+        ]
+      }
+    }
+  ]
+}

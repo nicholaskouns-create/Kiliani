@@ -9,10 +9,34 @@
   },
   "summary": {
     "en": [
-      "Family-supplied photographic facsimile, partial digitization: 52 available pages including page 33A; numbered extent 129. Original image bytes retained."
+      "Partial photographic facsimile. 52 pages available including 33A. Unmodified incoming JPEG photographs; duplicates removed by SHA-256. Page numbers 9, 10, 47 and 124 are assigned from sequence because their printed numbers are not visible. Missing pages are not represented by placeholders."
     ]
   },
   "metadata": [
+    {
+      "label": {
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "en": [
+          "Kouns–Killion Family Archive"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family-supplied public reading facsimile. Reuse rights unspecified."
+        ]
+      }
+    },
     {
       "label": {
         "en": [
@@ -45,7 +69,7 @@
       },
       "value": {
         "en": [
-          "129 numbered pages reported, plus page 33A; 52 reproduced in this release."
+          "129 numbered pages, plus page 33A"
         ]
       }
     }
@@ -63,7 +87,7 @@
     }
   },
   "behavior": [
-    "paged"
+    "individuals"
   ],
   "viewingDirection": "left-to-right",
   "homepage": [
@@ -92,7 +116,7 @@
   ],
   "items": [
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p001",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p001.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -103,11 +127,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p001",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p001.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p001",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p001.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -117,14 +141,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p001"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p001.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The title page pairs portraits of Francena Baker Reynolds and John Wesley “Creek John” Reynolds."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p001-ca3f72ac3895.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7507.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "685749"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "ca3f72ac3895f27ded44b8c44cf57e1a737587a9150e930a711babe64d31d743"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=1",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p002",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p002.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -135,11 +247,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p002",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p002.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p002",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p002.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -149,14 +261,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p002"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p002.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A key explains the symbols for seven generations, marriage order, maiden names, nicknames and family relationships."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p002-37113ebb0a7d.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7508.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "485458"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "37113ebb0a7d18533fc4b3ec8092943d3ebd4a76757b5ed043246d0b58f4ea81"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=2",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p003",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p003.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -167,11 +367,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p003",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p003.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p003",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p003.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -181,14 +381,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p003"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p003.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "John Wesley Reynolds’s marriages to Francena Baker, Lulu Preston and Annie Blackford appear above a signed note from compiler Paul Welch Watts."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p003-2a440f7ac2da.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7509.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "497020"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "2a440f7ac2dad294e43dba96315b84526e2bbfabde2e947a859784b9dae87206"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=3",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p004",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p004.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -199,11 +487,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p004",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p004.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p004",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p004.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -213,14 +501,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p004"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p004.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The first six children of John Wesley and Francena Reynolds appear with their spouses, beginning with Ann Elizabeth “Eliza” Reynolds and John Patterson Hill."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p004-988dba5c1cee.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7510.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "526869"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "988dba5c1ceeecd5d5c67119175e0053c22cab7e35651ac45e1e892c76c3e102"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=4",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p005",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p005.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -231,11 +607,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p005",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p005.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p005",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p005.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -245,14 +621,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p005"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p005.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The list concludes with the Warren, Ware, Jennings and Wylie marriages and a note on Francena Baker’s parents, Henry Baker and Susan Warren."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p005-831be93f9ffe.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7511.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "469940"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "831be93f9ffef1fd6b69a2fd810261bf90f7cf76d0e40c7de1c6891afaae66ee"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=5",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p006",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p006.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -263,11 +727,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p006",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p006.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p006",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p006.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -277,14 +741,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p006"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p006.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "An account of the Reynolds surname introduces Henry A. Reynolds, Patsy Goins and their ten children in Kentucky."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p006-9b10a1cb8042.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7512.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "542683"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "9b10a1cb8042927c600d7cd8fa1254a972e0a6387de1c1092f6d3237bd9b882d"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=6",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p007",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p007.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -295,11 +847,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p007",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p007.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p007",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p007.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -309,14 +861,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p007"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p007.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The typescript lists relatives of John Wesley Reynolds and gives 1774 as the birth year of his grandfather Henry Reynolds Jr., husband of Elizabeth Willis."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p007-73cda5a57e17.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7513.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "573516"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "73cda5a57e179251ea04a9af5185a109dccabb93194c78d677a9256193dd5b61"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=7",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p008",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -327,11 +967,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p008",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p008",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -341,14 +981,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p008"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p008.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Stories of Creek John Reynolds recall his Pollard farm, the family graveyard, a gift of a milk cow and a courthouse protest in Nicholasville."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p008-221556781d11.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7514.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "671862"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "221556781d116bb4190dedc2999acc7f4bf8bbe1676c684663d9ab44ed1f8d82"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=8",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p009",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p009.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -357,6 +1085,41 @@
       },
       "width": 1152,
       "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p009.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p009.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p009.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p009.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Stories of deputy marshal Melvin Lowry Reynolds, banjo player John Newton “Boss” Sewell and family anniversaries on the 28th appear without a visible page number."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p009-85a472593ed2.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
       "metadata": [
         {
           "label": {
@@ -369,32 +1132,83 @@
               "Page number not visible; assigned from sequence."
             ]
           }
+        },
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7515.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "586707"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "85a472593ed26206ddda839d8728af65ccfb506eda730143999f2fe530831afa"
+            ]
+          }
         }
       ],
-      "items": [
+      "homepage": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p009",
-          "type": "AnnotationPage",
-          "items": [
-            {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p009",
-              "type": "Annotation",
-              "motivation": "painting",
-              "body": {
-                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p009.jpg",
-                "type": "Image",
-                "format": "image/jpeg",
-                "width": 1152,
-                "height": 1536
-              },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p009"
-            }
-          ]
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=9",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p010",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p010.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -405,11 +1219,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p010",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p010.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p010",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p010.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -419,14 +1233,114 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p010"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p010.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Portraits show John Patterson Hill and Ann Elizabeth Reynolds Hill with Flossie Sunbeam Killion, and Perry Alexander Warren with Drucilla Hill Warren (page number out of view)."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p010-e46391f7d286.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Capture note"
+            ]
+          },
+          "value": {
+            "en": [
+              "Page number not visible, assigned from sequence."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7516(1).jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "787725"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "e46391f7d28693c81976ba3b470392ba8ecc55b7d43b8c01e1c18f38e5e9048b"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=10",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p011",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p011.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -437,11 +1351,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p011",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p011.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p011",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p011.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -451,14 +1365,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p011"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p011.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Portraits show Alex Killion with Julia Ann Broaddus, Elizabeth “Lizzie” Hill Killion with Rosella Hill McGuff, and members of George Thomas Hill’s family."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p011-9f7d53ae84eb.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7517.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "969334"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "9f7d53ae84eb51ba1e3366b889d5a0ce88cb7af3618b60218a32fe870322fa9c"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=11",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p012",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p012.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -469,11 +1471,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p012",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p012.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p012",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p012.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -483,14 +1485,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p012"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p012.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Four Reynolds sisters appear together above a photograph of Callie Peel Fain, Forrest Fain and Edna Alice Reynolds Fain."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p012-ed4a61aea678.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7518.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "844205"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "ed4a61aea6784b97b0d80d118c5dbaba040192d54322f5434c8bd857c90f251e"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=12",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p013",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p013.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -501,11 +1591,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p013",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p013.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p013",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p013.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -515,14 +1605,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p013"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p013.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Henry Clay Hay and Maria Marie Fain Hay mark their 50th wedding anniversary above a portrait of their granddaughter Bonnie Jean Smart Scott and Adrian Thomas Scott."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p013-7333c5950593.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7519.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "706207"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "7333c595059355a2e63c2f773b2b118566b0a69e65ad56e63f961d67221411da"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=13",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p014",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p014.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -533,11 +1711,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p014",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p014.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p014",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p014.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -547,14 +1725,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p014"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p014.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A studio portrait shows Louis Fayne and Carrie Hughes Fayne a few years after their marriage."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p014-292b2b2f6a0e.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7520(1).jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "718139"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "292b2b2f6a0e25aa3eb4e000dc038ab4826f78759cf29d2b5351401a949ab343"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=14",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p015",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p015.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -565,11 +1831,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p015",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p015.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p015",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p015.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -579,14 +1845,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p015"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p015.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A portrait of Mary Lou True Sewell and John Newton “Boss” Sewell appears above the Warren graves at Salem Christian Church Cemetery."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p015-8a228b6a5bd2.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7521(3).jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "967743"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "8a228b6a5bd2f6d4414b3121b5844ac060d4f7ed937be8064baca39322ed0442"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=15",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p016",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p016.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -597,11 +1951,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p016",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p016.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p016",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p016.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -611,14 +1965,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p016"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p016.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Urbana Reynolds Sewell appears with John Newton “Boss” Sewell at age 13 and Benjamin Sewell, then with Maria Reynolds Wylie."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p016-8f602364df7d.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7522.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "1019612"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "8f602364df7d83041e4a5bb51f506e72860192ee292dde44972be825d0902051"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=16",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p017",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p017.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -629,11 +2071,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p017",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p017.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p017",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p017.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -643,14 +2085,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p017"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p017.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Photographs show eight grandchildren including Elizabeth “Lizzie” Hill Killion at the 1952 Reynolds family reunion in Nicholasville and Salem Christian Church Cemetery at Poosey Ridge."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p017-90b72ae1a105.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7524.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "982721"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "90b72ae1a105fa4967c5287b6e95e7f64ba125f9f2d739d79c21524e6507efd7"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=17",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p018",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p018.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -661,11 +2191,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p018",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p018.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p018",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p018.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -675,14 +2205,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p018"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p018.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Portraits show Melvin Lowry Reynolds, William Marshall Bullitt Reynolds and Mary Huddleston Reynolds, whose middle name is corrected by hand."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p018-7947bd0d1904.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7523.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "773880"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "7947bd0d1904cf3e9307ffd5c5bf06eab8df58ead8f81234d4b70c058415fdd2"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=18",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p019",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p019.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -693,11 +2311,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p019",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p019.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p019",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p019.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -707,14 +2325,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p019"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p019.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A portrait of Henry Allen “Nuck” Reynolds appears beside a photograph of Minnie Reynolds and her mother Alice Hunter Reynolds."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p019-5b8ce6c60ca5.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7526.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "828886"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "5b8ce6c60ca538543b39de124a3144a9ffdf7a373f6dd675fdfa701e5e106008"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=19",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p020",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p020.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -725,11 +2431,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p020",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p020.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p020",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p020.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -739,14 +2445,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p020"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p020.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Photographs show Pearl Walker Reynolds with Jessie Walden Peel Reynolds and with Melvin Reynolds, alongside Charles Woods Sr. and Minnie Reynolds Woods."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p020-28079b2fc714.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7525.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "969442"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "28079b2fc714a01990b0019617f632f8c6523535f9a610e28bd839befeadfa67"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=20",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p022",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -757,11 +2551,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p022",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p022",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -771,14 +2565,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p022"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p022.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Portraits show Sophrona “Fronie” Reynolds Brumfield, Newton Jasper Brumfield, Alice Frances Brumfield Blakeman and Tulia Brumfield Watts."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p022-90f1a9ea7660.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7528.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "953391"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "90f1a9ea7660eb7a13c32e5893150eaf63e03751e6413552a436e849bb56a85a"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=21",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p024",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -789,11 +2671,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p024",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p024",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -803,14 +2685,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p024"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p024.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The Blakeman family group includes Jesse Walden and Alice Frances Brumfield Blakeman, with separate portraits of Charles Elliott Blakeman and Wanza Blakeman Staley."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p024-fdea15d7f35e.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7530.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "749327"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "fdea15d7f35e39fa9fd14e4fd6cddfc6e585abf68d6e240f9e7e9d373daae710"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=22",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p025",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p025.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -821,11 +2791,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p025",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p025.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p025",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p025.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -835,14 +2805,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p025"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p025.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The group photograph identifies Elizabeth “Bet” Reynolds Warren, Simpson Warren and Morris Long Warren and leaves the other sitters unnamed."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p025-8e75e6e900ff.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7531.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "730354"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "8e75e6e900ff8cc5d020809c45f0026f10ee0a5e14fc7b3361818c6ede3430b6"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=23",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p026",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p026.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -853,11 +2911,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p026",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p026.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p026",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p026.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -867,14 +2925,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p026"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p026.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Morris Long Warren and Esther Maroney Warren appear together above a portrait of Sarilda Frances Warren Davis."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p026-3faaa080e633.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7532.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "737803"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "3faaa080e633ea817e0640851016ee140eb2726f008b2e367dcad4cbcaa888d2"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=24",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p027",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p027.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -885,11 +3031,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p027",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p027.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p027",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p027.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -899,14 +3045,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p027"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p027.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A 1950s visit to the John Wesley Reynolds graveyard at Pollard appears above Ann Elizabeth Reynolds Hill’s grave at Salem Christian Church Cemetery, Poosey Ridge."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p027-f82bb27642ce.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7533.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "917072"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "f82bb27642ce94f4f7f09254a51aced5ed5a1f9181aa286a5e4ea2777a203100"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=25",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p028",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p028.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -917,11 +3151,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p028",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p028.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p028",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p028.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -931,14 +3165,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p028"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p028.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Photographs show Creek John’s grandchildren at the 1953 Reynolds family reunion in Nicholasville and Salem Christian Church and Cemetery at Poosey Ridge."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p028-4e6b1ee61c91.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7534.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "816386"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "4e6b1ee61c91d19c6b8b86b4b06cc04baaa60f29b87c82993b0add881df7e193"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=26",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p029",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p029.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -949,11 +3271,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p029",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p029.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p029",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p029.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -963,14 +3285,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p029"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p029.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A Pearce, Kurtz and Foster family group appears above a faded photograph of Hamlet Manford Jennings and Mahalia Jane Reynolds Jennings."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p029-83bad0c02f87.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7536.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "895585"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "83bad0c02f87da83ad08d6a8ba13958c2ff7a0939eddf49ec07346dc22cb1f77"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=27",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p030",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p030.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -981,11 +3391,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p030",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p030.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p030",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p030.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -995,14 +3405,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p030"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p030.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Mahalia Jane Reynolds Jennings and Minnie Lee Reynolds Ware pose together above individual portraits of Minnie and Edgar Ware."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p030-755790cbf059.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7535(1).jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "1037427"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "755790cbf05928848e880e43e0adf23c7bad8dfd8a23e163fec60158bd7e6a51"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=28",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p031",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p031.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1013,11 +3511,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p031",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p031.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p031",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p031.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1027,14 +3525,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p031"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p031.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Jennings family portraits include Elva Mae Jennings Miller, Frank Clay Jennings, Hamlet Manford Jennings and Helen Maurine Music Jennings."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p031-769dad04a19a.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7538.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "902684"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "769dad04a19afde7c831c4f95bef798e6219ea537899ec9174aaecbb524d9abc"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=29",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p032",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1045,11 +3631,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p032",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p032",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1059,14 +3645,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p032"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p032.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Elva Mae Jennings Miller and Charles Marion Miller celebrate their 50th wedding anniversary above a portrait of Mahalia Jane Reynolds Jennings."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p032-c31470b0658d.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7537.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "1033339"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "c31470b0658def7221bb0a3f4174beaf183c3c159f4135fe5c132c1f9f15164a"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=30",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1077,11 +3751,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p033",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p033",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1091,14 +3765,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The two portraits show Cleo Leroy “Jeff” Tolberd with Stella Mae Wylie Tolberd and Maria Reynolds Wylie with Samuel Patrick Wylie."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p033-18f835d16bbd.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7540.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "794458"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "18f835d16bbde548de96b1c7ca9151d4348ac149478794c5b422eca70dabdaaa"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=31",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033a",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033a.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1109,11 +3871,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p033a",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033a.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p033a",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033a.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1123,14 +3885,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033a"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p033a.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "A photograph of Charles Logan, Judy Gayle and Tracy Ann Miller accompanies a list of John Wesley Reynolds’s four surviving grandchildren at the time of writing."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p033a-c8c3cc1bebe2.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7539.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "707846"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "c8c3cc1bebe2113345dba13b355f8cab5c8d1cebe44bb9f4f2cc80e95c86560d"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=32",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p034",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p034.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1141,11 +3991,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p034",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p034.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p034",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p034.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1155,14 +4005,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p034"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p034.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The register traces Ann Elizabeth Reynolds and John Patterson Hill’s family through Rosella Hill and Drucilla Hill to the Warren, Whitaker and Masters branches."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p034-478984f8317f.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7541.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "482214"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "478984f8317fad294c2e5a8268a6f68bfa0127901259175aeb44e4b81a365a04"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=33",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p035",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p035.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1173,11 +4111,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p035",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p035.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p035",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p035.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1187,14 +4125,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p035"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p035.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The register continues with Michael Newton Masters and the family of Eugene Whitaker and Eris Marie Warner."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p035-66969deda7e9.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7542.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "461505"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "66969deda7e976bd735eddc7af43fa3795d387729610eacf7286870ff71baa6b"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=34",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p036",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p036.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1205,11 +4231,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p036",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p036.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p036",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p036.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1219,14 +4245,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p036"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p036.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The descendants of Georgia Warren and James Alexander Storms include the families of Harry Alton and Lewis Eldon Storms."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p036-f416fd7cd014.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7544.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "471975"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "f416fd7cd014843713e4227314085fd01da5b3d517870f6433b2693bc8550ab2"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=35",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p037",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p037.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1237,11 +4351,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p037",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p037.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p037",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p037.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1251,14 +4365,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p037"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p037.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The register covers Duard Belmont Warren and Lillian Marie Howard’s descendants and the marriages of Josephine Warren."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p037-55a1bd78b2ee.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7543.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "478290"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "55a1bd78b2ee9833e423c2b27cfeb6e6e94ae0d5ce0f4e67a36e3499ad8b547a"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=36",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p038",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p038.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1269,11 +4471,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p038",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p038.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p038",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p038.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1283,14 +4485,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p038"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p038.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The Hill register records George Thomas Hill and Leanna Reynolds, Elizabeth “Lizzie” Hill and Alex Killion, and Flossie Sunbeam “Bobbie” Killion’s family."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p038-57d5ccd43a5c.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7545.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "469092"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "57d5ccd43a5cea84da2242814d57f333fe8bc6691eda69369471ba0b7867404a"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=37",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p039",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p039.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1301,11 +4591,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p039",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p039.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p039",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p039.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1315,14 +4605,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p039"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p039.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The Sageser branch includes Braddock and Werner families, followed by Iola Jeanne Young and Danny Michael Glenn."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p039-33f233dcb60a.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7546.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "480768"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "33f233dcb60a5ec558a40863ef20fc1457209f5df4728afe212392e14c1f9e1e"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=38",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p040",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p040.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1333,11 +4711,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p040",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p040.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p040",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p040.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1347,14 +4725,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p040"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p040.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The Glenn family entries lead to the marriage of Flossie Killion Young and Joseph D. Hill."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p040-8f64166bfd22.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7548.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "412357"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "8f64166bfd22c966df3740f41120cba497a7989c7b1bbda2c10b0985ba00ba9b"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=39",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p041",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p041.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1365,11 +4831,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p041",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p041.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p041",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p041.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1379,14 +4845,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p041"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p041.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The register follows Mary Gilbert “Mae” Killion and Robert Harold Hensley, then Watt “Bud” Killion and Dorothy Ann Sheron."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p041-e2a148158b7e.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7547.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "479470"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "e2a148158b7ed9803e49b4dba3376f5c91f3ef4c3de38f1ae498e87ab467eb40"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=40",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p042",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p042.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1397,11 +4951,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p042",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p042.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p042",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p042.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1411,14 +4965,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p042"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p042.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Entries for Alex Thomas Killion and Kenneth Edward Killion precede George Edward Killion and Deana Martin King’s marriage record."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p042-3054165ea1ad.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7550.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "456249"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "3054165ea1ad5b0d5c507e7fa869fd73500b8487d05b45062b1931ee5cb9573c"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=41",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p043",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p043.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1429,11 +5071,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p043",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p043.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p043",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p043.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1443,14 +5085,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p043"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p043.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The register follows Connie Mae Killion and Frank Reed Prather’s family and the George Michael Killion and Christy Lou Vanderpool branch."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p043-dd334560f275.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7549.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "461309"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "dd334560f275c7307e92e32aad5c0b513b13d37f1505872acd07fc7b7bf47fc6"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=42",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p044",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p044.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1461,11 +5191,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p044",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p044.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p044",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p044.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1475,14 +5205,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p044"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p044.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Anna Rose Killion’s family register includes Julia Ann Broaddus, Donald Ray Kouns, Melanie Kathy Kouns and Nicholas Shane Kouns, with handwritten additions."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p044-abc1d9b91b38.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7552.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "473192"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "abc1d9b91b38d0aac740facb719126a90b664ca5e4dbe3b9dc52a02173ff59b6"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=43",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p045",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p045.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1491,6 +5309,41 @@
       },
       "width": 1152,
       "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p045.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p045.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p045.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p045.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The cropped left edge cuts off names in the Reynolds and Riddle register, but Saminda Fain, John William Riddle and Hazel Ruth Hysinger remain visible."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p045-179be2d9b82c.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
       "metadata": [
         {
           "label": {
@@ -1503,32 +5356,83 @@
               "Left margin cropped in supplied photograph."
             ]
           }
+        },
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7551.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "409405"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "179be2d9b82c6a66bb72ffcc9ced978c3892ff690f9ba267c089d52096603547"
+            ]
+          }
         }
       ],
-      "items": [
+      "homepage": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p045",
-          "type": "AnnotationPage",
-          "items": [
-            {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p045",
-              "type": "Annotation",
-              "motivation": "painting",
-              "body": {
-                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p045.jpg",
-                "type": "Image",
-                "format": "image/jpeg",
-                "width": 1152,
-                "height": 1536
-              },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p045"
-            }
-          ]
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=44",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p046",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p046.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1539,11 +5443,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p046",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p046.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p046",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p046.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1553,22 +5457,145 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p046"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p046.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Riddle family entries include Lawrence Earl, Patricia Ann, Douglas Stephen and Melvin Thomas Riddle and the Burris branch."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p046-d1ce0c621aab.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7554.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "454175"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "d1ce0c621aabfbee3104b4b53fbd7f5efbde1bfc79367a8bca4f71e14fc9f62b"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=45",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p047",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p047.json",
       "type": "Canvas",
       "label": {
         "en": [
-          "Page 47 (sequence assignment)"
+          "Page 47"
         ]
       },
       "width": 1152,
       "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p047.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p047.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p047.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p047.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Entries for Tina Gay Riddle, Janna Lee Riddle and John Wayne Riddle continue the family register (page number inferred from sequence)."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p047-1c76c44baf5c.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
       "metadata": [
         {
           "label": {
@@ -1581,32 +5608,83 @@
               "Page number clipped; assigned from sequence."
             ]
           }
+        },
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7553.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "450031"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "1c76c44baf5c446cfaecf1c289bade21b5f148f98bbc92e94c63d5cdecce2029"
+            ]
+          }
         }
       ],
-      "items": [
+      "homepage": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p047",
-          "type": "AnnotationPage",
-          "items": [
-            {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p047",
-              "type": "Annotation",
-              "motivation": "painting",
-              "body": {
-                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p047.jpg",
-                "type": "Image",
-                "format": "image/jpeg",
-                "width": 1152,
-                "height": 1536
-              },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p047"
-            }
-          ]
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=46",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p120",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p120.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1617,11 +5695,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p120",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p120.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p120",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p120.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1631,14 +5709,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p120"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p120.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The family of Ray Davis and Hazel Lucille Sallee includes Morris Wayne Davis and the Sowers branch through Wilma Jean Davis."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p120-08fe840eb6d8.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7628.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "443305"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "08fe840eb6d8776893a01bc642387a08f4d3fcc705433e1e59ac741030e1fe5c"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=47",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p121",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p121.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1649,11 +5815,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p121",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p121.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p121",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p121.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1663,14 +5829,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p121"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p121.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The register lists David Lee and Donald Wayne Sowers, followed by Morris Long Warren and Esther Maroney."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p121-3a98d60d19ec.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7629.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "342886"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "3a98d60d19ec813afdf7b763b7b2b2beb7b01eb17816e83f3fb97f8baf439ceb"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=48",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p122",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p122.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1681,11 +5935,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p122",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p122.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p122",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p122.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1695,14 +5949,102 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p122"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p122.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The family of Minnie Lee Reynolds and Edgar Ware continues through Ethel Mae Ware and Lucien Lee Foster to the Pearce and Kurtz branches."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p122-29fcc556ba74.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7630.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "458223"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "29fcc556ba74c30bd97ff25058e4028291ebe7d1ab68bc660c13136933848117"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=49",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p123",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p123.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1713,11 +6055,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p123",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p123.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p123",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p123.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1727,22 +6069,145 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p123"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p123.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The Jennings and Wylie register includes the Miller, Estes and Tolberd branches and a handwritten marriage note beside Tracy Ann Miller."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p123-d0d199a64e14.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7631.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "454780"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "d0d199a64e1455c8e7d638024155e49dca6a6626d3f6d8335590f8eeeeb1d6bc"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=50",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p124",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json",
       "type": "Canvas",
       "label": {
         "en": [
-          "Page 124 (Burials; sequence assignment)"
+          "Page 124"
         ]
       },
       "width": 1152,
       "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p124.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p124.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The burial list locates Reynolds and Hill graves at Pollard, Poosey Ridge and other Kentucky cemeteries (page number inferred from sequence)."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p124-480644452f9e.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
       "metadata": [
         {
           "label": {
@@ -1755,32 +6220,83 @@
               "Burial register; page number not visible, assigned from sequence."
             ]
           }
+        },
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7632.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "580004"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "480644452f9eb8e7122c00cc554f6c2f9cd3903bbc245ce95edb36e27ac4f7d3"
+            ]
+          }
         }
       ],
-      "items": [
+      "homepage": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p124",
-          "type": "AnnotationPage",
-          "items": [
-            {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p124",
-              "type": "Annotation",
-              "motivation": "painting",
-              "body": {
-                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p124.jpg",
-                "type": "Image",
-                "format": "image/jpeg",
-                "width": 1152,
-                "height": 1536
-              },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p124"
-            }
-          ]
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=51",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     },
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p129",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p129.json",
       "type": "Canvas",
       "label": {
         "en": [
@@ -1791,11 +6307,11 @@
       "height": 1536,
       "items": [
         {
-          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p129",
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p129.json#page",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p129",
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p129.json#painting",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -1805,9 +6321,97 @@
                 "width": 1152,
                 "height": 1536
               },
-              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p129"
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/canvas/p129.json"
             }
           ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The burial register lists Watts, Blakeman, Sewell, Davis, Pearce and Kurtz family members, with a handwritten addition partly cut off at the right edge."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p129-d5b132f75424.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 270,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "IMG_7637.jpeg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Family-supplied public reading facsimile. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "434607"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "d5b132f75424e3f309b907d03577f18e72d3859450b388a3df8d3580229b5149"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-001&canvas=52",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
         }
       ]
     }

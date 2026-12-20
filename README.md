@@ -243,6 +243,8 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 [The dedicated family archive](https://nicholaskouns-create.github.io/Kiliani/family.html#anna-rose-archive) honors Anna Rose Killion Kouns (1931–2015) and the family papers she gathered and cherished. [Photograph captions, Reynolds family recollections and source inventory](family/reynolds-hill-branch.md#the-anna-rose-killion-kouns-family-archive).
 
 
+[Search the family image archive](https://nicholaskouns-create.github.io/Kiliani/genealogy.html) by name, place, page or filename. The [image register](docs/assets/family/image-register.csv) connects 52 original Reynolds–Baker photographs, 12 family plates and web captures, four migration records and seven Augsburg prints to Bibliotheca and Mirador. [Coverage and maintenance](family/README.md#family-image-register).
+
 ## Linea Familiae
 
 [Direct Kilian–Killion–Kouns family pedigree transcription](family/maternal-killion-line.md#linea-familiae) · [Illustrated family edition](https://nicholaskouns-create.github.io/Kiliani/family.html#linea-familiae). In memory of Anna Rose Killion Kouns, 1931–2015. The active presentation is the shared 1548–1965 spine (eleven recorded generations). The two incompatible upstream readings and conflicting co-parent readings are retained separately. See [source concordance](family/maternal-killion-line.md#source-concordance).

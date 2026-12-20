@@ -6,12 +6,18 @@ on:
     paths:
       - "docs/**"
       - "tools/check_boundaries.py"
+      - "tools/build_genealogy.py"
+      - "family/plates/**"
+      - "family/reynolds-baker-pages.json"
       - ".github/workflows/site.yml"
   pull_request:
     branches: ["main"]
     paths:
       - "docs/**"
       - "tools/check_boundaries.py"
+      - "tools/build_genealogy.py"
+      - "family/plates/**"
+      - "family/reynolds-baker-pages.json"
       - ".github/workflows/site.yml"
   workflow_dispatch:
 
@@ -31,6 +37,15 @@ jobs:
 
       - name: The boundaries must still hold
         run: python3 tools/check_boundaries.py
+
+      - name: Verify the genealogy originals, IIIF canvases and image registers
+        run: |
+          python3 -m pip install 'Pillow>=10'
+          python3 tools/build_genealogy.py --check
+          node --check docs/assets/genealogy.js
+          node --check docs/assets/genealogy-offline.js
+          node --check docs/assets/bibliotheca.js
+          node --check docs/assets/bibliotheca-compare.js
 
       - name: Every relative link in docs/ must resolve
         shell: bash
