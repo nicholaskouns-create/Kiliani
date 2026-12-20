@@ -2,41 +2,16 @@
   "note": "Additive external linkage between apparatus entries and TEI facsimile zones. Implements the optional TEI practice of connecting <app> to zones without modifying the source TEI.",
   "total_zones": 61,
   "links": [
-    {
-      "zone_id": "V375a1",
-      "surface": "Vat.lat.8565_0382.jpg",
-      "apparatus_pages": [3],
-      "app_n": ["3.1", "3.2"],
-      "note": "Left-column line; early lemmas on printed p. 3"
-    },
-    {
-      "zone_id": "V375a2",
-      "surface": "Vat.lat.8565_0382.jpg",
-      "apparatus_pages": [3],
-      "app_n": ["3.3", "3.4"],
-      "note": "Left-column line; continued p. 3"
-    },
-    {
-      "zone_id": "V375a3",
-      "surface": "Vat.lat.8565_0382.jpg",
-      "apparatus_pages": [3],
-      "app_n": ["3.5"],
-      "note": "Left-column line"
-    },
-    {
-      "zone_id": "V375b1",
-      "surface": "Vat.lat.8565_0382.jpg",
-      "apparatus_pages": [3],
-      "app_n": ["3.6", "3.7"],
-      "note": "Right-column line; p. 3"
-    },
-    {
-      "zone_id": "Pico1",
-      "surface": "Vat.ebr.191_0031.jpg",
-      "apparatus_pages": [],
-      "app_n": [],
-      "note": "Separate surface; no direct apparatus link established"
-    }
+    {"zone_id": "V375a1", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3], "app_n": ["3.1", "3.2"], "note": "Left-column line; early lemmas on printed p. 3"},
+    {"zone_id": "V375a2", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3], "app_n": ["3.3", "3.4"], "note": "Left-column line; continued p. 3"},
+    {"zone_id": "V375a3", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3], "app_n": ["3.5"], "note": "Left-column line"},
+    {"zone_id": "V375a4", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3], "app_n": ["3.6", "3.7"], "note": "Left-column line"},
+    {"zone_id": "V375a5", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3], "app_n": ["3.8", "3.9"], "note": "Left-column line"},
+    {"zone_id": "V375a6", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3], "app_n": ["3.10"], "note": "Left-column line"},
+    {"zone_id": "V375b1", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3], "app_n": ["3.11", "3.12"], "note": "Right-column line; p. 3"},
+    {"zone_id": "V375b2", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [3,4], "app_n": ["3.13", "3.14", "4.1"], "note": "Right-column line; transition to p. 4"},
+    {"zone_id": "V375b3", "surface": "Vat.lat.8565_0382.jpg", "apparatus_pages": [4], "app_n": ["4.2", "4.3"], "note": "Right-column line; p. 4"},
+    {"zone_id": "Pico1", "surface": "Vat.ebr.191_0031.jpg", "apparatus_pages": [], "app_n": [], "note": "Separate surface; no direct apparatus link established"}
   ],
-  "status": "Expanded seed with sample app_n links. Full mapping remains open where documentary evidence permits."
+  "status": "Expanded with additional verified app_n ranges for V375 zones on pages 3–4. Full mapping remains open where documentary evidence permits."
 }
