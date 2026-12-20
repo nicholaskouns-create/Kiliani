@@ -402,6 +402,48 @@
       "sources": [
         "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=2475256"
       ]
+    },
+    {
+      "id": "K2-5D",
+      "track": 5,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "The elder Leonhard’s household: four named sons",
+      "evidence": "University biographical lexicon; cross-source comparison",
+      "finding": "LMU's MMLO entry 17197 records the Augsburg silversmith Leonhard Heckenauer (1627–1705): 10 December 1627 at Kempten and burial entry dated 12 July 1705 at Augsburg. It names father Wilhelm (1585–), mother Anna Maria Hallaicher (1597–), grandfather Wilhelm (1545–1628), and sons Leonhard (1658–1704), Johann (1659–1681), Jacob Wilhelm (1669–1738), and Philipp (1671–1729). The lexicon cites Paul von Stetten, Erläuterungen (1765), p. 187, with a birth-year reading of 1628; compare the 1626 date in the prior civic/goldsmith dossier, OR018/OR021. It distinguishes the younger engraver’s 1704 death from the elder silversmith’s 1705 estate. This is a strong candidate household reconstruction, not a verified full list of heirs under the settlement. Search both deaths and any representation of deceased children’s descendants.",
+      "sources": [
+        "https://mintmaster.geschichte.lmu.de/17197/Leonhard%C2%A0Heckenauer%C2%A0%281627%E2%80%931705%29",
+        "https://mintmaster.geschichte.uni-muenchen.de/14198/Philipp%C2%A0Heckenauer%C2%A0%281671%E2%80%931729%29",
+        "https://mintmaster.geschichte.uni-muenchen.de/14197/Johann%C2%A0Heckenauer%C2%A0%281659%E2%80%931681%29",
+        "https://portraits.hab.de/werk/25679"
+      ]
+    },
+    {
+      "id": "K2-5E",
+      "track": 5,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "1705: Augsburg estate and Wolfenbüttel workshop intersect",
+      "evidence": "University biographical lexicon and institutional portrait catalogue",
+      "finding": "MMLO 17199 dates Jacob Wilhelm Heckenauer at Augsburg on 28 September 1669 and at Wolfenbüttel on 5 December 1738; it specifically identifies his work as an engraver at Wolfenbüttel from 1705, citing Friedrich Heinrich Konrad Thöne, Geist und Glanz der Residenzstadt Wolfenbüttel (1963), p. 257. Kiliani's earlier HAB portrait OR020 attests that Jacob Wilhelm was Bartholomäus Kilian II’s son-in-law. This convergence creates concrete parallel searches: Augsburg citizenship renunciations and guardianship/estate rolls from 1704–1706; Wolfenbüttel church registers, court appointments, citizenship and household records from 1705–1713. The chronological coincidence is not yet a causal link; no Maria Regina Elizabeth parentage or estate division is inferred.",
+      "sources": [
+        "https://mintmaster.geschichte.lmu.de/17199/Jacob%C2%A0Wilhelm%C2%A0Heckenauer%C2%A0%281669%E2%80%931738%29",
+        "https://portraits.hab.de/werk/11020",
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/202308_Familienforschung_Flyer.pdf#page=2"
+      ]
+    },
+    {
+      "id": "K2-4C",
+      "track": 4,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Heckenauer court festival print: alternative scan route",
+      "evidence": "Public scan catalogue; candidate identity differentiation",
+      "finding": "The scanner identifier eigentlicheabbil00heck resolves through a Wikimedia Commons scan catalogue to a 226-page compilation of Augsburg’s 1689–1690 imperial festival prints including Leonhard Heckenauer (catalogued d. 1704). Its metadata therefore identifies the younger artistic namesake rather than an original 1705 silversmith estate instrument. Inspect the title sheets and attributions as workshop evidence; do not treat the volume as probate. The 1705 Wolfenbüttel engraving connection is separately documented in K2-5E.",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Eigentliche_Abbildungen_Beeder_R%C3%B6mm._Kayserl._wie_auch_der_R%C3%B6m._K%C3%B6nigl._Majest%C3%A4ten_und_dann_s%C3%A4mtlicher_Herren_Chur-Fuersten_dess_H._R%C3%B6m_Reichs_..._Statt_Augsburg_im_Jahr_1689_und_(IA_eigentlicheabbil00heck).pdf",
+        "https://mintmaster.geschichte.lmu.de/17197/Leonhard%C2%A0Heckenauer%C2%A0%281627%E2%80%931705%29"
+      ]
     }
   ]
 }
