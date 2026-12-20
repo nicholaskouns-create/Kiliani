@@ -1,0 +1,4818 @@
+{
+  "note": "Derived bidirectional lookup; proposed cross-work links are not witness-specific manuscript evidence. Null transcription means not retrieved. Unlinked records retained.",
+  "sources": {
+    "spatial-annotations": "36a33878bc3af3245f0ed5fa65ad004602144fe0",
+    "variant-witness-resolver": "9de47c7b11de95b03022e6964c4ea2b196994e9d",
+    "variants": "c244a3abf78aeceda45335ff6d9b4f61601aee1a",
+    "tei_regions_alignment_index": "9ffb4bb1d9c498c15750d0c0168034bb99bc8a7b",
+    "apparatus_zone_links": "36db286dab199606c46900932d60e124da74503f"
+  },
+  "counts": {
+    "regions": 61,
+    "variants": 361,
+    "witnesses": 7,
+    "region_variant_edges": 100,
+    "reciprocal": true
+  },
+  "byRegion": {
+    "V375a1": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,424,795,101",
+      "lemmas": [
+        "3.1",
+        "3.2"
+      ],
+      "variants": [
+        "PMK-3-1-0",
+        "PMK-3-2-1",
+        "PMK-3-2-2",
+        "PMK-3-2-3"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375a2": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,514,795,101",
+      "lemmas": [
+        "3.3",
+        "3.4"
+      ],
+      "variants": [
+        "PMK-3-3-4",
+        "PMK-3-3-5",
+        "PMK-3-3-6",
+        "PMK-3-3-7",
+        "PMK-3-3-8",
+        "PMK-3-4-9"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375a3": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,609,795,101",
+      "lemmas": [
+        "3.5"
+      ],
+      "variants": [
+        "PMK-3-5-10",
+        "PMK-3-5-11",
+        "PMK-3-5-12"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375a4": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,692,795,101",
+      "lemmas": [
+        "3.6",
+        "3.7"
+      ],
+      "variants": [
+        "PMK-3-6-13",
+        "PMK-3-7-14",
+        "PMK-3-7-15",
+        "PMK-3-7-16",
+        "PMK-3-7-17"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375a5": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,769,795,101",
+      "lemmas": [
+        "3.8",
+        "3.9"
+      ],
+      "variants": [
+        "PMK-3-8-18",
+        "PMK-3-9-19",
+        "PMK-3-9-20",
+        "PMK-3-9-21"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375a6": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,852,795,101",
+      "lemmas": [
+        "3.10"
+      ],
+      "variants": [
+        "PMK-3-10-22",
+        "PMK-3-10-23",
+        "PMK-3-10-24",
+        "PMK-3-10-25",
+        "PMK-3-10-26"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375a7": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,930,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a8": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1009,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a9": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1099,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a10": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1182,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a11": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1272,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a12": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1358,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a13": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1437,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a14": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1514,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a15": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1601,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a16": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1685,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a17": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1768,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a18": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1849,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a19": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,1936,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a20": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2020,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a21": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2105,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a22": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2183,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a23": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2267,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a24": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2353,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a25": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2438,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a26": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2517,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a27": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2598,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375a28": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:534,2672,795,101",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "V375b1": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,442,835,101",
+      "lemmas": [
+        "3.11",
+        "3.12"
+      ],
+      "variants": [
+        "PMK-3-11-27",
+        "PMK-3-12-28"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b2": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,528,835,101",
+      "lemmas": [
+        "3.13",
+        "3.14",
+        "4.1"
+      ],
+      "variants": [
+        "PMK-3-13-29",
+        "PMK-3-14-30",
+        "PMK-4-1-35",
+        "PMK-4-1-36"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b3": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,609,835,101",
+      "lemmas": [
+        "4.2",
+        "4.3"
+      ],
+      "variants": [
+        "PMK-4-2-37",
+        "PMK-4-2-38",
+        "PMK-4-3-39",
+        "PMK-4-3-40",
+        "PMK-4-3-41"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b4": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,695,835,101",
+      "lemmas": [
+        "4.4",
+        "4.5"
+      ],
+      "variants": [
+        "PMK-4-4-42",
+        "PMK-4-5-43",
+        "PMK-4-5-44"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b5": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,778,835,101",
+      "lemmas": [
+        "4.6",
+        "4.7"
+      ],
+      "variants": [
+        "PMK-4-6-45",
+        "PMK-4-7-46"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b6": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,854,835,101",
+      "lemmas": [
+        "4.8",
+        "4.9"
+      ],
+      "variants": [
+        "PMK-4-8-47",
+        "PMK-4-8-48",
+        "PMK-4-8-49",
+        "PMK-4-8-50",
+        "PMK-4-9-51"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b7": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,933,835,101",
+      "lemmas": [
+        "4.10",
+        "4.11"
+      ],
+      "variants": [
+        "PMK-4-10-52",
+        "PMK-4-11-53"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b8": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1011,835,101",
+      "lemmas": [
+        "4.12",
+        "4.13",
+        "5.1"
+      ],
+      "variants": [
+        "PMK-4-12-54",
+        "PMK-4-13-55",
+        "PMK-5-1-97"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b9": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1099,835,101",
+      "lemmas": [
+        "5.2",
+        "5.3"
+      ],
+      "variants": [
+        "PMK-5-2-98",
+        "PMK-5-3-99"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b10": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1186,835,101",
+      "lemmas": [
+        "5.4",
+        "5.5"
+      ],
+      "variants": [
+        "PMK-5-4-100",
+        "PMK-5-4-101",
+        "PMK-5-5-102"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b11": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1273,835,101",
+      "lemmas": [
+        "5.6"
+      ],
+      "variants": [
+        "PMK-5-6-103",
+        "PMK-5-6-104"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b12": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1365,835,101",
+      "lemmas": [
+        "5.7",
+        "6.1"
+      ],
+      "variants": [
+        "PMK-5-7-105",
+        "PMK-5-7-106",
+        "PMK-6-1-151"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b13": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1439,835,101",
+      "lemmas": [
+        "6.2",
+        "6.3"
+      ],
+      "variants": [
+        "PMK-6-2-152",
+        "PMK-6-2-153",
+        "PMK-6-3-154"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b14": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1516,835,101",
+      "lemmas": [
+        "6.4",
+        "6.5"
+      ],
+      "variants": [
+        "PMK-6-4-155",
+        "PMK-6-4-156",
+        "PMK-6-5-157",
+        "PMK-6-5-158"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b15": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1602,835,101",
+      "lemmas": [
+        "6.6",
+        "7.1"
+      ],
+      "variants": [
+        "PMK-6-6-159",
+        "PMK-6-6-160",
+        "PMK-7-1-206",
+        "PMK-7-1-207"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b16": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1690,835,101",
+      "lemmas": [
+        "7.2",
+        "7.3"
+      ],
+      "variants": [
+        "PMK-7-2-208",
+        "PMK-7-3-209"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b17": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1777,835,101",
+      "lemmas": [
+        "7.4"
+      ],
+      "variants": [
+        "PMK-7-4-210",
+        "PMK-7-4-211"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b18": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1851,835,101",
+      "lemmas": [
+        "7.5",
+        "8.1"
+      ],
+      "variants": [
+        "PMK-7-5-212",
+        "PMK-8-1-251"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b19": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,1937,835,101",
+      "lemmas": [
+        "8.2",
+        "8.3"
+      ],
+      "variants": [
+        "PMK-8-2-252",
+        "PMK-8-2-253",
+        "PMK-8-3-254",
+        "PMK-8-3-255"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b20": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2026,835,101",
+      "lemmas": [
+        "8.4"
+      ],
+      "variants": [
+        "PMK-8-4-256"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b21": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2101,835,101",
+      "lemmas": [
+        "8.5",
+        "9.1"
+      ],
+      "variants": [
+        "PMK-8-5-257",
+        "PMK-9-1-302",
+        "PMK-9-1-303"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b22": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2183,835,101",
+      "lemmas": [
+        "9.2",
+        "9.3"
+      ],
+      "variants": [
+        "PMK-9-2-304",
+        "PMK-9-3-305"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b23": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2265,835,101",
+      "lemmas": [
+        "9.4"
+      ],
+      "variants": [
+        "PMK-9-4-306"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b24": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2353,835,101",
+      "lemmas": [
+        "9.5",
+        "10.1"
+      ],
+      "variants": [
+        "PMK-9-5-307",
+        "PMK-10-1-353",
+        "PMK-10-1-354"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b25": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2429,835,101",
+      "lemmas": [
+        "10.2",
+        "10.3"
+      ],
+      "variants": [
+        "PMK-10-2-355",
+        "PMK-10-3-356",
+        "PMK-10-3-357",
+        "PMK-10-3-358"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b26": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2512,835,101",
+      "lemmas": [
+        "10.4"
+      ],
+      "variants": [
+        "PMK-10-4-359",
+        "PMK-10-4-360"
+      ],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b27": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1360,2480,860,280",
+      "lemmas": [
+        "10.5"
+      ],
+      "variants": [],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "V375b28": {
+      "surface": "Vat.lat.8565_0382.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:1390,2668,835,101",
+      "lemmas": [
+        "10.6"
+      ],
+      "variants": [],
+      "status": "proposed-cross-work",
+      "transcription": null
+    },
+    "Pico1": {
+      "surface": "Vat.ebr.191_0031.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0031.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:835,467,680,158",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "Pico2": {
+      "surface": "Vat.ebr.191_0032.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0032.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:24,303,131,129",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "Pico3": {
+      "surface": "Vat.ebr.191_0033.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0033.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:806,279,665,294",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "Pico4": {
+      "surface": "Vat.ebr.191_0036.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0036.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:835,130,640,160",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    },
+    "Pico5": {
+      "surface": "Vat.ebr.191_0037.jpg",
+      "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0037.jp2/full/full/0/default.jpg",
+      "selector": "xywh=pixel:160,718,610,133",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
+      "transcription": null
+    }
+  },
+  "byVariant": {
+    "PMK-3-1-0": {
+      "lemma": "3.1",
+      "reading": "nomine Killena",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375a1"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-2-1": {
+      "lemma": "3.2",
+      "reading": "scottorum",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [
+        "V375a1"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-2-2": {
+      "lemma": "3.2",
+      "reading": "scotica",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375a1"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-2-3": {
+      "lemma": "3.2",
+      "reading": "scothica",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375a1"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-3-4": {
+      "lemma": "3.3",
+      "reading": "disceret",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [
+        "V375a2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-3-5": {
+      "lemma": "3.3",
+      "reading": "didicit",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [
+        "V375a2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-3-6": {
+      "lemma": "3.3",
+      "reading": "didicit",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375a2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-3-7": {
+      "lemma": "3.3",
+      "reading": "didicerit",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375a2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-3-8": {
+      "lemma": "3.3",
+      "reading": "didicisset",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375a2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-4-9": {
+      "lemma": "3.4",
+      "reading": "„iam\" deest",
+      "witnesses": [
+        "V",
+        "M2",
+        "Ad",
+        "P"
+      ],
+      "regions": [
+        "V375a2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-5-10": {
+      "lemma": "3.5",
+      "reading": "ita",
+      "witnesses": [
+        "Sg",
+        "M2"
+      ],
+      "regions": [
+        "V375a3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-5-11": {
+      "lemma": "3.5",
+      "reading": "Kilianus",
+      "witnesses": [
+        "V",
+        "M1",
+        "W"
+      ],
+      "regions": [
+        "V375a3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-5-12": {
+      "lemma": "3.5",
+      "reading": "Kylianus",
+      "witnesses": [
+        "Ad",
+        "P"
+      ],
+      "regions": [
+        "V375a3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-6-13": {
+      "lemma": "3.6",
+      "reading": "Hic",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375a4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-7-14": {
+      "lemma": "3.7",
+      "reading": "e = est, a. m. II ad marg.",
+      "witnesses": [
+        "Sg",
+        "M1"
+      ],
+      "regions": [
+        "V375a4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-7-15": {
+      "lemma": "3.7",
+      "reading": "erat ut",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375a4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-7-16": {
+      "lemma": "3.7",
+      "reading": "est ut",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375a4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-7-17": {
+      "lemma": "3.7",
+      "reading": "„ut\" deest",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375a4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-8-18": {
+      "lemma": "3.8",
+      "reading": "operi",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375a5"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-9-19": {
+      "lemma": "3.9",
+      "reading": "„cessa\" in rasura „ret\" II m.",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375a5"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-9-20": {
+      "lemma": "3.9",
+      "reading": "cessabat",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375a5"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-9-21": {
+      "lemma": "3.9",
+      "reading": "cessaret",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375a5"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-10-22": {
+      "lemma": "3.10",
+      "reading": "„esset\" deest",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [
+        "V375a6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-10-23": {
+      "lemma": "3.10",
+      "reading": "admonitus fieret",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375a6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-10-24": {
+      "lemma": "3.10",
+      "reading": "admoneretur",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375a6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-10-25": {
+      "lemma": "3.10",
+      "reading": "moneretur",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375a6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-10-26": {
+      "lemma": "3.10",
+      "reading": "audiret",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375a6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-11-27": {
+      "lemma": "3.11",
+      "reading": "Post me venire",
+      "witnesses": [
+        "V",
+        "M1",
+        "W"
+      ],
+      "regions": [
+        "V375b1"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-12-28": {
+      "lemma": "3.12",
+      "reading": "hoc",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b1"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-13-29": {
+      "lemma": "3.13",
+      "reading": "beatissimus vir secum",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-14-30": {
+      "lemma": "3.14",
+      "reading": "mentis ac cordis",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-15-31": {
+      "lemma": "3.15",
+      "reading": "pertransiens",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-16-32": {
+      "lemma": "3.16",
+      "reading": "sociis",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-16-33": {
+      "lemma": "3.16",
+      "reading": "„suis\" loco sociis",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-3-17-34": {
+      "lemma": "3.17",
+      "reading": "scilicet l. id est",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-1-35": {
+      "lemma": "4.1",
+      "reading": "colonato atque",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-1-36": {
+      "lemma": "4.1",
+      "reading": "colomanno atque",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b2"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-2-37": {
+      "lemma": "4.2",
+      "reading": "„gallo\" in Sg syllaba „ne\" rasura deleta est",
+      "witnesses": [],
+      "regions": [
+        "V375b3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-2-38": {
+      "lemma": "4.2",
+      "reading": "gallo",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-3-39": {
+      "lemma": "4.3",
+      "reading": "arnuuale",
+      "witnesses": [
+        "Sg",
+        "M1",
+        "Ad",
+        "P"
+      ],
+      "regions": [
+        "V375b3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-3-40": {
+      "lemma": "4.3",
+      "reading": "aruuale",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375b3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-3-41": {
+      "lemma": "4.3",
+      "reading": "atque arnuuale",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [
+        "V375b3"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-4-42": {
+      "lemma": "4.4",
+      "reading": "thotmanno",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-5-43": {
+      "lemma": "4.5",
+      "reading": "et aliis",
+      "witnesses": [
+        "W",
+        "M2"
+      ],
+      "regions": [
+        "V375b4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-5-44": {
+      "lemma": "4.5",
+      "reading": "aliisque",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b4"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-6-45": {
+      "lemma": "4.6",
+      "reading": "„illis\" deest",
+      "witnesses": [
+        "W",
+        "M2"
+      ],
+      "regions": [
+        "V375b5"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-7-46": {
+      "lemma": "4.7",
+      "reading": "eis",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b5"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-8-47": {
+      "lemma": "4.8",
+      "reading": "contempni",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [
+        "V375b6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-8-48": {
+      "lemma": "4.8",
+      "reading": "contempnere",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-8-49": {
+      "lemma": "4.8",
+      "reading": "propriam contempnere",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-8-50": {
+      "lemma": "4.8",
+      "reading": "contemnere",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375b6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-9-51": {
+      "lemma": "4.9",
+      "reading": "patriam parentesque",
+      "witnesses": [
+        "W",
+        "Ad",
+        "P"
+      ],
+      "regions": [
+        "V375b6"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-10-52": {
+      "lemma": "4.10",
+      "reading": "secundum evangelium domini nudosque Christum sequi",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b7"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-11-53": {
+      "lemma": "4.11",
+      "reading": "namque sacrae statim",
+      "witnesses": [
+        "V",
+        "P"
+      ],
+      "regions": [
+        "V375b7"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-12-54": {
+      "lemma": "4.12",
+      "reading": "ammonitioni",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [
+        "V375b8"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-13-55": {
+      "lemma": "4.13",
+      "reading": "obtemperantes beati viri",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375b8"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-14-56": {
+      "lemma": "4.14",
+      "reading": "australem partem",
+      "witnesses": [
+        "W",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-14-57": {
+      "lemma": "4.14",
+      "reading": "ad australium partium finem",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-15-58": {
+      "lemma": "4.15",
+      "reading": "vocatur",
+      "witnesses": [
+        "Sg",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-16-59": {
+      "lemma": "4.16",
+      "reading": "uuirziburc",
+      "witnesses": [
+        "Sg",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-16-60": {
+      "lemma": "4.16",
+      "reading": "uuirziburch",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-16-61": {
+      "lemma": "4.16",
+      "reading": "uuirziburg",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-16-62": {
+      "lemma": "4.16",
+      "reading": "wirzipurch",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-16-63": {
+      "lemma": "4.16",
+      "reading": "uuirzpurch",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-16-64": {
+      "lemma": "4.16",
+      "reading": "wirzeburg",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-17-65": {
+      "lemma": "4.17",
+      "reading": "aliquot",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-18-66": {
+      "lemma": "4.18",
+      "reading": "„ibi\" deest",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-19-67": {
+      "lemma": "4.19",
+      "reading": "Gozperto",
+      "witnesses": [
+        "M1",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-20-68": {
+      "lemma": "4.20",
+      "reading": "hetanis",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-20-69": {
+      "lemma": "4.20",
+      "reading": "baethenis",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-21-70": {
+      "lemma": "4.21",
+      "reading": "„filius\" deest",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-22-71": {
+      "lemma": "4.22",
+      "reading": "herodis",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-22-72": {
+      "lemma": "4.22",
+      "reading": "ruodis",
+      "witnesses": [
+        "W",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-23-73": {
+      "lemma": "4.23",
+      "reading": "„ipse\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-24-74": {
+      "lemma": "4.24",
+      "reading": "plebs sibi subiecta",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-25-75": {
+      "lemma": "4.25",
+      "reading": "vivebant ritu",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-26-76": {
+      "lemma": "4.26",
+      "reading": "ydola",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-27-77": {
+      "lemma": "4.27",
+      "reading": "adque",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-28-78": {
+      "lemma": "4.28",
+      "reading": "non agnoscentes",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-29-79": {
+      "lemma": "4.29",
+      "reading": "vero l. autem",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-30-80": {
+      "lemma": "4.30",
+      "reading": "vir sanctissimus",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-31-81": {
+      "lemma": "4.31",
+      "reading": "illic locum",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-32-82": {
+      "lemma": "4.32",
+      "reading": "pulcherrimum populum ... obsessum",
+      "witnesses": [
+        "W",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-33-83": {
+      "lemma": "4.33",
+      "reading": "ultra quod",
+      "witnesses": [
+        "V",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-34-84": {
+      "lemma": "4.34",
+      "reading": "illorum dolebat",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-35-85": {
+      "lemma": "4.35",
+      "reading": "initque consilium",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-35-86": {
+      "lemma": "4.35",
+      "reading": "et inlit",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-36-87": {
+      "lemma": "4.36",
+      "reading": "elegantem",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-36-88": {
+      "lemma": "4.36",
+      "reading": "eligantem",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-37-89": {
+      "lemma": "4.37",
+      "reading": "ut",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-38-90": {
+      "lemma": "4.38",
+      "reading": "diximus",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-39-91": {
+      "lemma": "4.39",
+      "reading": "fuimus in regione vel patria nostra",
+      "witnesses": [
+        "W",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-40-92": {
+      "lemma": "4.40",
+      "reading": "principis",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-40-93": {
+      "lemma": "4.40",
+      "reading": "principum apostolorum",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-41-94": {
+      "lemma": "4.41",
+      "reading": "ita",
+      "witnesses": [
+        "Sg",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-42-95": {
+      "lemma": "4.42",
+      "reading": "„papae\" deest",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-4-42-96": {
+      "lemma": "4.42",
+      "reading": "iohannis",
+      "witnesses": [
+        "W",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-1-97": {
+      "lemma": "5.1",
+      "reading": "consulto",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b8"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-2-98": {
+      "lemma": "5.2",
+      "reading": "revertamus",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375b9"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-3-99": {
+      "lemma": "5.3",
+      "reading": "nec",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b9"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-4-100": {
+      "lemma": "5.4",
+      "reading": "compleverunt",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375b10"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-4-101": {
+      "lemma": "5.4",
+      "reading": "dicta compleverunt",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b10"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-5-102": {
+      "lemma": "5.5",
+      "reading": "apostoli, l. principis apostolorum",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b10"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-6-103": {
+      "lemma": "5.6",
+      "reading": "illuc",
+      "witnesses": [
+        "M2",
+        "P"
+      ],
+      "regions": [
+        "V375b11"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-6-104": {
+      "lemma": "5.6",
+      "reading": "Romam autem",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b11"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-7-105": {
+      "lemma": "5.7",
+      "reading": "„iohannem\" deest",
+      "witnesses": [
+        "V",
+        "W",
+        "M2"
+      ],
+      "regions": [
+        "V375b12"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-7-106": {
+      "lemma": "5.7",
+      "reading": "et apostolicum invenientes",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b12"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-8-107": {
+      "lemma": "5.8",
+      "reading": "quoniam iam defunctus erat",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-8-108": {
+      "lemma": "5.8",
+      "reading": "iohannem, qui defunctus erat, non invenientes",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-8-109": {
+      "lemma": "5.8",
+      "reading": "defunctus est iohannes papa",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-9-110": {
+      "lemma": "5.9",
+      "reading": "canone",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-9-111": {
+      "lemma": "5.9",
+      "reading": "castore",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-10-112": {
+      "lemma": "5.10",
+      "reading": "Kyllena",
+      "witnesses": [
+        "Ad",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-10-113": {
+      "lemma": "5.10",
+      "reading": "„praedictus Dei pontifex Kilianus\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-11-114": {
+      "lemma": "5.11",
+      "reading": "atque",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-12-115": {
+      "lemma": "5.12",
+      "reading": "in margine: temporibus iustiniani imperatoris primi",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-13-116": {
+      "lemma": "5.13",
+      "reading": "canon",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-14-117": {
+      "lemma": "5.14",
+      "reading": "audiret",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-15-118": {
+      "lemma": "5.15",
+      "reading": "„et ad quod venerat\" deest",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-16-119": {
+      "lemma": "5.16",
+      "reading": "„ad quem\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-17-120": {
+      "lemma": "5.17",
+      "reading": "„exinde\" deest",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-17-121": {
+      "lemma": "5.17",
+      "reading": "inde",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-18-122": {
+      "lemma": "5.18",
+      "reading": "erat",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-19-123": {
+      "lemma": "5.19",
+      "reading": "„pariter\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-20-124": {
+      "lemma": "5.20",
+      "reading": "atque",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-21-125": {
+      "lemma": "5.21",
+      "reading": "„a\" deest",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-22-126": {
+      "lemma": "5.22",
+      "reading": "„principe apostolorum\" deest",
+      "witnesses": [
+        "W",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-23-127": {
+      "lemma": "5.23",
+      "reading": "„et quoscunque faceret\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-24-128": {
+      "lemma": "5.24",
+      "reading": "posset",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-25-129": {
+      "lemma": "5.25",
+      "reading": "adque",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-26-130": {
+      "lemma": "5.26",
+      "reading": "„namque\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-27-131": {
+      "lemma": "5.27",
+      "reading": "inde",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-28-132": {
+      "lemma": "5.28",
+      "reading": "„in\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-28-133": {
+      "lemma": "5.28",
+      "reading": "„in itinere - et venerunt\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-29-134": {
+      "lemma": "5.29",
+      "reading": "tantum",
+      "witnesses": [
+        "M2",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-29-135": {
+      "lemma": "5.29",
+      "reading": "corporaliter non tamen",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-30-136": {
+      "lemma": "5.30",
+      "reading": "adhaerebant autem",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-31-137": {
+      "lemma": "5.31",
+      "reading": "Chiliano",
+      "witnesses": [
+        "Sg",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-31-138": {
+      "lemma": "5.31",
+      "reading": "Kiliano",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-31-139": {
+      "lemma": "5.31",
+      "reading": "Kyliano",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-32-140": {
+      "lemma": "5.32",
+      "reading": "presbiter",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-33-141": {
+      "lemma": "5.33",
+      "reading": "dyaconus",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-34-142": {
+      "lemma": "5.34",
+      "reading": "in australem partem francorum",
+      "witnesses": [
+        "W",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-35-143": {
+      "lemma": "5.35",
+      "reading": "nominatur",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-36-144": {
+      "lemma": "5.36",
+      "reading": "praedicabant",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-37-145": {
+      "lemma": "5.37",
+      "reading": "imprimitis",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-37-146": {
+      "lemma": "5.37",
+      "reading": "primitus",
+      "witnesses": [
+        "W",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-38-147": {
+      "lemma": "5.38",
+      "reading": "Dei",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-39-148": {
+      "lemma": "5.39",
+      "reading": "cum que l. cum autem",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-40-149": {
+      "lemma": "5.40",
+      "reading": "„essent\"",
+      "witnesses": [
+        "V",
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-5-40-150": {
+      "lemma": "5.40",
+      "reading": "rasura parva praecedit, fortasse syllaba „ad\" scripta erat",
+      "witnesses": [],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-1-151": {
+      "lemma": "6.1",
+      "reading": "invicem (sine in)",
+      "witnesses": [
+        "M2",
+        "P"
+      ],
+      "regions": [
+        "V375b12"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-2-152": {
+      "lemma": "6.2",
+      "reading": "„et confabularentur\" et a „in invicem - gozbertus\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b13"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-2-153": {
+      "lemma": "6.2",
+      "reading": "confabulati sunt",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b13"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-3-154": {
+      "lemma": "6.3",
+      "reading": "ita:",
+      "witnesses": [
+        "Sg",
+        "V",
+        "W",
+        "M1",
+        "M2"
+      ],
+      "regions": [
+        "V375b13"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-4-155": {
+      "lemma": "6.4",
+      "reading": "non post longum tempus",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b14"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-4-156": {
+      "lemma": "6.4",
+      "reading": "non post multum tempus",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b14"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-5-157": {
+      "lemma": "6.5",
+      "reading": "eum",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b14"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-5-158": {
+      "lemma": "6.5",
+      "reading": "illi",
+      "witnesses": [
+        "Ad",
+        "P"
+      ],
+      "regions": [
+        "V375b14"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-6-159": {
+      "lemma": "6.6",
+      "reading": "„devotus Domini pontifex Kilianus\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b15"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-6-160": {
+      "lemma": "6.6",
+      "reading": "prefatus episcopus",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b15"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-7-161": {
+      "lemma": "6.7",
+      "reading": "fieri Christianus",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-8-162": {
+      "lemma": "6.8",
+      "reading": "acquiescens",
+      "witnesses": [
+        "M2",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-9-163": {
+      "lemma": "6.9",
+      "reading": "est et",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-10-164": {
+      "lemma": "6.10",
+      "reading": "potestate illius",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-11-165": {
+      "lemma": "6.11",
+      "reading": "erat",
+      "witnesses": [
+        "Ad",
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-12-166": {
+      "lemma": "6.12",
+      "reading": "deest „dux\"",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-13-167": {
+      "lemma": "6.13",
+      "reading": "maherimonia",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-13-168": {
+      "lemma": "6.13",
+      "reading": "cf. Bull. II. Jul. f. 614. ann. h.",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-14-169": {
+      "lemma": "6.14",
+      "reading": "consuetudo erat",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-14-170": {
+      "lemma": "6.14",
+      "reading": "consuetudo fuit",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-15-171": {
+      "lemma": "6.15",
+      "reading": "sapienter facit",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-15-172": {
+      "lemma": "6.15",
+      "reading": "„semper\" et „sapienter\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-15-173": {
+      "lemma": "6.15",
+      "reading": "„sicut sapiens\" deest",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-16-174": {
+      "lemma": "6.16",
+      "reading": "eam illi",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-17-175": {
+      "lemma": "6.17",
+      "reading": "Christi",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-17-176": {
+      "lemma": "6.17",
+      "reading": "„christianitatis\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-18-177": {
+      "lemma": "6.18",
+      "reading": "eum alloquitur sermonibus",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-18-178": {
+      "lemma": "6.18",
+      "reading": "sermonibus locutus est",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-18-179": {
+      "lemma": "6.18",
+      "reading": "eum sermonibus alloquitur locutus est",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-19-180": {
+      "lemma": "6.19",
+      "reading": "„christianus - factus es\" deest",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-20-181": {
+      "lemma": "6.20",
+      "reading": "feceris",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-21-182": {
+      "lemma": "6.21",
+      "reading": "facias oportet et te",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-22-183": {
+      "lemma": "6.22",
+      "reading": "non oportet te",
+      "witnesses": [
+        "Sg",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-23-184": {
+      "lemma": "6.23",
+      "reading": "„dicta\" deest",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-23-185": {
+      "lemma": "6.23",
+      "reading": "„dixit\" l. ad haec dicta",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-24-186": {
+      "lemma": "6.24",
+      "reading": "„Gozbertus\" deest",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-24-187": {
+      "lemma": "6.24",
+      "reading": "„dux gozberti\"",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-24-188": {
+      "lemma": "6.24",
+      "reading": "„respondit et dixit\"",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-24-189": {
+      "lemma": "6.24",
+      "reading": "„quasi\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-26-190": {
+      "lemma": "6.26",
+      "reading": "„quasi de - dixit\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-26-191": {
+      "lemma": "6.26",
+      "reading": "„ait\" l. respondit et dixit",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-27-192": {
+      "lemma": "6.27",
+      "reading": "gozbertus: modo graviora",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-28-193": {
+      "lemma": "6.28",
+      "reading": "persuades",
+      "witnesses": [],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-28-194": {
+      "lemma": "6.28",
+      "reading": "deest „et praedicas\"",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-29-195": {
+      "lemma": "6.29",
+      "reading": "pro dei amore",
+      "witnesses": [],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-29-196": {
+      "lemma": "6.29",
+      "reading": "deest „omnipotentis\"",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-30-197": {
+      "lemma": "6.30",
+      "reading": "deest „amorem quam .. amorem et\"",
+      "witnesses": [
+        "Sg",
+        "M1",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-31-198": {
+      "lemma": "6.31",
+      "reading": "praedicas et praedicasti",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-32-199": {
+      "lemma": "6.32",
+      "reading": "et habenda",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-32-200": {
+      "lemma": "6.32",
+      "reading": "fuerunt ad habenda",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-33-201": {
+      "lemma": "6.33",
+      "reading": "deest „et\"",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-34-202": {
+      "lemma": "6.34",
+      "reading": "licet",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-34-203": {
+      "lemma": "6.34",
+      "reading": "habere licitum est",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-35-204": {
+      "lemma": "6.35",
+      "reading": "„mihi\" deest",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-6-36-205": {
+      "lemma": "6.36",
+      "reading": "deest „nihilque am. est\"",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-1-206": {
+      "lemma": "7.1",
+      "reading": "regis",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [
+        "V375b15"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-1-207": {
+      "lemma": "7.1",
+      "reading": "„ducis\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b15"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-2-208": {
+      "lemma": "7.2",
+      "reading": "deest: „Cum autem - coronarentur\"",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [
+        "V375b16"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-3-209": {
+      "lemma": "7.3",
+      "reading": "appropinquaret",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b16"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-4-210": {
+      "lemma": "7.4",
+      "reading": "vacabant se",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375b17"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-4-211": {
+      "lemma": "7.4",
+      "reading": "post „vacabant\" rasura, ut „se\" aut „et\" scriptum fuisse videatur",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [
+        "V375b17"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-5-212": {
+      "lemma": "7.5",
+      "reading": "ieiuniis et orationibus unanimiter",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [
+        "V375b18"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-6-213": {
+      "lemma": "7.6",
+      "reading": "expectabant",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-7-214": {
+      "lemma": "7.7",
+      "reading": "deest: „diem - optatam\"",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-8-215": {
+      "lemma": "7.8",
+      "reading": "ut ad coronam martyrii pervenirent",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-9-216": {
+      "lemma": "7.9",
+      "reading": "die",
+      "witnesses": [
+        "V",
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-9-217": {
+      "lemma": "7.9",
+      "reading": "reliqui „nocte\" - 10 voluit",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-9-218": {
+      "lemma": "7.9",
+      "reading": "velut",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-11-219": {
+      "lemma": "7.11",
+      "reading": "unianimiter",
+      "witnesses": [
+        "V",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-12-220": {
+      "lemma": "7.12",
+      "reading": "persistebant",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-13-221": {
+      "lemma": "7.13",
+      "reading": "addit: quem Geylana corruperat suis illecebris",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-14-222": {
+      "lemma": "7.14",
+      "reading": "accuto",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-15-223": {
+      "lemma": "7.15",
+      "reading": "Dei amicos iugulare",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-15-224": {
+      "lemma": "7.15",
+      "reading": "Dei amicos ad iugulandum",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-16-225": {
+      "lemma": "7.16",
+      "reading": "Gelanae",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-16-226": {
+      "lemma": "7.16",
+      "reading": "Geylane",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-16-227": {
+      "lemma": "7.16",
+      "reading": "conplens",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-17-228": {
+      "lemma": "7.17",
+      "reading": "regis l. ducis",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-18-229": {
+      "lemma": "7.18",
+      "reading": "„Killena\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-18-230": {
+      "lemma": "7.18",
+      "reading": "Kyllena",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-18-231": {
+      "lemma": "7.18",
+      "reading": "Kylianus",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-19-232": {
+      "lemma": "7.19",
+      "reading": "deest „diu\"",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-19-233": {
+      "lemma": "7.19",
+      "reading": "diu optata dies",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-20-234": {
+      "lemma": "7.20",
+      "reading": "inite mecum",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-21-235": {
+      "lemma": "7.21",
+      "reading": "et sine",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-22-236": {
+      "lemma": "7.22",
+      "reading": "deest: „sine trepidatione\"",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-23-237": {
+      "lemma": "7.23",
+      "reading": "vocem Domini",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-24-238": {
+      "lemma": "7.24",
+      "reading": "occidunt corpus",
+      "witnesses": [
+        "M2",
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-25-239": {
+      "lemma": "7.25",
+      "reading": "deest a „capitibus - coronati\"",
+      "witnesses": [],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-25-240": {
+      "lemma": "7.25",
+      "reading": "legitur „decollati sunt\"",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-26-241": {
+      "lemma": "7.26",
+      "reading": "„etenim\" deest",
+      "witnesses": [
+        "M2",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-27-242": {
+      "lemma": "7.27",
+      "reading": "in eodem loco",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-27-243": {
+      "lemma": "7.27",
+      "reading": "deest: eodem in loco",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-28-244": {
+      "lemma": "7.28",
+      "reading": "et crux",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-29-245": {
+      "lemma": "7.29",
+      "reading": "alia simul",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-30-246": {
+      "lemma": "7.30",
+      "reading": "„quaedam\" deest",
+      "witnesses": [
+        "M2",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-31-247": {
+      "lemma": "7.31",
+      "reading": "consuetudo",
+      "witnesses": [
+        "W",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-32-248": {
+      "lemma": "7.32",
+      "reading": "in verno l. et verno",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-33-249": {
+      "lemma": "7.33",
+      "reading": "„temporeque aestivo\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-7-34-250": {
+      "lemma": "7.34",
+      "reading": "quod quando",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-1-251": {
+      "lemma": "8.1",
+      "reading": "duum",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375b18"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-2-252": {
+      "lemma": "8.2",
+      "reading": "fodi",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b19"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-2-253": {
+      "lemma": "8.2",
+      "reading": "fodi ras. spatii „ri\"",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [
+        "V375b19"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-3-254": {
+      "lemma": "8.3",
+      "reading": "eruperit",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b19"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-3-255": {
+      "lemma": "8.3",
+      "reading": "erumpet",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375b19"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-4-256": {
+      "lemma": "8.4",
+      "reading": "de sepulchro",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375b20"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-5-257": {
+      "lemma": "8.5",
+      "reading": "sublevare honorem voluit",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b21"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-6-258": {
+      "lemma": "8.6",
+      "reading": "„unum\" deest",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-6-259": {
+      "lemma": "8.6",
+      "reading": "folium librorum",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-7-260": {
+      "lemma": "8.7",
+      "reading": "„ipsorum\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-7-261": {
+      "lemma": "8.7",
+      "reading": "eorum",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-8-262": {
+      "lemma": "8.8",
+      "reading": "putridine",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-9-263": {
+      "lemma": "8.9",
+      "reading": "consumptum est",
+      "witnesses": [
+        "V",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-9-264": {
+      "lemma": "8.9",
+      "reading": "consumeretur",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-9-265": {
+      "lemma": "8.9",
+      "reading": "consumptum sit",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-9-266": {
+      "lemma": "8.9",
+      "reading": "consumpta esset",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-10-267": {
+      "lemma": "8.10",
+      "reading": "suprascripti",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-11-268": {
+      "lemma": "8.11",
+      "reading": "servi dei essent",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-12-269": {
+      "lemma": "8.12",
+      "reading": "neci",
+      "witnesses": [
+        "V",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-13-270": {
+      "lemma": "8.13",
+      "reading": "„erat\" l. tenebatur",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-13-271": {
+      "lemma": "8.13",
+      "reading": "„eos necaverat\"",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-14-272": {
+      "lemma": "8.14",
+      "reading": "hic et illic",
+      "witnesses": [
+        "M1",
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-14-273": {
+      "lemma": "8.14",
+      "reading": "et illuc",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-15-274": {
+      "lemma": "8.15",
+      "reading": "infronitious",
+      "witnesses": [
+        "V",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-15-275": {
+      "lemma": "8.15",
+      "reading": "Sg. l. „in\" rasura",
+      "witnesses": [],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-15-276": {
+      "lemma": "8.15",
+      "reading": "freneticus",
+      "witnesses": [
+        "W",
+        "M2",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-16-277": {
+      "lemma": "8.16",
+      "reading": "agebat",
+      "witnesses": [
+        "V",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-17-278": {
+      "lemma": "8.17",
+      "reading": "Kyllena",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-18-279": {
+      "lemma": "8.18",
+      "reading": "exurat",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-18-280": {
+      "lemma": "8.18",
+      "reading": "ferocissima exurat",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-18-281": {
+      "lemma": "8.18",
+      "reading": "exurat",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-18-282": {
+      "lemma": "8.18",
+      "reading": "incendis me",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-19-283": {
+      "lemma": "8.19",
+      "reading": "simul cum illo",
+      "witnesses": [
+        "V",
+        "W",
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-20-284": {
+      "lemma": "8.20",
+      "reading": "„erat\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-21-285": {
+      "lemma": "8.21",
+      "reading": "sacro baptismate",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-22-286": {
+      "lemma": "8.22",
+      "reading": "baptizatus",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-23-287": {
+      "lemma": "8.23",
+      "reading": "„eos\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-24-288": {
+      "lemma": "8.24",
+      "reading": "erat enim",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-25-289": {
+      "lemma": "8.25",
+      "reading": "„uxoris Gozberti\" deest",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-26-290": {
+      "lemma": "8.26",
+      "reading": "„taliter\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-27-291": {
+      "lemma": "8.27",
+      "reading": "inquid",
+      "witnesses": [
+        "V",
+        "M1",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-28-292": {
+      "lemma": "8.28",
+      "reading": "dixit",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-29-293": {
+      "lemma": "8.29",
+      "reading": "et de",
+      "witnesses": [
+        "V",
+        "M2",
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-29b-294": {
+      "lemma": "8.29b",
+      "reading": "„qui simul\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-30-295": {
+      "lemma": "8.30",
+      "reading": "suscepimus ab ipsis",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-31-296": {
+      "lemma": "8.31",
+      "reading": "deest „ab illis\"",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-32-297": {
+      "lemma": "8.32",
+      "reading": "„tam praepotens sit\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-32-298": {
+      "lemma": "8.32",
+      "reading": "„tam fortis\" deest",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-33-299": {
+      "lemma": "8.33",
+      "reading": "bona bonis",
+      "witnesses": [
+        "W",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-34-300": {
+      "lemma": "8.34",
+      "reading": "et mala malis „in novissimis - nisi\" deest",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-8-35-301": {
+      "lemma": "8.35",
+      "reading": "poenitentiam se",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-1-302": {
+      "lemma": "9.1",
+      "reading": "sicut et",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [
+        "V375b21"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-1-303": {
+      "lemma": "9.1",
+      "reading": "sine „et\"",
+      "witnesses": [
+        "V",
+        "W",
+        "M2"
+      ],
+      "regions": [
+        "V375b21"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-2-304": {
+      "lemma": "9.2",
+      "reading": "dixerunt et illi",
+      "witnesses": [
+        "M1",
+        "Ad"
+      ],
+      "regions": [
+        "V375b22"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-3-305": {
+      "lemma": "9.3",
+      "reading": "descendit",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b22"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-4-306": {
+      "lemma": "9.4",
+      "reading": "vindicat",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375b23"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-5-307": {
+      "lemma": "9.5",
+      "reading": "„alias\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b24"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-6-308": {
+      "lemma": "9.6",
+      "reading": "omnes praeter",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-7-309": {
+      "lemma": "9.7",
+      "reading": "patres fecerunt",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-8-310": {
+      "lemma": "9.8",
+      "reading": "in ea",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-9-311": {
+      "lemma": "9.9",
+      "reading": "„in eo\" deest",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-10-312": {
+      "lemma": "9.10",
+      "reading": "usque nunc",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-11-313": {
+      "lemma": "9.11",
+      "reading": "„autem\" l. quoque",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-12-314": {
+      "lemma": "9.12",
+      "reading": "hominis dictum",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-13-315": {
+      "lemma": "9.13",
+      "reading": "ille, miser",
+      "witnesses": [
+        "W",
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-14-316": {
+      "lemma": "9.14",
+      "reading": "de medio",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-15-317": {
+      "lemma": "9.15",
+      "reading": "„vero\" deest",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-16-318": {
+      "lemma": "9.16",
+      "reading": "fuisset",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-17-319": {
+      "lemma": "9.17",
+      "reading": "dentibus laniare",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-18-320": {
+      "lemma": "9.18",
+      "reading": "quoadusque",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-19-321": {
+      "lemma": "9.19",
+      "reading": "finiret",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-20-322": {
+      "lemma": "9.20",
+      "reading": "„praesentem\" deest",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-21-323": {
+      "lemma": "9.21",
+      "reading": "viderant",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-21-324": {
+      "lemma": "9.21",
+      "reading": "ergo viderant, sine „cum\"",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-21-325": {
+      "lemma": "9.21",
+      "reading": "audirent l. viderent",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-22-326": {
+      "lemma": "9.22",
+      "reading": "sacro baptismate",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-23-327": {
+      "lemma": "9.23",
+      "reading": "fuerunt",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-24-328": {
+      "lemma": "9.24",
+      "reading": "erant",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-25-329": {
+      "lemma": "9.25",
+      "reading": "alia laudantes Domino spondebant se velle oboedire",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-26-330": {
+      "lemma": "9.26",
+      "reading": "„clamabant\", manus posterior",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-26-331": {
+      "lemma": "9.26",
+      "reading": "doctrinae clamabant",
+      "witnesses": [
+        "M2",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-27-332": {
+      "lemma": "9.27",
+      "reading": "perfectis",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-28-333": {
+      "lemma": "9.28",
+      "reading": "illam",
+      "witnesses": [
+        "M1",
+        "M2",
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-29-334": {
+      "lemma": "9.29",
+      "reading": "finivit",
+      "witnesses": [],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-29-335": {
+      "lemma": "9.29",
+      "reading": "",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-29-336": {
+      "lemma": "9.29",
+      "reading": "finiret",
+      "witnesses": [
+        "V",
+        "M2",
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-30-337": {
+      "lemma": "9.30",
+      "reading": "Judicem vero",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-31-338": {
+      "lemma": "9.31",
+      "reading": "ita in omnibus mmss., sui servi occiderunt",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-31-339": {
+      "lemma": "9.31",
+      "reading": "gladio suo occiderunt servi",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-32-340": {
+      "lemma": "9.32",
+      "reading": "Hetanium",
+      "witnesses": [
+        "M1"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-33-341": {
+      "lemma": "9.33",
+      "reading": "eius filium",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-34-342": {
+      "lemma": "9.34",
+      "reading": "populi",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-35-343": {
+      "lemma": "9.35",
+      "reading": "eiecit",
+      "witnesses": [
+        "P"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-36-344": {
+      "lemma": "9.36",
+      "reading": "progeniem illius",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-37-345": {
+      "lemma": "9.37",
+      "reading": "unus quidem de stirpe eius",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-38-346": {
+      "lemma": "9.38",
+      "reading": "remanebat",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-39-347": {
+      "lemma": "9.39",
+      "reading": "in illo loco",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-40-348": {
+      "lemma": "9.40",
+      "reading": "requieverant l. sepulta sunt",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-41-349": {
+      "lemma": "9.41",
+      "reading": "quodquod autem",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-42-350": {
+      "lemma": "9.42",
+      "reading": "illo",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-43-351": {
+      "lemma": "9.43",
+      "reading": "venientes",
+      "witnesses": [
+        "Ad"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-9-44-352": {
+      "lemma": "9.44",
+      "reading": "ergo l. autem",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-1-353": {
+      "lemma": "10.1",
+      "reading": "praecepto et consilio",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b24"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-1-354": {
+      "lemma": "10.1",
+      "reading": "„praecepto\" deest",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [
+        "V375b24"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-2-355": {
+      "lemma": "10.2",
+      "reading": "Bonifatio",
+      "witnesses": [
+        "W"
+      ],
+      "regions": [
+        "V375b25"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-3-356": {
+      "lemma": "10.3",
+      "reading": "„a Burchardo - episcopo\" deest",
+      "witnesses": [
+        "M2",
+        "Ad"
+      ],
+      "regions": [
+        "V375b25"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-3-357": {
+      "lemma": "10.3",
+      "reading": "uuirziburgensium",
+      "witnesses": [
+        "Sg"
+      ],
+      "regions": [
+        "V375b25"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-3-358": {
+      "lemma": "10.3",
+      "reading": "Wirciburchgensium",
+      "witnesses": [
+        "V"
+      ],
+      "regions": [
+        "V375b25"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-4-359": {
+      "lemma": "10.4",
+      "reading": "„feliciter\" deest",
+      "witnesses": [
+        "W",
+        "Ad"
+      ],
+      "regions": [
+        "V375b26"
+      ],
+      "status": "printed-apparatus"
+    },
+    "PMK-10-4-360": {
+      "lemma": "10.4",
+      "reading": "Per Domin. etc.",
+      "witnesses": [
+        "M2"
+      ],
+      "regions": [
+        "V375b26"
+      ],
+      "status": "printed-apparatus"
+    }
+  },
+  "byWitness": {
+    "Sg": {
+      "siglum": "Sg",
+      "repository": "Stiftsbibliothek St. Gallen",
+      "shelfmark": "Cod. Sang. 566",
+      "locus": "pp. 212-219",
+      "variants": [
+        "PMK-3-3-5",
+        "PMK-3-5-10",
+        "PMK-3-7-14",
+        "PMK-3-16-32",
+        "PMK-4-3-39",
+        "PMK-4-8-47",
+        "PMK-4-12-54",
+        "PMK-4-15-58",
+        "PMK-4-16-59",
+        "PMK-4-41-94",
+        "PMK-5-9-110",
+        "PMK-5-12-115",
+        "PMK-5-13-116",
+        "PMK-5-21-125",
+        "PMK-5-31-137",
+        "PMK-5-37-145",
+        "PMK-6-3-154",
+        "PMK-6-22-183",
+        "PMK-6-30-197",
+        "PMK-8-18-279",
+        "PMK-9-1-302",
+        "PMK-9-6-308",
+        "PMK-9-26-330",
+        "PMK-10-3-357"
+      ]
+    },
+    "V": {
+      "siglum": "V",
+      "repository": "Österreichische Nationalbibliothek, Vienna",
+      "shelfmark": "Cod. 552",
+      "locus": "f. 107v-112r",
+      "variants": [
+        "PMK-3-2-1",
+        "PMK-3-4-9",
+        "PMK-3-5-11",
+        "PMK-3-10-22",
+        "PMK-3-11-27",
+        "PMK-4-3-41",
+        "PMK-4-11-53",
+        "PMK-4-16-60",
+        "PMK-4-22-71",
+        "PMK-4-27-77",
+        "PMK-4-33-83",
+        "PMK-4-35-85",
+        "PMK-4-42-95",
+        "PMK-5-7-105",
+        "PMK-5-17-120",
+        "PMK-5-25-129",
+        "PMK-5-40-149",
+        "PMK-6-3-154",
+        "PMK-6-35-204",
+        "PMK-7-4-211",
+        "PMK-7-5-212",
+        "PMK-7-9-216",
+        "PMK-7-11-219",
+        "PMK-8-8-262",
+        "PMK-8-9-263",
+        "PMK-8-10-267",
+        "PMK-8-12-269",
+        "PMK-8-15-274",
+        "PMK-8-16-277",
+        "PMK-8-18-280",
+        "PMK-8-19-283",
+        "PMK-8-27-291",
+        "PMK-8-29-293",
+        "PMK-8-30-295",
+        "PMK-9-1-303",
+        "PMK-9-12-314",
+        "PMK-9-21-324",
+        "PMK-9-23-327",
+        "PMK-9-27-332",
+        "PMK-9-29-336",
+        "PMK-9-31-339",
+        "PMK-9-38-346",
+        "PMK-9-41-349",
+        "PMK-10-1-354",
+        "PMK-10-3-358"
+      ]
+    },
+    "M1": {
+      "siglum": "M1",
+      "repository": "Bayerische Staatsbibliothek, Munich",
+      "shelfmark": "Clm 4585",
+      "locus": "f. 115r-119v",
+      "variants": [
+        "PMK-3-1-0",
+        "PMK-3-3-6",
+        "PMK-3-5-11",
+        "PMK-3-7-14",
+        "PMK-3-9-19",
+        "PMK-3-10-26",
+        "PMK-3-11-27",
+        "PMK-4-3-39",
+        "PMK-4-13-55",
+        "PMK-4-15-58",
+        "PMK-4-16-59",
+        "PMK-4-17-65",
+        "PMK-4-19-67",
+        "PMK-4-36-87",
+        "PMK-4-41-94",
+        "PMK-5-2-98",
+        "PMK-5-4-100",
+        "PMK-5-31-137",
+        "PMK-5-32-140",
+        "PMK-6-3-154",
+        "PMK-6-24-187",
+        "PMK-6-24-188",
+        "PMK-6-30-197",
+        "PMK-7-4-210",
+        "PMK-7-11-219",
+        "PMK-7-16-227",
+        "PMK-8-2-253",
+        "PMK-8-9-263",
+        "PMK-8-12-269",
+        "PMK-8-13-271",
+        "PMK-8-14-272",
+        "PMK-8-15-274",
+        "PMK-8-18-281",
+        "PMK-8-19-283",
+        "PMK-8-27-291",
+        "PMK-9-2-304",
+        "PMK-9-8-310",
+        "PMK-9-15-317",
+        "PMK-9-21-323",
+        "PMK-9-28-333",
+        "PMK-9-32-340"
+      ]
+    },
+    "M2": {
+      "siglum": "M2",
+      "repository": "Bayerische Staatsbibliothek, Munich",
+      "shelfmark": "Clm 4332",
+      "locus": "f. 68r-70v",
+      "variants": [
+        "PMK-3-2-2",
+        "PMK-3-3-7",
+        "PMK-3-4-9",
+        "PMK-3-5-10",
+        "PMK-3-6-13",
+        "PMK-3-7-16",
+        "PMK-3-10-24",
+        "PMK-4-3-40",
+        "PMK-4-5-43",
+        "PMK-4-6-45",
+        "PMK-4-8-50",
+        "PMK-4-16-62",
+        "PMK-4-19-67",
+        "PMK-4-20-68",
+        "PMK-4-33-83",
+        "PMK-4-36-88",
+        "PMK-4-40-93",
+        "PMK-4-42-96",
+        "PMK-5-6-103",
+        "PMK-5-7-105",
+        "PMK-5-16-119",
+        "PMK-5-22-126",
+        "PMK-5-26-130",
+        "PMK-5-28-132",
+        "PMK-5-29-134",
+        "PMK-5-31-138",
+        "PMK-5-39-148",
+        "PMK-6-1-151",
+        "PMK-6-3-154",
+        "PMK-6-8-162",
+        "PMK-6-13-167",
+        "PMK-6-13-168",
+        "PMK-6-14-170",
+        "PMK-6-15-172",
+        "PMK-6-18-178",
+        "PMK-6-22-183",
+        "PMK-6-23-185",
+        "PMK-6-24-189",
+        "PMK-6-26-190",
+        "PMK-6-27-192",
+        "PMK-6-29-196",
+        "PMK-6-30-197",
+        "PMK-6-32-200",
+        "PMK-6-36-205",
+        "PMK-7-18-229",
+        "PMK-7-20-234",
+        "PMK-7-22-236",
+        "PMK-7-23-237",
+        "PMK-7-24-238",
+        "PMK-7-26-241",
+        "PMK-7-30-246",
+        "PMK-7-31-247",
+        "PMK-8-1-251",
+        "PMK-8-3-255",
+        "PMK-8-4-256",
+        "PMK-8-7-261",
+        "PMK-8-9-265",
+        "PMK-8-11-268",
+        "PMK-8-13-270",
+        "PMK-8-14-273",
+        "PMK-8-15-276",
+        "PMK-8-16-277",
+        "PMK-8-20-284",
+        "PMK-8-23-287",
+        "PMK-8-27-291",
+        "PMK-8-29-293",
+        "PMK-8-29b-294",
+        "PMK-8-33-299",
+        "PMK-8-34-300",
+        "PMK-8-35-301",
+        "PMK-9-1-303",
+        "PMK-9-4-306",
+        "PMK-9-7-309",
+        "PMK-9-10-312",
+        "PMK-9-13-315",
+        "PMK-9-26-331",
+        "PMK-9-28-333",
+        "PMK-9-29-336",
+        "PMK-9-42-350",
+        "PMK-9-44-352",
+        "PMK-10-3-356",
+        "PMK-10-4-360"
+      ]
+    },
+    "Ad": {
+      "siglum": "Ad",
+      "repository": "Stiftsbibliothek Admont",
+      "shelfmark": "Cod. 412",
+      "locus": "f. 118r-120v",
+      "variants": [
+        "PMK-3-3-4",
+        "PMK-3-4-9",
+        "PMK-3-5-12",
+        "PMK-3-8-18",
+        "PMK-3-10-25",
+        "PMK-3-14-30",
+        "PMK-3-15-31",
+        "PMK-4-2-38",
+        "PMK-4-3-39",
+        "PMK-4-9-51",
+        "PMK-4-10-52",
+        "PMK-4-14-57",
+        "PMK-4-16-63",
+        "PMK-4-24-74",
+        "PMK-4-25-75",
+        "PMK-4-28-78",
+        "PMK-4-31-81",
+        "PMK-4-34-84",
+        "PMK-4-38-90",
+        "PMK-4-40-92",
+        "PMK-5-4-101",
+        "PMK-5-6-104",
+        "PMK-5-8-108",
+        "PMK-5-9-111",
+        "PMK-5-10-112",
+        "PMK-5-17-121",
+        "PMK-5-18-122",
+        "PMK-5-24-128",
+        "PMK-5-27-131",
+        "PMK-5-29-135",
+        "PMK-5-30-136",
+        "PMK-5-36-144",
+        "PMK-5-38-147",
+        "PMK-6-2-153",
+        "PMK-6-4-156",
+        "PMK-6-5-158",
+        "PMK-6-6-160",
+        "PMK-6-8-162",
+        "PMK-6-10-164",
+        "PMK-6-11-165",
+        "PMK-6-12-166",
+        "PMK-6-14-169",
+        "PMK-6-17-175",
+        "PMK-6-18-179",
+        "PMK-6-23-184",
+        "PMK-6-24-186",
+        "PMK-6-33-201",
+        "PMK-6-34-203",
+        "PMK-7-1-206",
+        "PMK-7-7-214",
+        "PMK-7-16-225",
+        "PMK-7-17-228",
+        "PMK-7-18-230",
+        "PMK-7-19-232",
+        "PMK-7-26-241",
+        "PMK-7-27-243",
+        "PMK-7-29-245",
+        "PMK-7-30-246",
+        "PMK-7-34-250",
+        "PMK-8-6-258",
+        "PMK-8-6-259",
+        "PMK-8-9-266",
+        "PMK-8-15-276",
+        "PMK-8-17-278",
+        "PMK-8-21-285",
+        "PMK-8-24-288",
+        "PMK-8-25-289",
+        "PMK-8-28-292",
+        "PMK-8-32-298",
+        "PMK-9-2-304",
+        "PMK-9-14-316",
+        "PMK-9-19-321",
+        "PMK-9-20-322",
+        "PMK-9-22-326",
+        "PMK-9-24-328",
+        "PMK-9-26-331",
+        "PMK-9-29-336",
+        "PMK-9-39-347",
+        "PMK-9-43-351",
+        "PMK-10-3-356",
+        "PMK-10-4-359"
+      ]
+    },
+    "W": {
+      "siglum": "W",
+      "repository": "Universitätsbibliothek Würzburg",
+      "shelfmark": "M.p.th.f. 64",
+      "locus": "f. 304r-307",
+      "variants": [
+        "PMK-3-3-4",
+        "PMK-3-5-11",
+        "PMK-3-7-15",
+        "PMK-3-9-20",
+        "PMK-3-10-23",
+        "PMK-3-11-27",
+        "PMK-4-1-35",
+        "PMK-4-5-43",
+        "PMK-4-6-45",
+        "PMK-4-8-48",
+        "PMK-4-9-51",
+        "PMK-4-14-56",
+        "PMK-4-16-61",
+        "PMK-4-22-72",
+        "PMK-4-23-73",
+        "PMK-4-29-79",
+        "PMK-4-32-82",
+        "PMK-4-37-89",
+        "PMK-4-39-91",
+        "PMK-4-40-92",
+        "PMK-4-42-96",
+        "PMK-5-3-99",
+        "PMK-5-5-102",
+        "PMK-5-7-105",
+        "PMK-5-8-107",
+        "PMK-5-10-113",
+        "PMK-5-11-114",
+        "PMK-5-14-117",
+        "PMK-5-18-122",
+        "PMK-5-19-123",
+        "PMK-5-20-124",
+        "PMK-5-22-126",
+        "PMK-5-23-127",
+        "PMK-5-28-133",
+        "PMK-5-34-142",
+        "PMK-5-35-143",
+        "PMK-5-37-146",
+        "PMK-5-38-147",
+        "PMK-5-40-149",
+        "PMK-6-2-152",
+        "PMK-6-3-154",
+        "PMK-6-4-155",
+        "PMK-6-5-157",
+        "PMK-6-6-159",
+        "PMK-6-14-169",
+        "PMK-6-15-171",
+        "PMK-6-16-174",
+        "PMK-6-17-176",
+        "PMK-6-18-177",
+        "PMK-6-20-181",
+        "PMK-6-26-191",
+        "PMK-6-28-194",
+        "PMK-6-31-198",
+        "PMK-6-32-199",
+        "PMK-6-34-202",
+        "PMK-7-1-207",
+        "PMK-7-3-209",
+        "PMK-7-6-213",
+        "PMK-7-8-215",
+        "PMK-7-9-216",
+        "PMK-7-9-218",
+        "PMK-7-12-220",
+        "PMK-7-14-222",
+        "PMK-7-15-223",
+        "PMK-7-19-233",
+        "PMK-7-21-235",
+        "PMK-7-24-238",
+        "PMK-7-25-240",
+        "PMK-7-27-242",
+        "PMK-7-28-244",
+        "PMK-7-31-247",
+        "PMK-7-32-248",
+        "PMK-7-33-249",
+        "PMK-8-2-252",
+        "PMK-8-3-254",
+        "PMK-8-5-257",
+        "PMK-8-7-260",
+        "PMK-8-9-264",
+        "PMK-8-14-272",
+        "PMK-8-15-276",
+        "PMK-8-18-282",
+        "PMK-8-19-283",
+        "PMK-8-22-286",
+        "PMK-8-25-289",
+        "PMK-8-26-290",
+        "PMK-8-29-293",
+        "PMK-8-31-296",
+        "PMK-8-32-297",
+        "PMK-8-33-299",
+        "PMK-9-1-303",
+        "PMK-9-3-305",
+        "PMK-9-5-307",
+        "PMK-9-9-311",
+        "PMK-9-11-313",
+        "PMK-9-13-315",
+        "PMK-9-16-318",
+        "PMK-9-17-319",
+        "PMK-9-18-320",
+        "PMK-9-19-321",
+        "PMK-9-21-325",
+        "PMK-9-25-329",
+        "PMK-9-28-333",
+        "PMK-9-31-338",
+        "PMK-9-33-341",
+        "PMK-9-34-342",
+        "PMK-9-36-344",
+        "PMK-9-37-345",
+        "PMK-9-40-348",
+        "PMK-10-1-353",
+        "PMK-10-2-355",
+        "PMK-10-4-359"
+      ]
+    },
+    "P": {
+      "siglum": "P",
+      "repository": "Graf von Schönborn'sche Bibliothek, Pommersfelden",
+      "shelfmark": "Cod. 2896",
+      "locus": "f. 182v-183v",
+      "variants": [
+        "PMK-3-2-3",
+        "PMK-3-3-8",
+        "PMK-3-4-9",
+        "PMK-3-5-12",
+        "PMK-3-7-17",
+        "PMK-3-9-21",
+        "PMK-3-12-28",
+        "PMK-3-13-29",
+        "PMK-3-16-33",
+        "PMK-3-17-34",
+        "PMK-4-1-36",
+        "PMK-4-3-39",
+        "PMK-4-4-42",
+        "PMK-4-5-44",
+        "PMK-4-7-46",
+        "PMK-4-8-49",
+        "PMK-4-9-51",
+        "PMK-4-11-53",
+        "PMK-4-14-56",
+        "PMK-4-16-64",
+        "PMK-4-18-66",
+        "PMK-4-20-69",
+        "PMK-4-21-70",
+        "PMK-4-22-72",
+        "PMK-4-26-76",
+        "PMK-4-30-80",
+        "PMK-4-32-82",
+        "PMK-4-35-86",
+        "PMK-4-39-91",
+        "PMK-5-1-97",
+        "PMK-5-6-103",
+        "PMK-5-7-106",
+        "PMK-5-8-109",
+        "PMK-5-10-112",
+        "PMK-5-15-118",
+        "PMK-5-29-134",
+        "PMK-5-31-139",
+        "PMK-5-33-141",
+        "PMK-5-34-142",
+        "PMK-5-37-146",
+        "PMK-6-1-151",
+        "PMK-6-5-158",
+        "PMK-6-7-161",
+        "PMK-6-9-163",
+        "PMK-6-11-165",
+        "PMK-6-15-173",
+        "PMK-6-19-180",
+        "PMK-6-21-182",
+        "PMK-7-2-208",
+        "PMK-7-9-217",
+        "PMK-7-13-221",
+        "PMK-7-15-224",
+        "PMK-7-16-226",
+        "PMK-7-18-231",
+        "PMK-9-29-335",
+        "PMK-9-30-337",
+        "PMK-9-35-343"
+      ]
+    }
+  }
+}
