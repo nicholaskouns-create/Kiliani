@@ -1,9 +1,13 @@
 // Region explorer connecting TEI zones to IIIF Image API and external apparatus links
 // Loads tei_regions_alignment_index.json and apparatus_zone_links.json
+// Includes one-click export of selected zone as IIIF Web Annotation
 
 function initRegionExplorer(containerId) {
   const container = document.getElementById(containerId);
   if (!container) return;
+
+  let currentReg = null;
+  let currentLink = null;
 
   Promise.all([
     fetch('data/tei_regions_alignment_index.json').then(r => r.json()),
@@ -32,6 +36,37 @@ function initRegionExplorer(containerId) {
     info.className = 'region-info';
     info.style.cssText = 'margin-top:.75rem;font-size:.9rem';
 
+    const exportBtn = document.createElement('button');
+    exportBtn.className = 'chip';
+    exportBtn.textContent = 'Export as Web Annotation';
+    exportBtn.style.marginTop = '0.75rem';
+    exportBtn.style.display = 'none';
+    exportBtn.onclick = () => {
+      if (!currentReg) return;
+      const w = currentReg.lrx - currentReg.ulx;
+      const h = currentReg.lry - currentReg.uly;
+      const annotation = {
+        "@context": "http://www.w3.org/ns/anno.jsonld",
+        "id": "https://nicholaskouns-create.github.io/Kiliani/annotations/" + currentReg.id + ".json",
+        "type": "Annotation",
+        "motivation": "commenting",
+        "body": {
+          "type": "TextualBody",
+          "value": currentLink && currentLink.app_n ? "Linked lemmas: " + currentLink.app_n.join(', ') : "TEI zone " + currentReg.id,
+          "format": "text/plain"
+        },
+        "target": {
+          "id": currentReg.graphic_url.replace('/full/full/', `/xywh:${currentReg.ulx},${currentReg.uly},${w},${h}/full/`) + "#xywh=" + currentReg.ulx + "," + currentReg.uly + "," + w + "," + h,
+          "type": "Image"
+        }
+      };
+      const blob = new Blob([JSON.stringify(annotation, null, 2)], {type: 'application/json'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = currentReg.id + '-annotation.json';
+      a.click();
+    };
+
     view.appendChild(img);
     view.appendChild(hl);
 
@@ -40,11 +75,14 @@ function initRegionExplorer(containerId) {
       b.className = 'chip';
       b.textContent = reg.id;
       b.onclick = () => {
+        currentReg = reg;
+        currentLink = linkMap[reg.id];
         const w = reg.lrx - reg.ulx;
         const h = reg.lry - reg.uly;
         const base = reg.graphic_url.replace('/full/full/', `/xywh:${reg.ulx},${reg.uly},${w},${h}/full/`);
         img.src = base;
         view.style.display = 'inline-block';
+        exportBtn.style.display = 'inline-block';
         img.onload = () => {
           const scale = img.clientWidth / (reg.lrx || img.naturalWidth);
           hl.style.left = (reg.ulx * scale) + 'px';
@@ -53,9 +91,8 @@ function initRegionExplorer(containerId) {
           hl.style.height = (h * scale) + 'px';
         };
 
-        const link = linkMap[reg.id];
-        if (link && link.app_n && link.app_n.length) {
-          info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${link.app_n.join(', ')} (p. ${link.apparatus_pages.join(', ')})`;
+        if (currentLink && currentLink.app_n && currentLink.app_n.length) {
+          info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${currentLink.app_n.join(', ')} (p. ${currentLink.apparatus_pages.join(', ')})`;
         } else {
           info.innerHTML = `<strong>${reg.id}</strong> — no linked lemmas`;
         }
@@ -67,6 +104,7 @@ function initRegionExplorer(containerId) {
     container.appendChild(list);
     container.appendChild(view);
     container.appendChild(info);
+    container.appendChild(exportBtn);
   }).catch(() => {
     container.textContent = 'Region index unavailable';
   });
