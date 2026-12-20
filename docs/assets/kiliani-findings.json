@@ -123,6 +123,285 @@
         "https://www.lombardiabeniculturali.it/stampe/schede-complete/C0060-00763/",
         "https://www.hollstein.com/file/upload/doc/hollstein-journal-june-2021-custos-newsletter.pdf"
       ]
+    },
+    {
+      "id": "K2-1A",
+      "track": 1,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Vienna 552: codex layers and final folio",
+      "evidence": "Institutional manuscript catalogue",
+      "finding": "Manuscripta.at (record 9913) records ÖNB Cod. 552 as parchment, 112 folios, 210 × 148 mm, with ninth-century and tenth-century dating; the Passio spans ff. 107v–112r. Thornborough (thesis, printed pp. 70–71) discusses the intervening blessing and the consistent hand of the Passio. Codex dating does not by itself date composition. The final folio correction layer and Levison pp. 713, 728 still require direct image comparison.",
+      "sources": [
+        "https://manuscripta.at/_scripts/php/msDescription2_m1_NEU.php?ID=9913&IDinitia=",
+        "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6953/Joanna-Thornborough-PhD-Thesis.pdf?sequence=6#page=83",
+        "https://www.dmgh.de/mgh_ss_rer_merov_5/index.htm"
+      ]
+    },
+    {
+      "id": "K2-1B",
+      "track": 1,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "IRHT: BHL 4660 witness and date comparison",
+      "evidence": "Institutional concordance",
+      "finding": "IRHT lists ten witness entries for BHL 4660. Munich BSB Clm 4585 is listed at ff. 115r–119v, with a codicological-unit dating of 876–900; compare Kiliani’s existing repertory date (tenth century, ending 119r) rather than replacing it. These catalogue differences require direct manuscript verification.",
+      "sources": [
+        "https://legendiers-latins.irht.cnrs.fr/9650",
+        "https://geschichtsquellen.de/werk/5445?s=en"
+      ]
+    },
+    {
+      "id": "K2-2A",
+      "track": 2,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Closing formula and archival shelfmark route",
+      "evidence": "Catalogue concordance; not direct collation",
+      "finding": "IRHT’s BHL 4660 desinit records sublevati sunt and regnante Pippino; the Vienna Tabulae concordance maps ÖNB Cod. 430 to the former Salisb. 404. These are search and comparison anchors for the mediation passage, not proof that any particular manuscript retains Boniface or omits Burchard. Check Cod. 430 f. 111r and Clm 332 f. 70r against the printed apparatus.",
+      "sources": [
+        "https://legendiers-latins.irht.cnrs.fr/9650",
+        "https://manuscripta.at/wienonb/sig/tabkonk.pdf#page=9",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/boniface-discovery-and-raising.md"
+      ]
+    },
+    {
+      "id": "K2-3A",
+      "track": 3,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Vat.lat.8565 p. 366: direct reading and collation",
+      "evidence": "Direct inspection of archived manuscript capture; provisional transcription",
+      "finding": "Reinspection of IMG_7160.jpeg (scan 0373, opening below the rubric) reads SANCTORVM certamina / quociens ad memoriam / redeunt tociens ment[em?] / ardore co[m]punctionis / tangunt. The main line has no martyrum; a separate red elevated annotation after certamina remains unclear (possibly eo[r…], not securely identified). Further visible text: Quo fit ut fra / terne karitati multu[m] / uideatur impendere qui martyrum / historias stilo studet memorie commen / dare. IRHT and the printed-edition quotation in Thornborough, note 111, include martyrum; Thornborough prints tangent, while the Vatican capture visibly reads tangunt. Preserve both differences; no silent rebase of the edition. Supersedes the reading uncertainty in K1-3 only for the main-line absence and tangunt.",
+      "sources": [
+        "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0373",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/vatican/IMG_7160.jpeg",
+        "https://legendiers-latins.irht.cnrs.fr/9652",
+        "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6953/Joanna-Thornborough-PhD-Thesis.pdf?sequence=6#page=36"
+      ]
+    },
+    {
+      "id": "K2-3B",
+      "track": 3,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "BHL 4661: manuscript catalogue network",
+      "evidence": "Institutional concordance",
+      "finding": "IRHT records 29 BHL 4661 witness rows, including duplicate rows for exemplaire 118850 (one physical manuscript/locator, 20 D 22/II (40), 005(b)–009(b)); the earliest listed row, exemplaire 125959, is dated 975–1025, ff. 76r–83r. The separate Vat. lat. 08565 record 115150 confirms Kilian pp. 366–375 and adjacent Burchard pp. 375–380 (BHL 1483). Paris BnF lat. 05278, ff. 107r–110r, is another concrete collation target. Catalogue rows are not independent image inspections.",
+      "sources": [
+        "https://legendiers-latins.irht.cnrs.fr/9652",
+        "https://legendiers-latins.irht.cnrs.fr/115150",
+        "https://legendiers-latins.irht.cnrs.fr/116411",
+        "https://legendiers-latins.irht.cnrs.fr/118850"
+      ]
+    },
+    {
+      "id": "K2-3C",
+      "track": 3,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Dating and attribution of the expanded Passio",
+      "evidence": "Scholarly repertory",
+      "finding": "Geschichtsquellen 5446 locates the Passio maior’s composition in 950–970 and attributes possible authorship to Stephan of Novara, a teacher at Würzburg from 952. Its list and IRHT are separate cataloguing systems with different coverage. Attribution remains a scholarly proposal; the Dublin 19375 and Vatican textual comparisons remain the next tests.",
+      "sources": [
+        "https://geschichtsquellen.de/werk/5446?s=en",
+        "https://legendiers-latins.irht.cnrs.fr/9652"
+      ]
+    },
+    {
+      "id": "K2-4A",
+      "track": 4,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "The family chronicler and dedicated finding aids",
+      "evidence": "Biographical reference and institutional catalogue guidance",
+      "finding": "Stadtlexikon Augsburg, Kilian entry no. 9, identifies Georg Christoph (1709–1781) as an engraver, collector and family-chronicle researcher; it also records his 142 outline artist portraits. The Augsburg state and city library explains that manuscript and graphic collections generally require separate finding aids, not the ordinary OPAC. Hämmerle’s 1922 monograph is bibliographically documented as 52 pages. No shelfmark or chronicle content has yet been recovered.",
+      "sources": [
+        "https://www.wissner.com/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388",
+        "https://www.sustb-augsburg.de/recherche-und-service/suchen-und-finden/",
+        "https://www.journals.uchicago.edu/doi/pdf/10.2307/497915#page=25"
+      ]
+    },
+    {
+      "id": "K2-4B",
+      "track": 4,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Workshop mobility: Nürnberg and Königsberg",
+      "evidence": "Scholarly biographical reference",
+      "finding": "Stadtlexikon Augsburg, Kilian entry no. 6, records Wolfgang Philipp leaving Augsburg in 1703 for Nürnberg and settling in Königsberg from 1724. Entry no. 9 records Georg Christoph returning to Augsburg and marrying in 1732. The former establishes an independent published migration chronology for the collateral workshop branch, not an identity link to the Heckenauer estate or the Ittlingen emigrant.",
+      "sources": [
+        "https://www.wissner.com/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388"
+      ]
+    },
+    {
+      "id": "K2-5A",
+      "track": 5,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Oberpflegamt: exact administrative classification",
+      "evidence": "Archival catalogue and exclusion",
+      "finding": "The municipal archive identifies the Oberpflegamt guardianship records from 1435. Catalogue record StadtAA/00029/Oberpflegamt/Amtsbücher/62 is a Schuldbuch (1586–1636), not the 1705 estate. Its parent series covers office protocols, accounts and reports. Traverse sibling volumes for 1705–1706 using Heggenauer, Heckenauer and Heckhenauer spellings; no heir identification from this locator alone.",
+      "sources": [
+        "https://recherche-stadtarchiv.augsburg.de/records/7063e906-4e6e-4484-80b7-b840c22e9945",
+        "https://recherche-stadtarchiv.augsburg.de/dls-1/benutzung/personen-und-familienforschung"
+      ]
+    },
+    {
+      "id": "K2-5B",
+      "track": 5,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Six collateral municipal record series",
+      "evidence": "Official archival guide",
+      "finding": "Augsburg's family-research guide lists tax books 1346–1717; civil marriage protocols 1563–1813; citizenship admissions 1548–1812; dwelling-right admissions 1548–1810; citizenship renunciations 1705–1813; property summaries c. 1580–1875. Guardianship books cover 1435–1780 with gaps. Marriage, address-indexed property ownership and departure evidence can complement the estate inquiry. These are coverage ranges, not inspected named entries.",
+      "sources": [
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/202308_Familienforschung_Flyer.pdf#page=2",
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/201908_Familienforschung_Flyer.pdf#page=2",
+        "https://www.familysearch.org/de/search/catalog/koha:171813"
+      ]
+    },
+    {
+      "id": "K2-5C",
+      "track": 5,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Confessional provenance and dispersed civic archives",
+      "evidence": "Official institutional history",
+      "finding": "The archive’s history explains that after 1648 joint administrative records remained in the Gesamtarchiv, while separate Protestant and Catholic council files went to their respective Wesensarchive until 1806. It also identifies transfers to the Bavarian state archive after 1806. Search by originating authority in both holdings rather than assuming all 1705 papers are in one municipal series.",
+      "sources": [
+        "https://www.augsburg.de/kultur/stadtarchiv-augsburg/aufgaben-und-geschichte",
+        "https://recherche-stadtarchiv.augsburg.de/dls/"
+      ]
+    },
+    {
+      "id": "K2-6A",
+      "track": 6,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Zimmermann heraldic index and printed armorial",
+      "evidence": "Official collection guide",
+      "finding": "Augsburg preserves Eduard Zimmermann’s heraldic estate, including approximately 300,000 index entries, publications and manuscripts; the city also identifies his Augsburger Zeichen und Wappen. Search this independent family/device index alongside the RAA instruments and the existing armorial impressions. Neither an individual Kilian card nor the succession language of RAA 221.19 has been inspected.",
+      "sources": [
+        "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/benutzung_satzung/pdf/202308_Familienforschung_Flyer.pdf#page=2",
+        "https://www.augsburg.de/buergerservice-rathaus/buergerservice/dienste-a-z/aemterweise/leistungen-stadtarchiv/wappensammlung/",
+        "https://www.augsburg.de/kultur/stadtarchiv-augsburg/veroeffentlichungen-des-stadtarchivs/weitere-publikationen/zimmermann-wappen",
+        "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=2475256"
+      ]
+    },
+    {
+      "id": "K2-7A",
+      "track": 7,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Dragon: Michael’s oath mark on p. 467",
+      "evidence": "Direct inspection of printed facsimiles of 1749 oath; primary-content reproduction",
+      "finding": "Pennsylvania German Pioneers, facsimile volume, list 137 C, pp. 465–467. The printed caption and handwritten heading identify the Dragon at Philadelphia on 26 September 1749; the heading gives George Spencer as master, from Rotterdam and last from Deal, England. On p. 467, left column, below Johann Georg Ludwig and above Philipp Müller, the name reads Michael + Killi[o/a]n, the surname vowel requiring comparison with the index. The cross is a mark rather than a written signature; do not use the clerk-written name as Michael’s autograph. All three unchanged images are deposited, with SHA-256 and byte counts. This closes the specific acquisition question in K1-7 for list 137 C; identification with the Ittlingen-born individual requires longitudinal records.",
+      "sources": [
+        "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/ships-passenger-lists",
+        "https://d-nb.info/368337006/04#page=4",
+        "https://static.libnet.info/frontend-images/pdfs/acpl/Genealogy/Pennsylvania_German_Passenger_Lists_Handout.pdf#page=1",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p465.jpg",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p466.jpg",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p467-Michael-Killian.jpg"
+      ],
+      "facsimiles": [
+        {
+          "path": "family/migration/Dragon-1749-List-137C-p465.jpg",
+          "label": "List 137 C · p. 465 · oath heading and first names",
+          "sha256": "e06af9656b9710749c9f843e9995567a53247baf58aac4027d618eb507bd2d6f",
+          "bytes": 760599,
+          "rights": "Facsimile of a 1749 public historical government record; unchanged saved page image."
+        },
+        {
+          "path": "family/migration/Dragon-1749-List-137C-p466.jpg",
+          "label": "List 137 C · p. 466 · continuation",
+          "sha256": "63909af435e0e4bf6dadcebe48cfcf0e9953228b83daa81fb182c0821288b36e",
+          "bytes": 932054,
+          "rights": "Facsimile of a 1749 public historical government record; unchanged saved page image."
+        },
+        {
+          "path": "family/migration/Dragon-1749-List-137C-p467-Michael-Killian.jpg",
+          "label": "List 137 C · p. 467 · Michael and cross mark",
+          "sha256": "53ec1da54c635ae812baa3d24e609afa59124362aa9a5eef3ada5a6005728e1c",
+          "bytes": 625788,
+          "rights": "Facsimile of a 1749 public historical government record; unchanged saved page image."
+        }
+      ]
+    },
+    {
+      "id": "K2-7B",
+      "track": 7,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Two voyages and different documentary instruments",
+      "evidence": "Institutional archive and facsimile index",
+      "finding": "DNB's contents index identifies list 137 (26 September, locator 413) and 143 (17 October, locator 422). These are distinct from printed pagination 465 and 481 in K1-7. Pennsylvania State Archives RG 26 preserves three potential classes: captain’s lists (A), allegiance oaths (B), abjuration oaths (C); B/C cover male passengers aged 16 or older. Compare list 137 B with the now-inspected 137 C mark, not with October list 143. October original image remains outstanding.",
+      "sources": [
+        "https://d-nb.info/368337006/04#page=4",
+        "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/ships-passenger-lists"
+      ]
+    },
+    {
+      "id": "K2-7C",
+      "track": 7,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "North Carolina: widow named in the Moravian records",
+      "evidence": "Direct inspection of printed historical record edition",
+      "finding": "Adelaide L. Fries, Records of the Moravians in North Carolina, vol. V (1784–1792), p. 2291, August 2 entry, records Samuel Fockel marrying the widow Anna Gertraut Kilian. The saved source is labeled Friedland 1789; this isolated page does not itself show the year or diary title. Verify adjacent page headers and the original diary. This is a concrete collateral record, not proof of the identity of her earlier spouse or of the Dragon passenger. Edition is catalogued as public domain by the Digital Library of Georgia/HathiTrust.",
+      "sources": [
+        "https://dlg.usg.edu/record/hathi_hathidl_miu01-000315892",
+        "https://hdl.handle.net/2027/mdp.39015040766415",
+        "https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Friedland-Diary-1789-p2291.jpg"
+      ],
+      "facsimiles": [
+        {
+          "path": "family/migration/Friedland-Diary-1789-p2291.jpg",
+          "label": "Moravian records · vol. V, p. 2291 · August 2 entry",
+          "sha256": "d2a1304a2e60c3ac25bd0af2dc5035835aa7aca69a3feb8e67afff7b40b67655",
+          "bytes": 319482,
+          "rights": "Public-domain edition per Digital Library of Georgia/HathiTrust; saved page image."
+        }
+      ]
+    },
+    {
+      "id": "K2-8A",
+      "track": 8,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Gollachgau: property exchange is a separate right",
+      "evidence": "Institutional charter catalogue; negative comparison",
+      "finding": "LEO-BW Württembergisches Urkundenbuch record 130 identifies Charlemagne's confirmation of a property exchange between Bishop Agilward and Count Audulf in the Gollachgau and Taubergau; record 257 separately identifies Arnolf's confirmation of fiscal tithes in 889. The 807 property exchange is not a subsequent confirmation of the 889 fiscal entitlement; it cannot resolve the 923 omission. Check later diplomas for the exact fiscal language, not merely geographic name matches.",
+      "sources": [
+        "https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_wub/130/Kaiser%2BKarl%2Bder%2BGro%C3%9Fe%2Bbest%C3%A4tigt%2Bden%2BTausch%2Bvon%2BG%C3%BCtern%2Bim%2BGollach-%2Bund%2BTaubergau%2Bzwischen%2Bdem%2BBischof%2BAgilward%2Bvon%2BW%C3%BCrzbu",
+        "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-257.pdf",
+        "https://francia.ahlfeldt.se/page/documents/433"
+      ]
+    },
+    {
+      "id": "K2-1C",
+      "track": 1,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "Wolfenbüttel: abbreviated Passio minor witness",
+      "evidence": "Institutional catalogue",
+      "finding": "HAB Cod. Guelf. 388 Helmst., ff. 146va–147ra, is catalogued as an abbreviated BHL 4660 text under De sancto Kiliano. The codex is dated Hamburg 1446–1447, paper and parchment, 443 folios. The notice gives an incipit with Schotica and a different abbreviated ending. It is a concrete comparison target for narrative retention, not a new early composition date.",
+      "sources": [
+        "https://diglib.hab.de/?catalog=Lesser&db=mss&id=388-helmst&lang=en&list=ms&mode=print"
+      ]
+    },
+    {
+      "id": "K2-6B",
+      "track": 6,
+      "tick": 2,
+      "date": "2026-12-20",
+      "title": "RAA 221 official inventory confirmation",
+      "evidence": "Independent archival catalogue confirmation",
+      "finding": "The Austrian State Archives inventory directly confirms the sequence 221.19 Johann (undated); 221.20 Veit (Kriegsmann, 16 May 1548); 221.21 Caspar/Khillian of Bozen (22 May 1600); 221.22 Johann Chrysostomus (25 September 1606); and 221.23 his personal palatinate (23 August 1610). This independently corroborates the visible titles/dates in RAA-20261219. It does not supply the full text, succession clauses, heraldic device or an identity connection to the engraver line.",
+      "sources": [
+        "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=2475256"
+      ]
     }
   ]
 }
