@@ -1,0 +1,1538 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json",
+ "type": "Manifest",
+ "label": {
+  "en": [
+   "Kiliani · Augsburg Plates"
+  ]
+ },
+ "summary": {
+  "en": [
+   "Seven original-resolution IIIF JPEGs downloaded from the institutions, unmodified and individually checksummed."
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Collection"
+    ]
+   },
+   "value": {
+    "en": [
+     "Iron and Gold · Armorial witnesses through time"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Scope"
+    ]
+   },
+   "value": {
+    "en": [
+     "Unmodified original-resolution IIIF JPEGs; three impressions of W05 are not three genealogical events. No privately held church-register scans republished."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Inventory"
+    ]
+   },
+   "value": {
+    "en": [
+     "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/manifest.json\">Image inventory and SHA-256 hashes</a> · 2026-12-18"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Dossier"
+    ]
+   },
+   "value": {
+    "en": [
+     "<a href=\"https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/armorial-witnesses-2026-12-18.md\">Annotated source dossier</a>"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Gallery"
+    ]
+   },
+   "value": {
+    "en": [
+     "<a href=\"https://nicholaskouns-create.github.io/Kiliani/family.html#armorial-witnesses\">Armorial witnesses through time</a>"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Thumbnails"
+    ]
+   },
+   "value": {
+    "en": [
+     "240-pixel navigation derivatives made for this viewer. Each plate opens on the unmodified original, checked against its inventory SHA-256 when this manifest was built."
+    ]
+   }
+  }
+ ],
+ "requiredStatement": {
+  "label": {
+   "en": [
+    "Attribution"
+   ]
+  },
+  "value": {
+   "en": [
+    "Images: Herzog August Bibliothek Wolfenbüttel, CC BY 4.0; Rijksmuseum, public domain. Catalogue: Killion–Kouns family archive, Nicholas Shane Kouns."
+   ]
+  }
+ },
+ "homepage": [
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/plates-viewer.html",
+   "type": "Text",
+   "label": {
+    "en": [
+     "Kiliani · Augsburg Plates"
+    ]
+   },
+   "format": "text/html"
+  }
+ ],
+ "behavior": [
+  "individuals"
+ ],
+ "thumbnail": [
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/hab-a-11019.jpg",
+   "type": "Image",
+   "format": "image/jpeg",
+   "width": 182,
+   "height": 240
+  }
+ ],
+ "items": [
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w01-hab-a-11019",
+   "type": "Canvas",
+   "label": {
+    "en": [
+     "W01 · Lucas Kilian memorial"
+    ]
+   },
+   "width": 2556,
+   "height": 3378,
+   "thumbnail": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/hab-a-11019.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "width": 182,
+     "height": 240
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Event"
+      ]
+     },
+     "value": {
+      "en": [
+       "W01"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Date"
+      ]
+     },
+     "value": {
+      "en": [
+       "17th century"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Creator"
+      ]
+     },
+     "value": {
+      "en": [
+       "Raphael Custos"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Holding"
+      ]
+     },
+     "value": {
+      "en": [
+       "Herzog August Bibliothek Wolfenbüttel · A 11019"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Note"
+      ]
+     },
+     "value": {
+      "en": [
+       "Memorial engraving shows the coat of arms and crest; motto Vivit post funera virtus."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Rights"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0 · Herzog August Bibliothek Wolfenbüttel</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Catalogue"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/11021\">portraits.hab.de/werk/11021</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "IIIF manifest at the library"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/11021/iiif\">portraits.hab.de/werk/11021/iiif</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Source image"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://image.hab.de/iiif/images/varia/portrait/a-11019/2010_standard_original/a-11019.jp2/full/max/0/default.jpg\">Original-resolution IIIF JPEG</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Archive copy"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-11019.jpg\">hab-a-11019.jpg</a> · 2,556 × 3,378 px · 1,176,210 bytes"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "SHA-256"
+      ]
+     },
+     "value": {
+      "en": [
+       "e39a24a203a985bb975391db72293e411f04adc8ef06129df66852a22fe979a6"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Status"
+      ]
+     },
+     "value": {
+      "en": [
+       "downloaded-original-resolution-iiif-jpeg-unmodified"
+      ]
+     }
+    }
+   ],
+   "summary": {
+    "en": [
+     "Memorial engraving shows the coat of arms and crest; motto Vivit post funera virtus."
+    ]
+   },
+   "rights": "https://creativecommons.org/licenses/by/4.0/",
+   "requiredStatement": {
+    "label": {
+     "en": [
+      "Attribution"
+     ]
+    },
+    "value": {
+     "en": [
+      "Herzog August Bibliothek Wolfenbüttel · A 11019"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w01-hab-a-11019/page",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w01-hab-a-11019/page/image",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-11019.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2556,
+        "height": 3378
+       },
+       "target": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w01-hab-a-11019"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w02-hab-a-18676",
+   "type": "Canvas",
+   "label": {
+    "en": [
+     "W02 · Philipp Kilian’s Sandrart portrait"
+    ]
+   },
+   "width": 3661,
+   "height": 4902,
+   "thumbnail": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/hab-a-18676.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "width": 179,
+     "height": 240
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Event"
+      ]
+     },
+     "value": {
+      "en": [
+       "W02"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Date"
+      ]
+     },
+     "value": {
+      "en": [
+       "1675"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Creator"
+      ]
+     },
+     "value": {
+      "en": [
+       "Philipp Kilian, after Johann Ulrich Mayr"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Holding"
+      ]
+     },
+     "value": {
+      "en": [
+       "Herzog August Bibliothek Wolfenbüttel · A 18676"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Note"
+      ]
+     },
+     "value": {
+      "en": [
+       "Signed dedication identifies Philipp as engraver; the sitter and the arms/dedication are not evidence of kinship with Sandrart."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Rights"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0 · Herzog August Bibliothek Wolfenbüttel</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Catalogue"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/18783\">portraits.hab.de/werk/18783</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "IIIF manifest at the library"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/18783/iiif\">portraits.hab.de/werk/18783/iiif</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Source image"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://image.hab.de/iiif/images/varia/portrait/a-18676/2012_standard_original/a-18676.jp2/full/max/0/default.jpg\">Original-resolution IIIF JPEG</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Archive copy"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-18676.jpg\">hab-a-18676.jpg</a> · 3,661 × 4,902 px · 2,230,532 bytes"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "SHA-256"
+      ]
+     },
+     "value": {
+      "en": [
+       "c5a6727c222e9d23bb5a6d9b2d44cb0fad1872b6c550b0e7eacb9cd296664940"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Status"
+      ]
+     },
+     "value": {
+      "en": [
+       "downloaded-original-resolution-iiif-jpeg-unmodified"
+      ]
+     }
+    }
+   ],
+   "summary": {
+    "en": [
+     "Signed dedication identifies Philipp as engraver; the sitter and the arms/dedication are not evidence of kinship with Sandrart."
+    ]
+   },
+   "rights": "https://creativecommons.org/licenses/by/4.0/",
+   "requiredStatement": {
+    "label": {
+     "en": [
+      "Attribution"
+     ]
+    },
+    "value": {
+     "en": [
+      "Herzog August Bibliothek Wolfenbüttel · A 18676"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w02-hab-a-18676/page",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w02-hab-a-18676/page/image",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-18676.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3661,
+        "height": 4902
+       },
+       "target": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w02-hab-a-18676"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w03-hab-a-26392",
+   "type": "Canvas",
+   "label": {
+    "en": [
+     "W03 · Leonhard Heckenauer the Elder"
+    ]
+   },
+   "width": 2568,
+   "height": 3710,
+   "thumbnail": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/hab-a-26392.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "width": 166,
+     "height": 240
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Event"
+      ]
+     },
+     "value": {
+      "en": [
+       "W03"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Date"
+      ]
+     },
+     "value": {
+      "en": [
+       "1691"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Creator"
+      ]
+     },
+     "value": {
+      "en": [
+       "Leonhard Heckenauer the Younger, after Isaac Fisches"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Holding"
+      ]
+     },
+     "value": {
+      "en": [
+       "Herzog August Bibliothek Wolfenbüttel · A 26392"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Note"
+      ]
+     },
+     "value": {
+      "en": [
+       "The son dedicates the portrait to his father, identified as a silverworker and guild warden; the Heckenauer armorial cartouche survives."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Rights"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0 · Herzog August Bibliothek Wolfenbüttel</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Catalogue"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/25679\">portraits.hab.de/werk/25679</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "IIIF manifest at the library"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/25679/iiif\">portraits.hab.de/werk/25679/iiif</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Source image"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://image.hab.de/iiif/images/varia/portrait/a-26392/2004_standard_original/a-26392.jp2/full/max/0/default.jpg\">Original-resolution IIIF JPEG</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Archive copy"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-26392.jpg\">hab-a-26392.jpg</a> · 2,568 × 3,710 px · 1,700,043 bytes"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "SHA-256"
+      ]
+     },
+     "value": {
+      "en": [
+       "09d9bfddc74a557d89e9183cb17c44bf918473d957ea54e785251edb8e42b2e2"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Status"
+      ]
+     },
+     "value": {
+      "en": [
+       "downloaded-original-resolution-iiif-jpeg-unmodified"
+      ]
+     }
+    }
+   ],
+   "summary": {
+    "en": [
+     "The son dedicates the portrait to his father, identified as a silverworker and guild warden; the Heckenauer armorial cartouche survives."
+    ]
+   },
+   "rights": "https://creativecommons.org/licenses/by/4.0/",
+   "requiredStatement": {
+    "label": {
+     "en": [
+      "Attribution"
+     ]
+    },
+    "value": {
+     "en": [
+      "Herzog August Bibliothek Wolfenbüttel · A 26392"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w03-hab-a-26392/page",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w03-hab-a-26392/page/image",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-26392.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2568,
+        "height": 3710
+       },
+       "target": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w03-hab-a-26392"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w04-hab-a-11018",
+   "type": "Canvas",
+   "label": {
+    "en": [
+     "W04 · Bartholomäus Kilian II"
+    ]
+   },
+   "width": 3288,
+   "height": 4224,
+   "thumbnail": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/hab-a-11018.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "width": 187,
+     "height": 240
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Event"
+      ]
+     },
+     "value": {
+      "en": [
+       "W04"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Date"
+      ]
+     },
+     "value": {
+      "en": [
+       "1696 memorial"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Creator"
+      ]
+     },
+     "value": {
+      "en": [
+       "Jacob Wilhelm Heckenauer, after Johann Christoph Beischlag"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Holding"
+      ]
+     },
+     "value": {
+      "en": [
+       "Herzog August Bibliothek Wolfenbüttel · A 11018"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Note"
+      ]
+     },
+     "value": {
+      "en": [
+       "The engraver dedicates the portrait to his father-in-law; the Kilian armorial cartouche and life dates survive."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Rights"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0 · Herzog August Bibliothek Wolfenbüttel</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Catalogue"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/11020\">portraits.hab.de/werk/11020</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "IIIF manifest at the library"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/11020/iiif\">portraits.hab.de/werk/11020/iiif</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Source image"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://image.hab.de/iiif/images/varia/portrait/a-11018/2010_standard_original/a-11018.jp2/full/max/0/default.jpg\">Original-resolution IIIF JPEG</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Archive copy"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-11018.jpg\">hab-a-11018.jpg</a> · 3,288 × 4,224 px · 2,101,032 bytes"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "SHA-256"
+      ]
+     },
+     "value": {
+      "en": [
+       "9f145cb44b6ad869ef8ca65b5954566b1f1b7aadc132488fb191ecb2041eee7e"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Status"
+      ]
+     },
+     "value": {
+      "en": [
+       "downloaded-original-resolution-iiif-jpeg-unmodified"
+      ]
+     }
+    }
+   ],
+   "summary": {
+    "en": [
+     "The engraver dedicates the portrait to his father-in-law; the Kilian armorial cartouche and life dates survive."
+    ]
+   },
+   "rights": "https://creativecommons.org/licenses/by/4.0/",
+   "requiredStatement": {
+    "label": {
+     "en": [
+      "Attribution"
+     ]
+    },
+    "value": {
+     "en": [
+      "Herzog August Bibliothek Wolfenbüttel · A 11018"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w04-hab-a-11018/page",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w04-hab-a-11018/page/image",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-11018.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3288,
+        "height": 4224
+       },
+       "target": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w04-hab-a-11018"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-hab-a-26667",
+   "type": "Canvas",
+   "label": {
+    "en": [
+     "W05 · Georg Kilian drawing the ancestral arms · A 26667"
+    ]
+   },
+   "width": 2526,
+   "height": 3142,
+   "thumbnail": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/hab-a-26667.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "width": 193,
+     "height": 240
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Event"
+      ]
+     },
+     "value": {
+      "en": [
+       "W05"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Date"
+      ]
+     },
+     "value": {
+      "en": [
+       "1770, after a 1729 painting"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Creator"
+      ]
+     },
+     "value": {
+      "en": [
+       "Georg Christoph Kilian, after Georg Desmarées"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Holding"
+      ]
+     },
+     "value": {
+      "en": [
+       "Herzog August Bibliothek Wolfenbüttel · A 26667"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Note"
+      ]
+     },
+     "value": {
+      "en": [
+       "The legend identifies goldsmith Bartholomäus I as father of Lucas and Wolfgang, and the printmaker as sixth descendant."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Rights"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0 · Herzog August Bibliothek Wolfenbüttel</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Catalogue"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/24904\">portraits.hab.de/werk/24904</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "IIIF manifest at the library"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://portraits.hab.de/werk/24904/iiif\">portraits.hab.de/werk/24904/iiif</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Source image"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://image.hab.de/iiif/images/varia/portrait/a-26667/2004_standard_original/a-26667.jp2/full/max/0/default.jpg\">Original-resolution IIIF JPEG</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Archive copy"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-26667.jpg\">hab-a-26667.jpg</a> · 2,526 × 3,142 px · 1,408,933 bytes"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "SHA-256"
+      ]
+     },
+     "value": {
+      "en": [
+       "e2c3b8085ce9677a3f22015171fca97f8b47970e5675871bed76dba613581310"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Status"
+      ]
+     },
+     "value": {
+      "en": [
+       "downloaded-original-resolution-iiif-jpeg-unmodified"
+      ]
+     }
+    }
+   ],
+   "summary": {
+    "en": [
+     "The legend identifies goldsmith Bartholomäus I as father of Lucas and Wolfgang, and the printmaker as sixth descendant."
+    ]
+   },
+   "rights": "https://creativecommons.org/licenses/by/4.0/",
+   "requiredStatement": {
+    "label": {
+     "en": [
+      "Attribution"
+     ]
+    },
+    "value": {
+     "en": [
+      "Herzog August Bibliothek Wolfenbüttel · A 26667"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-hab-a-26667/page",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-hab-a-26667/page/image",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/hab-a-26667.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2526,
+        "height": 3142
+       },
+       "target": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-hab-a-26667"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-1907-1105",
+   "type": "Canvas",
+   "label": {
+    "en": [
+     "W05 · Georg Kilian drawing the ancestral arms · RP-P-1907-1105"
+    ]
+   },
+   "width": 2516,
+   "height": 4119,
+   "thumbnail": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/rijks-rp-p-1907-1105.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "width": 147,
+     "height": 240
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Event"
+      ]
+     },
+     "value": {
+      "en": [
+       "W05"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Date"
+      ]
+     },
+     "value": {
+      "en": [
+       "1770"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Creator"
+      ]
+     },
+     "value": {
+      "en": [
+       "Georg Christoph Kilian, after Georg Desmarées"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Holding"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rijksmuseum · RP-P-1907-1105"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Note"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rijksmuseum RP-P-1907-1105: a separate holding of the same print composition; not an independent genealogical event."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Rights"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain · Rijksmuseum</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Catalogue"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://www.rijksmuseum.nl/en/collection/object/Portret-van-Georg-Kilian--f875c07b28797698b9b469a8363957da\">www.rijksmuseum.nl</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Source image"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://iiif.micr.io/dBVaL/full/max/0/default.jpg\">Original-resolution IIIF JPEG</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Archive copy"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/rijks-rp-p-1907-1105.jpg\">rijks-rp-p-1907-1105.jpg</a> · 2,516 × 4,119 px · 1,981,271 bytes"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "SHA-256"
+      ]
+     },
+     "value": {
+      "en": [
+       "d7c491d126b2e08a92ba700e156f7a70433f3bce2a4720d86b821b33a42c4a1b"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Status"
+      ]
+     },
+     "value": {
+      "en": [
+       "downloaded-original-resolution-iiif-jpeg-unmodified"
+      ]
+     }
+    }
+   ],
+   "summary": {
+    "en": [
+     "Rijksmuseum RP-P-1907-1105: a separate holding of the same print composition; not an independent genealogical event."
+    ]
+   },
+   "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "requiredStatement": {
+    "label": {
+     "en": [
+      "Attribution"
+     ]
+    },
+    "value": {
+     "en": [
+      "Rijksmuseum · RP-P-1907-1105"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-1907-1105/page",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-1907-1105/page/image",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/rijks-rp-p-1907-1105.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2516,
+        "height": 4119
+       },
+       "target": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-1907-1105"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-2007-179",
+   "type": "Canvas",
+   "label": {
+    "en": [
+     "W05 · Georg Kilian drawing the ancestral arms · RP-P-2007-179"
+    ]
+   },
+   "width": 2021,
+   "height": 2515,
+   "thumbnail": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/thumbs/rijks-rp-p-2007-179.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "width": 193,
+     "height": 240
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Event"
+      ]
+     },
+     "value": {
+      "en": [
+       "W05"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Date"
+      ]
+     },
+     "value": {
+      "en": [
+       "1770"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Creator"
+      ]
+     },
+     "value": {
+      "en": [
+       "Georg Christoph Kilian, after Georg Desmarées"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Holding"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rijksmuseum · RP-P-2007-179"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Note"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rijksmuseum RP-P-2007-179: another impression of the same print composition."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Rights"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain · Rijksmuseum</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Catalogue"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://www.rijksmuseum.nl/en/collection/object/Portret-van-Georg-Kilian--9378678c8e3a609c86be5535d6d74fad\">www.rijksmuseum.nl</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Source image"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://iiif.micr.io/Dgqdw/full/max/0/default.jpg\">Original-resolution IIIF JPEG</a>"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Archive copy"
+      ]
+     },
+     "value": {
+      "en": [
+       "<a href=\"https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/rijks-rp-p-2007-179.jpg\">rijks-rp-p-2007-179.jpg</a> · 2,021 × 2,515 px · 1,608,679 bytes"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "SHA-256"
+      ]
+     },
+     "value": {
+      "en": [
+       "69b1a923e763d0492b7628c024037a2ae21edbcfc0443081cc770aa7080861c7"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Status"
+      ]
+     },
+     "value": {
+      "en": [
+       "downloaded-original-resolution-iiif-jpeg-unmodified"
+      ]
+     }
+    }
+   ],
+   "summary": {
+    "en": [
+     "Rijksmuseum RP-P-2007-179: another impression of the same print composition."
+    ]
+   },
+   "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "requiredStatement": {
+    "label": {
+     "en": [
+      "Attribution"
+     ]
+    },
+    "value": {
+     "en": [
+      "Rijksmuseum · RP-P-2007-179"
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-2007-179/page",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-2007-179/page/image",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/armorial/rijks-rp-p-2007-179.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2021,
+        "height": 2515
+       },
+       "target": "https://nicholaskouns-create.github.io/Kiliani/exports/manifest.json/canvas/w05-rijks-rp-p-2007-179"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

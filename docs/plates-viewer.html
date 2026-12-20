@@ -1,50 +1,143 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kiliani · Plates Viewer</title>
-  <link rel="stylesheet" href="spectral-folio.css">
-  <style>
-    body { margin: 0; background: var(--sf-paper, #f6f4ed); color: var(--sf-ink, #152727); }
-    header {
-      padding: 1.25rem 2rem;
-      border-bottom: 1px solid var(--sf-rule, #b5c0b7);
-      font-family: Palatino, "Palatino Linotype", serif;
-    }
-    header h1 { margin: 0; font-size: 1.4rem; font-weight: normal; }
-    header p { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--sf-teal, #103b3c); }
-    #kiliani-mirador {
-      height: calc(100vh - 90px);
-      width: 100%;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>Kiliani · Augsburg Plates</h1>
-    <p>IIIF viewer · Spectral Folio</p>
-  </header>
-  <div id="kiliani-mirador"></div>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="assets/kiliani.css">
+<title>Kiliani · Plates Viewer</title>
+<style>
+  .wrap.plates{max-width:73.75rem;gap:1.6rem}
+  .plates header{display:flex;flex-direction:column;gap:.75rem}
+  .plates header p{max-width:46rem}
+  /* Mirador fills its nearest positioned ancestor (its root is position:absolute on
+     all four sides), so the container must be positioned and sized, or the viewer
+     covers the whole page, header included. */
+  #kiliani-mirador{position:relative;width:100%;min-height:440px;max-height:1100px;
+    height:calc(100vh - 6rem);height:calc(100svh - 6rem);
+    border:1px solid var(--rule);border-radius:3px;overflow:hidden;background:var(--sunk)}
+  #kiliani-mirador .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    margin:0;padding:1.5rem;text-align:center;font-size:.92rem;color:var(--muted)}
+  /* kiliani.css lays out every <section> as a flex column with a 1rem gap; Mirador
+     renders its windows as <section>. Same specificity, later in the cascade, so the
+     site rule stops at the viewer and Mirador's own class styles still apply. */
+  :where(#kiliani-mirador) section{display:block;flex-direction:row;gap:normal;min-width:auto}
+  .plates footer a{color:inherit}
+</style>
+<link rel="icon" type="image/svg+xml" href="assets/og/favicon.svg">
+<link rel="stylesheet" href="spectral-folio.css">
+<!-- Kiliani coherent page metadata -->
+<link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/plates-viewer.html">
+<meta name="description" content="Deep-zoom IIIF viewer for the archive's seven armorial witnesses, portrait plates held by the Herzog August Bibliothek Wolfenbüttel and the Rijksmuseum, opened on unmodified original-resolution scans with catalogue, rights and SHA-256 for each plate.">
+<meta name="author" content="Nicholas Shane Kouns">
+<meta name="keywords" content="IIIF, Mirador, deep zoom, Kilian, Augsburg, armorial witnesses, portrait prints, Heckenauer, Herzog August Bibliothek, Rijksmuseum">
+<meta name="theme-color" content="#f6f4ed">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kiliani">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Kiliani · Augsburg Plates">
+<meta property="og:description" content="Deep-zoom IIIF viewer for the archive's seven armorial witnesses, portrait plates held by the Herzog August Bibliothek Wolfenbüttel and the Rijksmuseum, opened on unmodified original-resolution scans with catalogue, rights and SHA-256 for each plate.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/Kiliani/plates-viewer.html">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/sf-v4-65deee3dcf7d0fafdd3a.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Kiliani · Augsburg Plates · Spectral Folio schematic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kiliani · Augsburg Plates">
+<meta name="twitter:description" content="Deep-zoom IIIF viewer for the archive's seven armorial witnesses, portrait plates held by the Herzog August Bibliothek Wolfenbüttel and the Rijksmuseum, opened on unmodified original-resolution scans with catalogue, rights and SHA-256 for each plate.">
+<meta name="twitter:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/sf-v4-65deee3dcf7d0fafdd3a.png">
+<meta name="twitter:image:alt" content="Kiliani · Augsburg Plates · Spectral Folio schematic">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://nicholaskouns-create.github.io/Kiliani/plates-viewer.html#content","name":"Kiliani · Augsburg Plates","description":"Deep-zoom IIIF viewer for the archive's seven armorial witnesses, portrait plates held by the Herzog August Bibliothek Wolfenbüttel and the Rijksmuseum, opened on unmodified original-resolution scans with catalogue, rights and SHA-256 for each plate.","url":"https://nicholaskouns-create.github.io/Kiliani/plates-viewer.html","inLanguage":"en","image":{"@type":"ImageObject","url":"https://nicholaskouns-create.github.io/Kiliani/assets/og/sf-v4-65deee3dcf7d0fafdd3a.png","width":1200,"height":630,"caption":"Kiliani · Augsburg Plates · Spectral Folio schematic"},"keywords":["IIIF","Mirador","deep zoom","Kilian","Augsburg","armorial witnesses","portrait prints","Heckenauer","Herzog August Bibliothek","Rijksmuseum"],"author":{"@type":"Person","name":"Nicholas Shane Kouns"},"isPartOf":{"@type":"WebSite","@id":"https://nicholaskouns-create.github.io/Kiliani/#website","name":"Kiliani","url":"https://nicholaskouns-create.github.io/Kiliani/"},"mainEntityOfPage":"https://nicholaskouns-create.github.io/Kiliani/plates-viewer.html"}</script>
+</head><body>
+<div class="sf-imprint"><span>Nicholas Kouns</span><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-folio/">App Collection ↗</a></div>
 
-  <script src="https://unpkg.com/mirador@4/dist/mirador.min.js"></script>
-  <script>
-    Mirador.viewer({
-      id: "kiliani-mirador",
-      windows: [{
-        manifestId: "exports/manifest.json",
-        panels: { search: true }
-      }],
-      window: {
-        panels: { search: true }
+<div class="wrap plates">
+<nav class="site">
+  <a class="brand" href="./">Kiliani</a>
+  <a href="./">Overview</a>
+  <a href="collation.html">Apparatus</a>
+  <a href="witnesses.html">Witnesses</a>
+  <a href="vatican.html">Vatican manuscripts</a>
+  <a href="verification.html">Verification</a>
+  <a href="family.html">Family</a>
+  <a href="family.html#armorial-witnesses">Armorial witnesses</a>
+  <a href="engravers.html">Engravers · monograph</a>
+  <a href="plates-viewer.html" aria-current="page">Plates</a>
+  <a href="https://github.com/nicholaskouns-create/Kiliani">Repository</a>
+</nav>
+
+<header>
+  <p class="lbl">IIIF viewer · Spectral Folio</p>
+  <h1>Kiliani · Augsburg Plates</h1>
+  <p>The seven armorial witnesses from <a href="family.html#armorial-witnesses">Iron and Gold</a>,
+     opened for deep zoom. Each plate is the original-resolution IIIF JPEG downloaded from its
+     institution, unmodified, and checked against its SHA-256 in the
+     <a href="assets/family/armorial/manifest.json">image inventory</a> when this viewer's
+     manifest was built.</p>
+  <p class="muted">Pinch or scroll to zoom. The information panel gives each plate's catalogue
+     record, rights and checksum. Three impressions of W05 are not three genealogical events.</p>
+</header>
+
+<section aria-label="Plates viewer">
+  <div id="kiliani-mirador"><p class="msg">Loading the viewer…</p></div>
+  <noscript><p class="muted">The viewer needs JavaScript. The same plates are in the
+     <a href="family.html#armorial-witnesses">family gallery</a>, and the
+     <a href="exports/manifest.json">IIIF manifest</a> opens in any IIIF viewer.</p></noscript>
+</section>
+
+<footer>
+  <p>Images: Herzog August Bibliothek Wolfenbüttel,
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; Rijksmuseum,
+     <a href="https://creativecommons.org/publicdomain/mark/1.0/">public domain</a>.
+     The thumbnails are 240-pixel derivatives for navigation; every plate opens on the
+     unmodified original.</p>
+  <p><a href="exports/manifest.json">IIIF manifest</a> (Presentation 3.0) ·
+     <a href="assets/family/armorial/manifest.json">Image inventory and SHA-256 hashes</a> ·
+     <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/family/sources/armorial-witnesses-2026-12-18.md">Annotated source dossier</a> ·
+     Viewer: <a href="https://projectmirador.org">Mirador</a> 4.3.0</p>
+</footer>
+</div>
+
+<script src="https://unpkg.com/mirador@4.3.0/dist/mirador.min.js"></script>
+<script>
+(function () {
+  var el = document.getElementById("kiliani-mirador");
+  if (!window.Mirador || typeof window.Mirador.viewer !== "function") {
+    el.innerHTML = '<p class="msg">The viewer library (Mirador, served by unpkg.com) did not load. ' +
+      'The same seven plates are in the <a href="family.html#armorial-witnesses">family gallery</a>, ' +
+      'and the <a href="exports/manifest.json">IIIF manifest</a> opens in any IIIF viewer.</p>';
+    return;
+  }
+  var wide = window.matchMedia("(min-width: 900px)").matches;
+  Mirador.viewer({
+    id: "kiliani-mirador",
+    language: "en",
+    windows: [{ manifestId: "exports/manifest.json" }],
+    window: {
+      allowClose: false,
+      allowMaximize: false,
+      allowFullscreen: true,
+      sideBarOpen: wide,
+      sideBarPanel: "info",
+      defaultSidebarPanelWidth: 300,
+      panels: { search: true }
+    },
+    thumbnailNavigation: { defaultPosition: "far-bottom" },
+    workspaceControlPanel: { enabled: false },
+    osdConfig: { maxZoomPixelRatio: 3 },
+    theme: {
+      palette: {
+        primary: { main: "#103b3c" },
+        secondary: { main: "#10645c" },
+        shades: { dark: "#eaede5", main: "#fdfcf7", light: "#f6f4ed" },
+        background: { default: "#f6f4ed", paper: "#fdfcf7" },
+        text: { primary: "#152727", secondary: "#445858" },
+        notification: { main: "#ffad68", contrastText: "#ffad68" }
       },
-      theme: {
-        palette: {
-          primary: { main: "#103b3c" },
-          background: { default: "#f6f4ed" }
-        }
-      }
-    });
-  </script>
-</body>
-</html>
+      typography: { fontFamily: 'system-ui, -apple-system, "Segoe UI", sans-serif' }
+    }
+  });
+})();
+</script>
+</body></html>
