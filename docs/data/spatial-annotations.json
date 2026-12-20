@@ -1,0 +1,1776 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a1; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.1; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.2; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,424,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a2",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a2; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.3; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.4; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,514,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a3",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a3; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.5; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,609,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a4",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a4; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.6; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.7; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,692,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a5",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a5; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.8; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.9; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,769,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a6",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a6; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.10; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,852,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a7",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a7; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,930,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a8",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a8; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1009,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a9",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a9; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1099,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a10",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a10; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1182,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a11",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a11; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1272,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a12",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a12; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1358,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a13",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a13; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1437,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a14",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a14; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1514,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a15",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a15; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1601,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a16",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a16; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1685,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a17",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a17; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1768,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a18",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a18; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1849,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a19",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a19; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,1936,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a20",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a20; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2020,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a21",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a21; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2105,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a22",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a22; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2183,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a23",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a23; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2267,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a24",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a24; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2353,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a25",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a25; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2438,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a26",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a26; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2517,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a27",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a27; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2598,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375a28",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375a28; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:534,2672,795,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b1; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.11; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.12; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,442,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b2",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b2; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.13; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 3.14; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.1; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,528,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b3",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b3; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.2; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.3; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,609,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b4",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b4; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.4; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.5; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,695,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b5",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b5; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.6; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.7; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,778,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b6",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b6; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.8; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.9; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,854,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b7",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b7; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.10; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.11; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,933,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b8",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b8; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.12; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 4.13; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 5.1; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1011,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b9",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b9; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 5.2; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 5.3; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1099,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b10",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b10; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 5.4; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 5.5; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1186,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b11",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b11; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 5.6; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1273,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b12",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b12; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 5.7; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 6.1; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1365,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b13",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b13; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 6.2; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 6.3; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1439,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b14",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b14; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 6.4; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 6.5; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1516,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b15",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b15; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 6.6; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 7.1; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1602,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b16",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b16; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 7.2; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 7.3; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1690,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b17",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b17; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 7.4; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1777,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b18",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b18; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 7.5; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 8.1; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1851,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b19",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b19; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 8.2; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 8.3; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,1937,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b20",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b20; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 8.4; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2026,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b21",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b21; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 8.5; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 9.1; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2101,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b22",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b22; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 9.2; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 9.3; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2183,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b23",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b23; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 9.4; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2265,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b24",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b24; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 9.5; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 10.1; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2353,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b25",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b25; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 10.2; not a verified witness-specific alignment."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 10.3; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2429,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b26",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b26; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 10.4; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2512,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b27",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b27; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 10.5; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1360,2480,860,280"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#V375b28",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region V375b28; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Existing proposed cross-reference to Emmerich lemma 10.6; not a verified witness-specific alignment."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:1390,2668,835,101"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#Pico1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region Pico1; Vat.ebr.191_0031.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0031.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:835,467,680,158"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#Pico2",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region Pico2; Vat.ebr.191_0032.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0032.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:24,303,131,129"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#Pico3",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region Pico3; Vat.ebr.191_0033.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0033.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:806,279,665,294"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#Pico4",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region Pico4; Vat.ebr.191_0036.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0036.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:835,130,640,160"
+        }
+      }
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/data/spatial-annotations.json#Pico5",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Recorded TEI region Pico5; Vat.ebr.191_0037.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digi.vatlib.it/iiifimage/MSS_Vat.ebr.191/Vat.ebr.191_0037.jp2/full/full/0/default.jpg",
+          "type": "Image"
+        },
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=pixel:160,718,610,133"
+        }
+      }
+    }
+  ]
+}
