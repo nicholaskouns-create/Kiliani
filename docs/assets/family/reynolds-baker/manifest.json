@@ -1,0 +1,1815 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "The John Wesley Reynolds and Francena — Baker Reynolds Family History"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Family-supplied photographic facsimile, partial digitization: 52 available pages including page 33A; numbered extent 129. Original image bytes retained."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Compiler"
+        ]
+      },
+      "value": {
+        "en": [
+          "Paul Welch Watts"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "en": [
+          "Anna Rose Killion Kouns family collection"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Extent"
+        ]
+      },
+      "value": {
+        "en": [
+          "129 numbered pages reported, plus page 33A; 52 reproduced in this release."
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "en": [
+        "Compiled by Paul Welch Watts; family collection of Anna Rose Killion Kouns; digitized by Nicholas Shane Kouns."
+      ]
+    }
+  },
+  "behavior": [
+    "paged"
+  ],
+  "viewingDirection": "left-to-right",
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/family.html#reynolds-baker-facsimile",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Family history and source context"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/inventory.json",
+      "type": "Dataset",
+      "label": {
+        "en": [
+          "Image integrity inventory"
+        ]
+      },
+      "format": "application/json"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p001",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 1"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p001",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p001",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p001.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p002",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 2"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p002",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p002",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p002.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p003",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 3"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p003",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p003",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p003.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p003"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p004",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 4"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p004",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p004",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p004.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p004"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p005",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 5"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p005",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p005",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p005.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p005"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p006",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 6"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p006",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p006",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p006.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p007",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 7"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p007",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p007",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p007.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p007"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p008",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 8"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p008",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p008",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p008.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p008"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p009",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 9"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Capture note"
+            ]
+          },
+          "value": {
+            "en": [
+              "Page number not visible; assigned from sequence."
+            ]
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p009",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p009",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p009.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p009"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p010",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 10"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p010",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p010",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p010.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p010"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p011",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 11"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p011",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p011",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p011.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p012",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 12"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p012",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p012",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p012.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p012"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p013",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 13"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p013",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p013",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p013.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p013"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p014",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 14"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p014",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p014",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p014.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p014"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p015",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 15"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p015",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p015",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p015.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p015"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p016",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 16"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p016",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p016",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p016.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p016"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p017",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 17"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p017",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p017",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p017.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p017"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p018",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 18"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p018",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p018",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p018.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p018"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p019",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 19"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p019",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p019",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p019.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p020",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 20"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p020",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p020",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p020.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p020"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p022",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 22"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p022",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p022",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p022.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p024",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 24"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p024",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p024",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p024.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p024"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p025",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 25"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p025",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p025",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p025.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p026",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 26"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p026",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p026",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p026.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p027",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 27"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p027",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p027",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p027.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p028",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 28"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p028",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p028",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p028.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p028"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p029",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 29"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p029",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p029",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p029.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p029"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p030",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 30"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p030",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p030",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p030.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p030"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p031",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 31"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p031",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p031",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p031.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p031"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p032",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 32"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p032",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p032",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p032.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p032"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 33"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p033",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p033",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p033.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033a",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 33A"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p033a",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p033a",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p033a.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p033a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p034",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 34"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p034",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p034",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p034.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p034"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p035",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 35"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p035",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p035",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p035.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p035"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p036",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 36"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p036",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p036",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p036.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p036"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p037",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 37"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p037",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p037",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p037.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p037"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p038",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 38"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p038",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p038",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p038.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p038"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p039",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 39"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p039",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p039",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p039.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p039"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p040",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 40"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p040",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p040",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p040.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p040"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p041",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 41"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p041",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p041",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p041.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p041"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p042",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 42"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p042",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p042",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p042.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p042"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p043",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 43"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p043",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p043",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p043.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p043"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p044",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 44"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p044",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p044",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p044.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p044"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p045",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 45"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Capture note"
+            ]
+          },
+          "value": {
+            "en": [
+              "Left margin cropped in supplied photograph."
+            ]
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p045",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p045",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p045.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p045"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p046",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 46"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p046",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p046",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p046.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p046"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p047",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 47 (sequence assignment)"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Capture note"
+            ]
+          },
+          "value": {
+            "en": [
+              "Page number clipped; assigned from sequence."
+            ]
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p047",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p047",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p047.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p047"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p120",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 120"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p120",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p120",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p120.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p120"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p121",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 121"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p121",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p121",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p121.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p121"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p122",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 122"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p122",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p122",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p122.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p122"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p123",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 123"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p123",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p123",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p123.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p123"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p124",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 124 (Burials; sequence assignment)"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Capture note"
+            ]
+          },
+          "value": {
+            "en": [
+              "Burial register; page number not visible, assigned from sequence."
+            ]
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p124",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p124",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p124.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p124"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p129",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Page 129"
+        ]
+      },
+      "width": 1152,
+      "height": 1536,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#page-p129",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#painting-p129",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p129.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1152,
+                "height": 1536
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p129"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

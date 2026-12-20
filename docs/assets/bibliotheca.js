@@ -19,6 +19,7 @@
     const clean=typeof service==="string"?service.replace(/\/$/,""):"";
     return {id:c["@id"]||c.id,label:flatten(c.label),service_url:url(clean),image_url:url(image),preview_url:clean?url(clean+"/full/900,/0/default.jpg"):url(image)};
   }
+  function isLocalImage(c){try{return !!c?.image_url && new URL(c.image_url, location.href).origin===location.origin}catch{return false}}
   function drawPage(){
     const c=canvases[page]; if(!c)return;
     q("#bib-page-label").textContent=(c.label||"Canvas "+(page+1))+" · "+(page+1)+" / "+canvases.length;
@@ -29,11 +30,11 @@
     if(zoom){zoom.destroy();zoom=null}
     const frame=q("#bib-image");frame.replaceChildren();
     const src=safeImage(c);if(src){const img=create("img");img.alt=selected.shelfmark+" · "+(c.label||"canvas");img.src=src;img.loading="lazy";img.referrerPolicy="no-referrer";img.addEventListener("error",()=>{frame.replaceChildren(create("p","The source preview could not load. Open the holding institution or IIIF manifest above."))});frame.append(img)}
-    q("#bib-zoom").disabled=!c.service_url;
+    q("#bib-zoom").disabled=!(c.service_url||isLocalImage(c));
   }
   function openRecord(r){
     selected=r;const version=++request;q("#bib-viewer").hidden=false;q("#bib-view-title").textContent=r.shelfmark+" · "+r.title;
-    q("#bib-view-rights").textContent=r.institution+" · "+r.rights_note+" · Images served by the holding institution.";
+    q("#bib-view-rights").textContent=r.institution+" · "+r.rights_note+(r.identifier==="KRF-001"?" · Original family photographs served by Kiliani.":" · Images served by the holding institution.");
     q("#bib-view-links").replaceChildren(link("Holding institution",r.source_url||r.manifest_url),link("IIIF manifest",r.manifest_url),link("Mirador workspace",new URL("plates-viewer.html?bibliotheca="+encodeURIComponent(r.identifier),new URL(base,location.href)).href));
     const preview=r.preview;canvases=preview?[preview]:[];page=0;
     if(canvases.length) drawPage();else q("#bib-image").replaceChildren(create("p","Loading manifest…"));
@@ -68,9 +69,9 @@
   }
   q("#bib-prev").onclick=()=>{if(page>0){page--;drawPage()}};q("#bib-next").onclick=()=>{if(page<canvases.length-1){page++;drawPage()}};
   q("#bib-page").onchange=e=>{let n=Number(e.target.value);if(Number.isInteger(n)&&n>0&&n<=canvases.length){page=n-1;drawPage()}else e.target.value=page+1};
-  q("#bib-zoom").onclick=async()=>{const c=canvases[page],btn=q("#bib-zoom"),version=request, p=page;if(!c?.service_url)return;btn.disabled=true;
+  q("#bib-zoom").onclick=async()=>{const c=canvases[page],btn=q("#bib-zoom"),version=request, p=page;if(!(c?.service_url||isLocalImage(c)))return;btn.disabled=true;
     try{if(!window.OpenSeadragon){zoomLoad=zoomLoad||new Promise((ok,fail)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js";s.onload=ok;s.onerror=fail;document.head.append(s)});await zoomLoad}
-      if(request!==version||p!==page)return;const frame=q("#bib-image");frame.replaceChildren();const host=create("div",undefined,"bib-osd");frame.append(host);zoom=OpenSeadragon({element:host,tileSources:c.service_url.replace(/\/$/,"")+"/info.json",prefixUrl:"https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",showNavigator:true,showRotationControl:true});zoom.addHandler("open-failed",()=>{drawPage();loadStatus.textContent="Deep zoom unavailable; source preview restored."})}
+      if(request!==version||p!==page)return;const frame=q("#bib-image");frame.replaceChildren();const host=create("div",undefined,"bib-osd");frame.append(host);zoom=OpenSeadragon({element:host,tileSources:c.service_url?c.service_url.replace(/\/$/,"")+"/info.json":{type:"image",url:c.image_url},prefixUrl:"https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",showNavigator:true,showRotationControl:true});zoom.addHandler("open-failed",()=>{drawPage();loadStatus.textContent="Deep zoom unavailable; source preview restored."})}
     catch{drawPage();loadStatus.textContent="Deep zoom library unavailable; source preview remains."}finally{if(request===version&&p===page)btn.disabled=false}};
   q("#bib-close").onclick=()=>{++request;if(zoom){zoom.destroy();zoom=null}q("#bib-viewer").hidden=true;q("#bib-image").replaceChildren();form.focus()};
   start();

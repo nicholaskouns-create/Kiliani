@@ -1,6 +1,6 @@
 {
   "schema": "bibliotheca.kiliani.catalogue.v1",
-  "date": "2026-12-20T16:02:31.193168+00:00",
+  "date": "2026-12-20",
   "records": [
     {
       "identifier": "BSB-bsb00033096",
@@ -219,18 +219,58 @@
         "service_url": "https://www.e-codices.ch/iip/csg/csg-0566/csg-0566_002.jp2",
         "preview_url": "https://www.e-codices.ch/iip/csg/csg-0566/csg-0566_002.jp2/full/900,/0/default.jpg"
       }
+    },
+    {
+      "identifier": "KRF-001",
+      "institution": "Kouns–Killion Family Archive",
+      "shelfmark": "KRF-001",
+      "title": "The John Wesley Reynolds and Francena — Baker Reynolds Family History",
+      "manifest_url": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json",
+      "canvas_count": 52,
+      "manifest_bytes": 63207,
+      "manifest_sha256": "3eca8438cf7b0e44bd466cace1bc48c9496f9c8e4d23bb615a134a1c99236dcf",
+      "rights": null,
+      "rights_note": "Family-supplied public reading facsimile; reuse rights not specified",
+      "acquired": true,
+      "drive_readback_verified": false,
+      "language": "English",
+      "century": "20th century (family typescript)",
+      "source_url": "https://nicholaskouns-create.github.io/Kiliani/family.html#reynolds-baker-facsimile",
+      "topics": [
+        "Reynolds",
+        "Baker",
+        "Hill",
+        "Killion",
+        "Kouns",
+        "Kentucky",
+        "family history",
+        "genealogy",
+        "reunions",
+        "burials"
+      ],
+      "initial_canvas": 0,
+      "preview": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/manifest.json#canvas-p001",
+        "label": "Page 1",
+        "image_url": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p001.jpg",
+        "preview_url": "https://nicholaskouns-create.github.io/Kiliani/assets/family/reynolds-baker/images/p001.jpg",
+        "service_url": null
+      },
+      "package_ids": []
     }
   ],
   "counts": {
-    "manifests": 7,
-    "canvases": 2522,
-    "downloaded_jpegs": 38
+    "manifests": 8,
+    "canvases": 2574,
+    "downloaded_jpegs": 38,
+    "local_family_jpegs": 52
   },
   "notes": [
     "Canvas counts are catalogue references, not downloaded images.",
     "Public package: 28 reusable German images. Source-streamed institutional IIIF images are not locally mirrored.",
     "Ten Vatican study images remain private and have no public Drive links.",
-    "No private Drive IDs or links exposed."
+    "No private Drive IDs or links exposed.",
+    "KRF-001: 52 original family-supplied JPEGs stored in GitHub Pages; separate from institutional download packages. Partial facsimile, numbered gaps preserved."
   ],
   "pending": [
     "Continue BSB Clm 4585 coverage and exact folio alignment for ff.115r–119v",
