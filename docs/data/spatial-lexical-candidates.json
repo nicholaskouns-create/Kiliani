@@ -1,0 +1,1563 @@
+{
+  "note": "Exploratory lexical overlap only, not sequence alignment or verified correspondence. Vatican Passio maior and printed Passio minor are distinct works. Non-Latin commentary excluded. Scores are fraction of variant tokens matched exactly after normalization, minimum token length four.",
+  "sources": [
+    "e52f38f271a28df9a9dd6ffd3aceb0362680fd90",
+    "c244a3abf78aeceda45335ff6d9b4f61601aee1a",
+    "b1d10a8ebe162925950f12b0983bac5f3f25bf66"
+  ],
+  "regions": [
+    {
+      "id": "V375a1",
+      "diplomatic": "minis · apertis oculis nichil uidit · Intelligens",
+      "expanded": "[lu]minis, apertis oculis nichil vidit. Intelligens",
+      "normalized": [
+        "lu",
+        "minis",
+        "apertis",
+        "oculis",
+        "nichil",
+        "uidit",
+        "intelligens"
+      ],
+      "existing": [
+        "3.1",
+        "3.2"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375a2",
+      "diplomatic": "tamen qd̄ sibi somnium prętulerit uaticiniū",
+      "expanded": "tamen quod sibi somnium praetulerit vaticinium",
+      "normalized": [
+        "tamen",
+        "quod",
+        "sibi",
+        "somnium",
+        "praetulerit",
+        "uaticinium"
+      ],
+      "existing": [
+        "3.3",
+        "3.4"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-4-33-83",
+          "reading": "ultra quod",
+          "lemma": "4.33",
+          "score": 0.5,
+          "matches": [
+            "quod"
+          ]
+        },
+        {
+          "id": "PMK-7-34-250",
+          "reading": "quod quando",
+          "lemma": "7.34",
+          "score": 0.5,
+          "matches": [
+            "quod"
+          ]
+        },
+        {
+          "id": "PMK-4-24-74",
+          "reading": "plebs sibi subiecta",
+          "lemma": "4.24",
+          "score": 0.3333333333333333,
+          "matches": [
+            "sibi"
+          ]
+        },
+        {
+          "id": "PMK-5-29-135",
+          "reading": "corporaliter non tamen",
+          "lemma": "5.29",
+          "score": 0.3333333333333333,
+          "matches": [
+            "tamen"
+          ]
+        },
+        {
+          "id": "PMK-5-15-118",
+          "reading": "„et ad quod venerat\" deest",
+          "lemma": "5.15",
+          "score": 0.2,
+          "matches": [
+            "quod"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a3",
+      "diplomatic": "cęcitatis · ac temeritate suā ad mentis oculos",
+      "expanded": "caecitatis, ac temeritatem suam ad mentis oculos",
+      "normalized": [
+        "caecitatis",
+        "ac",
+        "temeritatem",
+        "suam",
+        "ad",
+        "mentis",
+        "oculos"
+      ],
+      "existing": [
+        "3.5"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-3-14-30",
+          "reading": "mentis ac cordis",
+          "lemma": "3.14",
+          "score": 0.3333333333333333,
+          "matches": [
+            "mentis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a4",
+      "diplomatic": "reuocans · puerorū pręconi[o?] pręsagiū intel",
+      "expanded": "revocans, puerorum praeconia [?] praesagium intel-",
+      "normalized": [
+        "reuocans",
+        "puerorum",
+        "praeconia",
+        "praesagium",
+        "intel"
+      ],
+      "existing": [
+        "3.6",
+        "3.7"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375a5",
+      "diplomatic": "lexit diuinę operationis · Tunc flens ⁊ ęiulans",
+      "expanded": "lexit divinae operationis. Tunc flens et eiulans",
+      "normalized": [
+        "lexit",
+        "diuinae",
+        "operationis",
+        "tunc",
+        "flens",
+        "et",
+        "eiulans"
+      ],
+      "existing": [
+        "3.8",
+        "3.9"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375a6",
+      "diplomatic": "cœpit dolere non tamtū cęcitatem corporis",
+      "expanded": "coepit dolere non tantum caecitatem corporis",
+      "normalized": [
+        "coepit",
+        "dolere",
+        "non",
+        "tantum",
+        "caecitatem",
+        "corporis"
+      ],
+      "existing": [
+        "3.10"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-5-29-134",
+          "reading": "tantum",
+          "lemma": "5.29",
+          "score": 1,
+          "matches": [
+            "tantum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a7",
+      "diplomatic": "quā pręsumptionē mentis · Hinc ab insulis [?]",
+      "expanded": "quam praesumptionem mentis. Hinc ab in[sulis?]",
+      "normalized": [
+        "quam",
+        "praesumptionem",
+        "mentis",
+        "hinc",
+        "ab",
+        "in",
+        "sulis"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-3-14-30",
+          "reading": "mentis ac cordis",
+          "lemma": "3.14",
+          "score": 0.3333333333333333,
+          "matches": [
+            "mentis"
+          ]
+        },
+        {
+          "id": "PMK-6-30-197",
+          "reading": "deest „amorem quam .. amorem et\"",
+          "lemma": "6.30",
+          "score": 0.2,
+          "matches": [
+            "quam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a8",
+      "diplomatic": "loci illius in quo morabatur ⌜sci⌝scitari cœpit ·",
+      "expanded": "loci illius in quo morabatur sciscitari coepit",
+      "normalized": [
+        "loci",
+        "illius",
+        "in",
+        "quo",
+        "morabatur",
+        "sciscitari",
+        "coepit"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-6-10-164",
+          "reading": "potestate illius",
+          "lemma": "6.10",
+          "score": 0.5,
+          "matches": [
+            "illius"
+          ]
+        },
+        {
+          "id": "PMK-9-36-344",
+          "reading": "progeniem illius",
+          "lemma": "9.36",
+          "score": 0.5,
+          "matches": [
+            "illius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a9",
+      "diplomatic": "quis fuerit kilianus · cuius laudis ⁊iam pu",
+      "expanded": "quis fuerit Kilianus, cuius laudis [laudes?] etiam pu-",
+      "normalized": [
+        "quis",
+        "fuerit",
+        "kilianus",
+        "cuius",
+        "laudis",
+        "laudes",
+        "etiam",
+        "pu"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-3-5-11",
+          "reading": "Kilianus",
+          "lemma": "3.5",
+          "score": 1,
+          "matches": [
+            "kilianus"
+          ]
+        },
+        {
+          "id": "PMK-5-10-113",
+          "reading": "„praedictus Dei pontifex Kilianus\" deest",
+          "lemma": "5.10",
+          "score": 0.2,
+          "matches": [
+            "kilianus"
+          ]
+        },
+        {
+          "id": "PMK-6-6-159",
+          "reading": "„devotus Domini pontifex Kilianus\" deest",
+          "lemma": "6.6",
+          "score": 0.2,
+          "matches": [
+            "kilianus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a10",
+      "diplomatic": "erilis lingua fatebatur · Interea affuit qui",
+      "expanded": "erilis lingua fatebatur. Interea affuit qui-",
+      "normalized": [
+        "erilis",
+        "lingua",
+        "fatebatur",
+        "interea",
+        "affuit",
+        "qui"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a11",
+      "diplomatic": "dam rusticus qui quamuis dignitatē histo",
+      "expanded": "dam rusticus qui quamvis dignitatem histo-",
+      "normalized": [
+        "dam",
+        "rusticus",
+        "qui",
+        "quamuis",
+        "dignitatem",
+        "histo"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a12",
+      "diplomatic": "rię p̄sequi non possęt · materiam tamen",
+      "expanded": "riae persequi non posset, materiam tamen",
+      "normalized": [
+        "riae",
+        "persequi",
+        "non",
+        "posset",
+        "materiam",
+        "tamen"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-5-24-128",
+          "reading": "posset",
+          "lemma": "5.24",
+          "score": 1,
+          "matches": [
+            "posset"
+          ]
+        },
+        {
+          "id": "PMK-5-29-135",
+          "reading": "corporaliter non tamen",
+          "lemma": "5.29",
+          "score": 0.3333333333333333,
+          "matches": [
+            "tamen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a13",
+      "diplomatic": "facti · uerbis quibus ualuit patefecit · di",
+      "expanded": "facti verbis quibus valuit patefecit, di-",
+      "normalized": [
+        "facti",
+        "uerbis",
+        "quibus",
+        "ualuit",
+        "patefecit",
+        "di"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a14",
+      "diplomatic": "cens kilianū ex longinquis partib· adue",
+      "expanded": "cens Kilianum ex longinquis partibus adve-",
+      "normalized": [
+        "cens",
+        "kilianum",
+        "ex",
+        "longinquis",
+        "partibus",
+        "adue"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a15",
+      "diplomatic": "nisse · fidemq; xp̄ianę religionis habitatorib;",
+      "expanded": "nisse, fidemque christianae religionis habitatoribus",
+      "normalized": [
+        "nisse",
+        "fidemque",
+        "christianae",
+        "religionis",
+        "habitatoribus"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a16",
+      "diplomatic": "ipsius p̄uintię ostendisse · muliebriq; fraude",
+      "expanded": "ipsius provinciae ostendisse, muliebrique fraude",
+      "normalized": [
+        "ipsius",
+        "prouinciae",
+        "ostendisse",
+        "muliebrique",
+        "fraude"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a17",
+      "diplomatic": "exstinctum · ignorantia simul uulgi tem",
+      "expanded": "exstinctum, ignorantia simul vulgi tem-",
+      "normalized": [
+        "exstinctum",
+        "ignorantia",
+        "simul",
+        "uulgi",
+        "tem"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-7-29-245",
+          "reading": "alia simul",
+          "lemma": "7.29",
+          "score": 0.5,
+          "matches": [
+            "simul"
+          ]
+        },
+        {
+          "id": "PMK-8-19-283",
+          "reading": "simul cum illo",
+          "lemma": "8.19",
+          "score": 0.3333333333333333,
+          "matches": [
+            "simul"
+          ]
+        },
+        {
+          "id": "PMK-8-29b-294",
+          "reading": "„qui simul\" deest",
+          "lemma": "8.29b",
+          "score": 0.3333333333333333,
+          "matches": [
+            "simul"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a18",
+      "diplomatic": "porisq; interstitio · aliquantulū obliuioni",
+      "expanded": "porisque interstitio aliquantulum oblivioni",
+      "normalized": [
+        "porisque",
+        "interstitio",
+        "aliquantulum",
+        "obliuioni"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a19",
+      "diplomatic": "interlitum · Quod cum uenerabilis prbter",
+      "expanded": "interlitum. Quod cum venerabilis presbyter",
+      "normalized": [
+        "interlitum",
+        "quod",
+        "cum",
+        "uenerabilis",
+        "presbyter"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-4-33-83",
+          "reading": "ultra quod",
+          "lemma": "4.33",
+          "score": 0.5,
+          "matches": [
+            "quod"
+          ]
+        },
+        {
+          "id": "PMK-7-34-250",
+          "reading": "quod quando",
+          "lemma": "7.34",
+          "score": 0.5,
+          "matches": [
+            "quod"
+          ]
+        },
+        {
+          "id": "PMK-5-15-118",
+          "reading": "„et ad quod venerat\" deest",
+          "lemma": "5.15",
+          "score": 0.2,
+          "matches": [
+            "quod"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a20",
+      "diplomatic": "audisset · inquisita martyrum sepultura ·",
+      "expanded": "audisset, inquisita martyrum sepultura,",
+      "normalized": [
+        "audisset",
+        "inquisita",
+        "martyrum",
+        "sepultura"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a21",
+      "diplomatic": "se illuc deducendum poposcit · ibiq; oratio",
+      "expanded": "se illuc deducendum poposcit, ibique oratio-",
+      "normalized": [
+        "se",
+        "illuc",
+        "deducendum",
+        "poposcit",
+        "ibique",
+        "oratio"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-5-6-103",
+          "reading": "illuc",
+          "lemma": "5.6",
+          "score": 1,
+          "matches": [
+            "illuc"
+          ]
+        },
+        {
+          "id": "PMK-8-14-273",
+          "reading": "et illuc",
+          "lemma": "8.14",
+          "score": 0.5,
+          "matches": [
+            "illuc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a22",
+      "diplomatic": "nib; atq; uigiliis instanter poscebat · ut in",
+      "expanded": "nibus atque vigiliis instanter poscebat ut in-",
+      "normalized": [
+        "nibus",
+        "atque",
+        "uigiliis",
+        "instanter",
+        "poscebat",
+        "ut",
+        "in"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-5-11-114",
+          "reading": "atque",
+          "lemma": "5.11",
+          "score": 1,
+          "matches": [
+            "atque"
+          ]
+        },
+        {
+          "id": "PMK-5-20-124",
+          "reading": "atque",
+          "lemma": "5.20",
+          "score": 1,
+          "matches": [
+            "atque"
+          ]
+        },
+        {
+          "id": "PMK-4-1-35",
+          "reading": "colonato atque",
+          "lemma": "4.1",
+          "score": 0.5,
+          "matches": [
+            "atque"
+          ]
+        },
+        {
+          "id": "PMK-4-1-36",
+          "reading": "colomanno atque",
+          "lemma": "4.1",
+          "score": 0.5,
+          "matches": [
+            "atque"
+          ]
+        },
+        {
+          "id": "PMK-4-3-41",
+          "reading": "atque arnuuale",
+          "lemma": "4.3",
+          "score": 0.5,
+          "matches": [
+            "atque"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a23",
+      "diplomatic": "tercessione uenerabilis martyris sociorūq;",
+      "expanded": "tercessione venerabilis martyris sociorumque",
+      "normalized": [
+        "tercessione",
+        "uenerabilis",
+        "martyris",
+        "sociorumque"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a24",
+      "diplomatic": "eius sibi dñs amissū redderet lumen · dā",
+      "expanded": "eius sibi Dominus amissum redderet lumen, dam-",
+      "normalized": [
+        "eius",
+        "sibi",
+        "dominus",
+        "amissum",
+        "redderet",
+        "lumen",
+        "dam"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-9-33-341",
+          "reading": "eius filium",
+          "lemma": "9.33",
+          "score": 0.5,
+          "matches": [
+            "eius"
+          ]
+        },
+        {
+          "id": "PMK-4-24-74",
+          "reading": "plebs sibi subiecta",
+          "lemma": "4.24",
+          "score": 0.3333333333333333,
+          "matches": [
+            "sibi"
+          ]
+        },
+        {
+          "id": "PMK-9-37-345",
+          "reading": "unus quidem de stirpe eius",
+          "lemma": "9.37",
+          "score": 0.2,
+          "matches": [
+            "eius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a25",
+      "diplomatic": "pnans in se ignorantiam discretionis · teme",
+      "expanded": "nans in se ignorantiam discretionis, teme-",
+      "normalized": [
+        "nans",
+        "in",
+        "se",
+        "ignorantiam",
+        "discretionis",
+        "teme"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a26",
+      "diplomatic": "ritatemq; sermonis · Tandem beneficiis",
+      "expanded": "ritatemque sermonis. Tandem beneficiis",
+      "normalized": [
+        "ritatemque",
+        "sermonis",
+        "tandem",
+        "beneficiis"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375a27",
+      "diplomatic": "scōrum recepto lumine non cessabat pub",
+      "expanded": "sanctorum recepto lumine non cessabat pub-",
+      "normalized": [
+        "sanctorum",
+        "recepto",
+        "lumine",
+        "non",
+        "cessabat",
+        "pub"
+      ],
+      "existing": [],
+      "candidates": [
+        {
+          "id": "PMK-3-9-20",
+          "reading": "cessabat",
+          "lemma": "3.9",
+          "score": 1,
+          "matches": [
+            "cessabat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375a28",
+      "diplomatic": "lice pandere quibus poterat facta in se",
+      "expanded": "lice pandere quibus poterat facta in se",
+      "normalized": [
+        "lice",
+        "pandere",
+        "quibus",
+        "poterat",
+        "facta",
+        "in",
+        "se"
+      ],
+      "existing": [],
+      "candidates": []
+    },
+    {
+      "id": "V375b1",
+      "diplomatic": "miracula diuinę operationis · Adeo ut uene",
+      "expanded": "miracula divinae operationis. Adeo ut vene-",
+      "normalized": [
+        "miracula",
+        "diuinae",
+        "operationis",
+        "adeo",
+        "ut",
+        "uene"
+      ],
+      "existing": [
+        "3.11",
+        "3.12"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b2",
+      "diplomatic": "rabilem archipręsulem bonifacium ·",
+      "expanded": "rabilem archipraesulem Bonifacium,",
+      "normalized": [
+        "rabilem",
+        "archipraesulem",
+        "bonifacium"
+      ],
+      "existing": [
+        "3.13",
+        "3.14",
+        "4.1"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b3",
+      "diplomatic": "qui tunc magontię p̄erat ęcclę adiens ·",
+      "expanded": "qui tunc Magontiae praeerat ecclesiae, adiens,",
+      "normalized": [
+        "qui",
+        "tunc",
+        "magontiae",
+        "praeerat",
+        "ecclesiae",
+        "adiens"
+      ],
+      "existing": [
+        "4.2",
+        "4.3"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b4",
+      "diplomatic": "quanta sibi fecerit d̄s meritis beati",
+      "expanded": "quanta sibi fecerit Deus meritis beati",
+      "normalized": [
+        "quanta",
+        "sibi",
+        "fecerit",
+        "deus",
+        "meritis",
+        "beati"
+      ],
+      "existing": [
+        "4.4",
+        "4.5"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-4-13-55",
+          "reading": "obtemperantes beati viri",
+          "lemma": "4.13",
+          "score": 0.3333333333333333,
+          "matches": [
+            "beati"
+          ]
+        },
+        {
+          "id": "PMK-4-24-74",
+          "reading": "plebs sibi subiecta",
+          "lemma": "4.24",
+          "score": 0.3333333333333333,
+          "matches": [
+            "sibi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b5",
+      "diplomatic": "martyris kiliani sociorumq; eius dili",
+      "expanded": "martyris Kiliani sociorumque eius dili-",
+      "normalized": [
+        "martyris",
+        "kiliani",
+        "sociorumque",
+        "eius",
+        "dili"
+      ],
+      "existing": [
+        "4.6",
+        "4.7"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-9-33-341",
+          "reading": "eius filium",
+          "lemma": "9.33",
+          "score": 0.5,
+          "matches": [
+            "eius"
+          ]
+        },
+        {
+          "id": "PMK-9-37-345",
+          "reading": "unus quidem de stirpe eius",
+          "lemma": "9.37",
+          "score": 0.2,
+          "matches": [
+            "eius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b6",
+      "diplomatic": "genti narratione p̄sequeretur · Erat",
+      "expanded": "genti narratione prosequeretur. Erat",
+      "normalized": [
+        "genti",
+        "narratione",
+        "prosequeretur",
+        "erat"
+      ],
+      "existing": [
+        "4.8",
+        "4.9"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-5-18-122",
+          "reading": "erat",
+          "lemma": "5.18",
+          "score": 1,
+          "matches": [
+            "erat"
+          ]
+        },
+        {
+          "id": "PMK-6-11-165",
+          "reading": "erat",
+          "lemma": "6.11",
+          "score": 1,
+          "matches": [
+            "erat"
+          ]
+        },
+        {
+          "id": "PMK-3-7-15",
+          "reading": "erat ut",
+          "lemma": "3.7",
+          "score": 0.5,
+          "matches": [
+            "erat"
+          ]
+        },
+        {
+          "id": "PMK-6-14-169",
+          "reading": "consuetudo erat",
+          "lemma": "6.14",
+          "score": 0.5,
+          "matches": [
+            "erat"
+          ]
+        },
+        {
+          "id": "PMK-8-20-284",
+          "reading": "„erat\" deest",
+          "lemma": "8.20",
+          "score": 0.5,
+          "matches": [
+            "erat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b7",
+      "diplomatic": "aut̄ idem atalongus fama ⁊ morib;",
+      "expanded": "autem idem Atalongus fama et moribus",
+      "normalized": [
+        "autem",
+        "idem",
+        "atalongus",
+        "fama",
+        "et",
+        "moribus"
+      ],
+      "existing": [
+        "4.10",
+        "4.11"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-5-6-104",
+          "reading": "Romam autem",
+          "lemma": "5.6",
+          "score": 0.5,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-5-30-136",
+          "reading": "adhaerebant autem",
+          "lemma": "5.30",
+          "score": 0.5,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-9-41-349",
+          "reading": "quodquod autem",
+          "lemma": "9.41",
+          "score": 0.5,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-4-29-79",
+          "reading": "vero l. autem",
+          "lemma": "4.29",
+          "score": 0.3333333333333333,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-9-11-313",
+          "reading": "„autem\" l. quoque",
+          "lemma": "9.11",
+          "score": 0.3333333333333333,
+          "matches": [
+            "autem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b8",
+      "diplomatic": "non ignobilis · ideoq; non solū scō uiro",
+      "expanded": "non ignobilis, ideoque non solum sancto viro",
+      "normalized": [
+        "non",
+        "ignobilis",
+        "ideoque",
+        "non",
+        "solum",
+        "sancto",
+        "uiro"
+      ],
+      "existing": [
+        "4.12",
+        "4.13",
+        "5.1"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b9",
+      "diplomatic": "bonifacio · uerū ⁊iam omnib· recta fateri",
+      "expanded": "Bonifacio, verum etiam omnibus recta fateri",
+      "normalized": [
+        "bonifacio",
+        "uerum",
+        "etiam",
+        "omnibus",
+        "recta",
+        "fateri"
+      ],
+      "existing": [
+        "5.2",
+        "5.3"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-9-31-338",
+          "reading": "ita in omnibus mmss., sui servi occiderunt",
+          "lemma": "9.31",
+          "score": 0.14285714285714285,
+          "matches": [
+            "omnibus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b10",
+      "diplomatic": "uidebatur · Ex eo tempore itaq; in",
+      "expanded": "videbatur. Ex eo tempore itaque in-",
+      "normalized": [
+        "uidebatur",
+        "ex",
+        "eo",
+        "tempore",
+        "itaque",
+        "in"
+      ],
+      "existing": [
+        "5.4",
+        "5.5"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b11",
+      "diplomatic": "uestigabat archipręsul uenerabilissimus",
+      "expanded": "vestigabat archipraesul venerabilissimus",
+      "normalized": [
+        "uestigabat",
+        "archipraesul",
+        "uenerabilissimus"
+      ],
+      "existing": [
+        "5.6"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b12",
+      "diplomatic": "qualiter oppidū ubi scōrum corpora",
+      "expanded": "qualiter oppidum ubi sanctorum corpora",
+      "normalized": [
+        "qualiter",
+        "oppidum",
+        "ubi",
+        "sanctorum",
+        "corpora"
+      ],
+      "existing": [
+        "5.7",
+        "6.1"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b13",
+      "diplomatic": "posita erant episcopali dignitate subli",
+      "expanded": "posita erant episcopali dignitate subli-",
+      "normalized": [
+        "posita",
+        "erant",
+        "episcopali",
+        "dignitate",
+        "subli"
+      ],
+      "existing": [
+        "6.2",
+        "6.3"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-9-24-328",
+          "reading": "erant",
+          "lemma": "9.24",
+          "score": 1,
+          "matches": [
+            "erant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b14",
+      "diplomatic": "mar⁊ · Et quia ad finem huius operis",
+      "expanded": "maret. Et quia ad finem huius operis",
+      "normalized": [
+        "maret",
+        "et",
+        "quia",
+        "ad",
+        "finem",
+        "huius",
+        "operis"
+      ],
+      "existing": [
+        "6.4",
+        "6.5"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-4-14-57",
+          "reading": "ad australium partium finem",
+          "lemma": "4.14",
+          "score": 0.25,
+          "matches": [
+            "finem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b15",
+      "diplomatic": "tendimus · hic terminū narrationis po",
+      "expanded": "tendimus, hic terminum narrationis po-",
+      "normalized": [
+        "tendimus",
+        "hic",
+        "terminum",
+        "narrationis",
+        "po"
+      ],
+      "existing": [
+        "6.6",
+        "7.1"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b16",
+      "diplomatic": "namus · Qualiter aut̄ uenerabilis bur",
+      "expanded": "namus. Qualiter autem venerabilis Bur-",
+      "normalized": [
+        "namus",
+        "qualiter",
+        "autem",
+        "uenerabilis",
+        "bur"
+      ],
+      "existing": [
+        "7.2",
+        "7.3"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-5-6-104",
+          "reading": "Romam autem",
+          "lemma": "5.6",
+          "score": 0.5,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-5-30-136",
+          "reading": "adhaerebant autem",
+          "lemma": "5.30",
+          "score": 0.5,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-9-41-349",
+          "reading": "quodquod autem",
+          "lemma": "9.41",
+          "score": 0.5,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-4-29-79",
+          "reading": "vero l. autem",
+          "lemma": "4.29",
+          "score": 0.3333333333333333,
+          "matches": [
+            "autem"
+          ]
+        },
+        {
+          "id": "PMK-9-11-313",
+          "reading": "„autem\" l. quoque",
+          "lemma": "9.11",
+          "score": 0.3333333333333333,
+          "matches": [
+            "autem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b17",
+      "diplomatic": "chardus pontifex […] episcopalē",
+      "expanded": "chardus pontifex […] episcopalem",
+      "normalized": [
+        "chardus",
+        "pontifex",
+        "episcopalem"
+      ],
+      "existing": [
+        "7.4"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-5-10-113",
+          "reading": "„praedictus Dei pontifex Kilianus\" deest",
+          "lemma": "5.10",
+          "score": 0.2,
+          "matches": [
+            "pontifex"
+          ]
+        },
+        {
+          "id": "PMK-6-6-159",
+          "reading": "„devotus Domini pontifex Kilianus\" deest",
+          "lemma": "6.6",
+          "score": 0.2,
+          "matches": [
+            "pontifex"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b18",
+      "diplomatic": "sedem uuirziburg primus pmeruit · ⁊",
+      "expanded": "sedem Wuirziburg primus promeruit, et",
+      "normalized": [
+        "sedem",
+        "wuirziburg",
+        "primus",
+        "promeruit",
+        "et"
+      ],
+      "existing": [
+        "7.5",
+        "8.1"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b19",
+      "diplomatic": "quo modo martyrum corpora de loco ubi",
+      "expanded": "quo modo martyrum corpora de loco ubi",
+      "normalized": [
+        "quo",
+        "modo",
+        "martyrum",
+        "corpora",
+        "de",
+        "loco",
+        "ubi"
+      ],
+      "existing": [
+        "8.2",
+        "8.3"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-3-16-33",
+          "reading": "„suis\" loco sociis",
+          "lemma": "3.16",
+          "score": 0.3333333333333333,
+          "matches": [
+            "loco"
+          ]
+        },
+        {
+          "id": "PMK-6-27-192",
+          "reading": "gozbertus: modo graviora",
+          "lemma": "6.27",
+          "score": 0.3333333333333333,
+          "matches": [
+            "modo"
+          ]
+        },
+        {
+          "id": "PMK-7-27-242",
+          "reading": "in eodem loco",
+          "lemma": "7.27",
+          "score": 0.3333333333333333,
+          "matches": [
+            "loco"
+          ]
+        },
+        {
+          "id": "PMK-9-39-347",
+          "reading": "in illo loco",
+          "lemma": "9.39",
+          "score": 0.3333333333333333,
+          "matches": [
+            "loco"
+          ]
+        },
+        {
+          "id": "PMK-7-27-243",
+          "reading": "deest: eodem in loco",
+          "lemma": "7.27",
+          "score": 0.25,
+          "matches": [
+            "loco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b20",
+      "diplomatic": "indecenter posita fuerant sustulerit · in ui",
+      "expanded": "indecenter posita fuerant sustulerit, in vi-",
+      "normalized": [
+        "indecenter",
+        "posita",
+        "fuerant",
+        "sustulerit",
+        "in",
+        "ui"
+      ],
+      "existing": [
+        "8.4"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b21",
+      "diplomatic": "ta ipsius prut poterimus manifestare cura",
+      "expanded": "ta ipsius prout poterimus manifestare cura-",
+      "normalized": [
+        "ta",
+        "ipsius",
+        "prout",
+        "poterimus",
+        "manifestare",
+        "cura"
+      ],
+      "existing": [
+        "8.5",
+        "9.1"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b22",
+      "diplomatic": "bimus · ad laudem ⁊ glām dñi n̄ri ihū xp̄i ·",
+      "expanded": "bimus, ad laudem et gloriam Domini nostri Iesu Christi,",
+      "normalized": [
+        "bimus",
+        "ad",
+        "laudem",
+        "et",
+        "gloriam",
+        "domini",
+        "nostri",
+        "iesu",
+        "christi"
+      ],
+      "existing": [
+        "9.2",
+        "9.3"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-6-17-175",
+          "reading": "Christi",
+          "lemma": "6.17",
+          "score": 1,
+          "matches": [
+            "christi"
+          ]
+        },
+        {
+          "id": "PMK-7-23-237",
+          "reading": "vocem Domini",
+          "lemma": "7.23",
+          "score": 0.5,
+          "matches": [
+            "domini"
+          ]
+        },
+        {
+          "id": "PMK-6-6-159",
+          "reading": "„devotus Domini pontifex Kilianus\" deest",
+          "lemma": "6.6",
+          "score": 0.2,
+          "matches": [
+            "domini"
+          ]
+        },
+        {
+          "id": "PMK-4-10-52",
+          "reading": "secundum evangelium domini nudosque Christum sequi",
+          "lemma": "4.10",
+          "score": 0.16666666666666666,
+          "matches": [
+            "domini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b23",
+      "diplomatic": "qui cū patre ⁊ spū scō uiuit ⁊ regnat d̄s",
+      "expanded": "qui cum Patre et Spiritu Sancto vivit et regnat Deus",
+      "normalized": [
+        "qui",
+        "cum",
+        "patre",
+        "et",
+        "spiritu",
+        "sancto",
+        "uiuit",
+        "et",
+        "regnat",
+        "deus"
+      ],
+      "existing": [
+        "9.4"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b24",
+      "diplomatic": "p infinita sclā sclor̄ · Amen ·",
+      "expanded": "per infinita saecula saeculorum. Amen.",
+      "normalized": [
+        "per",
+        "infinita",
+        "saecula",
+        "saeculorum",
+        "amen"
+      ],
+      "existing": [
+        "9.5",
+        "10.1"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b25",
+      "diplomatic": "[…] EORVNDĒ MARTIRŪ",
+      "expanded": "[…] eorundem martirum",
+      "normalized": [
+        "eorundem",
+        "martirum"
+      ],
+      "existing": [
+        "10.2",
+        "10.3"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b26",
+      "diplomatic": "KILIANI · ET SOCIORŪ EIVS ·",
+      "expanded": "Kiliani et sociorum eius.",
+      "normalized": [
+        "kiliani",
+        "et",
+        "sociorum",
+        "eius"
+      ],
+      "existing": [
+        "10.4"
+      ],
+      "candidates": [
+        {
+          "id": "PMK-9-33-341",
+          "reading": "eius filium",
+          "lemma": "9.33",
+          "score": 0.5,
+          "matches": [
+            "eius"
+          ]
+        },
+        {
+          "id": "PMK-9-37-345",
+          "reading": "unus quidem de stirpe eius",
+          "lemma": "9.37",
+          "score": 0.2,
+          "matches": [
+            "eius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "V375b27",
+      "diplomatic": "E t si diuino adiutorio traha",
+      "expanded": "Et si divino adiutorio traha-",
+      "normalized": [
+        "et",
+        "si",
+        "diuino",
+        "adiutorio",
+        "traha"
+      ],
+      "existing": [
+        "10.5"
+      ],
+      "candidates": []
+    },
+    {
+      "id": "V375b28",
+      "diplomatic": "tur ad respectū diuinę mise",
+      "expanded": "tur ad respectum divinae mise-",
+      "normalized": [
+        "tur",
+        "ad",
+        "respectum",
+        "diuinae",
+        "mise"
+      ],
+      "existing": [
+        "10.6"
+      ],
+      "candidates": []
+    }
+  ]
+}
