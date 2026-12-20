@@ -4,6 +4,9 @@
 // Auto-opens zone from URL hash (e.g. #region=V375a1)
 // Linked lemma numbers are live links back to the apparatus page
 // Witness-colored highlight + Open in Mirador button
+// Persistent selection via sessionStorage
+// Copy deep-link button
+// Lemma count badge on zone buttons
 
 function initRegionExplorer(containerId) {
   const container = document.getElementById(containerId);
@@ -92,12 +95,28 @@ function initRegionExplorer(containerId) {
       window.open('https://projectmirador.org/embed/?iiif-content=' + encoded, '_blank');
     };
 
+    const copyBtn = document.createElement('button');
+    copyBtn.className = 'chip';
+    copyBtn.textContent = 'Copy link';
+    copyBtn.style.marginTop = '0.75rem';
+    copyBtn.style.marginLeft = '0.5rem';
+    copyBtn.style.display = 'none';
+    copyBtn.onclick = () => {
+      if (!currentReg) return;
+      const url = location.origin + location.pathname + '#region=' + currentReg.id;
+      navigator.clipboard.writeText(url).then(() => {
+        copyBtn.textContent = 'Copied';
+        setTimeout(() => { copyBtn.textContent = 'Copy link'; }, 1500);
+      });
+    };
+
     view.appendChild(img);
     view.appendChild(hl);
 
     function showRegion(reg) {
       currentReg = reg;
       currentLink = linkMap[reg.id];
+      sessionStorage.setItem('kiliani-last-zone', reg.id);
       const w = reg.lrx - reg.ulx;
       const h = reg.lry - reg.uly;
       const base = reg.graphic_url.replace('/full/full/', `/xywh:${reg.ulx},${reg.uly},${w},${h}/full/`);
@@ -105,13 +124,13 @@ function initRegionExplorer(containerId) {
       view.style.display = 'inline-block';
       exportBtn.style.display = 'inline-block';
       miradorBtn.style.display = 'inline-block';
+      copyBtn.style.display = 'inline-block';
       img.onload = () => {
         const scale = img.clientWidth / (reg.lrx || img.naturalWidth);
         hl.style.left = (reg.ulx * scale) + 'px';
         hl.style.top = (reg.uly * scale) + 'px';
         hl.style.width = (w * scale) + 'px';
         hl.style.height = (h * scale) + 'px';
-        // Simple witness coloring: darker if multiple lemmas linked
         const density = (currentLink && currentLink.app_n) ? Math.min(currentLink.app_n.length / 4, 1) : 0.3;
         hl.style.background = `rgba(140,47,39,${0.15 + density * 0.3})`;
       };
@@ -131,7 +150,9 @@ function initRegionExplorer(containerId) {
     (idx.regions || []).forEach(reg => {
       const b = document.createElement('button');
       b.className = 'chip';
-      b.textContent = reg.id;
+      const link = linkMap[reg.id];
+      const count = (link && link.app_n) ? link.app_n.length : 0;
+      b.textContent = count ? `${reg.id} · ${count}` : reg.id;
       b.onclick = () => showRegion(reg);
       list.appendChild(b);
     });
@@ -141,12 +162,18 @@ function initRegionExplorer(containerId) {
     container.appendChild(info);
     container.appendChild(exportBtn);
     container.appendChild(miradorBtn);
+    container.appendChild(copyBtn);
 
-    // Auto-open from hash
+    // Auto-open from hash or sessionStorage
+    let openId = null;
     const hash = location.hash;
     if (hash && hash.startsWith('#region=')) {
-      const id = hash.slice(8);
-      const reg = (idx.regions || []).find(r => r.id === id);
+      openId = hash.slice(8);
+    } else {
+      openId = sessionStorage.getItem('kiliani-last-zone');
+    }
+    if (openId) {
+      const reg = (idx.regions || []).find(r => r.id === openId);
       if (reg) showRegion(reg);
     }
   }).catch(() => {
