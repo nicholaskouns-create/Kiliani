@@ -1228,3 +1228,11 @@ class = "tool"
 status = "Incremental witness acquisition and candidate alignment tooling."
 hands = "N. S. Kouns; ChatGPT (implementation)"
 added = "2026-12-20"
+
+[[file]]
+path = "tools/recognize_witnesses.py"
+section = "Infrastructure"
+class = "tool"
+status = "Bounded Kraken pilot with image and model provenance."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
