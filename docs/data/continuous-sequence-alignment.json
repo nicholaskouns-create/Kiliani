@@ -1,0 +1,836 @@
+{
+  "note": "Local token sequence alignment of Vatican page 375 expanded transcription against abridged minor and modern conflation; not full medieval corpora. Exact normalized matches, scores 3 for length>=5 else 1, mismatch/gap -2. Witness links lexical only, not spatial proof.",
+  "sources": {
+    "texts/passio-minor/reading-text-la-en.md": "87a1cf07a108498a8fc17a93f8481c15c2580458",
+    "texts/passio-maior/modern-conflated-recension-la-en.md": "154def466358ce2b989e3f079f6ed069c23819c9",
+    "docs/data/apparatus_tei.xml": "e52f38f271a28df9a9dd6ffd3aceb0362680fd90",
+    "docs/data/variants.json": "c244a3abf78aeceda45335ff6d9b4f61601aee1a",
+    "docs/data/variant-witness-resolver.json": "9de47c7b11de95b03022e6964c4ea2b196994e9d"
+  },
+  "counts": {
+    "regions": 56,
+    "vaticanTokens": 296,
+    "minorTokens": 366,
+    "modernTokens": 698
+  },
+  "minorAlignment": {
+    "score": 6,
+    "start": [
+      86,
+      56
+    ],
+    "end": [
+      88,
+      58
+    ],
+    "pairs": [
+      {
+        "token": "christianae",
+        "regions": [
+          "V375a15"
+        ],
+        "targetIndex": 56
+      },
+      {
+        "token": "religionis",
+        "regions": [
+          "V375a15"
+        ],
+        "targetIndex": 57
+      }
+    ],
+    "target": "christianae religionis"
+  },
+  "modernAlignment": {
+    "score": 49,
+    "start": [
+      258,
+      675
+    ],
+    "end": [
+      281,
+      698
+    ],
+    "pairs": [
+      {
+        "token": "ad",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 675
+      },
+      {
+        "token": "laudem",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 676
+      },
+      {
+        "token": "et",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 677
+      },
+      {
+        "token": "gloriam",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 678
+      },
+      {
+        "token": "domini",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 679
+      },
+      {
+        "token": "nostri",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 680
+      },
+      {
+        "token": "iesu",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 681
+      },
+      {
+        "token": "christi",
+        "regions": [
+          "V375b22"
+        ],
+        "targetIndex": 682
+      },
+      {
+        "token": "qui",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 683
+      },
+      {
+        "token": "cum",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 684
+      },
+      {
+        "token": "patre",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 685
+      },
+      {
+        "token": "et",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 686
+      },
+      {
+        "token": "spiritu",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 687
+      },
+      {
+        "token": "sancto",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 688
+      },
+      {
+        "token": "uiuit",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 689
+      },
+      {
+        "token": "et",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 690
+      },
+      {
+        "token": "regnat",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 691
+      },
+      {
+        "token": "deus",
+        "regions": [
+          "V375b23"
+        ],
+        "targetIndex": 692
+      },
+      {
+        "token": "per",
+        "regions": [
+          "V375b24"
+        ],
+        "targetIndex": 693
+      },
+      {
+        "token": "infinita",
+        "regions": [
+          "V375b24"
+        ],
+        "targetIndex": 694
+      },
+      {
+        "token": "saecula",
+        "regions": [
+          "V375b24"
+        ],
+        "targetIndex": 695
+      },
+      {
+        "token": "saeculorum",
+        "regions": [
+          "V375b24"
+        ],
+        "targetIndex": 696
+      },
+      {
+        "token": "amen",
+        "regions": [
+          "V375b24"
+        ],
+        "targetIndex": 697
+      }
+    ],
+    "target": "ad laudem et gloriam domini nostri iesu christi qui cum patre et spiritu sancto uiuit et regnat deus per infinita saecula saeculorum amen"
+  },
+  "regions": [
+    {
+      "id": "V375a1",
+      "text": "[lu]minis, apertis oculis nichil vidit. Intelligens",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a2",
+      "text": "tamen quod sibi somnium praetulerit vaticinium",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a3",
+      "text": "caecitatis, ac temeritatem suam ad mentis oculos",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a4",
+      "text": "revocans, puerorum praeconia [?] praesagium intel-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a5",
+      "text": "lexit divinae operationis. Tunc flens et eiulans",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a6",
+      "text": "coepit dolere non tantum caecitatem corporis",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a7",
+      "text": "quam praesumptionem mentis. Hinc ab in[sulis?]",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a8",
+      "text": "loci illius in quo morabatur sciscitari coepit",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a9",
+      "text": "quis fuerit Kilianus, cuius laudis [laudes?] etiam pu-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a10",
+      "text": "erilis lingua fatebatur. Interea affuit qui-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a11",
+      "text": "dam rusticus qui quamvis dignitatem histo-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a12",
+      "text": "riae persequi non posset, materiam tamen",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a13",
+      "text": "facti verbis quibus valuit patefecit, di-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a14",
+      "text": "cens Kilianum ex longinquis partibus adve-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a15",
+      "text": "nisse, fidemque christianae religionis habitatoribus",
+      "minorMatches": [
+        {
+          "token": "christianae",
+          "regions": [
+            "V375a15"
+          ],
+          "targetIndex": 56
+        },
+        {
+          "token": "religionis",
+          "regions": [
+            "V375a15"
+          ],
+          "targetIndex": 57
+        }
+      ],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a16",
+      "text": "ipsius provinciae ostendisse, muliebrique fraude",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a17",
+      "text": "exstinctum, ignorantia simul vulgi tem-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a18",
+      "text": "porisque interstitio aliquantulum oblivioni",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a19",
+      "text": "interlitum. Quod cum venerabilis presbyter",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a20",
+      "text": "audisset, inquisita martyrum sepultura,",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a21",
+      "text": "se illuc deducendum poposcit, ibique oratio-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a22",
+      "text": "nibus atque vigiliis instanter poscebat ut in-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a23",
+      "text": "tercessione venerabilis martyris sociorumque",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a24",
+      "text": "eius sibi Dominus amissum redderet lumen, dam-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a25",
+      "text": "nans in se ignorantiam discretionis, teme-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a26",
+      "text": "ritatemque sermonis. Tandem beneficiis",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a27",
+      "text": "sanctorum recepto lumine non cessabat pub-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375a28",
+      "text": "lice pandere quibus poterat facta in se",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b1",
+      "text": "miracula divinae operationis. Adeo ut vene-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b2",
+      "text": "rabilem archipraesulem Bonifacium,",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b3",
+      "text": "qui tunc Magontiae praeerat ecclesiae, adiens,",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b4",
+      "text": "quanta sibi fecerit Deus meritis beati",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b5",
+      "text": "martyris Kiliani sociorumque eius dili-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b6",
+      "text": "genti narratione prosequeretur. Erat",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b7",
+      "text": "autem idem Atalongus fama et moribus",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b8",
+      "text": "non ignobilis, ideoque non solum sancto viro",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b9",
+      "text": "Bonifacio, verum etiam omnibus recta fateri",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b10",
+      "text": "videbatur. Ex eo tempore itaque in-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b11",
+      "text": "vestigabat archipraesul venerabilissimus",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b12",
+      "text": "qualiter oppidum ubi sanctorum corpora",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b13",
+      "text": "posita erant episcopali dignitate subli-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b14",
+      "text": "maret. Et quia ad finem huius operis",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b15",
+      "text": "tendimus, hic terminum narrationis po-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b16",
+      "text": "namus. Qualiter autem venerabilis Bur-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b17",
+      "text": "chardus pontifex […] episcopalem",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b18",
+      "text": "sedem Wuirziburg primus promeruit, et",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b19",
+      "text": "quo modo martyrum corpora de loco ubi",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b20",
+      "text": "indecenter posita fuerant sustulerit, in vi-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b21",
+      "text": "ta ipsius prout poterimus manifestare cura-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b22",
+      "text": "bimus, ad laudem et gloriam Domini nostri Iesu Christi,",
+      "minorMatches": [],
+      "modernMatches": [
+        {
+          "token": "ad",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 675
+        },
+        {
+          "token": "laudem",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 676
+        },
+        {
+          "token": "et",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 677
+        },
+        {
+          "token": "gloriam",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 678
+        },
+        {
+          "token": "domini",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 679
+        },
+        {
+          "token": "nostri",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 680
+        },
+        {
+          "token": "iesu",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 681
+        },
+        {
+          "token": "christi",
+          "regions": [
+            "V375b22"
+          ],
+          "targetIndex": 682
+        }
+      ],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b23",
+      "text": "qui cum Patre et Spiritu Sancto vivit et regnat Deus",
+      "minorMatches": [],
+      "modernMatches": [
+        {
+          "token": "qui",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 683
+        },
+        {
+          "token": "cum",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 684
+        },
+        {
+          "token": "patre",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 685
+        },
+        {
+          "token": "et",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 686
+        },
+        {
+          "token": "spiritu",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 687
+        },
+        {
+          "token": "sancto",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 688
+        },
+        {
+          "token": "uiuit",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 689
+        },
+        {
+          "token": "et",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 690
+        },
+        {
+          "token": "regnat",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 691
+        },
+        {
+          "token": "deus",
+          "regions": [
+            "V375b23"
+          ],
+          "targetIndex": 692
+        }
+      ],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b24",
+      "text": "per infinita saecula saeculorum. Amen.",
+      "minorMatches": [],
+      "modernMatches": [
+        {
+          "token": "per",
+          "regions": [
+            "V375b24"
+          ],
+          "targetIndex": 693
+        },
+        {
+          "token": "infinita",
+          "regions": [
+            "V375b24"
+          ],
+          "targetIndex": 694
+        },
+        {
+          "token": "saecula",
+          "regions": [
+            "V375b24"
+          ],
+          "targetIndex": 695
+        },
+        {
+          "token": "saeculorum",
+          "regions": [
+            "V375b24"
+          ],
+          "targetIndex": 696
+        },
+        {
+          "token": "amen",
+          "regions": [
+            "V375b24"
+          ],
+          "targetIndex": 697
+        }
+      ],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b25",
+      "text": "[…] eorundem martirum",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b26",
+      "text": "Kiliani et sociorum eius.",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b27",
+      "text": "Et si divino adiutorio traha-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    },
+    {
+      "id": "V375b28",
+      "text": "tur ad respectum divinae mise-",
+      "minorMatches": [],
+      "modernMatches": [],
+      "witnessCandidates": []
+    }
+  ],
+  "witnesses": [
+    {
+      "siglum": "Sg",
+      "repository": "Stiftsbibliothek St. Gallen",
+      "shelfmark": "Cod. Sang. 566",
+      "locus": "pp. 212-219"
+    },
+    {
+      "siglum": "V",
+      "repository": "Österreichische Nationalbibliothek, Vienna",
+      "shelfmark": "Cod. 552",
+      "locus": "f. 107v-112r"
+    },
+    {
+      "siglum": "M1",
+      "repository": "Bayerische Staatsbibliothek, Munich",
+      "shelfmark": "Clm 4585",
+      "locus": "f. 115r-119v"
+    },
+    {
+      "siglum": "M2",
+      "repository": "Bayerische Staatsbibliothek, Munich",
+      "shelfmark": "Clm 4332",
+      "locus": "f. 68r-70v"
+    },
+    {
+      "siglum": "Ad",
+      "repository": "Stiftsbibliothek Admont",
+      "shelfmark": "Cod. 412",
+      "locus": "f. 118r-120v"
+    },
+    {
+      "siglum": "W",
+      "repository": "Universitätsbibliothek Würzburg",
+      "shelfmark": "M.p.th.f. 64",
+      "locus": "f. 304r-307"
+    },
+    {
+      "siglum": "P",
+      "repository": "Graf von Schönborn'sche Bibliothek, Pommersfelden",
+      "shelfmark": "Cod. 2896",
+      "locus": "f. 182v-183v"
+    }
+  ]
+}
