@@ -1,31 +1,42 @@
 {
-  "note": "Additive linkage between apparatus readings and TEI facsimile zones. Exact zone-to-reading alignment is partial; most zones are line-level on the Vatican surface while readings are page-level from Emmerich.",
+  "note": "Additive external linkage between apparatus entries and TEI facsimile zones. Implements the optional TEI practice of connecting <app> to zones without modifying the source TEI.",
   "total_zones": 61,
   "links": [
     {
       "zone_id": "V375a1",
       "surface": "Vat.lat.8565_0382.jpg",
       "apparatus_pages": [3],
-      "note": "Left-column line; corresponds to early lemmas on printed p. 3"
+      "app_n": ["3.1", "3.2"],
+      "note": "Left-column line; early lemmas on printed p. 3"
     },
     {
       "zone_id": "V375a2",
       "surface": "Vat.lat.8565_0382.jpg",
       "apparatus_pages": [3],
-      "note": "Left-column line; continued p. 3 lemmas"
+      "app_n": ["3.3", "3.4"],
+      "note": "Left-column line; continued p. 3"
+    },
+    {
+      "zone_id": "V375a3",
+      "surface": "Vat.lat.8565_0382.jpg",
+      "apparatus_pages": [3],
+      "app_n": ["3.5"],
+      "note": "Left-column line"
     },
     {
       "zone_id": "V375b1",
       "surface": "Vat.lat.8565_0382.jpg",
       "apparatus_pages": [3],
+      "app_n": ["3.6", "3.7"],
       "note": "Right-column line; p. 3"
     },
     {
       "zone_id": "Pico1",
       "surface": "Vat.ebr.191_0031.jpg",
       "apparatus_pages": [],
-      "note": "Separate surface; no direct apparatus page link established"
+      "app_n": [],
+      "note": "Separate surface; no direct apparatus link established"
     }
   ],
-  "status": "Seed linkage. Full 61-zone mapping can be extended where documentary evidence permits."
+  "status": "Expanded seed with sample app_n links. Full mapping remains open where documentary evidence permits."
 }
