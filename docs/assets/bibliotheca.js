@@ -184,7 +184,7 @@
     metrics.textContent=data.records.length+" collections · "+data.records.reduce((s,r)=>s+(Number(r.canvas_count)||0),0).toLocaleString()+" indexed canvases · "+(data.counts?.downloaded_jpegs||0)+" institutional images acquired (public and private) · "+(data.counts?.local_family_images??data.counts?.local_family_jpegs??0)+" family images hosted here";
     [...new Set(data.records.map(r=>r.institution))].sort().forEach(v=>{let o=create("option",v);o.value=v;institution.append(o)});
     renderPackages();render();form.addEventListener("input",render);institution.addEventListener("change",render);
-    const requested=new URLSearchParams(location.search).get("bibliotheca");if(requested){const r=data.records.find(x=>x.identifier===requested);if(r)openRecord(r,Number(new URLSearchParams(location.search).get("canvas")))}
+    const params=new URLSearchParams(location.search);const external=params.get("manifest");if(external&&/^https:\/\//i.test(external)){const u=url(external);if(u){await openRecord({identifier:u,manifest_url:u,source_url:u,shelfmark:"External document",title:"External document",institution:"External collection",initial_canvas:0},Number(params.get("canvas")));return data}} const requested=params.get("bibliotheca");if(requested){const r=data.records.find(x=>x.identifier===requested);if(r)openRecord(r,Number(new URLSearchParams(location.search).get("canvas")))}
     return data;
   }
   q("#bib-prev").onclick=()=>{if(page>0){page--;drawPage()}};q("#bib-next").onclick=()=>{if(page<canvases.length-1){page++;drawPage()}};
