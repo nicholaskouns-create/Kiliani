@@ -1180,3 +1180,27 @@ class = "site"
 status = "Native Bibliotheca catalogue and IIIF reader with Spectral Folio cover and share metadata."
 hands = "N. S. Kouns; ChatGPT (implementation)"
 added = "2026-12-20"
+
+[[file]]
+path = "docs/data/spatial-annotations.json"
+section = "Site"
+class = "site"
+status = "Persistent spatial annotations derived from existing TEI zones; proposed cross-references distinguished from verified readings."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
+
+[[file]]
+path = "docs/data/variant-witness-resolver.json"
+section = "Site"
+class = "site"
+status = "Printed apparatus variant-witness relationships and provisional spatial cross-references."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
+
+[[file]]
+path = "docs/assets/zone-links.js"
+section = "Site"
+class = "site"
+status = "Native apparatus evidence resolver and rerender-safe links."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-20"
