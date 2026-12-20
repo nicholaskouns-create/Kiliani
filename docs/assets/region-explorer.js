@@ -3,7 +3,7 @@
 // Includes one-click export of selected zone as IIIF Web Annotation
 // Auto-opens zone from URL hash (e.g. #region=V375a1)
 // Linked lemma numbers are live links back to the apparatus page
-// Witness-colored highlight + Open in Mirador button
+// Witness-colored highlight + Open full source image button
 // Persistent selection via sessionStorage
 // Copy deep-link button
 // Lemma count badge on zone buttons
@@ -53,17 +53,17 @@ function initRegionExplorer(containerId) {
       const h = currentReg.lry - currentReg.uly;
       const annotation = {
         "@context": "http://www.w3.org/ns/anno.jsonld",
-        "id": "https://nicholaskouns-create.github.io/Kiliani/annotations/" + currentReg.id + ".json",
+        "id": location.origin + location.pathname + "#region=" + encodeURIComponent(currentReg.id),
         "type": "Annotation",
         "motivation": "commenting",
-        "body": {
-          "type": "TextualBody",
-          "value": currentLink && currentLink.app_n ? "Linked lemmas: " + currentLink.app_n.join(', ') : "TEI zone " + currentReg.id,
-          "format": "text/plain"
-        },
+        "body": [
+          {"type":"TextualBody","purpose":"describing","value":"TEI zone " + currentReg.id + " · " + currentReg.surface,"format":"text/plain"},
+          ...((currentLink && currentLink.app_n) || []).map(n => ({"type":"TextualBody","purpose":"tagging","value":n}))
+        ],
         "target": {
-          "id": currentReg.graphic_url.replace('/full/full/', `/xywh:${currentReg.ulx},${currentReg.uly},${w},${h}/full/`) + "#xywh=" + currentReg.ulx + "," + currentReg.uly + "," + w + "," + h,
-          "type": "Image"
+          "type":"SpecificResource",
+          "source":{"id":currentReg.graphic_url,"type":"Image"},
+          "selector":{"type":"FragmentSelector","conformsTo":"http://www.w3.org/TR/media-frags/","value":"xywh=pixel:" + [currentReg.ulx,currentReg.uly,w,h].join(",")}
         }
       };
       const blob = new Blob([JSON.stringify(annotation, null, 2)], {type: 'application/json'});
@@ -71,6 +71,7 @@ function initRegionExplorer(containerId) {
       a.href = URL.createObjectURL(blob);
       a.download = currentReg.id + '-annotation.json';
       a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     };
 
     const miradorBtn = document.createElement('button');
@@ -81,18 +82,7 @@ function initRegionExplorer(containerId) {
     miradorBtn.style.display = 'none';
     miradorBtn.onclick = () => {
       if (!currentReg) return;
-      const w = currentReg.lrx - currentReg.ulx;
-      const h = currentReg.lry - currentReg.uly;
-      const canvasId = currentReg.graphic_url.split('/full/')[0] + '/canvas/' + currentReg.surface;
-      const fragment = canvasId + '#xywh=' + currentReg.ulx + ',' + currentReg.uly + ',' + w + ',' + h;
-      const contentState = {
-        "@context": "http://iiif.io/api/presentation/3/context.json",
-        "id": fragment,
-        "type": "Canvas",
-        "partOf": [{"id": "https://nicholaskouns-create.github.io/Kiliani/", "type": "Manifest"}]
-      };
-      const encoded = btoa(JSON.stringify(contentState)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
-      window.open('https://projectmirador.org/embed/?iiif-content=' + encoded, '_blank');
+      window.open(currentReg.graphic_url, '_blank', 'noopener');
     };
 
     const copyBtn = document.createElement('button');
@@ -116,24 +106,19 @@ function initRegionExplorer(containerId) {
     function showRegion(reg) {
       currentReg = reg;
       currentLink = linkMap[reg.id];
-      sessionStorage.setItem('kiliani-last-zone', reg.id);
+      try { sessionStorage.setItem('kiliani-last-zone', reg.id); } catch (_) {}
       const w = reg.lrx - reg.ulx;
       const h = reg.lry - reg.uly;
-      const base = reg.graphic_url.replace('/full/full/', `/xywh:${reg.ulx},${reg.uly},${w},${h}/full/`);
+      const base = reg.graphic_url.replace('/full/full/', `/${reg.ulx},${reg.uly},${w},${h}/full/`);
+      img.alt = 'Facsimile region ' + reg.id;
       img.src = base;
       view.style.display = 'inline-block';
       exportBtn.style.display = 'inline-block';
       miradorBtn.style.display = 'inline-block';
       copyBtn.style.display = 'inline-block';
-      img.onload = () => {
-        const scale = img.clientWidth / (reg.lrx || img.naturalWidth);
-        hl.style.left = (reg.ulx * scale) + 'px';
-        hl.style.top = (reg.uly * scale) + 'px';
-        hl.style.width = (w * scale) + 'px';
-        hl.style.height = (h * scale) + 'px';
-        const density = (currentLink && currentLink.app_n) ? Math.min(currentLink.app_n.length / 4, 1) : 0.3;
-        hl.style.background = `rgba(140,47,39,${0.15 + density * 0.3})`;
-      };
+      hl.style.display = 'none'; // The requested image is already cropped.
+      img.onerror = () => { img.alt = 'Region unavailable from source; use Open full source image.'; };
+
 
       if (currentLink && currentLink.app_n && currentLink.app_n.length) {
         const links = currentLink.app_n.map(n => {
@@ -170,7 +155,7 @@ function initRegionExplorer(containerId) {
     if (hash && hash.startsWith('#region=')) {
       openId = hash.slice(8);
     } else {
-      openId = sessionStorage.getItem('kiliani-last-zone');
+      try { openId = sessionStorage.getItem('kiliani-last-zone'); } catch (_) {}
     }
     if (openId) {
       const reg = (idx.regions || []).find(r => r.id === openId);
