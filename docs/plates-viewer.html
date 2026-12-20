@@ -105,7 +105,7 @@
 <script>
 (async function () {
   var el = document.getElementById("kiliani-mirador");
-  var manifestId="exports/manifest.json";
+  var manifestId="exports/manifest.json"; var canvasId=null;
   var requested=new URLSearchParams(location.search).get("bibliotheca");
   if(requested){
     try{
@@ -113,13 +113,14 @@
       var records=(await response.json()).records;var record=records.find(function(x){return x.identifier===requested;});
       if(!record||!/^https:\/\//.test(record.manifest_url))throw Error("Unknown collection");
       manifestId=record.manifest_url;
+      canvasId=record.preview&&record.preview.id||null;
       var header=document.querySelector(".plates header");header.querySelector("h1").textContent=record.shelfmark+" · "+record.title;
       var ps=header.querySelectorAll("p");ps[0].textContent="Bibliotheca Kiliani · institutional IIIF";ps[1].textContent=record.institution+" · "+record.rights_note+". Images stream from the holding institution.";
       ps[2].textContent="Pinch or scroll to zoom. Source rights and attribution remain in the IIIF manifest.";
       var src=document.createElement("a");src.href=record.source_url||manifestId;src.textContent="Open holding institution";src.rel="noopener";src.target="_blank";header.append(src);
       var back=document.createElement("a");back.href="index.html?bibliotheca="+encodeURIComponent(record.identifier)+"#bibliotheca";back.textContent="Return to Bibliotheca search";header.append(document.createElement("br"),back);
       document.title=record.shelfmark+" · Bibliotheca Kiliani";
-      var footer=document.querySelector(".plates footer");footer.hidden=true;
+      var footer=document.querySelector(".plates footer");footer.hidden=true;footer.style.setProperty("display","none","important");
     }catch(error){el.textContent="Collection unavailable. Return to Bibliotheca to open its source manifest.";return;}
   }
   if (!window.Mirador || typeof window.Mirador.viewer !== "function") {
@@ -133,7 +134,7 @@
   Mirador.viewer({
     id: "kiliani-mirador",
     language: "en",
-    windows: [{ manifestId: manifestId }],
+    windows: [canvasId ? { manifestId: manifestId, canvasId: canvasId } : { manifestId: manifestId }],
     window: {
       allowClose: false,
       allowMaximize: false,
