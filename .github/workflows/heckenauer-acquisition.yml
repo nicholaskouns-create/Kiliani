@@ -122,3 +122,41 @@ jobs:
             git commit -m "Acquire Heckenauer public-domain originals and provenance"
             git push
           fi
+  manuscript-acceleration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Acquire witness manifests
+        run: python tools/acquire_witnesses.py
+      - name: Recognize available pilot canvases
+        env:
+          MODEL_URL: ${{ vars.KILIANI_KRAKEN_MODEL_URL }}
+          MODEL_SHA256: ${{ vars.KILIANI_KRAKEN_MODEL_SHA256 }}
+        run: |
+          if [ -n "$MODEL_URL" ] && [ -n "$MODEL_SHA256" ]; then
+            python -m pip install 'kraken>=5,<7'
+            curl --fail --location --max-time 120 "$MODEL_URL" -o "$RUNNER_TEMP/latin.mlmodel"
+            echo "$MODEL_SHA256  $RUNNER_TEMP/latin.mlmodel" | sha256sum -c -
+            python tools/recognize_witnesses.py --model "$RUNNER_TEMP/latin.mlmodel"
+          else
+            python tools/recognize_witnesses.py
+          fi
+      - name: Index and align
+        if: always()
+        run: |
+          python tools/index_manuscript_lines.py
+          python tools/align_apparatus.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kiliani-manuscript-acceleration
+          path: |
+            research/witness-cache/*.json
+            research/witness-cache/*.xml
+          retention-days: 30
