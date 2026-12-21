@@ -1,0 +1,35 @@
+name: Bibliotheca Vivens Sync
+
+on:
+  schedule:
+    - cron: '0 6 * * *'  # Daily at 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          cd bibliotheca-vivens
+          pip install -r requirements.txt
+      - name: Run incremental discovery
+        env:
+          # Secrets for credentials injected via repository secrets
+          # GOOGLE_TOKEN, LINEAR_API_KEY, NOTION_TOKEN, etc.
+          PYTHONPATH: .
+        run: |
+          cd bibliotheca-vivens
+          python -m sync
+      - name: Commit discovered state if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add bibliotheca-vivens/state.json || true
+          git diff --staged --quiet || git commit -m "Update Bibliotheca Vivens discovery state"
+          git push
