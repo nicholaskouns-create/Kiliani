@@ -478,6 +478,8 @@ def check_site_data() -> None:
         "spatial-lexical-candidates.json", "spatial-relationship-index.json",
         # Geographia is independently published from the Pleiades gazetteer.
         "geographia-index.json",
+        # Independent itinerary, catalogued in the residency dossier.
+        "roma-2027.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):
