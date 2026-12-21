@@ -1,0 +1,28 @@
+name: RūḤĀ raster publication
+on:
+  push:
+    paths:
+      - '.github/workflows/ruha-raster.yml'
+      - 'docs/ruha/share-card.svg'
+      - 'docs/ruha/render-card.py'
+permissions:
+  contents: write
+jobs:
+  raster:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install cairosvg
+      - run: |
+          python docs/ruha/render-card.py
+          git add docs/ruha/share-card.png
+          python tools/build_dossier.py
+          git add STATUS.md
+          python tools/build_dossier.py --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --quiet || git commit -m 'Publish RūḤĀ raster and regenerate dossier'
+          git push
