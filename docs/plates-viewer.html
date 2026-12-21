@@ -103,7 +103,7 @@
 </footer>
 </div>
 
-<script src="https://unpkg.com/mirador@4.3.0/dist/mirador.min.js"></script>
+<script src="assets/vendor/mirador-4.3.0/mirador.min.js"></script>
 <script>
 (async function () {
   var el = document.getElementById("kiliani-mirador");
@@ -154,7 +154,7 @@
   }
   if (!window.Mirador || typeof window.Mirador.viewer !== "function") {
     if(requested){var fallback=document.createElement("a");fallback.href=manifestId;fallback.textContent="Open IIIF manifest";el.replaceChildren(document.createTextNode("Mirador did not load. "),fallback);return;}
-    el.innerHTML = '<p class="msg">The viewer library (Mirador, served by unpkg.com) did not load. ' +
+    el.innerHTML = '<p class="msg">The viewer library (Mirador, hosted locally) did not load. ' +
       'The same seven plates are in the <a href="family.html#armorial-witnesses">family gallery</a>, ' +
       'and the <a href="exports/manifest.json">IIIF manifest</a> opens in any IIIF viewer.</p>';
     return;

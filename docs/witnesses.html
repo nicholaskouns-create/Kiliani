@@ -99,7 +99,7 @@
 </footer>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+<script src="assets/vendor/openseadragon-4.1.0/openseadragon.min.js"></script>
 <script>
 const W=[
  {id:"Sg",lab:"Sg",name:"Sangallensis 566",shelf:"Cod. Sang. 566",
@@ -196,7 +196,7 @@ document.addEventListener("click",async e=>{
     if(w.start){ const i=canvases.findIndex(c=>String(c.label||"").includes(w.start)); if(i>-1) idx=i; }
     box.innerHTML="";
     OpenSeadragon({element:box,tileSources:tiles,sequenceMode:true,initialPage:idx,
-      showNavigator:false,prefixUrl:"https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/"});
+      showNavigator:false,prefixUrl:"assets/vendor/openseadragon-4.1.0/images/"});
   }catch(err){
     box.innerHTML='<div class="msg">The library\'s manifest could not be loaded from this page — '+
       'most often a cross-origin restriction at their server. '+

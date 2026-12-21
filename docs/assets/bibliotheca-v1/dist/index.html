@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bibliotheca Kiliani</title><meta name="description" content="Search the institutional IIIF collections of Bibliotheca Kiliani and retrieve openly reusable heritage packages."><meta name="theme-color" content="#f6f4ed"><link rel="stylesheet" href="bibliotheca.css"><style>
+:root{--sf-paper:#f6f4ed;--sf-ink:#152727;--sf-teal:#103b3c;--sf-rule:#b5c0b7}*{box-sizing:border-box}body{margin:0;background:var(--sf-paper);color:var(--sf-ink);font:16px/1.55 system-ui,sans-serif}main{width:min(1100px,calc(100% - 36px));margin:auto;padding:2rem 0}header{border-bottom:1px solid var(--sf-rule);padding-bottom:1.4rem}nav{display:flex;gap:1.1rem;flex-wrap:wrap}a{color:var(--sf-teal);text-underline-offset:.18em}h1{font:400 clamp(2.3rem,7vw,4.4rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:1rem 0 .6rem}header p{max-width:760px;margin:0}#bibliotheca>#bib-title{display:none}#bibliotheca{border-top:0}footer{border-top:1px solid var(--sf-rule);padding-top:1rem;font-size:.9rem;color:#445858}
+</style><script defer src="bibliotheca.js"></script></head><body><main><header><nav aria-label="Research instruments"><a href="https://nicholaskouns-create.github.io/Kiliani/">Kiliani archive</a><a href="https://nicholaskouns-create.github.io/Kiliani/reader.html">Text reader</a><a href="https://nicholaskouns-create.github.io/Kiliani/witnesses.html">Witnesses</a><a href="https://nicholaskouns-create.github.io/Kiliani/plates-viewer.html">Mirador</a></nav><h1>Bibliotheca Kiliani</h1></header><section id="bibliotheca" aria-labelledby="bib-title" data-base="https://nicholaskouns-create.github.io/Kiliani/" data-catalogue="https://nicholaskouns-create.github.io/Kiliani/assets/bibliotheca-catalogue.json" data-fallback="catalogue.json">
+  <h2 id="bib-title">Bibliotheca Kiliani</h2>
+  <p>Search manuscript and artwork collections; open the holding institution's IIIF images on demand, or retrieve rights-cleared research packages.</p>
+  <p id="bib-metrics" aria-live="polite">Loading catalogue…</p>
+  <div class="bib-tools">
+    <div><label for="bib-search">Search by shelfmark, title, language, century or subject</label><input type="search" id="bib-search" placeholder="Kilian, Clm 4585, Vatican…"></div>
+    <div><label for="bib-institution">Institution</label><select id="bib-institution"><option value="">All institutions</option></select></div>
+  </div>
+  <p id="bib-status" role="status"></p><div class="bib-results" id="bib-results"></div>
+  <div id="bib-viewer" hidden>
+    <div class="bib-controls"><h3 id="bib-view-title"></h3><button id="bib-close" type="button">Close viewer</button></div>
+    <p id="bib-view-rights" class="bib-meta"></p><div id="bib-view-links"></div><p id="bib-view-status" role="status" class="bib-meta"></p>
+    <div class="bib-controls"><button type="button" id="bib-prev">Previous</button><label for="bib-page">Canvas</label><input type="number" min="1" value="1" id="bib-page"><button type="button" id="bib-next">Next</button><button type="button" id="bib-zoom">Deep zoom</button><span id="bib-page-label" class="bib-meta"></span></div>
+    <div id="bib-image"></div><div id="bib-source-image"></div>
+  </div>
+  <h3>Reusable downloads</h3><div id="bib-packages"></div>
+  <p class="bib-meta">Private study packages are not linked. Source images retain institutional attribution and reuse conditions. Indexed canvases are not downloaded-image counts.</p>
+  <p><a href="https://nicholaskouns-create.github.io/Kiliani/assets/bibliotheca-catalogue.json" id="bib-catalogue-link">Machine-readable catalogue (JSON)</a></p>
+  <noscript><p>JavaScript enables searching and viewing. Open the catalogue JSON for manifest links.</p></noscript>
+</section>
+<footer>Collected by Nicholas Shane Kouns. Images and rights remain with the holding institutions. <em>Scientia omnibus.</em></footer></main></body></html>

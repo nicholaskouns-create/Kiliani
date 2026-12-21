@@ -191,11 +191,11 @@
   q("#bib-page").onchange=e=>{let n=Number(e.target.value);if(Number.isInteger(n)&&n>0&&n<=canvases.length){page=n-1;drawPage()}else e.target.value=page+1};
   q("#bib-zoom").onclick=async()=>{const c=canvases[page],btn=q("#bib-zoom"),version=request, p=page;if(!(c?.service_url||local(c.image_url)))return;btn.disabled=true;
     if(zoom){drawPage();return}
-    try{if(!window.OpenSeadragon){zoomLoad=zoomLoad||new Promise((ok,fail)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js";s.onload=ok;s.onerror=fail;document.head.append(s)});await zoomLoad}
+    try{if(!window.OpenSeadragon){zoomLoad=zoomLoad||new Promise((ok,fail)=>{const s=document.createElement("script");s.src="assets/vendor/openseadragon-4.1.0/openseadragon.min.js";s.onload=ok;s.onerror=fail;document.head.append(s)});await zoomLoad}
       if(request!==version||p!==page)return;
       resetSize(frame);q("#bib-source-image .bib-size")?.remove();btn.textContent="Exit deep zoom";
       const host=create("div",undefined,"bib-osd");frame.replaceChildren(host);
-      zoom=OpenSeadragon({element:host,tileSources:c.service_url?c.service_url.replace(/\/$/,"")+"/info.json":{type:"image",url:url(c.image_url)},prefixUrl:"https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",showNavigator:true,showRotationControl:true});
+      zoom=OpenSeadragon({element:host,tileSources:c.service_url?c.service_url.replace(/\/$/,"")+"/info.json":{type:"image",url:url(c.image_url)},prefixUrl:"assets/vendor/openseadragon-4.1.0/images/",showNavigator:true,showRotationControl:true});
       zoom.addHandler("open-failed",()=>{if(request!==version||p!==page)return;drawPage();loadStatus.textContent="Deep zoom unavailable; source preview restored."})}
     catch{zoomLoad=null;if(request!==version||p!==page)return;drawPage();loadStatus.textContent="Deep zoom library unavailable. "+(local(c.image_url)?"Use Actual size to inspect the original.":"The source preview remains.")}finally{if(request===version&&p===page)btn.disabled=false}};
   q("#bib-close").onclick=()=>{++request;clearImage();q("#bib-viewer").hidden=true;form.focus()};
