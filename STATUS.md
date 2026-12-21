@@ -239,6 +239,7 @@ where no author was recorded, it says that too.
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 | `docs/monas/**` (2 files) | site | Published MONAS interface and local share artwork. | | |
+| `docs/ruha/**` (5 files) | site | Published Syriac–Hebrew memorial, TEI documentary viewer, renderers and local share artwork. | | |
 
 ### Residency dossier
 
@@ -288,7 +289,7 @@ where no author was recorded, it says that too.
 | `tools/geographia/grid_install_original.py` | tool | Preserved GRID doorway installation script; independent reusable cross-site adapter. | Existing file; original attribution not reaudited |  |
 | `tools/geographia/surfaces.json` | tool | Observed cross-site surface register with repository paths, commit IDs and recorded failures. | Existing file; original attribution not reaudited |  |
 
-*1017 files; every one is listed above, individually or under a pattern.*
+*1022 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
