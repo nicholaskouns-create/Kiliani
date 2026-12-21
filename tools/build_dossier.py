@@ -476,6 +476,8 @@ def check_site_data() -> None:
         "spatial-annotations.json", "variant-witness-resolver.json",
         "continuous-sequence-alignment.json", "regions_web_annotations_page.json",
         "spatial-lexical-candidates.json", "spatial-relationship-index.json",
+        # Geographia is independently published from the Pleiades gazetteer.
+        "geographia-index.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):

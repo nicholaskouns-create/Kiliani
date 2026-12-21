@@ -1396,3 +1396,107 @@ status = "Read-only structural audit of local IIIF Presentation 3 resources unde
 hands = "N. S. Kouns"
 added = "2026-12-20"
 commit = "547fc3b"
+
+[[file]]
+path = ".github/workflows/bibliotheca-acquire.yml"
+section = "Infrastructure"
+class = "tool"
+status = "Bounded acquisition of registered public Pleiades and Met Museum datasets, SHA-256 receipts and short-lived GitHub artifacts."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = ".github/workflows/geographia-publish.yml"
+section = "Infrastructure"
+class = "tool"
+status = "Acquires and publishes Pleiades shards and UNESCO coordinates; checks IDs and records compressed-source fingerprint."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = ".github/workflows/geographia-share.yml"
+section = "Infrastructure"
+class = "tool"
+status = "Renders Geographia SVG into the local 1200 × 630 PNG; verifies dimensions."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "docs/data/geographia/manifest.json"
+section = "Site"
+class = "site"
+status = "Published Pleiades shard register: record count, file locations, source licence and source digest."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "docs/geographia/atlas.js"
+section = "Site"
+class = "site"
+status = "Existing eight-layer geographical mapping and search instrument; loads published historical and UNESCO datasets."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "docs/geographia/grid-original.html"
+section = "Site"
+class = "site"
+status = "Preserved GRID Earth Library landing source for the independent geographical companion."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "docs/geographia/index.html"
+section = "Site"
+class = "site"
+status = "Geographia Sacra landing and geographical viewer in the local Spectral Folio skin."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "docs/geographia/share.png"
+section = "Site"
+class = "site"
+status = "Local 1200 × 630 raster social share card, rendered from the SVG master."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "docs/geographia/share.svg"
+section = "Site"
+class = "site"
+status = "Original local Geographia share-card artwork master."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "docs/geographia/unesco.json"
+section = "Site"
+class = "site"
+status = "Published UNESCO World Heritage geographical records and source attributions."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "tools/acquire_bibliotheca.py"
+section = "Infrastructure"
+class = "tool"
+status = "Optional public dataset acquisition, local fingerprinting and copy to a configured rclone remote."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "tools/bibliotheca-sources.json"
+section = "Infrastructure"
+class = "tool"
+status = "Registered source URLs and folder destinations for Bibliotheca acquisition."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "tools/geographia/grid_install_original.py"
+section = "Infrastructure"
+class = "tool"
+status = "Preserved GRID doorway installation script; independent reusable cross-site adapter."
+hands = "Existing file; original attribution not reaudited"
+
+[[file]]
+path = "tools/geographia/surfaces.json"
+section = "Infrastructure"
+class = "tool"
+status = "Observed cross-site surface register with repository paths, commit IDs and recorded failures."
+hands = "Existing file; original attribution not reaudited"
+
+[[group]]
+pattern = "docs/data/geographia/places-*.json"
+section = "Site"
+class = "site"
+status = "Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror."

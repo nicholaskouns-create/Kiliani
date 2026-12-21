@@ -218,9 +218,17 @@ where no author was recorded, it says that too.
 | `docs/regions.html` | site | Region explorer for the manuscript facsimiles. |  |  |
 | `docs/family-archive-kit.html` | site | Family Archive Kit: self-contained offline family archive viewer with portable HTML export. | N. S. Kouns | 2026-12-20 |
 | `docs/genealogia-aperta.html` | site | Genealogia Aperta: free genealogy research desk linking public library and archive searches; saved records stay on the device. | N. S. Kouns | 2026-12-20 |
-| `docs/data/*` (19 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
-| `docs/assets/**` (319 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/data/geographia/manifest.json` | site | Published Pleiades shard register: record count, file locations, source licence and source digest. | Existing file; original attribution not reaudited |  |
+| `docs/geographia/atlas.js` | site | Existing eight-layer geographical mapping and search instrument; loads published historical and UNESCO datasets. | Existing file; original attribution not reaudited |  |
+| `docs/geographia/grid-original.html` | site | Preserved GRID Earth Library landing source for the independent geographical companion. | Existing file; original attribution not reaudited |  |
+| `docs/geographia/index.html` | site | Geographia Sacra landing and geographical viewer in the local Spectral Folio skin. | Existing file; original attribution not reaudited |  |
+| `docs/geographia/share.png` | site | Local 1200 × 630 raster social share card, rendered from the SVG master. | Existing file; original attribution not reaudited |  |
+| `docs/geographia/share.svg` | site | Original local Geographia share-card artwork master. | Existing file; original attribution not reaudited |  |
+| `docs/geographia/unesco.json` | site | Published UNESCO World Heritage geographical records and source attributions. | Existing file; original attribution not reaudited |  |
+| `docs/data/*` (20 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
+| `docs/assets/**` (320 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
+| `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 
 ### Residency dossier
 
@@ -260,8 +268,15 @@ where no author was recorded, it says that too.
 | `tools/export_annotations.py` | tool | Reproduces the W3C Web Annotation exports in docs/data from the TEI region alignment index. | N. S. Kouns | 2026-12-20 |
 | `tools/test_interoperability.py` | tool | Opt-in public HTTP checks of IIIF and annotation resources; no writes. | N. S. Kouns | 2026-12-20 |
 | `tools/validate_iiif.py` | tool | Read-only structural audit of local IIIF Presentation 3 resources under docs/ | N. S. Kouns | 2026-12-20 |
+| `.github/workflows/bibliotheca-acquire.yml` | tool | Bounded acquisition of registered public Pleiades and Met Museum datasets, SHA-256 receipts and short-lived GitHub artifacts. | Existing file; original attribution not reaudited |  |
+| `.github/workflows/geographia-publish.yml` | tool | Acquires and publishes Pleiades shards and UNESCO coordinates; checks IDs and records compressed-source fingerprint. | Existing file; original attribution not reaudited |  |
+| `.github/workflows/geographia-share.yml` | tool | Renders Geographia SVG into the local 1200 × 630 PNG; verifies dimensions. | Existing file; original attribution not reaudited |  |
+| `tools/acquire_bibliotheca.py` | tool | Optional public dataset acquisition, local fingerprinting and copy to a configured rclone remote. | Existing file; original attribution not reaudited |  |
+| `tools/bibliotheca-sources.json` | tool | Registered source URLs and folder destinations for Bibliotheca acquisition. | Existing file; original attribution not reaudited |  |
+| `tools/geographia/grid_install_original.py` | tool | Preserved GRID doorway installation script; independent reusable cross-site adapter. | Existing file; original attribution not reaudited |  |
+| `tools/geographia/surfaces.json` | tool | Observed cross-site surface register with repository paths, commit IDs and recorded failures. | Existing file; original attribution not reaudited |  |
 
-*861 files; every one is listed above, individually or under a pattern.*
+*886 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
