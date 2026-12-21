@@ -1,23 +1,57 @@
-/* Search acquired public metadata without changing the source viewer or its manifest resolver. */
-(() => {
-  "use strict";
-  const root=document.getElementById("bib-acquisitions");if(!root)return;
-  const q=s=>root.querySelector(s),form=q("#acq-search"),filter=q("#acq-filter"),out=q("#acq-results"),status=q("#acq-status"),prev=q("#acq-prev"),next=q("#acq-next");
-  const params=new URLSearchParams(location.search);form.value=params.get("q")||"";filter.value=params.get("archive")||"";
-  let rows=[],page=0,failed=0;
-  const files=["met-kilian.json",...Array.from({length:6},(_,i)=>"ecodices-"+String(i+1).padStart(3,"0")+".json")];
-  function e(tag,txt){const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;return el}
-  function sourceLink(dest,label){try{const u=new URL(dest);if(u.protocol!=="https:")return null;const a=e("a",label);a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";return a}catch{return null}}
-  function viewerLink(r){const a=e("a",r.viewer_canvas?"Open acquired artwork":"Open IIIF in reader");const p=r.viewer_canvas?new URLSearchParams({bibliotheca:"MET-KILIAN-OPEN",canvas:r.viewer_canvas}):new URLSearchParams({manifest:r.manifest_url});a.href="bibliotheca.html?"+p+"#bib-viewer";return a}
-  function render(){
-    const terms=form.value.toLowerCase().trim().split(/\s+/).filter(Boolean), group=filter.value;
-    const m=rows.filter(r=>(!group||group===r.dataset)&&terms.every(t=>[r.identifier,r.title,r.artist,r.date,r.language,r.institution,r.medium,r.description].join(" ").toLowerCase().includes(t)));
-    const total=Math.max(1,Math.ceil(m.length/20));page=Math.min(page,total-1);
-    status.textContent=m.length.toLocaleString()+" matching records / "+rows.length.toLocaleString()+" indexed · Page "+(page+1)+" of "+total+(failed?" · "+failed+" index shards unavailable":"");
-    prev.disabled=page===0;next.disabled=page>=total-1;out.replaceChildren();
-    for(const r of m.slice(page*20,page*20+20)){const a=e("article");a.className="bib-record";a.append(e("h3",r.title||r.identifier),e("p",[r.artist,r.date,r.institution,r.language,r.medium].filter(Boolean).join(" · ")));const d=e("p",r.dataset==="met"?(r.viewer_canvas?"CC0 image archived":"Catalogue name match; image not acquired"):"Institutional catalogue metadata");d.className="bib-meta";a.append(d);const links=e("div");links.className="bib-actions";const l=sourceLink(r.source_url,"Institutional record");if(l)links.append(l);if(r.viewer_canvas||r.manifest_url)links.append(viewerLink(r));a.append(links);out.append(a)}
-    if(!m.length)out.append(e("p","No matching records."));
-  }
-  form.addEventListener("input",()=>{page=0;render()});filter.addEventListener("change",()=>{page=0;render()});prev.onclick=()=>{page--;render()};next.onclick=()=>{page++;render()};
-  Promise.allSettled(files.map(async name=>{const r=await fetch("assets/acquisition/"+name);if(!r.ok)throw Error(r.status);const a=await r.json();if(!Array.isArray(a))throw Error("Invalid index");return a})).then(results=>{for(const r of results)if(r.status==="fulfilled")rows.push(...r.value);else failed++;render()});
+(async()=>{
+ const q=id=>document.getElementById('acq-'+id), form=q('search'),filter=q('filter'),out=q('results'),status=q('status');
+ if(!form)return;
+ const params=new URLSearchParams(location.search);
+ form.value=params.get('q')||'';filter.value=params.get('archive')||'';
+ const {rows,failed}=await KilianiDB.ready;
+ const art=new Map(rows.filter(x=>x.viewer_canvas).map(x=>[x.identifier,x.viewer_canvas]));
+ let page=0,worker,id=0,timer;
+ function show(list,count,error){
+   const pages=Math.max(1,Math.ceil(count/20));
+   status.textContent=count.toLocaleString()+' matching records · Page '+(page+1)+' of '+pages+(error?' · '+error+' files unavailable':'');
+   q('prev').disabled=!page;q('next').disabled=page+1>=pages;
+   out.replaceChildren();
+   for(const r of list){
+     const card=document.createElement('article');card.className='bib-record';
+     const h=document.createElement('h3');h.textContent=r.title||r.identifier;
+     const p=document.createElement('p');p.textContent=[r.artist,r.date,r.medium,r.institution,r.language,r.number].filter(Boolean).join(' · ');
+     const nav=document.createElement('div');nav.className='bib-actions';
+     function link(label,url){const a=document.createElement('a');a.href=url;a.textContent=label;nav.append(a)}
+     if(r.source_url?.startsWith('https://'))link('Institutional record',r.source_url);
+     const n=art.get(r.identifier)||1;
+     const key=r.manifest_url?'e-codices-'+r.manifest_url.split('/').at(-2):art.has(r.identifier)?'MET-KILIAN-OPEN':null;
+     if(key){
+       const args='?'+new URLSearchParams({bibliotheca:key,canvas:n});
+       link('Reader','bibliotheca.html'+args+'#bib-viewer');link('Mirador','plates-viewer.html'+args);
+       for(const side of ['a','b']){
+         const u=new URLSearchParams(location.search);
+         for(const k of ['manifest','bibliotheca','canvas'])u.delete(k);
+         u.set(side,key);u.set(side+'p',n);link('Compare '+side.toUpperCase(),'bibliotheca.html?'+u+'#bib-compare');
+       }
+     }
+     card.append(h,p,nav);out.append(card);
+   }
+ }
+ function search(){
+   id++;const query=form.value.trim(),group=filter.value;
+   const u=new URL(location.href);
+   for(const [k,v] of [['q',query],['archive',group]])v?u.searchParams.set(k,v):u.searchParams.delete(k);
+   history.replaceState(null,'',u);
+   if(group==='full'){
+     worker??=new Worker('assets/met-search.js');
+     status.textContent='Searching Met catalogue…';
+     worker.onerror=()=>status.textContent='Search unavailable. The full catalogue ZIP is available above.';
+     worker.onmessage=({data:d})=>{
+       if(d.id!==id)return;
+       if(d.part<26){status.textContent='Searching Met catalogue · '+d.part+' / 26';return}
+       show(d.rows.map(([object,title,artist,date,medium,institution,number])=>({identifier:'MET-'+object,title,artist,date,medium,institution,number,source_url:'https://www.metmuseum.org/art/collection/search/'+object})),d.count,d.failed);
+     };
+     worker.postMessage({id,query:query.replace(/^MET-(?=\d)/i,''),page});return;
+   }
+   const terms=query.toLowerCase().split(/\s+/);
+   const m=rows.filter(r=>(!group||r.dataset===group)&&terms.every(t=>[r.identifier,r.title,r.artist,r.date,r.language,r.institution,r.medium,r.description].join(' ').toLowerCase().includes(t)));
+   show(m.slice(page*20,page*20+20),m.length,failed);
+ }
+ form.oninput=()=>{clearTimeout(timer);page=0;timer=setTimeout(search,240)};
+ filter.onchange=()=>{page=0;search()};q('prev').onclick=()=>{page--;search()};q('next').onclick=()=>{page++;search()};search();
 })();

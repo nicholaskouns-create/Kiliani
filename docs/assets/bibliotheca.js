@@ -95,7 +95,7 @@
   function imageLinks(box,c){
     const wrap=create("div",undefined,"bib-original"), direct=url(c.image_url)||safeImage(c);
     if(direct)wrap.append(link("Open source image",direct));
-    if(local(c.image_url)){
+    if(url(c.image_url)){
       if(c.width&&c.height)wrap.append(create("span",c.width+" × "+c.height+" px","bib-meta"));
       wrap.append(actualSize(box,c));
     }
@@ -123,14 +123,14 @@
     const links=imageLinks(frame,c);
     links.append(link("Link to canvas",reader(r,n)+"#bib-viewer"),link("Mirador workspace",reader(r,n,"plates-viewer.html")));
     const compare=new URLSearchParams({a:r.identifier,ap:n});
-    if(local(c.image_url)&&total>1){
+    if(url(c.image_url)&&total>1){
       compare.set("b",r.identifier);compare.set("bp",n<total?n+1:n-1);
     }
     links.append(link("Compare", "bibliotheca.html?"+compare+"#bib-compare"));
     q("#bib-source-image").append(links);
     if(c.summary)q("#bib-source-image").append(create("p",c.summary));
     if(c.credit)q("#bib-source-image").append(create("p",c.credit,"bib-meta"));
-    q("#bib-zoom").disabled=!(c.service_url||local(c.image_url));
+    q("#bib-zoom").disabled=!(c.service_url||url(c.image_url));
   }
   async function openRecord(r,canvas){
     selected=r;const version=++request;
@@ -151,7 +151,7 @@
       if(version!==request)return;
       canvases=list;
       page=Number.isInteger(canvas)&&canvas>0&&canvas<=list.length?canvas-1:Math.min(r.initial_canvas||0,list.length-1);
-      if(r.local&&list.length>1){
+      if(list.length>1){
         jump=pageSelect(list,i=>{page=i;drawPage()});
         q("#bib-page-label").before(jump);
       }
@@ -164,16 +164,17 @@
       if(r.preview){canvases=[r.preview];page=0;drawPage()}
     }
   }
-  function render(){
+  let limit=30; function render(){
     const tokens=form.value.toLowerCase().trim().split(/\s+/).filter(Boolean), inst=institution.value;
     const rows=data.records.filter(r=>(!inst||r.institution===inst)&&tokens.every(t=>[r.identifier,r.institution,r.shelfmark,r.title,r.language,r.century,r.rights_note,...(r.topics||[])].join(" ").toLowerCase().includes(t)));
     status.textContent=rows.length+" matching collection"+(rows.length===1?"":"s")+" · "+rows.reduce((s,x)=>s+(Number(x.canvas_count)||0),0).toLocaleString()+" indexed canvases";
     result.replaceChildren();
-    for(const r of rows){const item=create("article",undefined,"bib-record"),h=create("h3",r.shelfmark),meta=create("p",r.institution,"bib-meta"),t=create("p",r.title),detail=create("p",[r.century,r.language,r.canvas_count+" canvases",r.rights_note].filter(Boolean).join(" · "),"bib-meta");
+    for(const r of rows.slice(0,limit)){const item=create("article",undefined,"bib-record"),h=create("h3",r.shelfmark),meta=create("p",r.institution,"bib-meta"),t=create("p",r.title),detail=create("p",[r.century,r.language,r.canvas_count?r.canvas_count+" canvases":"IIIF catalogue record",r.rights_note].filter(Boolean).join(" · "),"bib-meta");
       const actions=create("div",undefined,"bib-actions");const open=create("button",r.register_url?"Open collection":"Open manuscript / artwork");open.type="button";open.onclick=()=>openRecord(r);actions.append(open,link("Source",r.source_url||r.manifest_url),link("Manifest JSON",r.manifest_url));
       if(r.register_url)actions.append(link("Image register",r.register_url));
       if(r.package_ids?.length){for(const pkg of data.packages?.filter(p=>r.package_ids.includes(p.id)&&p.access_verified===true)||[])actions.append(link(pkg.title,pkg.url));}
       item.append(h,meta,t,detail,actions);result.append(item)}
+    if(rows.length>limit){const more=create("button","Show next 30");more.type="button";more.onclick=()=>{limit+=30;render()};result.append(more)}
     if(!rows.length)result.append(create("p","No collections match this search."));
   }
   function renderPackages(){downloads.replaceChildren();for(const p of data.packages||[]){if(p.access_verified!==true)continue;const article=create("article",undefined,"bib-package");article.append(create("h3",p.title),create("p",[p.image_count? p.image_count+" images":null,p.record_count? p.record_count.toLocaleString()+" records":null,(p.bytes/1e6).toFixed(2)+" MB",p.rights].filter(Boolean).join(" · "),"bib-meta"),link("Open / download public archive",p.url),create("details"));const d=article.lastChild;d.append(create("summary","SHA-256 and access"),create("code",p.sha256),create("p",p.access));downloads.append(article)}}
@@ -181,10 +182,11 @@
     try{data=await loadJson(root.dataset.catalogue||"assets/bibliotheca-catalogue.json")}
     catch(e){if(root.dataset.fallback){try{data=await loadJson(root.dataset.fallback);status.textContent="Showing saved catalogue snapshot."}catch{status.textContent="Catalogue unavailable. Open the Kiliani archive to retry.";return}}else{status.textContent="Catalogue unavailable. Reload to retry.";return}}
     if(!Array.isArray(data.records)){status.textContent="Catalogue format unavailable.";return}
-    metrics.textContent=data.records.length+" collections · "+data.records.reduce((s,r)=>s+(Number(r.canvas_count)||0),0).toLocaleString()+" indexed canvases · "+(data.counts?.downloaded_jpegs||0)+" institutional images acquired (public and private) · "+(data.counts?.local_family_images??data.counts?.local_family_jpegs??0)+" family images hosted here";
+    if(window.KilianiDB)data=await KilianiDB.extend(data);
+    metrics.textContent=data.records.length+" collections · "+data.records.reduce((s,r)=>s+(Number(r.canvas_count)||0),0).toLocaleString()+" indexed canvases · "+(data.counts?.downloaded_jpegs||0)+" institutional images acquired (public and private) · "+(data.counts?.local_family_images??data.counts?.local_family_jpegs??0)+" family images hosted here"+(data.failed?" · Some database files unavailable":"");
     [...new Set(data.records.map(r=>r.institution))].sort().forEach(v=>{let o=create("option",v);o.value=v;institution.append(o)});
     renderPackages();render();form.addEventListener("input",render);institution.addEventListener("change",render);
-    const params=new URLSearchParams(location.search);const external=params.get("manifest");if(external&&/^https:\/\//i.test(external)){const u=url(external);if(u){await openRecord({identifier:u,manifest_url:u,source_url:u,shelfmark:"External document",title:"External document",institution:"External collection",initial_canvas:0},Number(params.get("canvas")));return data}} const requested=params.get("bibliotheca");if(requested){const r=data.records.find(x=>x.identifier===requested);if(r)openRecord(r,Number(new URLSearchParams(location.search).get("canvas")))}
+    const params=new URLSearchParams(location.search);const external=params.get("manifest");if(external&&/^https:\/\//i.test(external)){const u=url(external);if(u){await openRecord({identifier:u,manifest_url:u,source_url:u,shelfmark:"External document",title:"External document",institution:"External collection",initial_canvas:0},Number(params.get("canvas")));return data}} const requested=params.get("bibliotheca");if(requested){const r=data.records.find(x=>x.identifier===requested);if(r)openRecord(r,Number(new URLSearchParams(location.search).get("canvas")));else status.textContent="Record unavailable in this catalogue."}
     return data;
   }
   q("#bib-prev").onclick=()=>{if(page>0){page--;drawPage()}};q("#bib-next").onclick=()=>{if(page<canvases.length-1){page++;drawPage()}};
@@ -201,3 +203,4 @@
   q("#bib-close").onclick=()=>{++request;clearImage();q("#bib-viewer").hidden=true;form.focus()};
   window.KilianiBibliotheca={catalogue:start(),reader,link,create,loadManifest,local,pageSelect,resetSize,showImage,imageLinks};
 })();
+

@@ -103,7 +103,7 @@
 </footer>
 </div>
 
-<script src="assets/vendor/mirador-4.3.0/mirador.min.js"></script>
+<script src="assets/bibliotheca-db.js"></script><script src="assets/vendor/mirador-4.3.0/mirador.min.js"></script>
 <script>
 (async function () {
   var el = document.getElementById("kiliani-mirador");
@@ -114,15 +114,23 @@
   const requested = params.get("bibliotheca");
   let manifestId = site + "exports/manifest.json";
   const view = {};
+  const picker=document.createElement("select");
+  picker.style.maxWidth="100%";picker.setAttribute("aria-label","IIIF database record");
+  const bar=document.createElement("div");bar.append("Collection ",picker);
+  document.querySelector(".plates header").append(bar);
+  const db=fetch("assets/bibliotheca-catalogue.json").then(r=>r.json()).then(KilianiDB.extend);
+  db.then(({records})=>{
+    for(const r of records)picker.add(new Option(r.shelfmark+" · "+r.title,r.identifier));
+    picker.value=requested||"KRF-004";
+    picker.onchange=()=>location.assign("plates-viewer.html?"+new URLSearchParams({bibliotheca:picker.value}));
+  }).catch(()=>bar.textContent="Database unavailable");
   if (requested) {
     try {
-      const response = await fetch("assets/bibliotheca-catalogue.json");
-      if (!response.ok) throw Error("Catalogue unavailable");
-      const record = (await response.json()).records.find(r => r.identifier === requested);
+      const record = (await db).records.find(r => r.identifier === requested);
       if (!record || !record.manifest_url.startsWith("https://")) throw Error("Unknown collection");
       manifestId = hosted(record.manifest_url);
       const n = Number(params.get("canvas"));
-      if (Number.isInteger(n) && n >= 1 && n <= record.canvas_count) view.canvasIndex = n - 1;
+      if (Number.isInteger(n) && n >= 1 && (!record.canvas_count || n <= record.canvas_count)) view.canvasIndex = n - 1;
       else if (record.preview?.id) view.canvasId = hosted(record.preview.id);
       const header = document.querySelector(".plates header");
       header.querySelector("h1").textContent = record.shelfmark + " · " + record.title;
@@ -198,3 +206,4 @@
 })();
 </script>
 </body></html>
+

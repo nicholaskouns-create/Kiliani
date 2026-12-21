@@ -14,7 +14,7 @@
     let seq=0,key,jump;
     for(const r of records)sel.append(new Option(r.shelfmark+" · "+r.institution,r.identifier));
     sel.value=params.get(side)||records[index%records.length].identifier;
-    if(!sel.value)sel.selectedIndex=0;
+    if(!sel.value){sel.selectedIndex=0;out.textContent="Requested collection unavailable.";return}
     notes.oninput=()=>{try{if(key)localStorage.setItem(key,notes.value)}catch{}};
     async function render(number,update=false){
       const token=++seq,r=records.find(x=>x.identifier===sel.value);
@@ -33,7 +33,7 @@
         if(token!==seq)return;
         const total=list?.length||r.canvas_count,n=Math.min(total,Number(num.value)),c=list?list[n-1]:r.preview;
         num.max=total;num.value=n;
-        if(r.local&&list?.length>1){
+        if(list?.length>1){
           jump=pageSelect(list,i=>render(i+1,true));
           jump.querySelector("select").selectedIndex=n-1;
           q(".bib-controls").append(jump);
@@ -42,7 +42,7 @@
         meta.append(create("p",(list?"Canvas ":"Preview only · Canvas ")+n+" / "+total+" · "+c.label),
           link("Open canvas in Bibliotheca",reader(r,n)+"#bib-viewer"));
         if(c.id&&(!r.local||c.id.endsWith(".json")))meta.append(document.createTextNode(" · "),link("Exact canvas",c.id));
-        meta.append(imageLinks(out,c));
+        meta.append(imageLinks(out,c),link("Open in Mirador",reader(r,n,"plates-viewer.html")));
         if(c.summary)meta.append(create("p",c.summary));
         if(c.credit)meta.append(create("p",c.credit));
         if(update){
@@ -90,3 +90,4 @@
     const a=create("a");a.href=u;a.download="kiliani-comparison.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
   };
 })();
+
