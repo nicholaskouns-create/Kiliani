@@ -1579,3 +1579,15 @@ class = "site"
 status = "Spectral Folio share card for Rome · hands."
 hands = "ChatGPT for N. S. Kouns"
 added = "2026-12-21"
+
+[[group]]
+pattern = "monas/**"
+section = "Interpretive layer"
+class = "tool"
+status = "Independent documentary projection instrument, source adapters, tests and artwork."
+
+[[group]]
+pattern = "docs/monas/**"
+section = "Site"
+class = "site"
+status = "Published MONAS interface and local share artwork."

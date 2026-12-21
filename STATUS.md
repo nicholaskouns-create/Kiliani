@@ -172,6 +172,7 @@ where no author was recorded, it says that too.
 | `interpretive/dynastic-memory.md` | E7 | Relational invariance model for historical graphs; interpretive, not historical evidence. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
 | `interpretive/quantum-theology/validate.py` | tool | Existing Quantum Theology validation script; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
 | `interpretive/e47/**` (33 files) | **E7** | E₄₇ / KKP-R mathematics filed elsewhere between 6 and 29 Nov 2026, moved here in version 1.0 with relative paths unchanged. Not evidence for anything in the dossier. | | |
+| `monas/**` (7 files) | tool | Independent documentary projection instrument, source adapters, tests and artwork. | | |
 
 ### Devotional instruments
 
@@ -237,6 +238,7 @@ where no author was recorded, it says that too.
 | `docs/assets/**` (413 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
+| `docs/monas/**` (2 files) | site | Published MONAS interface and local share artwork. | | |
 
 ### Residency dossier
 
@@ -286,7 +288,7 @@ where no author was recorded, it says that too.
 | `tools/geographia/grid_install_original.py` | tool | Preserved GRID doorway installation script; independent reusable cross-site adapter. | Existing file; original attribution not reaudited |  |
 | `tools/geographia/surfaces.json` | tool | Observed cross-site surface register with repository paths, commit IDs and recorded failures. | Existing file; original attribution not reaudited |  |
 
-*1008 files; every one is listed above, individually or under a pattern.*
+*1017 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
