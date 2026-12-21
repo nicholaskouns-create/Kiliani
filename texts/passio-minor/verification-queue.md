@@ -22,19 +22,25 @@ everything this archive's sentence lacks: *mediante Bonifacio archiepiscopo*,
 
 - [x] **Read Levison's p. 728 against Emmerich's pp. 9–10.** Read on
       10 December 2026 from the text layer of the
-      [archive.org scan](https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up);
-      each reading is to be confirmed on the page image. Levison prints
-      *sublevati sunt* (Emmerich *sublati*); *mediante Bonifatio* (Emmerich
-      *Bonifacio*; note f gives *Bonifatio* to one codex and *Bonifacio* to the
-      rest, with 1b's phrase in a second hand over an erasure); and
-      *Wirziburcgensium* (Emmerich *Wirciburgensium*; note h follows 2b, with
-      *c* on an erasure). None of note h's variants has a *-bureg-* form, so
-      the secondhand *Wirziburegensium* was *c* misread as *e*. His text ends
-      *… rege feliciter* and the *Explicit passio sanctorum martyrum Kiliani et
-      sociorum eius*; the *Amen* doxology follows only as one codex's text in
-      place of *regnante — feliciter* (siglum 1c or 1e, to be read on the
-      image). Emmerich's text ends at *feliciter*, with *Per Domin. etc.* only
-      in M².
+      [archive.org scan](https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up),
+      and **confirmed on the page image on 21 December 2026**, with the sigla
+      on pp. 717–718: 1b is Vienna, ÖNB Cod. 552; 1c is the Hannover codex
+      I 189; 2b is St Gallen 566. Levison prints *sublevati sunt* (Emmerich
+      *sublati*) and records no variant there. He prints *mediante Bonifatio*
+      (Emmerich *Bonifacio*); note f reads *ita* 1c; *Bonif(acio archiepō m. al.
+      in ras.)* 1b; *Bonifacio rell.* So *Bonifatio* is 1c's alone, and in 1b
+      the phrase stands in another hand on an erasure. He prints
+      *Wirziburcgensium* (Emmerich *Wirciburgensium*); note h reads *ita* 2b
+      (*ras.* c); *Wirzeburcgensium* 2a; *Wirziburchgensium* 1b;
+      *Wirziburgensium* 1a. c; *Wirzeburgensium* 1d; *Wirziburnensium* 1e.
+      None of these has a *-bureg-* form, so the secondhand *Wirziburegensium*
+      was *c* misread as *e*. His text ends *… rege feliciter* and the
+      *Explicit passio sanctorum martyrum Kiliani et sociorum eius*, which is
+      1c's (note k: *ita (sed Kyliani)* 1c). The *Amen* doxology (*Qui etiam in
+      civitate iam sepe memorata Wirziburg florent miraculis … per inmortalia
+      saecula saeculorum. Amen*) is **1c's text alone**, given in place of
+      *regnante — feliciter*. Emmerich's text ends at *feliciter*, with
+      *Per Domin. etc.* only in M².
 - [ ] **Rebase the Latin of [reading-text-la-en.md](reading-text-la-en.md) on
       Levison's text**, keeping Emmerich's parsed apparatus beside it, and close
       the four marked defects in the course of it:
@@ -52,8 +58,17 @@ Until the rebase is done the reading text stays class E2 and says so.
 **Vienna, ÖNB, Cod. 552, s. ix med.**, per *Geschichtsquellen* werk/5445.
 St Gallen 566 is s. ix ex./x in.; Munich Clm 4585 is s. x, fols 115r–119r.
 
-Remaining: [ ] confirm the Vienna date in the **ÖNB catalogue itself**, since the
-repertory is at one remove.
+- [x] **Confirmed in the ÖNB catalogue itself**, 21 December 2026. The
+      [catalogue record](https://data.onb.ac.at/rec/AC13957407) dates Cod. 552
+      to the *2. Viertel 9. Jhdt*, the second quarter of the ninth century
+      (825–849 in its viewer's metadata), and places it in Bavaria (*Bayern*).
+      That is narrower than the repertory's s. ix med. and earlier than
+      Emmerich's s. X in.; Levison gives saec. IX (p. 717, siglum 1b). The
+      [Handschriftencensus](https://www.handschriftencensus.de/11049) reports
+      Bischoff's second third of the ninth century and Menhardt's tenth century
+      for the codex. It treats the German charm on f. 107r as a tenth-century
+      addition, written into the free space between the Passions of Sebastian
+      and Kilian.
 
 A **full 19-manuscript list** with foliation now stands at
 [witnesses.md](witnesses.md).

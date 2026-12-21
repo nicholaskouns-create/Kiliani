@@ -59,7 +59,12 @@ weighed against the wording rather than against its absence.
 doxology". Emmerich's text ends at *feliciter* with no doxology, and records one
 only for **M²**, abbreviated as *Per Domin. etc.* — the liturgical close written
 out by a single twelfth-century witness. On Emmerich's evidence the doxology is
-not part of the text; it is a lectionary habit. Levison may record it differently.
+not part of the text; it is a lectionary habit. Levison agrees that it is not part
+of the text, on other evidence. His text also ends at *feliciter*, and his
+apparatus gives the *Amen* doxology as the text of one codex, 1c (the Hannover
+codex I 189), in place of *regnante — feliciter*. It opens *Qui etiam in civitate
+iam sepe memorata Wirziburg florent miraculis* (p. 728, read on the page image on
+21 December 2026).
 
 ## Differences from the fragment the archive already has
 
@@ -96,9 +101,11 @@ not an argument it decides.
 
 Item 1 of the verification queue is marked ⚠ *blocks everything*, on the grounds
 that the full wording is in hand only at second hand. It is now in hand from a
-printed edition, with an apparatus. The item should be rewritten rather than
-ticked: **check Levison for his own readings and for the doxology**, no longer
-*recover the sentence*.
+printed edition, with an apparatus, and the item has been rewritten to match.
+Levison's own readings and his doxology were read on 10 December 2026 and
+confirmed on the page image on 21 December 2026
+([queue item 1](../verification-queue.md), first box). What remains of the item
+is **the rebase of the reading text on Levison**.
 
 ---
 

@@ -4,14 +4,14 @@
 
 The witnesses of the *Passio minor* (BHL 4660) under every description this archive holds: Emmerich's apparatus (1896) [@emmerich1896, p. 2] and the current repertory [@gq-5445], checked 2026-12-10.
 
-**Sigla.** Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) were recorded on 10 December 2026 from the text layer of the archive.org scan of the 1910 volume: ten witnesses, 1a–1e and 2a–2c². He names further codices, an Admont copy among them, without sigla; their field stays empty.
+**Sigla.** Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) were recorded on 10 December 2026 from the text layer of the archive.org scan of the 1910 volume, and checked against the page images of pp. 717–718 on 21 December 2026: ten witnesses, 1a–1e and 2a–2c². He names further codices, an Admont copy among them, without sigla; their field stays empty.
 
 ## The seven witnesses Emmerich collated
 
 | Emmerich | As Emmerich describes it | As the repertory lists it | Differences | What settles it |
 |---|---|---|---|---|
 | **Sg** | Cod. Sang. 566, pp. 212–219, s. IX | St. Gallen, Stiftsbibliothek, Cod. Sang. 566, p. 212–219, s. ix ex./x in. | none | — |
-| **V** | Cod. 552, f. 107v–112r, s. X in. | Wien, Österreichische Nationalbibliothek, Cod. 552, f. 107v–112r, s. ix med. | date: Emmerich s. X in. against the repertory's s. ix med. | The ÖNB catalogue entry for Cod. 552 (the repertory is at one remove). |
+| **V** | Cod. 552, f. 107v–112r, s. X in. | Wien, Österreichische Nationalbibliothek, Cod. 552, f. 107v–112r, s. ix med. | date: Emmerich s. X in. against the repertory's s. ix med. | The ÖNB catalogue, read 21 December 2026: 2. Viertel 9. Jhdt (second quarter of the ninth century), Bayern. See the note. |
 | **M¹** | Clm 4585, f. 115r–119v, s. IX–XI | München, Bayerische Staatsbibliothek, Clm 4585, f. 115r–119r, s. x | foliation: Emmerich ends at f. 119v, the repertory at f. 119r; date: Emmerich s. IX–XI (the Passio itself s. XI), the repertory s. x | The BSB catalogue and the digitised codex (f. 119r/v). |
 | **M²** | Clm 4332, f. 68r–70v, s. XII | München, Bayerische Staatsbibliothek, Clm 332, f. 67v–70r, s. xii | shelfmark: Emmerich's Clm 4332 against the repertory's Clm 332; the repertory lists no Clm 4332; foliation: Emmerich f. 68r–70v, the repertory f. 67v–70r (identification probable — same century and nearly the same leaves) | The BSB catalogue: whether Clm 332 and Clm 4332 are one codex under two numbers or two codices. |
 | **Ad** | Cod. 412, f. 118r–120v, s. XII | Admont, Stiftsbibliothek, Cod. 412, f. 117v–120v, s. xii | foliation: Emmerich begins at f. 118r, the repertory at f. 117v | The Admont catalogue or the HMML microfilm. |
@@ -44,11 +44,12 @@ The witnesses of the *Passio minor* (BHL 4660) under every description this arch
 | MS-18 | Trier, Stadtbibliothek, **HS 689/251 8°** | f. 141r–142v | s. xv | — | T¹ | — | — |
 | MS-19 | Wolfenbüttel, Herzog August Bibliothek, **Cod. Guelf. 38 Weiss.** | f. 112r–113r | s. xv | — | W | — | [viewer](https://diglib.hab.de/mss/38-weiss/start.htm?image=00231) |
 
-**Access.** Links are carried as recorded in the named file; none was opened for this release.
+**Access.** Links are carried as recorded in the named file. None was opened for the release of 10 December 2026; the ÖNB viewer link for Cod. 552 was opened on 21 December 2026 and resolves to that codex.
 
 **Notes.**
 
+- MS-01 — The [ÖNB catalogue](https://data.onb.ac.at/rec/AC13957407), read 21 December 2026, dates the codex to the second quarter of the ninth century (2. Viertel 9. Jhdt; 825–849 in the ÖNB viewer's metadata) and places it in Bavaria (Bayern): 112 leaves, 210 × 148 mm. Levison (1910, p. 717, siglum 1b) gives saec. IX. The [Handschriftencensus](https://www.handschriftencensus.de/11049) reports Bischoff's second third of the ninth century and Menhardt's tenth century, and treats the German charm on f. 107r as a tenth-century addition between the Passions of Sebastian and Kilian.
 - MS-03 — Fulda, last quarter of the tenth century; the earliest surviving picture cycle of the legend; facsimile by Hahn (1988).
-- MS-09 — Levison (1910, p. 718, siglum 2a) gives p. 243–262, against the repertory's p. 262–269, as read from the scan's text layer; to be checked on the page image and against the Einsiedeln catalogue.
+- MS-09 — Levison (1910, p. 718, siglum 2a) places the later Passion at p. 243–262 and the earlier one, this text, at p. 262–269, the same pages as the repertory. Read on the page image on 21 December 2026; the text-layer reading of 10 December had taken p. 243–262 for this text. The Einsiedeln catalogue remains to be checked.
 - MS-10 — Levison (1910, p. 718, siglum 2c¹) prints Monacensis 332, s. XII, fol. 67v–70: the repertory's shelfmark and leaves, against Emmerich's Clm 4332. The BSB catalogue remains the record that settles it.
 - MS-18 — From St. Eucharius–St. Matthias, Trier.

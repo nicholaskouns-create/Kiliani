@@ -79,8 +79,9 @@ Carried into the archive's own queues:
    in dMGH. Cite 722–728 for the text, 711–728 for the section. →
    [verification-queue](../texts/passio-minor/verification-queue.md) item 1
 2. **Cite Vienna ÖNB Cod. 552 as the earliest listed witness**, following the
-   Bavarian Academy, then confirm its date in the ÖNB catalogue. → done, and the
-   confirmation step is queued
+   Bavarian Academy, then confirm its date in the ÖNB catalogue. → done, and
+   confirmed in the ÖNB catalogue on 21 December 2026
+   ([verification-queue](../texts/passio-minor/verification-queue.md) item 2)
 3. **Remove "St Clegwallabog" and the "Hans 1516" generation** from any lineage.
    Begin the Augsburg line with Bartholomäus I, d. 1587/88. → done
 4. **Write to the Staats- und Stadtbibliothek Augsburg** for the shelfmark of

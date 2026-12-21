@@ -5,8 +5,8 @@
     "url": "https://geschichtsquellen.de/werk/5445",
     "checked": "2026-12-10"
   },
-  "sigla_policy": "Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) were recorded on 10 December 2026 from the text layer of the archive.org scan of the 1910 volume: ten witnesses, 1a–1e and 2a–2c². He names further codices, an Admont copy among them, without sigla; their field stays empty.",
-  "access_policy": "Links are carried as recorded in the named file; none was opened for this release.",
+  "sigla_policy": "Emmerich's sigla (Sg V M¹ M² Ad W P) are the ones this archive's apparatus data uses, and they govern here. The multilingual dossier assigned its own sigla to all nineteen witnesses; they are listed for concordance only, because three of them collide with Emmerich's (its M¹ is his M², its M² is his M¹, and its W is Wolfenbüttel where his W is Würzburg). Levison's sigla (MGH SS rer. Merov. 5, pp. 717–719) were recorded on 10 December 2026 from the text layer of the archive.org scan of the 1910 volume, and checked against the page images of pp. 717–718 on 21 December 2026: ten witnesses, 1a–1e and 2a–2c². He names further codices, an Admont copy among them, without sigla; their field stays empty.",
+  "access_policy": "Links are carried as recorded in the named file. None was opened for the release of 10 December 2026; the ÖNB viewer link for Cod. 552 was opened on 21 December 2026 and resolves to that codex.",
   "witnesses": [
     {
       "id": "MS-01",
@@ -24,15 +24,15 @@
       "differences": [
         "date: Emmerich s. X in. against the repertory's s. ix med."
       ],
-      "settle": "The ÖNB catalogue entry for Cod. 552 (the repertory is at one remove).",
+      "settle": "The ÖNB catalogue, read 21 December 2026: 2. Viertel 9. Jhdt (second quarter of the ninth century), Bayern. See the note.",
       "access": [
         {
           "kind": "viewer",
           "url": "https://viewer.onb.ac.at/117986CF",
-          "source": "as recorded in docs/vatican-study/03-sources.md (supplied in correspondence; not opened)"
+          "source": "as recorded in docs/vatican-study/03-sources.md (supplied in correspondence); opened 21 December 2026, the ÖNB viewer for Cod. 552"
         }
       ],
-      "note": null,
+      "note": "The [ÖNB catalogue](https://data.onb.ac.at/rec/AC13957407), read 21 December 2026, dates the codex to the second quarter of the ninth century (2. Viertel 9. Jhdt; 825–849 in the ÖNB viewer's metadata) and places it in Bavaria (Bayern): 112 leaves, 210 × 148 mm. Levison (1910, p. 717, siglum 1b) gives saec. IX. The [Handschriftencensus](https://www.handschriftencensus.de/11049) reports Bischoff's second third of the ninth century and Menhardt's tenth century, and treats the German charm on f. 107r as a tenth-century addition between the Passions of Sebastian and Kilian.",
       "identification": "secure",
       "levison_siglum": "1b"
     },
@@ -214,7 +214,7 @@
       "differences": [],
       "settle": null,
       "access": [],
-      "note": "Levison (1910, p. 718, siglum 2a) gives p. 243–262, against the repertory's p. 262–269, as read from the scan's text layer; to be checked on the page image and against the Einsiedeln catalogue.",
+      "note": "Levison (1910, p. 718, siglum 2a) places the later Passion at p. 243–262 and the earlier one, this text, at p. 262–269, the same pages as the repertory. Read on the page image on 21 December 2026; the text-layer reading of 10 December had taken p. 243–262 for this text. The Einsiedeln catalogue remains to be checked.",
       "identification": null,
       "levison_siglum": "2a"
     },

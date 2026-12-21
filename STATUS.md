@@ -60,11 +60,11 @@ where no author was recorded, it says that too.
 | `texts/passio-minor/reading-text-la-en.md` | **E2** | Abridged reading text. **Not collated against Levison.** Four marked defects. Cite Levison, not this. Rebase on Levison is queue item 1. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/revised-reading-edition-notes-2026.md` | E4 | Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects). | N. S. Kouns | 2026-12-09 |
 | `texts/passio-minor/apparatus.md` | E4 | Eight notes; nn. 4, 6, 7, 8 flag defects. n. 8 now answered from Emmerich pp. 9–10; Levison still to read. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-minor/witnesses.md` | E4 | Nineteen witnesses from the repertory with foliation; the earliest-witness question settled (Vienna 552). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/witnesses.md` | E4 | Nineteen witnesses from the repertory with foliation; the earliest-witness question settled (Vienna 552, its date confirmed in the ÖNB catalogue). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/witness-concordance.json` | E4 | **Master data** for the witnesses: repertory entry, Emmerich's siglum and description, Levison's sigla, the differences, access links as recorded. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/conspectus-siglorum.md` | E4 | Generated from witness-concordance.json: Emmerich's seven witnesses against the repertory; six differ in shelfmark, foliation or date. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/editions.md` | E4 | Printed editions and translations; both page ranges resolved (Levison 711–728 / 722–728; Emmerich 3–10). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-minor/verification-queue.md` | E4 | Open items; Levison's p. 728 readings recorded 10 December; the rebase of the Latin on Levison (item 1) still blocks the rest. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/verification-queue.md` | E4 | Open items; Levison's p. 728 readings recorded 10 December and confirmed on the page image 21 December, and the Vienna date confirmed in the ÖNB catalogue; the rebase of the Latin on Levison (item 1) still blocks the rest. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/collation/README.md` | E4 | Emmerich's apparatus made machine-readable: what it is, what it is not, the affinity signal and why it is not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/apparatus_verbatim.py` | E4 | **Primary datum**: 251 apparatus entries transcribed from the plates of Emmerich pp. 3–10. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/witnesses_data.py` | E4 | Emmerich's seven witnesses as he lists them, with the two IIIF manifests known so far. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
@@ -222,11 +222,12 @@ where no author was recorded, it says that too.
 | `docs/geographia/atlas.js` | site | Existing eight-layer geographical mapping and search instrument; loads published historical and UNESCO datasets. | Existing file; original attribution not reaudited |  |
 | `docs/geographia/grid-original.html` | site | Preserved GRID Earth Library landing source for the independent geographical companion. | Existing file; original attribution not reaudited |  |
 | `docs/geographia/index.html` | site | Geographia Sacra landing and geographical viewer in the local Spectral Folio skin. | Existing file; original attribution not reaudited |  |
+| `docs/geographia/local-places.json` | site | Fourteen curated places in three layers (Manuscripta 8, Genealogia 4, Sacra 2), each with a GeoNames identifier, coordinates, their source and a link into the archive. The atlas script does not load it yet. | Existing file; original attribution not reaudited |  |
 | `docs/geographia/share.png` | site | Local 1200 × 630 raster social share card, rendered from the SVG master. | Existing file; original attribution not reaudited |  |
 | `docs/geographia/share.svg` | site | Original local Geographia share-card artwork master. | Existing file; original attribution not reaudited |  |
 | `docs/geographia/unesco.json` | site | Published UNESCO World Heritage geographical records and source attributions. | Existing file; original attribution not reaudited |  |
 | `docs/data/*` (20 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
-| `docs/assets/**` (320 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (413 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 
@@ -276,7 +277,7 @@ where no author was recorded, it says that too.
 | `tools/geographia/grid_install_original.py` | tool | Preserved GRID doorway installation script; independent reusable cross-site adapter. | Existing file; original attribution not reaudited |  |
 | `tools/geographia/surfaces.json` | tool | Observed cross-site surface register with repository paths, commit IDs and recorded failures. | Existing file; original attribution not reaudited |  |
 
-*905 files; every one is listed above, individually or under a pattern.*
+*999 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

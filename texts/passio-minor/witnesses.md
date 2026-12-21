@@ -1,7 +1,9 @@
 # Passio minor — manuscript witnesses
 
 **The earliest-witness question is now settled.** On the best repertory evidence
-it is **Vienna, ÖNB, Cod. 552, s. IX med.** — earlier than St Gallen 566.
+it is **Vienna, ÖNB, Cod. 552, s. IX med.** — earlier than St Gallen 566. The
+ÖNB's own catalogue confirms it, with a narrower date: the second quarter of the
+ninth century, written in Bavaria.
 
 ---
 
@@ -10,6 +12,7 @@ it is **Vienna, ÖNB, Cod. 552, s. IX med.** — earlier than St Gallen 566.
 | Source | Claim | Standing |
 |---|---|---|
 | ***Geschichtsquellen des deutschen Mittelalters***, werk/5445 (rev. 9 Apr 2026) | Wien, ÖNB, Cod. 552, f. 107v–112r, **s. ix med.** | **[A] — the Bavarian Academy repertory; follow this** |
+| [ÖNB catalogue](https://data.onb.ac.at/rec/AC13957407) (read 21 Dec 2026) | Cod. 552, *2. Viertel 9. Jhdt* (825–849), *Bayern*; 112 leaves | **[A] — the holding library; confirms the repertory** |
 | [Research report](../../scholarship/research-report.md) | Vienna 552 is mid-ninth century and earlier than St Gallen | **confirmed** |
 | [Reading text, Sept 2026](reading-text-la-en.md) | St Gallen 566 (c. 870) is "the oldest known manuscript"; the Vienna dating is unverified | **superseded** |
 | German Wikipedia | St Gallen 566, c. 870, is oldest | **no cited basis** |
@@ -17,8 +20,8 @@ it is **Vienna, ÖNB, Cod. 552, s. IX med.** — earlier than St Gallen 566.
 
 The reading text's caution was the right instinct — it declined to assert the
 Vienna date it could not check — and the answer turns out to be the one it set
-aside. Cite Vienna 552 as earliest, and confirm its date in the ÖNB catalogue
-when possible.
+aside. Cite Vienna 552 as earliest. Its date was confirmed in the ÖNB catalogue
+on 21 December 2026 ([verification queue](verification-queue.md), item 2).
 
 ## The full witness list
 

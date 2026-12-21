@@ -444,6 +444,21 @@
         "https://commons.wikimedia.org/wiki/File:Eigentliche_Abbildungen_Beeder_R%C3%B6mm._Kayserl._wie_auch_der_R%C3%B6m._K%C3%B6nigl._Majest%C3%A4ten_und_dann_s%C3%A4mtlicher_Herren_Chur-Fuersten_dess_H._R%C3%B6m_Reichs_..._Statt_Augsburg_im_Jahr_1689_und_(IA_eigentlicheabbil00heck).pdf",
         "https://mintmaster.geschichte.lmu.de/17197/Leonhard%C2%A0Heckenauer%C2%A0%281627%E2%80%931705%29"
       ]
+    },
+    {
+      "id": "K3-1A",
+      "track": 1,
+      "tick": 3,
+      "date": "2026-12-21",
+      "title": "Levison p. 728 and the Vienna date, read at source",
+      "evidence": "Direct inspection of printed critical edition (page image); institutional manuscript catalogue",
+      "finding": "On the page image, Levison’s chapter 15 ends de tumulo honorifice sublevati sunt, regnante Pippino primo orientalium Francorum rege feliciter, with no variant recorded at sublevati (Emmerich prints sublati). His note f gives Bonifatio to 1c, the Hannover codex I 189, alone; in 1b, Vienna 552, Bonif(acio archiepō) stands in another hand on an erasure. The Amen doxology is 1c’s text in place of regnante — feliciter, and the printed Explicit is 1c’s. The ÖNB’s own catalogue dates Vienna 552 to the second quarter of the ninth century, in Bavaria. That dates the copy, not the composition.",
+      "sources": [
+        "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up",
+        "https://archive.org/details/passionesvitaequesanctorum3/page/717/mode/1up",
+        "https://data.onb.ac.at/rec/AC13957407",
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/verification-queue.md"
+      ]
     }
   ]
 }
