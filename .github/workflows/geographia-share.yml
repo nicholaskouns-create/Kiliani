@@ -1,0 +1,30 @@
+name: Render Geographia share card
+on:
+  push:
+    paths:
+      - '.github/workflows/geographia-share.yml'
+      - 'docs/geographia/share.svg'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
+      - run: rsvg-convert -w 1200 -h 630 docs/geographia/share.svg -o docs/geographia/share.png
+      - run: |
+          python - <<'PY'
+          import struct
+          with open('docs/geographia/share.png','rb') as f:
+              assert f.read(8)==b'\x89PNG\r\n\x1a\n'
+              f.read(8)
+              assert struct.unpack('>II',f.read(8))==(1200,630)
+          PY
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add docs/geographia/share.png
+          git diff --cached --quiet || git commit -m "Render local Geographia share PNG"
+          git pull --rebase
+          git push
