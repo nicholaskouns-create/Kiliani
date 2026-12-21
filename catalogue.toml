@@ -1591,3 +1591,9 @@ pattern = "docs/monas/**"
 section = "Site"
 class = "site"
 status = "Published MONAS interface and local share artwork."
+
+[[group]]
+pattern = "docs/ruha/**"
+section = "Site"
+class = "site"
+status = "Published Syriac–Hebrew memorial, TEI documentary viewer, renderers and local share artwork."
