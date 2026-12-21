@@ -149,6 +149,11 @@ function initRegionExplorer(containerId) {
     container.appendChild(miradorBtn);
     container.appendChild(copyBtn);
 
+    window.addEventListener('hashchange', () => {
+      const target = (idx.regions || []).find(r => location.hash === '#region=' + r.id);
+      if (target) showRegion(target);
+    });
+
     // Auto-open from hash or sessionStorage
     let openId = null;
     const hash = location.hash;

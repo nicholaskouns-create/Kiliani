@@ -226,6 +226,13 @@ where no author was recorded, it says that too.
 | `docs/geographia/share.png` | site | Local 1200 × 630 raster social share card, rendered from the SVG master. | Existing file; original attribution not reaudited |  |
 | `docs/geographia/share.svg` | site | Original local Geographia share-card artwork master. | Existing file; original attribution not reaudited |  |
 | `docs/geographia/unesco.json` | site | Published UNESCO World Heritage geographical records and source attributions. | Existing file; original attribution not reaudited |  |
+| `docs/auctoritas.html` | site | Roman authority, comparison of the two Passions and the Life of Burchard, with Bern 598 concordance. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/rasurae.html` | site | Vienna corrections and Vatican V375b17. Separates edition, visible traces and proposed supply. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/assets/roma.js` | site | In-memory field notes, photo attachments, local import and export of observations. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/assets/roma.css` | site | Screen and print styling for the independent Rome supplement. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/assets/og/roma-agenda.png` | site | Spectral Folio share card for Rome · agenda. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/assets/og/roma-authority.png` | site | Spectral Folio share card for Rome · authority. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/assets/og/roma-hands.png` | site | Spectral Folio share card for Rome · hands. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/data/*` (20 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
 | `docs/assets/**` (413 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
@@ -235,6 +242,8 @@ where no author was recorded, it says that too.
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
+| `docs/vatican-study/roma-2027.html` | E4/E5 · planning | Proposed 8–20 March field programme and local notebook. No appointment or access implied. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/data/roma-2027.json` | E4/E5 · planning | Machine-readable daily itinerary and sources for the proposed Rome fieldwork. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/vatican-study/**` (14 files) | E4/E5 · planning | Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning). No award or inspection asserted. | | |
 
 ### Infrastructure
@@ -277,7 +286,7 @@ where no author was recorded, it says that too.
 | `tools/geographia/grid_install_original.py` | tool | Preserved GRID doorway installation script; independent reusable cross-site adapter. | Existing file; original attribution not reaudited |  |
 | `tools/geographia/surfaces.json` | tool | Observed cross-site surface register with repository paths, commit IDs and recorded failures. | Existing file; original attribution not reaudited |  |
 
-*999 files; every one is listed above, individually or under a pattern.*
+*1008 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

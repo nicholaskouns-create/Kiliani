@@ -459,6 +459,80 @@
         "https://data.onb.ac.at/rec/AC13957407",
         "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/verification-queue.md"
       ]
+    },
+    {
+      "id": "K3-1B",
+      "track": 1,
+      "tick": 3,
+      "date": "2026-12-21",
+      "title": "Vienna 552 · the boundary of the correction",
+      "evidence": "Printed apparatus",
+      "finding": "Levison p. 728, f, places Bonif- outside the parentheses and marks the remainder through the abbreviated title as another hand over erasure. The earlier superscript in quotquot is a comparison point. No common correcting hand or erased reading has been established.",
+      "sources": [
+        "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up",
+        "https://viewer.onb.ac.at/117986CF",
+        "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
+      ]
+    },
+    {
+      "id": "K3-1C",
+      "track": 1,
+      "tick": 3,
+      "date": "2026-12-21",
+      "title": "Vienna and St Gall · correction controls",
+      "evidence": "Printed edition and apparatus",
+      "finding": "Check the two erased verses on Vienna f. 1 separately from the chapter 9 erasure of se reported for 1b and 2b. Chapter 4 also varies the papal title before John.",
+      "sources": [
+        "https://archive.org/details/passionesvitaequesanctorum3/page/718/mode/1up",
+        "https://archive.org/details/passionesvitaequesanctorum3/page/723/mode/1up",
+        "https://archive.org/details/passionesvitaequesanctorum3/page/725/mode/1up",
+        "https://www.e-codices.ch/en/thumbs/csg/0566"
+      ]
+    },
+    {
+      "id": "K3-3D",
+      "track": 3,
+      "tick": 3,
+      "date": "2026-12-21",
+      "title": "V375b17 · publicitus as a possible supply",
+      "evidence": "Digital photograph and printed edition",
+      "finding": "An obscured interval follows pontifex. Emmerich p. 25 prints publicitus and records its omission in Bern 598. The reading and cause of the surface change remain open. The diplomatic gap is retained.",
+      "sources": [
+        "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382",
+        "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b17",
+        "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up",
+        "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
+      ]
+    },
+    {
+      "id": "K3-3E",
+      "track": 3,
+      "tick": 3,
+      "date": "2026-12-21",
+      "title": "Bern 598 · three works in one volume",
+      "evidence": "Catalogue concordance",
+      "finding": "The Passio minor (41v–42r), Vita Burchardi antiquior (153r–157r) and Passio maior (190v–197r) carry different sectional datings. Compare the hands and gatherings before assigning a shared production context.",
+      "sources": [
+        "https://geschichtsquellen.de/hs/71415",
+        "https://geschichtsquellen.de/werk/5445",
+        "https://geschichtsquellen.de/werk/5444",
+        "https://geschichtsquellen.de/werk/5446"
+      ]
+    },
+    {
+      "id": "K3-3F",
+      "track": 3,
+      "tick": 3,
+      "date": "2026-12-21",
+      "title": "The narrative handover to Burchard",
+      "evidence": "TEI and printed edition",
+      "finding": "The expanded Passion promises an account in Burchard’s Life. Compare the text after Amen with the repertory incipit. Bern 111 (B2) gives a shorter alternative conclusion.",
+      "sources": [
+        "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b21",
+        "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b27",
+        "https://geschichtsquellen.de/werk/5444",
+        "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up"
+      ]
     }
   ]
 }

@@ -1507,3 +1507,75 @@ pattern = "docs/data/geographia/places-*.json"
 section = "Site"
 class = "site"
 status = "Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror."
+
+[[file]]
+path = "docs/auctoritas.html"
+section = "Site"
+class = "site"
+status = "Roman authority, comparison of the two Passions and the Life of Burchard, with Bern 598 concordance."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/rasurae.html"
+section = "Site"
+class = "site"
+status = "Vienna corrections and Vatican V375b17. Separates edition, visible traces and proposed supply."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/vatican-study/roma-2027.html"
+section = "Residency dossier"
+class = "E4/E5 · planning"
+status = "Proposed 8–20 March field programme and local notebook. No appointment or access implied."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/data/roma-2027.json"
+section = "Residency dossier"
+class = "E4/E5 · planning"
+status = "Machine-readable daily itinerary and sources for the proposed Rome fieldwork."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/assets/roma.js"
+section = "Site"
+class = "site"
+status = "In-memory field notes, photo attachments, local import and export of observations."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/assets/roma.css"
+section = "Site"
+class = "site"
+status = "Screen and print styling for the independent Rome supplement."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/assets/og/roma-agenda.png"
+section = "Site"
+class = "site"
+status = "Spectral Folio share card for Rome · agenda."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/assets/og/roma-authority.png"
+section = "Site"
+class = "site"
+status = "Spectral Folio share card for Rome · authority."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"
+
+[[file]]
+path = "docs/assets/og/roma-hands.png"
+section = "Site"
+class = "site"
+status = "Spectral Folio share card for Rome · hands."
+hands = "ChatGPT for N. S. Kouns"
+added = "2026-12-21"

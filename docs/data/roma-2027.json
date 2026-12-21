@@ -1,0 +1,420 @@
+{
+  "status": "Proposed independent programme",
+  "timezone": "Europe/Rome",
+  "calendarChecked": "2026-12-21",
+  "calendar": "https://www.vaticanlibrary.va/en/",
+  "days": [
+    {
+      "date": "2027-03-08",
+      "weekday": "Monday",
+      "library": "Open",
+      "title": "Admission and orientation",
+      "focus": "Porta Sant’Anna · BAV",
+      "first": "If arrival permits, visit Admissions in the morning with valid ID and a letter of introduction. Confirm which originals may be consulted and ask about handling and reproduction conditions.",
+      "second": "Locate Vat. lat. 8565 in the catalogue. If admission moves to Tuesday, begin with the digital sequence.",
+      "output": "Access log and ordered list of requests",
+      "sources": [
+        {
+          "label": "Library calendar",
+          "url": "https://www.vaticanlibrary.va/en/"
+        },
+        {
+          "label": "Library catalogue",
+          "url": "https://opac.vatlib.it/?ling=en"
+        },
+        {
+          "label": "Vat. lat. 8565 · p. 375",
+          "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382"
+        },
+        {
+          "label": "Study proposal",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "weekday": "Tuesday",
+      "library": "Open",
+      "title": "Read the book as an object",
+      "focus": "Vat. lat. 8565 · pp. 366–380",
+      "first": "Map ruling, quire boundaries, hands, rubrics and changes of ink across the Passion and the Life. Check the catalogue attribution to Malmedy.",
+      "second": "Compare p. 375 with its neighbours. Record what can be seen in the scan separately from any observations of the original.",
+      "output": "Codicological map with page references",
+      "sources": [
+        {
+          "label": "Vat. lat. 8565 · p. 375",
+          "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382"
+        },
+        {
+          "label": "Passio maior",
+          "url": "https://geschichtsquellen.de/werk/5446"
+        },
+        {
+          "label": "Vita Burchardi",
+          "url": "https://geschichtsquellen.de/werk/5444"
+        },
+        {
+          "label": "Physical evidence",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "weekday": "Wednesday",
+      "library": "Open",
+      "title": "The space after pontifex",
+      "focus": "Vat. lat. 8565 · p. 375b, line 17",
+      "first": "Transcribe the line before consulting the edition. Check surface texture, remaining strokes, spacing and the corresponding area on the reverse. Ask staff about existing conservation images.",
+      "second": "Compare publicitus with the scribe’s letter widths and Bern 598’s omission. Retain the gap if the traces do not support a reading.",
+      "output": "Diplomatic line, competing readings and region annotation",
+      "sources": [
+        {
+          "label": "V375b17",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b17"
+        },
+        {
+          "label": "Full scan",
+          "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg"
+        },
+        {
+          "label": "Emmerich 25",
+          "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up"
+        },
+        {
+          "label": "Physical evidence",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
+        },
+        {
+          "label": "Bern 598",
+          "url": "https://geschichtsquellen.de/hs/71415"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "weekday": "Thursday",
+      "library": "Open",
+      "title": "From testimony to the episcopal see",
+      "focus": "Vat. lat. 8565 · p. 375b, lines 1–22",
+      "first": "Follow Atalongus’s report to Boniface. Identify who acts, what is investigated and when the narrative turns to episcopal dignity.",
+      "second": "Align the passage with the shorter Passion’s account of mediation. Translate each account separately.",
+      "output": "Parallel Latin and English with named actors",
+      "sources": [
+        {
+          "label": "V375b2",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b2"
+        },
+        {
+          "label": "V375b7",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b7"
+        },
+        {
+          "label": "V375b10",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b10"
+        },
+        {
+          "label": "V375b13",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b13"
+        },
+        {
+          "label": "V375b19",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b19"
+        },
+        {
+          "label": "V375b21",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b21"
+        },
+        {
+          "label": "Chapter 15",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/emmerich-chapter-15.html"
+        },
+        {
+          "label": "Authority",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/auctoritas.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "weekday": "Friday",
+      "library": "Open",
+      "title": "Where does the Life begin?",
+      "focus": "Vat. lat. 8565 · pp. 375–380",
+      "first": "Copy the explicit, rubric and opening after Amen. Locate Terrenarum motus curarum and determine whether a preface separates it from Et si divino adiutorio.",
+      "second": "Trace Burchard’s appointment and the elevation of relics. Compare proposed dates of 743/44, 752–754 and 788 by event and source.",
+      "output": "Work boundaries and event chronology",
+      "sources": [
+        {
+          "label": "Vat. lat. 8565 · p. 375",
+          "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382"
+        },
+        {
+          "label": "V375b24",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b24"
+        },
+        {
+          "label": "V375b25",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b25"
+        },
+        {
+          "label": "Incipit and explicit",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b27"
+        },
+        {
+          "label": "Vita Burchardi",
+          "url": "https://geschichtsquellen.de/werk/5444"
+        },
+        {
+          "label": "Levison 728",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "weekday": "Saturday",
+      "library": "Closed",
+      "title": "Roman reception",
+      "focus": "Campo Santo Teutonico · by arrangement",
+      "first": "If access is arranged, record the custodian, shelfmark and physical description of the brotherhood register and devotional plate. Otherwise examine published descriptions.",
+      "second": "Check names, signatures and dates against Augsburg workshop evidence. Keep attributions separate from family relationships.",
+      "output": "Object register with provenance and rights",
+      "sources": [
+        {
+          "label": "Campo Santo dossier",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rome-engravers.html"
+        },
+        {
+          "label": "Study proposal",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "weekday": "Sunday",
+      "library": "Closed",
+      "title": "Two endings in prayer",
+      "focus": "Independent work",
+      "first": "Compare Hannover’s language of divine unity and equal honour with the Vatican formula. Mark shared words and words unique to each conclusion.",
+      "second": "Review the first week, back up notes and list every observation needing another look.",
+      "output": "First-week memorandum and return list",
+      "sources": [
+        {
+          "label": "Levison 728",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
+        },
+        {
+          "label": "Hannover I 189",
+          "url": "https://digitale-sammlungen.gwlb.de/resolve?id=1734041420"
+        },
+        {
+          "label": "V375b22",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b22"
+        },
+        {
+          "label": "V375b24",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b24"
+        },
+        {
+          "label": "Authority",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/auctoritas.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "weekday": "Monday",
+      "library": "Open",
+      "title": "Hands and titles",
+      "focus": "Vienna · Hannover · St Gall, by reproduction",
+      "first": "Check Bonif- against the reported correction, then the superscript in quotquot. Compare the earlier corrections and fol. 1 dedication. Record any unavailable images.",
+      "second": "Read the last Hannover opening with its pictures. Test the St Gall parallel at chapter 9 independently.",
+      "output": "Correction inventory and comparison of endings",
+      "sources": [
+        {
+          "label": "Vienna 552",
+          "url": "https://viewer.onb.ac.at/117986CF"
+        },
+        {
+          "label": "Vienna catalogue",
+          "url": "https://data.onb.ac.at/rec/AC13957407"
+        },
+        {
+          "label": "Hannover I 189",
+          "url": "https://digitale-sammlungen.gwlb.de/resolve?id=1734041420"
+        },
+        {
+          "label": "St Gall 566",
+          "url": "https://www.e-codices.ch/en/thumbs/csg/0566"
+        },
+        {
+          "label": "Levison 725",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/725/mode/1up"
+        },
+        {
+          "label": "Levison 728",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
+        },
+        {
+          "label": "Physical evidence",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
+        },
+        {
+          "label": "Compare witnesses",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html#bib-compare"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-16",
+      "weekday": "Tuesday",
+      "library": "Open",
+      "title": "Three works in Bern",
+      "focus": "Bern 598 · comparative desk study",
+      "first": "Compare ff. 41v–42r, 153r–157r and 190v–197r. Identify separate production units before inferring a common copying programme.",
+      "second": "Test the omissions in B1 and B2. Extend to Munich, Admont and St Gall where images are available.",
+      "output": "Three-work matrix with foliation and dates",
+      "sources": [
+        {
+          "label": "Bern 598",
+          "url": "https://geschichtsquellen.de/hs/71415"
+        },
+        {
+          "label": "Passio minor",
+          "url": "https://geschichtsquellen.de/werk/5445"
+        },
+        {
+          "label": "Vita Burchardi",
+          "url": "https://geschichtsquellen.de/werk/5444"
+        },
+        {
+          "label": "Passio maior",
+          "url": "https://geschichtsquellen.de/werk/5446"
+        },
+        {
+          "label": "Emmerich 11",
+          "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/11/mode/1up"
+        },
+        {
+          "label": "Emmerich 25",
+          "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up"
+        },
+        {
+          "label": "Compare witnesses",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html#bib-compare"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "weekday": "Wednesday",
+      "library": "Open",
+      "title": "The scope of Roman authority",
+      "focus": "Flexible morning · research afternoon",
+      "first": "Keep the morning free. Compare the mission in chapters 4–5 with chapter 15 on the relics.",
+      "second": "Read Zacharias’s letter in Tangl no. 80. Record recipient, date, object and operative verbs. Distinguish diocesan confirmation from any instruction about relics.",
+      "output": "Claim-by-claim comparison with documentary sources",
+      "sources": [
+        {
+          "label": "Levison 723",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/723/mode/1up"
+        },
+        {
+          "label": "Levison 724",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/724/mode/1up"
+        },
+        {
+          "label": "Levison 728",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
+        },
+        {
+          "label": "Authority",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/auctoritas.html"
+        },
+        {
+          "label": "Library catalogue",
+          "url": "https://opac.vatlib.it/?ling=en"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-18",
+      "weekday": "Thursday",
+      "library": "Open",
+      "title": "Return to the original",
+      "focus": "Final scheduled Library day",
+      "first": "Recheck the disputed line and the transition on p. 375. Resolve conflicting observations and record unavailable evidence.",
+      "second": "Check citations, permitted uses and outstanding requests. Export observations before leaving.",
+      "output": "Final examination memorandum and annotation set",
+      "sources": [
+        {
+          "label": "Vat. lat. 8565 · p. 375",
+          "url": "https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382"
+        },
+        {
+          "label": "V375b17",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b17"
+        },
+        {
+          "label": "Incipit and explicit",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b27"
+        },
+        {
+          "label": "Physical evidence",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
+        },
+        {
+          "label": "Library calendar",
+          "url": "https://www.vaticanlibrary.va/en/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "weekday": "Friday",
+      "library": "Closed",
+      "title": "Material and family memory",
+      "focus": "Independent work · St Joseph’s Day",
+      "first": "Compare workshop signatures, the Roman register and the devotional plate. Identify what each object documents independently.",
+      "second": "Prepare a short account for collaborators, separating documented links from comparative observations.",
+      "output": "De Memoria Sacra · Roma MMXXVII",
+      "sources": [
+        {
+          "label": "Campo Santo dossier",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rome-engravers.html"
+        },
+        {
+          "label": "Findings",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/index.html#kiliani-findings"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-20",
+      "weekday": "Saturday",
+      "library": "Closed",
+      "title": "Preserve the research record",
+      "focus": "Departure · independent work",
+      "first": "Download the full notebook, verify it reopens, and check file counts and checksums against the originals. Keep two independent private copies.",
+      "second": "Prepare a separate rights-cleared selection for publication. Exclude correspondence, private notes and restricted images.",
+      "output": "Portable archive and publication inventory",
+      "sources": [
+        {
+          "label": "Rome agenda",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/roma-2027.html"
+        },
+        {
+          "label": "Study proposal",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/"
+        },
+        {
+          "label": "Findings",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/index.html#kiliani-findings"
+        }
+      ]
+    }
+  ]
+}
