@@ -1,0 +1,31 @@
+{
+  "drive": {
+    "credentials_path": "credentials.json",
+    "token_path": "token.json",
+    "root_folder_id": null,
+    "scopes": ["https://www.googleapis.com/auth/drive.readonly"],
+    "page_size": 100
+  },
+  "github": {
+    "token": null,
+    "owner": "nicholaskouns-create",
+    "repo": "Kiliani",
+    "branch": "main"
+  },
+  "linear": {
+    "api_key": null,
+    "team_id": null,
+    "project_id": null
+  },
+  "notion": {
+    "token": null,
+    "database_id": null
+  },
+  "iiif": {
+    "base_url": null
+  },
+  "sync": {
+    "state_file": "state.json",
+    "output_dir": "discovered"
+  }
+}
