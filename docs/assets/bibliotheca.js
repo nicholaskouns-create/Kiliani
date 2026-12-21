@@ -172,11 +172,11 @@
     for(const r of rows){const item=create("article",undefined,"bib-record"),h=create("h3",r.shelfmark),meta=create("p",r.institution,"bib-meta"),t=create("p",r.title),detail=create("p",[r.century,r.language,r.canvas_count+" canvases",r.rights_note].filter(Boolean).join(" · "),"bib-meta");
       const actions=create("div",undefined,"bib-actions");const open=create("button",r.register_url?"Open collection":"Open manuscript / artwork");open.type="button";open.onclick=()=>openRecord(r);actions.append(open,link("Source",r.source_url||r.manifest_url),link("Manifest JSON",r.manifest_url));
       if(r.register_url)actions.append(link("Image register",r.register_url));
-      if(r.package_ids?.length){const pkg=data.packages?.find(p=>r.package_ids.includes(p.id)&&p.access_verified===true);if(pkg)actions.append(link("Public ZIP",pkg.url));}
+      if(r.package_ids?.length){for(const pkg of data.packages?.filter(p=>r.package_ids.includes(p.id)&&p.access_verified===true)||[])actions.append(link(pkg.title,pkg.url));}
       item.append(h,meta,t,detail,actions);result.append(item)}
     if(!rows.length)result.append(create("p","No collections match this search."));
   }
-  function renderPackages(){downloads.replaceChildren();for(const p of data.packages||[]){if(p.access_verified!==true)continue;const article=create("article",undefined,"bib-package");article.append(create("h3",p.title),create("p",p.image_count+" images · "+(p.bytes/1e6).toFixed(2)+" MB · "+p.rights,"bib-meta"),link("Open / download public archive",p.url),create("details"));const d=article.lastChild;d.append(create("summary","SHA-256 and access"),create("code",p.sha256),create("p",p.access));downloads.append(article)}}
+  function renderPackages(){downloads.replaceChildren();for(const p of data.packages||[]){if(p.access_verified!==true)continue;const article=create("article",undefined,"bib-package");article.append(create("h3",p.title),create("p",[p.image_count? p.image_count+" images":null,p.record_count? p.record_count.toLocaleString()+" records":null,(p.bytes/1e6).toFixed(2)+" MB",p.rights].filter(Boolean).join(" · "),"bib-meta"),link("Open / download public archive",p.url),create("details"));const d=article.lastChild;d.append(create("summary","SHA-256 and access"),create("code",p.sha256),create("p",p.access));downloads.append(article)}}
   async function start(){
     try{data=await loadJson(root.dataset.catalogue||"assets/bibliotheca-catalogue.json")}
     catch(e){if(root.dataset.fallback){try{data=await loadJson(root.dataset.fallback);status.textContent="Showing saved catalogue snapshot."}catch{status.textContent="Catalogue unavailable. Open the Kiliani archive to retry.";return}}else{status.textContent="Catalogue unavailable. Reload to retry.";return}}

@@ -1,6 +1,6 @@
 {
   "schema": "bibliotheca.kiliani.catalogue.v1",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "records": [
     {
       "identifier": "BSB-bsb00033096",
@@ -34,7 +34,8 @@
         "preview_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00033096_00236/full/900,/0/default.jpg"
       },
       "package_ids": [
-        "german-heritage-pilot-001"
+        "german-heritage-pilot-001",
+        "clm4585-batch-002"
       ]
     },
     {
@@ -377,14 +378,47 @@
       "local": true,
       "inventory_url": "https://nicholaskouns-create.github.io/Kiliani/assets/family/image-register.json",
       "register_url": "https://nicholaskouns-create.github.io/Kiliani/genealogy.html?record=KRF-004"
+    },
+    {
+      "identifier": "MET-KILIAN-OPEN",
+      "institution": "Metropolitan Museum of Art",
+      "shelfmark": "Met Open Access · Kilian",
+      "title": "Ten open-access artworks by Lucas and Wolfgang Kilian",
+      "manifest_url": "https://nicholaskouns-create.github.io/Kiliani/assets/acquisition/met-kilian-manifest.json",
+      "canvas_count": 10,
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_note": "CC0; API object status verified",
+      "acquired": true,
+      "drive_readback_verified": true,
+      "source_url": "https://www.metmuseum.org/art/collection",
+      "topics": [
+        "Lucas Kilian",
+        "Wolfgang Kilian",
+        "engraving",
+        "copperplate",
+        "Metropolitan Museum of Art"
+      ],
+      "initial_canvas": 0,
+      "preview": {
+        "id": "https://nicholaskouns-create.github.io/Kiliani/assets/acquisition/met-kilian-manifest.json/canvas/334894",
+        "label": "Design for an Ornamental Panel with the Figure of Astronomy",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP803584.jpg",
+        "service_url": null,
+        "preview_url": "https://images.metmuseum.org/CRDImages/dp/original/DP803584.jpg"
+      },
+      "package_ids": [
+        "met-kilian-images-001"
+      ]
     }
   ],
   "counts": {
-    "manifests": 11,
-    "canvases": 2597,
-    "downloaded_jpegs": 38,
+    "manifests": 12,
+    "canvases": 2607,
+    "downloaded_jpegs": 126,
     "local_family_jpegs": 52,
-    "local_family_images": 75
+    "local_family_images": 75,
+    "open_metadata_records": 504313,
+    "met_name_matches": 86
   },
   "notes": [
     "Canvas counts are catalogue references, not downloaded images.",
@@ -394,11 +428,13 @@
     "KRF-001: 52 original family-supplied JPEGs stored in GitHub Pages; separate from institutional download packages. Partial facsimile, numbered gaps preserved."
   ],
   "pending": [
-    "Continue BSB Clm 4585 coverage and exact folio alignment for ff.115r–119v",
     "Acquire other rights-verified German collections via official package or permitted APIs",
     "Resolve St. Gallen TEI 503 on next independent route",
     "Heidelberg item page unavailable (access denied); do not bypass access control",
-    "Verify Drive capacity before substantial bulk growth; pilot below 1 GB"
+    "Verify Drive capacity before substantial bulk growth; pilot below 1 GB",
+    "Clm 4585: 87 of 349 unique canvases acquired across batches; 262 remain. Resume using canvas identifiers.",
+    "e-codices OAI: 600 of provider-reported 3,121 records; continue from saved token.",
+    "Met catalogue: 86 name matches, ten API-confirmed open images; name similarity alone is not attribution."
   ],
   "packages": [
     {
@@ -411,6 +447,58 @@
       "rights": "BSB Clm 4585: Public Domain Mark 1.0; HAB Porträt A 11019: CC BY 4.0",
       "access": "anyone-with-link / reader",
       "access_verified": true
+    },
+    {
+      "id": "met-catalogue-002",
+      "title": "Metropolitan Museum of Art · Open Access catalogue",
+      "url": "https://drive.google.com/file/d/1fr7Quk86Ue5VMqHInm-u17NDwA91GIkL/view?usp=drivesdk",
+      "bytes": 42391673,
+      "sha256": "9c8386b6f523160cc19b120c149ae8ecf7b2445c7837129fea8378a959abfd76",
+      "image_count": 0,
+      "record_count": 503713,
+      "rights": "CC0 catalogue metadata",
+      "access": "anyone-with-link / reader",
+      "access_verified": true,
+      "offline_viewer": false
+    },
+    {
+      "id": "ecodices-oai-001",
+      "title": "e-codices · OAI-PMH catalogue tranche",
+      "url": "https://drive.google.com/file/d/1rq88pWsTdc6GwKNzF5X8zxqoIuDIMlRW/view?usp=drivesdk",
+      "bytes": 460914,
+      "sha256": "c92b2e72145ec77b3417364c6388a06fbecdaa8e3568a8b42f349a62cba90321",
+      "image_count": 0,
+      "record_count": 600,
+      "rights": "OAI metadata: free use under provider terms",
+      "access": "anyone-with-link / reader",
+      "access_verified": true,
+      "offline_viewer": false
+    },
+    {
+      "id": "met-kilian-images-001",
+      "title": "Kilian engravers · Met Open Access originals",
+      "url": "https://drive.google.com/file/d/1eWbuUaphF70nU7TDHCqEHjtr8g_QTorv/view?usp=drivesdk",
+      "bytes": 41422268,
+      "sha256": "ef2851961cd210181f822952d3e776dd9ce1b9440646e1d0c8d77f83c63068cf",
+      "image_count": 10,
+      "record_count": 0,
+      "rights": "CC0; individual object API public-domain status verified",
+      "access": "anyone-with-link / reader",
+      "access_verified": true,
+      "offline_viewer": true
+    },
+    {
+      "id": "clm4585-batch-002",
+      "title": "Clm 4585 · 60 full-resolution scans",
+      "url": "https://drive.google.com/file/d/1Jc06Qr5yaObG5aCtNMJQICP529dpP12A/view?usp=drivesdk",
+      "bytes": 27256513,
+      "sha256": "2fcccf406df92773a9e6ce606810b2f05f2a24ff2082810404a22f2e61fe9a0e",
+      "image_count": 60,
+      "record_count": 0,
+      "rights": "Bayerische Staatsbibliothek · Public Domain Mark 1.0",
+      "access": "anyone-with-link / reader",
+      "access_verified": true,
+      "offline_viewer": true
     }
   ]
 }
