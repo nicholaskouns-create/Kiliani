@@ -474,6 +474,8 @@ def check_site_data() -> None:
         "DRIVE_STUDY_IMAGES.md", "LOCAL_CANTALOUPE.md", "LOCAL_MIRADOR.md",
         "STERLING_PASS_2026-12-20.md", "apparatus_zone_links.json",
         "spatial-annotations.json", "variant-witness-resolver.json",
+        "continuous-sequence-alignment.json", "regions_web_annotations_page.json",
+        "spatial-lexical-candidates.json", "spatial-relationship-index.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):

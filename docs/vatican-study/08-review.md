@@ -5,9 +5,9 @@
 | RIGG Visiting Researchers | [Funding](https://www.goerres-gesellschaft-rom.de/en/the-institute/studienfoerderung) | Inquiry sent 9 Dec 2026; formal procedure and eligibility pending |
 | RIGG Senior Fellowship | same | Asked as alternative; younger-researcher preference, eligibility pending |
 | Campo Santo archival access | [Host evidence](https://www.goerres-gesellschaft-rom.de/de/news-termine/roemische-notizen/1907-wuerzburger-landeshistoriker-am-campo-santo-teutonico) | Register identified from publications; custodian and permissions pending |
-| BAV admission | [Admission](https://bav.vatican.va/en/admission-in-bav/admission-criteria.html) | Inquiry sent 9 Dec; reader status and manuscript authorization not granted |
+| BAV admission | [Admission](https://www.vaticanlibrary.va/en/admission-in-bav/admission-criteria.html) | Inquiry sent 9 Dec; reader status and manuscript authorization not granted |
 | SLU Mellon | [Vatican Film Library](https://www.slu.edu/library/vatican-film-library/) | Earlier inquiry and follow-up sent; degree and SLU-specific material pending |
-| Medieval Academy Constable | [Academy](https://www.themedievalacademy.org/) | Eligibility inquiry sent; no formal application or membership asserted |
+| Medieval Academy Constable | [Academy](https://www.medievalacademy.org/) | Eligibility inquiry sent; no formal application or membership asserted |
 | NEH Fellowship | [Programme](https://www.neh.gov/grants/research/fellowships) | Possible external route; confirm current rules and cycle; no submission |
 
 The institutional funding and admission pages determine actual requirements, not this applicant-created dossier. RIGG is a research institute at Campo Santo Teutonico; its decision is not equivalent to Holy See approval, papal endorsement or canonical judgment.
