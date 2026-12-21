@@ -161,7 +161,7 @@ where no author was recorded, it says that too.
 | `IMG_7640.png` | E6 | Uploaded photograph of a family-chart page (p. 44) showing the Broadus–Campbell–Smallwood–Kouns descent. Not referenced by any other file; kept pending review. | N. S. Kouns | 2026-12-20 |
 | `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
-| `family/sources/heckenauer/**` (296 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
+| `family/sources/heckenauer/**` (315 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
 
 ### Interpretive layer
 
@@ -276,7 +276,7 @@ where no author was recorded, it says that too.
 | `tools/geographia/grid_install_original.py` | tool | Preserved GRID doorway installation script; independent reusable cross-site adapter. | Existing file; original attribution not reaudited |  |
 | `tools/geographia/surfaces.json` | tool | Observed cross-site surface register with repository paths, commit IDs and recorded failures. | Existing file; original attribution not reaudited |  |
 
-*886 files; every one is listed above, individually or under a pattern.*
+*905 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
