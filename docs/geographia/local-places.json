@@ -1,0 +1,162 @@
+{
+  "manuscripta": [
+    {
+      "id": "geonames-2658822",
+      "label": "St. Gallen · Cod. Sang. 566",
+      "description": "Stiftsbibliothek St. Gallen · Sg",
+      "latitude": 47.42391,
+      "longitude": 9.37477,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
+      "coordinateSource": "https://www.geonames.org/2658822/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-2761369",
+      "label": "Vienna · Cod. 552",
+      "description": "Österreichische Nationalbibliothek · V",
+      "latitude": 48.20849,
+      "longitude": 16.37208,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
+      "coordinateSource": "https://www.geonames.org/2761369/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-2867714",
+      "label": "Munich · Clm 4585 / Clm 4332",
+      "description": "Bayerische Staatsbibliothek · M¹ / M²",
+      "latitude": 48.13743,
+      "longitude": 11.57549,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
+      "coordinateSource": "https://www.geonames.org/2867714/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-2782979",
+      "label": "Admont · Cod. 412",
+      "description": "Stiftsbibliothek Admont · Ad",
+      "latitude": 47.57537,
+      "longitude": 14.46075,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
+      "coordinateSource": "https://www.geonames.org/2782979/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-2805615",
+      "label": "Würzburg · M.p.th.f. 64",
+      "description": "Universitätsbibliothek Würzburg · W",
+      "latitude": 49.79391,
+      "longitude": 9.95121,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
+      "coordinateSource": "https://www.geonames.org/2805615/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-2852757",
+      "label": "Pommersfelden · Cod. 2896",
+      "description": "Graf von Schönborn’sche Bibliothek · P",
+      "latitude": 49.76667,
+      "longitude": 10.81667,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
+      "coordinateSource": "https://www.geonames.org/2852757/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-6691831",
+      "label": "Vatican · Vat. lat. 8565",
+      "description": "Biblioteca Apostolica Vaticana",
+      "latitude": 41.90268,
+      "longitude": 12.45414,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vatican.html",
+      "coordinateSource": "https://www.geonames.org/6691831/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-2806914",
+      "label": "Wolfenbüttel · Herzog August Bibliothek",
+      "description": "Family and manuscript research institution",
+      "latitude": 52.16442,
+      "longitude": 10.54095,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html",
+      "coordinateSource": "https://www.geonames.org/2806914/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    }
+  ],
+  "genealogia": [
+    {
+      "id": "geonames-2954172",
+      "label": "Augsburg · Kilian workshop",
+      "description": "City of the documented engraver workshop and archive research",
+      "latitude": 48.37154,
+      "longitude": 10.89851,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/engravers.html",
+      "coordinateSource": "https://www.geonames.org/2954172/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-2895574",
+      "label": "Ittlingen · 1732 register research",
+      "description": "Baptism locality in the archival hinge ledger; identity link treated separately",
+      "latitude": 49.19083,
+      "longitude": 8.93083,
+      "uri": "https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.json",
+      "coordinateSource": "https://www.geonames.org/2895574/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-5197079",
+      "label": "Lancaster, Pennsylvania · migration research",
+      "description": "City reference for a county-level historical lead, not an exact residence",
+      "latitude": 40.03788,
+      "longitude": -76.30551,
+      "uri": "https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.json",
+      "coordinateSource": "https://www.geonames.org/5197079/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-4499379",
+      "label": "Wilmington, North Carolina · historical records",
+      "description": "Wilmington hospital and militia record research",
+      "latitude": 34.23556,
+      "longitude": -77.94604,
+      "uri": "https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.json",
+      "coordinateSource": "https://www.geonames.org/4499379/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    }
+  ],
+  "sacra": [
+    {
+      "id": "geonames-2805615",
+      "label": "Würzburg · Kilian cult",
+      "description": "Historical cult and Passio research locality",
+      "latitude": 49.79391,
+      "longitude": 9.95121,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/collation.html",
+      "coordinateSource": "https://www.geonames.org/2805615/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "geonames-6691831",
+      "label": "Vatican City · Sacred manuscript archive",
+      "description": "Manuscript repository and sacred history research locality",
+      "latitude": 41.90268,
+      "longitude": 12.45414,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vatican.html",
+      "coordinateSource": "https://www.geonames.org/6691831/",
+      "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence"
+    }
+  ]
+}
