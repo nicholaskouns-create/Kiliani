@@ -324,5 +324,5 @@ Every reading Levison reports for 1b (his pp. 722–728) was compared with the t
 
 An erasure inside a word whose remaining letters agree with Levison is now treated as a correction, not a different reading. Cod. 552 now reads: 1,310 words in 175 lines; 1,223 as Levison, 48 spelled otherwise, 35 otherwise.
 
-The edition is linked from the front page's menu, the Witnesses page (V), Rasurae, Authority, the Rome agenda for 15 March, Chapter 15 and the App Collection.
+The edition is linked from the front page's menu, the Witnesses page (V), Rasurae, Authority, the Rome agenda for 15 March, Chapter 15 and the App Collection. Rasurae’s Vienna section now says that its leads are read on the library’s photographs in the Living Edition.
 
