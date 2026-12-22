@@ -533,6 +533,31 @@
         "https://geschichtsquellen.de/werk/5444",
         "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up"
       ]
+    },
+    {
+      "id": "K3-1",
+      "track": 1,
+      "tick": 3,
+      "date": "2026-12-22",
+      "title": "Arbeo dependence as dating constraint",
+      "evidence": "Scholarly interpretation",
+      "finding": "Thornborough, chapter 2, PDF p.67, notes 242–244, dates Arbeo’s two Lives to 769–772 and reports Ian Wood’s argument that the Passio minor combines them. If direct dependence is demonstrated, composition in 752 is excluded; verbal collation remains pending.",
+      "sources": [
+        "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6953/Joanna-Thornborough-PhD-Thesis.pdf?sequence=6#page=67"
+      ]
+    },
+    {
+      "id": "K3-2",
+      "track": 2,
+      "tick": 3,
+      "date": "2026-12-22",
+      "title": "Printed apparatus confirms Vienna correction layer",
+      "evidence": "Repository-recorded printed edition inspection",
+      "finding": "The verification queue records inspection of Levison p.728 on 21 December 2026: note f assigns Bonifatio to Hannover I 189 and records another hand over erasure in Vienna 552. Hannover substitutes a doxology for the royal ending. This resolves the printed apparatus question, not the erased manuscript reading.",
+      "sources": [
+        "https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/verification-queue.md",
+        "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
+      ]
     }
   ]
 }
