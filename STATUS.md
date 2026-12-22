@@ -164,7 +164,7 @@ where no author was recorded, it says that too.
 | `IMG_7640.png` | E6 | Uploaded photograph of a family-chart page (p. 44) showing the Broadus–Campbell–Smallwood–Kouns descent. Not referenced by any other file; kept pending review. | N. S. Kouns | 2026-12-20 |
 | `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
-| `family/sources/heckenauer/**` (315 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
+| `family/sources/heckenauer/**` (317 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
 
 ### Interpretive layer
 
@@ -317,7 +317,7 @@ where no author was recorded, it says that too.
 | `tools/living-edition.template.html` | tool | Page template for the Living Edition: map, text, lens, keepsake print layout and the E₄₇ room. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1045 files; every one is listed above, individually or under a pattern.*
+*1047 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
