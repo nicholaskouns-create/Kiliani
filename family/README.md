@@ -2,7 +2,7 @@
 
 Two lines, iron and gold.
 
-> **Volume II — companion to the dossier, not part of it.** *Iron and Gold* has
+> **Volume II — companion to the dossier.** *Iron and Gold* has
 > its own subject (genealogy), its own evidence grades (documented / likely /
 > speculative) and its own citation.
 >

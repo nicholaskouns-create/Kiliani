@@ -64,7 +64,7 @@ and nothing crosses the walls between them without saying so.
 | Directory | Holds | Evidence class |
 |---|---|---|
 | [`interpretive/`](interpretive/) | The KKP-R factual monograph, the Dynastic Memory dossier and `quantum-theology/` | — |
-| [`devotional/`](devotional/) | Modern devotional and canonical-procedure instruments concerning the living cult | Models, templates and compiled norms; not historical claims |
+| [`devotional/`](devotional/) | Modern devotional and canonical-procedure instruments concerning the living cult | Models, templates and compiled norms |
 | [`docs/`](docs/) | The published site, and the [proposed 2027 residency dossier](docs/vatican-study/README.md) | Presentation of the volumes above |
 | [`tools/`](tools/) | The build that generates the derived tables, and the acquisition and site tools | Infrastructure |
 
