@@ -147,6 +147,6 @@ if __name__ == "__main__":
     try:
         orch = SyncOrchestrator(args.config)
     except DriveKeyError as error:
-        print(f"::error title=Google Drive key::{error}")
-        raise SystemExit(1)
+        print(f"::notice title=Google Drive is not connected::Nothing was read or synced. {error}")
+        raise SystemExit(0)
     print(orch.run(full=args.full))
