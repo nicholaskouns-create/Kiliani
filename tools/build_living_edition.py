@@ -269,6 +269,30 @@ LEV_SIGLA = {"1a": "Munich, Clm 4585", "1b": "Vienna, ÖNB, Cod. 552", "1c": "Ha
              "2b": "St Gallen, Cod. Sang. 566", "2c": "Vienna, ÖNB, Cod. 430", "2c¹": "Munich, Clm 332",
              "2c²": "St Florian, Cod. XI 384"}
 
+# ---------------------------------------------------------------- where each page of Cod. 552 begins
+# Each page's opening words, as read on the image, are placed on Levison's words in
+# the chapter the page opens in; every word of the text then knows its page.
+def page_start(pg: dict) -> tuple[int, int, float]:
+    c = pg["chapters"][0]
+    want = [norm(w) for w in pg["opens"].split()]
+    toks = [norm(t[0]) for t in tok_out[c]]
+    best = (-1.0, 0)
+    for i in range(len(toks)):
+        sc = sum(difflib.SequenceMatcher(None, w, toks[i + j]).ratio()
+                 for j, w in enumerate(want) if i + j < len(toks))
+        best = max(best, (sc, -i))
+    return c, -best[1], best[0] / len(want)
+
+
+page_report = []
+for k, pg in enumerate(vienna["pages"]):
+    if k == 0:
+        pg["from"] = [pg["chapters"][0], 0]
+        continue
+    c, i, q = page_start(pg)
+    pg["from"] = [c, i]
+    page_report.append(f'{pg["folio"]} at c. {c} word {i + 1} {tok_out[c][i][0]!r} ({q:.2f})')
+
 # ---------------------------------------------------------------- assemble
 chap_folios = defaultdict(list)
 for pg in vienna["pages"]:
@@ -304,3 +328,4 @@ OUT.write_text(page, encoding="utf-8")
 print(f"wrote {OUT.relative_to(ROOT)}: {stats['words']} words, {stats['lemmas']} Emmerich notes "
       f"({stats['placed']} placed, {stats['lemmas'] - stats['placed']} unplaced), "
       f"{len(lev_notes)} Levison notes, {len(seen)} Vienna readings, {len(notes)} textual notes")
+print("Cod. 552 pages begin: " + "; ".join(page_report))

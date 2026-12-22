@@ -55,8 +55,14 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,5.4vw,3.9rem)
 .a-fo rect{fill:#e9e4d6;stroke:#cfc7b1}
 .a-fo.on rect{fill:var(--apricot);stroke:#e08a3a}
 .a-fo text,.a-ch text,.a-node text{font-family:var(--mono);font-size:8.5px;fill:var(--muted);pointer-events:none}
-.fiber{fill:none;stroke:#9fb3ad;stroke-width:.7;opacity:.55}
-.fiber.on{stroke:#e08a3a;opacity:1;stroke-width:1.2}
+.fiber{fill:rgba(159,179,173,.16);stroke:#9fb3ad;stroke-width:.6;cursor:pointer;transition:fill .2s}
+.fiber:hover{fill:rgba(153,244,204,.35)}
+.fiber.on{fill:rgba(255,173,104,.42);stroke:#e08a3a;stroke-width:1}
+#a-here{stroke:#152727;stroke-width:1.6;pointer-events:none}
+#a-here-dot{fill:#ffad68;stroke:#152727;stroke-width:1;pointer-events:none}
+.pb{font-family:var(--mono);font-size:.6rem;letter-spacing:.02em;vertical-align:.5em;line-height:1;color:var(--deep);
+  background:none;border:0;border-left:1.5px solid var(--apricot);padding:0 .28em 0 .24em;margin:0 .06em;cursor:pointer}
+.pb:hover,.pb.on{background:rgba(255,173,104,.28)}
 .a-node{cursor:pointer}
 .a-node circle{fill:var(--paper);stroke:var(--teal);stroke-width:1.3}
 .a-node.on circle{fill:var(--apricot);stroke:#e08a3a}
@@ -180,7 +186,10 @@ footer ul{padding-left:1.1rem;margin:0}
   .sec-head .rn,.sec-head .refs{font:8pt Cardo,serif;color:#555}
   .sec-head .refs a{text-decoration:none;color:#555}
   .ch{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;padding-left:0;margin:0 0 4mm;break-inside:auto}
-  .cn{position:static;grid-column:1/-1;justify-self:start;text-align:left;font:8pt Cardo,serif;color:#7a2e1f}
+  .cn{display:none}
+  .la::before{content:attr(data-c);font:600 8.4pt Cardo,serif;color:#7a2e1f;margin-right:2.2mm}
+  .la,.en{orphans:2;widows:2}
+  .pb{font:6.2pt "DejaVu Sans Mono",monospace;color:#7a2e1f;border-left:.6pt solid #7a2e1f;background:none;padding:0 0 0 1.4pt;vertical-align:super}
   .la{font:10.6pt/1.5 Cardo,serif}
   .en{font:10.2pt/1.5 Cardo,serif;margin:0;color:#222}
   .w{text-decoration:none!important;box-shadow:none!important;background:none!important;outline:0!important}
@@ -275,8 +284,18 @@ footer ul{padding-left:1.1rem;margin:0}
   var chNums = Object.keys(D.chapters).map(Number).sort(function (a, b) { return a - b; });
   var secOf = {};
   D.sections.forEach(function (s) { s.chapters.forEach(function (c) { secOf[c] = s; }); });
-  var folioIndex = {};
-  D.folios.forEach(function (f, i) { folioIndex[f.folio] = i; });
+  var folioIndex = {}, pbAt = {};
+  D.folios.forEach(function (f, i) { folioIndex[f.folio] = i; if (i && f.from) pbAt[f.from[0] + "." + f.from[1]] = f.folio; });
+  // The page of Cod. 552 a word stands on: pages begin where their opening words,
+  // read on the images, fall in Levison's text.
+  function pageOf(a) {
+    var p = a.split("."), c = +p[0], i = +p[1];
+    for (var k = D.folios.length - 1; k >= 0; k--) {
+      var f = D.folios[k].from;
+      if (!f || c > f[0] || (c === f[0] && i >= f[1])) return D.folios[k].folio;
+    }
+    return D.folios[0].folio;
+  }
   function pagesOf(sec) {
     var m = sec.emmerich.match(/(\d+)(?:–(\d+))?/);
     var a = +m[1], b = m[2] ? +m[2] : a, out = [];
@@ -312,7 +331,7 @@ footer ul{padding-left:1.1rem;margin:0}
       var ch = D.chapters[c];
       var div = h("div", {"class": "ch", id: "c" + c, "data-c": c});
       div.appendChild(h("button", {"class": "cn", type: "button", "data-c": c, "aria-label": "Chapter " + c}, String(c)));
-      var p = h("p", {"class": "la", lang: "la"});
+      var p = h("p", {"class": "la", lang: "la", "data-c": c});
       ch.t.forEach(function (t, i) {
         var a = c + "." + i, s2 = at[a], cls = "w";
         if (t[1]) cls += " it";
@@ -320,6 +339,11 @@ footer ul{padding-left:1.1rem;margin:0}
           if (s2.emm.length) cls += " e" + (s2.emm.length > 1 ? " e2" : "");
           if (s2.lev.length) cls += " l";
           if (s2.seen.length) cls += " v";
+        }
+        if (pbAt[a]) {
+          p.appendChild(h("button", {"class": "pb", type: "button", "data-pb": pbAt[a], id: "pb" + pbAt[a],
+            title: "Cod. 552, f. " + pbAt[a] + " begins here", "aria-label": "Cod. 552, f. " + pbAt[a] + " begins here"}, pbAt[a]));
+          p.appendChild(document.createTextNode(" "));
         }
         var sp = h("span", {"class": cls, id: "w" + c + "-" + i, "data-a": a, tabindex: s2 ? "0" : "-1"});
         sp.textContent = t[0];
@@ -370,9 +394,10 @@ footer ul{padding-left:1.1rem;margin:0}
       (f.starts && f.starts.length ? ' <span class="muted">· begins ' + f.starts.map(function (c) { return "c. " + c; }).join(", ") + "</span>" : "");
     document.querySelectorAll(".a-fo").forEach(function (g) { g.classList.toggle("on", g.getAttribute("data-folio") === folio); });
     document.querySelectorAll(".fiber").forEach(function (g) { g.classList.toggle("on", g.getAttribute("data-folio") === folio); });
+    document.querySelectorAll(".pb").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-pb") === folio); });
   }
-  $("fo-prev").onclick = function () { var i = folioIndex[curFolio]; if (i > 0) showFolio(D.folios[i - 1].folio); };
-  $("fo-next").onclick = function () { var i = folioIndex[curFolio]; if (i < D.folios.length - 1) showFolio(D.folios[i + 1].folio); };
+  $("fo-prev").onclick = function () { var i = folioIndex[curFolio]; if (i > 0) goFolio(D.folios[i - 1].folio, "smooth"); };
+  $("fo-next").onclick = function () { var i = folioIndex[curFolio]; if (i < D.folios.length - 1) goFolio(D.folios[i + 1].folio, "smooth"); };
   $("folio-frame").onclick = function () { openZoom(curFolio); };
   function openZoom(folio) {
     $("zoom-img").src = img(folio, 2000);
@@ -401,7 +426,7 @@ footer ul{padding-left:1.1rem;margin:0}
   function readWord(a) {
     var c = +a.split(".")[0], s = at[a] || {emm: [], lev: [], seen: []}, sec = secOf[c];
     var out = '<h3 lang="la"><i>' + esc(word(a)) + "</i></h3>" +
-      '<p class="addr">c. ' + c + " · word " + (+a.split(".")[1] + 1) + " · " + sec.roman + ". " + esc(sec.title) + "</p>";
+      '<p class="addr">c. ' + c + " · word " + (+a.split(".")[1] + 1) + ' · <a href="#f' + pageOf(a) + '" data-folio="' + pageOf(a) + '">Cod. 552 f. ' + pageOf(a) + "</a> · " + sec.roman + ". " + esc(sec.title) + "</p>";
     s.seen.forEach(function (v) {
       out += '<div class="blk"><p class="lbl"><a href="#f' + v.folio + '" data-folio="' + v.folio + '">Cod. 552 · f. ' + v.folio + "</a></p>" +
         '<p class="rd">' + v.html + ' <span class="muted">· read on the page image</span></p></div>';
@@ -491,14 +516,15 @@ footer ul{padding-left:1.1rem;margin:0}
     el.classList.add("sel");
     var c = +a.split(".")[0], s = at[a];
     readWord(a);
-    var fo = s && s.seen.length ? s.seen[0].folio : D.chapters[c].f[0];
+    var fo = s && s.seen.length ? s.seen[0].folio : pageOf(a);
     showFolio(fo);
     markChapter(c);
+    placeHere();
     openLens();
     if (how === "jump") bring(el, false);
     else if (how) bring(el, true);
     else if (sheet() && el.getBoundingClientRect().bottom > sheetTop() - 6) bring(el, true);
-    setHash("w" + a);
+    setHash(wAddr(a));
   }
   function goChapter(c, how) {
     markChapter(c);
@@ -507,10 +533,13 @@ footer ul{padding-left:1.1rem;margin:0}
     if (how) bringStart($("c" + c), how !== "jump");
     setHash("c" + c);
   }
+  // A word's address counts as a reader does, from 1: the 58th word of c. 4 is #w4.58.
+  function wAddr(a) { var p = a.split("."); return "w" + p[0] + "." + (+p[1] + 1); }
   function setHash(hh) { try { history.replaceState(null, "", "#" + hh); } catch (e) { /* file: or sandbox */ } }
   text.addEventListener("click", function (e) {
-    var w = e.target.closest(".w"), cn = e.target.closest(".cn"), nb = e.target.closest(".nref"), tb = e.target.closest("[data-folio]");
-    if (w) select(w.getAttribute("data-a"), false);
+    var w = e.target.closest(".w"), cn = e.target.closest(".cn"), nb = e.target.closest(".nref"), tb = e.target.closest("[data-folio]"), pb = e.target.closest(".pb");
+    if (pb) { goFolio(pb.getAttribute("data-pb"), false); }
+    else if (w) select(w.getAttribute("data-a"), false);
     else if (cn) { goChapter(+cn.getAttribute("data-c"), false); openLens(); }
     else if (nb) { e.preventDefault(); readNote(nb.getAttribute("data-n")); setHash("n" + nb.getAttribute("data-n")); }
     else if (tb) { showFolio(tb.getAttribute("data-folio")); openZoom(tb.getAttribute("data-folio")); }
@@ -552,14 +581,18 @@ footer ul{padding-left:1.1rem;margin:0}
       svg.appendChild(g);
       x += w;
     });
+    SPAN = span; XR = [X0, X1];
     var fw = (X1 - X0) / D.folios.length;
-    D.folios.forEach(function (f, i) {
-      var cx = X0 + i * fw + fw / 2;
-      f.chapters.forEach(function (c) {
-        var mid = (span[c][0] + span[c][1]) / 2;
-        svg.appendChild(s_("path", {"class": "fiber" + (f.folio === curFolio ? " on" : ""), "data-folio": f.folio,
-          d: "M" + cx.toFixed(1) + " 15 C " + cx.toFixed(1) + " 25, " + mid.toFixed(1) + " 24, " + mid.toFixed(1) + " 33"}));
-      });
+    D.folios.forEach(function (f, k) {
+      var a0 = X0 + k * fw + 1.5, a1 = X0 + (k + 1) * fw - 1.5;
+      var nx = D.folios[k + 1];
+      var b0 = k && f.from ? xAt(f.from[0], f.from[1]) : X0, b1 = nx && nx.from ? xAt(nx.from[0], nx.from[1]) : X1;
+      var r = s_("path", {"class": "fiber" + (f.folio === curFolio ? " on" : ""), "data-folio": f.folio,
+        d: "M" + a0.toFixed(1) + " 15 C " + a0.toFixed(1) + " 25, " + b0.toFixed(1) + " 23, " + b0.toFixed(1) + " 33 L " +
+           b1.toFixed(1) + " 33 C " + b1.toFixed(1) + " 23, " + a1.toFixed(1) + " 25, " + a1.toFixed(1) + " 15 Z"});
+      var tt = s_("title", {}); tt.textContent = "Cod. 552, f. " + f.folio + " — the text it carries";
+      r.appendChild(tt);
+      svg.appendChild(r);
     });
     D.folios.forEach(function (f, i) {
       var fx = X0 + i * fw;
@@ -570,6 +603,9 @@ footer ul{padding-left:1.1rem;margin:0}
       if (fw > 30) { var tx = s_("text", {x: fx + fw / 2, y: 11.4, "text-anchor": "middle"}); tx.textContent = f.folio; g.appendChild(tx); }
       svg.appendChild(g);
     });
+    svg.appendChild(s_("line", {id: "a-here", x1: 0, x2: 0, y1: 31, y2: 50, visibility: "hidden"}));
+    svg.appendChild(s_("circle", {id: "a-here-dot", cx: 0, cy: 50, r: 2.6, visibility: "hidden"}));
+    placeHere();
     if (nodes) [["keepsake", W - 58, "PDF"], ["e47", W - 18, "E₄₇"]].forEach(function (n) {
       var g = s_("g", {"class": "a-node", "data-go": n[0]});
       g.appendChild(s_("line", {x1: n[1] - 22, y1: 40.5, x2: n[1] - 11, y2: 40.5, stroke: "#b5c0b7", "stroke-dasharray": "2 2"}));
@@ -579,10 +615,21 @@ footer ul{padding-left:1.1rem;margin:0}
       svg.appendChild(g);
     });
   }
+  var SPAN = null, XR = null;
+  function xAt(c, i) { var sp = SPAN[c]; return sp[0] + (sp[1] - sp[0]) * i / D.chapters[c].t.length; }
+  // The selected word's place on the whole text, marked on the map.
+  function placeHere() {
+    var ln = $("a-here"), dt = $("a-here-dot");
+    if (!ln || !SPAN) return;
+    if (!sel) { ln.setAttribute("visibility", "hidden"); dt.setAttribute("visibility", "hidden"); return; }
+    var p = sel.split("."), x = xAt(+p[0], +p[1] + 0.5).toFixed(1);
+    ln.setAttribute("x1", x); ln.setAttribute("x2", x); dt.setAttribute("cx", x);
+    ln.setAttribute("visibility", "visible"); dt.setAttribute("visibility", "visible");
+  }
   var rz = null;
   window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(drawAtlas, 120); });
   svg.addEventListener("click", function (e) {
-    var c = e.target.closest(".a-ch"), f = e.target.closest(".a-fo"), n = e.target.closest(".a-node");
+    var c = e.target.closest(".a-ch"), f = e.target.closest(".a-fo") || e.target.closest(".fiber"), n = e.target.closest(".a-node");
     if (c) goChapter(+c.getAttribute("data-c"), "smooth");
     else if (f) goFolio(f.getAttribute("data-folio"), "smooth");
     else if (n) $(n.getAttribute("data-go")).scrollIntoView({block: "start", behavior: "smooth"});
@@ -595,11 +642,15 @@ footer ul{padding-left:1.1rem;margin:0}
 
   // A page of the codex: show it, and bring the text to where that page begins.
   function goFolio(fo, how) {
+    var f = D.folios[folioIndex[fo]], first = f.from ? f.from[0] : f.chapters[0];
+    if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); sel = null; placeHere(); }
     showFolio(fo);
-    var first = D.folios[folioIndex[fo]].chapters[0];
     markChapter(first); readChapter(first);
     openLens();
-    if (how) bringStart($("c" + first), how !== "jump");
+    if (how) {
+      if (folioIndex[fo] === 0) bringStart($("sI") || $("c" + first), how !== "jump");
+      else bring($("pb" + fo), how !== "jump");
+    }
     setHash("f" + fo);
   }
   // A textual note: read it, and bring the text to where it is first cited.
@@ -623,7 +674,7 @@ footer ul{padding-left:1.1rem;margin:0}
         if (!en.isIntersecting) return;
         var c = +en.target.getAttribute("data-c");
         if (pinned || selVisible() || c === curChap) return;
-        if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); sel = null; }
+        if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); sel = null; placeHere(); }
         markChapter(c);
         showFolio(D.chapters[c].f[0]);
         readChapter(c);
@@ -645,7 +696,7 @@ footer ul{padding-left:1.1rem;margin:0}
   function arrive() {
     var hh = decodeURIComponent(location.hash.slice(1));
     var m;
-    if ((m = hh.match(/^w(\d+)\.(\d+)$/)) && $("w" + m[1] + "-" + m[2])) select(m[1] + "." + m[2], "jump");
+    if ((m = hh.match(/^w(\d+)\.(\d+)$/)) && $("w" + m[1] + "-" + (m[2] - 1))) select(m[1] + "." + (m[2] - 1), "jump");
     else if ((m = hh.match(/^c(\d+)$/)) && D.chapters[m[1]]) goChapter(+m[1], "jump");
     else if ((m = hh.match(/^f(\d+[rv])$/)) && m[1] in folioIndex) goFolio(m[1], "jump");
     else if ((m = hh.match(/^n(\d+)$/)) && D.notes[m[1]]) goNote(m[1], "jump");
