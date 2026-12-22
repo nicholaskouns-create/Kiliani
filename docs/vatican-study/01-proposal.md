@@ -37,7 +37,7 @@ The *Passio maior* (BHL 4661) lacks a modern critical edition. Barlava's 2005 ed
 
 **Method.** Collate the closing chapter in these four witnesses, with Karlsruhe Aug. perg. 84 and Munich Clm 18955 as controls. Weigh shared errors above spelling, and record contamination.
 
-**First result (22 December 2026).** Brussels, KBR 9290, which Barlava showed to be a copy of Namur 53 (p. 40), shares *presbyter* and *beati martyris* with Vat. lat. 8565. Windberg (Clm 22242) and Linz (Hs. 378) have neither, and Emmerich reports neither. This supports the hypothesis for Namur. Cologne and Dublin are still to be read. [The readings](https://nicholaskouns-create.github.io/Kiliani/passio-maior.html#more).
+**First result (22 December 2026).** Brussels, KBR 9290, which Barlava showed to be a copy of Namur 53 (p. 40), goes with Vat. lat. 8565 through the whole *Passio*: 19 shared places, 16 of them in no other manuscript read or reported. Both lack the same clause in chapter 11 and show the same damage at four places. Windberg (Clm 22242) and Linz (Hs. 378) stand apart. Brussels keeps words the Vatican copy has lost, so it is not simply a copy of it; a common older copy is the simplest account. This confirms the link to Namur’s copy; Namur, Cologne and Dublin are still to be read. [The readings](https://nicholaskouns-create.github.io/Kiliani/passio-maior.html#companion).
 
 **In Rome.** Examine Vat. lat. 8565, pp. 375–376: the junction, the rubric and the disturbed area at [p. 375b, line 17](https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b17).
 

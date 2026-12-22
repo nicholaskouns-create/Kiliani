@@ -4887,5 +4887,245 @@
       "seen": "The heading calls it the Life of the same martyrs, and the text begins Et si where other copies have sic.",
       "look_for": "Ruling, spacing and the large initial, compared with the opening on p. 366."
     }
-  ]
+  ],
+  "whole_passion": {
+    "read": "Vat. lat. 8565, pp. 366–375; Brussels, KBR 9290, f. 136v–138v; Clm 22242, f. 25r–29r; Linz, Hs. 378, f. 146v–152r; Emmerich 1896, pp. 11–25. Read 22 December 2026. A list of places, not a full transcription.",
+    "shared": [
+      {
+        "chapter": 1,
+        "emmerich": "sanctorum martyrum certamina",
+        "vatican": "sanctorum certamina",
+        "vatican_page": "366b",
+        "brussels": "sanctorum certamina",
+        "brussels_folio": "136va",
+        "also_in": "Ad",
+        "kind": "same"
+      },
+      {
+        "chapter": 1,
+        "emmerich": "quamvis culpis retardantibus iter",
+        "vatican": "quamvis retardantibus iter",
+        "vatican_page": "366b",
+        "brussels": "quamvis ipse retardans iter",
+        "brussels_folio": "136va",
+        "also_in": "",
+        "kind": "gap"
+      },
+      {
+        "chapter": 3,
+        "emmerich": "monasterii fratres in virtutum profectibus",
+        "vatican": "fratres monasterii in profectibus virtutum",
+        "vatican_page": "367a",
+        "brussels": "fratres monasterii in profectibus virtutum",
+        "brussels_folio": "136va",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 3,
+        "emmerich": "aliquantulum minorari",
+        "vatican": "aliquantulum morari",
+        "vatican_page": "367b",
+        "brussels": "aliquantulum morari",
+        "brussels_folio": "136vb",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 4,
+        "emmerich": "siquidem olim Pelagiana",
+        "vatican": "siquidem pelagiana olim",
+        "vatican_page": "368a",
+        "brussels": "siquidem pelagiana olim",
+        "brussels_folio": "136vb",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 6,
+        "emmerich": "Totmanno",
+        "vatican": "tudomanno, by correction",
+        "vatican_page": "368b",
+        "brussels": "tudomanno",
+        "brussels_folio": "137ra",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 7,
+        "emmerich": "Mirabantur autem omnes",
+        "vatican": "Mirabantur autem",
+        "vatican_page": "368b",
+        "brussels": "Mirabantur autem",
+        "brussels_folio": "137ra",
+        "also_in": "B2",
+        "kind": "same"
+      },
+      {
+        "chapter": 7,
+        "emmerich": "efficacia virtutis",
+        "vatican": "efficatia veritatis",
+        "vatican_page": "368b",
+        "brussels": "efficatia veritatis",
+        "brussels_folio": "137ra",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 7,
+        "emmerich": "Sed cum iam semina",
+        "vatican": "Sed cum semina",
+        "vatican_page": "368b",
+        "brussels": "Sed cum semina",
+        "brussels_folio": "137ra",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 10,
+        "emmerich": "tale damnare coniugium",
+        "vatican": "tale dampnare constare, the last word half erased",
+        "vatican_page": "370a",
+        "brussels": "talem dampnare incestum",
+        "brussels_folio": "137va",
+        "also_in": "",
+        "kind": "gap"
+      },
+      {
+        "chapter": 11,
+        "emmerich": "detineris et vereor nimis, ne a recto itinere tali coniugio retarderis; legitur",
+        "vatican": "detineris. Legitur",
+        "vatican_page": "370a",
+        "brussels": "detineris. Legitur",
+        "brussels_folio": "137va",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 16,
+        "emmerich": "sanguine tuo respersum",
+        "vatican": "sanguine tuo repercussum",
+        "vatican_page": "373a",
+        "brussels": "sanguine tuo repercussum",
+        "brussels_folio": "138rb",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 16,
+        "emmerich": "Talia diu vociferans",
+        "vatican": "Talia vociferans",
+        "vatican_page": "373a",
+        "brussels": "Talia vociferans",
+        "brussels_folio": "138rb",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 18,
+        "emmerich": "a propriis servis interemptum",
+        "vatican": "a propriis interemptum",
+        "vatican_page": "373b",
+        "brussels": "a propriis interemptum",
+        "brussels_folio": "138rb",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 18,
+        "emmerich": "principatu deiectum",
+        "vatican": "a principatu deiectum",
+        "vatican_page": "373b",
+        "brussels": "a principatu eius deiectum",
+        "brussels_folio": "138rb",
+        "also_in": "M",
+        "kind": "same"
+      },
+      {
+        "chapter": 19,
+        "emmerich": "paternis in regnis latuit",
+        "vatican": "paternis latuit; insidiis added above",
+        "vatican_page": "374a",
+        "brussels": "patrem latuit",
+        "brussels_folio": "138va",
+        "also_in": "",
+        "kind": "gap"
+      },
+      {
+        "chapter": 21,
+        "emmerich": "Instante aurora",
+        "vatican": "Instante aura",
+        "vatican_page": "374b",
+        "brussels": "Instante hora",
+        "brussels_folio": "138va",
+        "also_in": "",
+        "kind": "gap"
+      },
+      {
+        "chapter": 22,
+        "emmerich": "Quod cum venerabilis sacerdos",
+        "vatican": "Quod cum venerabilis presbyter",
+        "vatican_page": "375a",
+        "brussels": "Quod cum venerabilis presbyter",
+        "brussels_folio": "138vb",
+        "also_in": "",
+        "kind": "same"
+      },
+      {
+        "chapter": 22,
+        "emmerich": "beati Kyliani",
+        "vatican": "beati martyris Kiliani",
+        "vatican_page": "375b",
+        "brussels": "beati martyris kyliani",
+        "brussels_folio": "138vb",
+        "also_in": "",
+        "kind": "same"
+      }
+    ],
+    "kept_in_brussels": [
+      {
+        "chapter": 10,
+        "emmerich": "noluit tale prohibere coniugium",
+        "vatican": "noluit tale habere coniugium",
+        "vatican_page": "370a",
+        "brussels": "noluit tale prohibere coniugium",
+        "brussels_folio": "137rb"
+      },
+      {
+        "chapter": 13,
+        "emmerich": "muneribus miserrimae executionis",
+        "vatican": "muneribus executionis",
+        "vatican_page": "371b",
+        "brussels": "muneribus miserrime executionis",
+        "brussels_folio": "137vb"
+      },
+      {
+        "chapter": 21,
+        "emmerich": "ab incolis",
+        "vatican": "ab insulis",
+        "vatican_page": "375a",
+        "brussels": "ab incolis",
+        "brussels_folio": "138va"
+      }
+    ],
+    "from_the_shorter_passion": [
+      {
+        "passio_minor_c10": "Eadem etenim nocte cum omni celeritate",
+        "brussels": "ibique terre eadem nocte cum omni celeritate mandati",
+        "folio": "138ra"
+      },
+      {
+        "passio_minor_c10": "sed et illorum capsae, crux et euangelium",
+        "brussels": "sacrique libri et illorum capse et crux et euangelium cum eis defossa sunt",
+        "folio": "138ra"
+      }
+    ],
+    "counts": {
+      "shared": 19,
+      "in_no_other": 16,
+      "same_words": 12,
+      "same_damage": 4,
+      "also_in_one_of_emmerichs": 3
+    }
+  }
 }

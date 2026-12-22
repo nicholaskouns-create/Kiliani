@@ -18,6 +18,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "texts/passio-maior/collation/closing_chapter.py"
+spec = importlib.util.spec_from_file_location("whole_passion", SRC.with_name("whole_passion.py"))
+W = importlib.util.module_from_spec(spec); spec.loader.exec_module(W)
 spec = importlib.util.spec_from_file_location("closing_chapter", SRC)
 D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
 e = html.escape
@@ -119,8 +121,22 @@ def main() -> None:
             "parchment": [{"region": z, "question": q, "seen": s, "look_for": l} for z, q, s, l in D.PARCHMENT]}
     put = lambda p, o: (ROOT / p).write_text(json.dumps(o, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     put("docs/data/maior-closing.json", data)
+    data["whole_passion"] = whole(); put("docs/data/maior-closing.json", data)
     links(notes); page(data); readme(data)
     print(json.dumps(summary, ensure_ascii=False))
+
+
+def whole() -> dict:
+    row = lambda r: dict(zip(("chapter", "emmerich", "vatican", "vatican_page", "brussels", "brussels_folio", "also_in", "kind"), r))
+    S = [row(r) for r in W.SHARED]
+    for r in S:
+        if r["kind"] == "same" and r["also_in"] != "M": assert flat(r["vatican"].split(",")[0]) == flat(r["brussels"]), r
+        assert flat(r["emmerich"]) != flat(r["vatican"].split(",")[0]), r
+    own = [r for r in S if not r["also_in"]]
+    return {"read": "Vat. lat. 8565, pp. 366–375; Brussels, KBR 9290, f. 136v–138v; Clm 22242, f. 25r–29r; Linz, Hs. 378, f. 146v–152r; Emmerich 1896, pp. 11–25. Read 22 December 2026. A list of places, not a full transcription.",
+            "shared": S, "kept_in_brussels": [dict(zip(("chapter", "emmerich", "vatican", "vatican_page", "brussels", "brussels_folio"), r)) for r in W.KEPT],
+            "from_the_shorter_passion": [dict(zip(("passio_minor_c10", "brussels", "folio"), r)) for r in W.MINOR],
+            "counts": {"shared": len(S), "in_no_other": len(own), "same_words": sum(r["kind"] == "same" for r in own), "same_damage": sum(r["kind"] == "gap" for r in own), "also_in_one_of_emmerichs": len(S) - len(own)}}
 
 
 def flat(t: str) -> str:
@@ -261,11 +277,19 @@ def page(d) -> None:
     num = ["No", "One", "Two", "Three", "Four", "Five", "Six"]
     prose = (f'<p>At {s["notes_with_text"]} of Emmerich’s {s["notes"]} notes the Vatican copy reads as he prints. {num[s["notes_with_a_variant"]]} times it shares a variant with his manuscripts: with Bern 598 ({sg(["B1"])}) {sw.get("B1",0)} times, with Bern 111 ({sg(["B2"])}) {sw.get("B2",0)} and with Bamberg ({sg(["Bb"])}) {sw.get("Bb",0)}. Once a darker stroke corrects <i lang="la">persequi</i>, his reading, to <i lang="la">prosequi</i>.</p>'
              '<p>The third column adds the manuscripts he did not use: Windberg (<span class="sg">Wi</span>), Linz (<span class="sg">Li</span>) and Brussels (<span class="sg">Br</span>).</p>')
+    wp = d["whole_passion"]; vp = lambda z: f'<a href="https://digi.vatlib.it/view/MSS_Vat.lat.8565/{int(z[:3]) + 7:04d}">{z[:3]}{z[3]}</a>'
+    wrow = lambda r, extra="": f'<tr><td lang="la">{e(r["emmerich"], False)}</td><td lang="la">{e(r["vatican"], False)}</td><td lang="la">{e(r["brussels"], False)}</td><td class="num">c. {r["chapter"]}{extra}</td><td class="num">p. {vp(r["vatican_page"])}; f. {r["brussels_folio"]}</td></tr>'
+    whole_t = "\n".join(wrow(r, f' · also {sg([r["also_in"]])}' if r["also_in"] else "") for r in wp["shared"]); kept_t = "\n".join(wrow(r) for r in wp["kept_in_brussels"])
+    from PIL import Image
+    def pair(h, t, v, b):
+        w, hh = Image.open(ROOT / "docs/assets/maior" / b[0]).size; alt = lambda c: re.sub("<[^>]+>", "", c)
+        return (f'<h3>{h}</h3><p>{t}</p><figure class="strip"><img loading="lazy" src="{v[0]}" width="{v[1]}" height="{v[2]}" alt="Vat. lat. 8565, {alt(v[3])}"><figcaption>Vatican, {v[3]}. <span class="muted">Biblioteca Apostolica Vaticana.</span></figcaption></figure>'
+                f'<figure class="strip"><img loading="lazy" src="assets/maior/{b[0]}" width="{w}" height="{hh}" alt="Brussels, ms. 9290, {alt(b[1])}"><figcaption>Brussels, {b[1]}. <span class="muted">KBR, ms. 9290. CC0.</span></figcaption></figure>')
     figs = {f: f'<figure class="strip"><img loading="lazy" src="assets/maior/{f}" width="{w}" height="{h}" alt="{re.sub("<[^>]+>", "", c)}"><figcaption>{c} <span class="muted">{cr}</span></figcaption></figure>' for f, w, h, c, cr in D.STRIPS}
     cell = lambda v: '<td class="same">=</td>' if not v else f'<td lang="la">{e(v, False)}</td>' if v not in ("left out", "recast", "left out: the Life follows") else f"<td>{v}</td>"
     ptab = "\n".join(f'<tr id="p{i}"><td lang="la"><a href="#w{p["word"]}">{e(p["emmerich"], False)}</a></td>{"".join(cell(p[k]) for k in ("V", "Wi", "Li", "Br"))}</tr>' for i, p in enumerate(d["places"]))
     mlist = "\n".join(f'<li><strong>{m["name"]}</strong> <span class="sg">{k}</span> · <a href="{m["view"]}">{m["shelfmark"]}</a>, {m["folios"]}, {m["date"].replace("s.", "saec.")}, from {m["origin"]}</li>' for k, m in d["more_manuscripts"].items())
-    blocks = {"PROSE": prose, "COLLATION": collation, "NOTES": rows, "SHARED": dep, "ALONE": al, "SEAM": seam, "PARCHMENT": "\n".join(par), "MSS": mlist, "PLACES": ptab,
+    blocks = {"PROSE": prose, "COLLATION": collation, "NOTES": rows, "SHARED": dep, "ALONE": al, "SEAM": seam, "PARCHMENT": "\n".join(par), "MSS": mlist, "PLACES": ptab, "COUNT": f'<p>Two words in one chapter could be chance. So the whole Passion was read, from the prologue on, in the Vatican copy, Brussels, Windberg and Linz side by side. The Vatican copy and Brussels go together at <strong>{wp["counts"]["shared"]} places</strong>. At {wp["counts"]["in_no_other"]} of them no other manuscript read here has the reading, and Emmerich reports none that does.</p>', "PAIRS": "\n".join(pair(*x) for x in W.PAIRS), "WHOLE": whole_t, "KEPT": kept_t,
               "FIGGAP": figs["windberg-f29r-publicitus.jpg"] + figs["linz-f152r-pollicitus.jpg"], "FIGBR": figs["brussels-f138v-presbyter.jpg"] + figs["brussels-f138v-martyris.jpg"], "FIGPROMISE": figs["brussels-f138v-promise.jpg"],
               "PJSON": '<script type="application/json" id="pm-places">' + json.dumps([[p["word"], p["length"], p["V"], p["Wi"], p["Li"], p["Br"], p["emmerich"]] for p in d["places"]], ensure_ascii=False) + "</script>",
               "JSON": '<script type="application/json" id="pm-notes">' + json.dumps({k: {"v": n["verbatim"], "p": n["page"], "n": n["n"], "r": n["vatican"]["reading"], "w": n["vatican"]["with"], "t": n["vatican"].get("note", ""), "z": n["regions"]} for k, n in note.items()}, ensure_ascii=False).replace("</", "<\\/") + "</script>"}
@@ -291,7 +315,7 @@ again on the Library's photograph the same day.
 - {s["emmerich_words"]} words: {s["same"]} alike, {s["spelling"]} spelled otherwise, {s["other"]} different, {s["moved"]} moved, {s["added"]} added in the Vatican copy, {s["gap"]} rubbed.
 - In {s["notes_with_text"]} of the {s["notes"]} notes the Vatican copy stands with the printed text; in {s["notes_with_a_variant"]} it shares a variant ({sw}); in {s["notes_alone"]} it stands alone.
 - Three manuscripts Emmerich did not use were read on their libraries' photographs the same day: Windberg (Munich, BSB, Clm 22242), Linz (OÖ Landesbibliothek, Hs. 378) and Brussels (KBR, ms. 9290), a copy of Namur 53 (Barlava 2005, p. 40). Their full text of this chapter is in `closing_chapter.py`, under `MORE`.
-- Brussels alone shares *presbyter* and *beati martyris* with the Vatican copy.
+- Through the whole Passion the Vatican copy and Brussels go together at {d["whole_passion"]["counts"]["shared"]} places listed in `whole_passion.py`; at {d["whole_passion"]["counts"]["in_no_other"]} of them no other manuscript read here, and none that Emmerich reports, has the reading.
 - Dublin, NLI 19375, Namur 53 and Cologne W 164 are not in Emmerich. They join when their pages can be read: add their readings to `closing_chapter.py` and run `python3 tools/build_maior.py`.
 
 ## Where the wording differs
@@ -301,6 +325,20 @@ again on the Library's photograph the same day.
 | Emmerich | Vatican | Windberg | Linz | Brussels |
 |---|---|---|---|---|
 {chr(10).join("| " + " | ".join([p["emmerich"]] + [p[k] or "=" for k in ("V", "Wi", "Li", "Br")]) + " |" for p in d["places"])}
+
+## The Vatican copy and Brussels, whole Passion
+
+Read side by side with Windberg and Linz on 22 December 2026. A list of places, not a full transcription.
+
+| c. | Emmerich, Windberg, Linz | Vatican | p. | Brussels | f. | Also in |
+|---|---|---|---|---|---|---|
+{chr(10).join(f'| {r["chapter"]} | {r["emmerich"]} | {r["vatican"]} | {r["vatican_page"]} | {r["brussels"]} | {r["brussels_folio"]} | {r["also_in"] or "–"} |' for r in d["whole_passion"]["shared"])}
+
+Brussels keeps what the Vatican copy has lost or changed:
+
+{chr(10).join(f'- c. {r["chapter"]}: *{r["brussels"]}* (f. {r["brussels_folio"]}); Vatican, p. {r["vatican_page"]}: *{r["vatican"]}*' for r in d["whole_passion"]["kept_in_brussels"])}
+
+In c. 14 Brussels (f. 138ra) carries words of the shorter Passion, c. 10: *eadem nocte cum omni celeritate* and *illorum capse et crux et euangelium*.
 
 ## Emmerich's notes
 

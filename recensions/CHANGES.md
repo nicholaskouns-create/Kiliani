@@ -346,3 +346,7 @@ Corrected in p. 375, line a12: *prosequi*, first *persequi*, with a darker strok
 *Family.* The heading of List 137 C counts 503 whole freights, from the Palatinate and Zweibrücken. The second *Dragon* of 1749, 17 October, was Captain Daniel Nicholas's.
 
 *The library* gains the three manuscripts, with their images. The two catalogue dates for Vienna 552 stand side by side on Rasurae. The three requests for images (Namur, Cologne, Dublin) are drafts F, G and H in the residency letters.
+
+*The whole Passion.* Vat. lat. 8565, pp. 366–375, was read beside Brussels, KBR 9290, f. 136v–138v, Windberg and Linz, from the prologue on. The Vatican copy and Brussels go together at 19 places, 16 of them in no other manuscript read or reported by Emmerich; the list is `texts/passio-maior/collation/whole_passion.py`, shown at [passio-maior.html#companion](../docs/passio-maior.html). This replaces the earlier statement that their link rests on two words. In c. 14 Brussels carries words of the shorter Passion, c. 10. The request to Namur (draft F) now gives this reason.
+
+*Share cards.* Ten surfaces have one family of cards, drawn from their own material by `tools/surface_cards.py`, with complete tags; earlier card files are kept. Patrimonium, MONAS and the Bibliotheca have full places on the front page, and the contents list uses the author's subject for each.

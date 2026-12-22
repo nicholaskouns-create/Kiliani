@@ -7,7 +7,7 @@ Research visit to Rome: 8–20 March 2027, adjusted for closures and appointment
 - Prepare one demonstrative folio transcription and an apparatus extract. Read Heid/Kolb, Heid on transalpine mission, Flachenecker on the Brotherhood, Petersohn and relevant dating literature.
 - Identify actual custodian, shelfmark and access conditions for the Brotherhood register/plate; verify relevant BAV holdings before seeking manuscript authorization.
 - Confirm dates, host status, accommodation, funding, private references and credentials.
-- Collate the closing chapter of the *Passio maior* from available images and printed sources: Vat. lat. 8565, Namur 53, Cologne W 164 and Dublin 19375, with Karlsruhe Aug. perg. 84 and Munich Clm 18955 as controls. Done on 22 December 2026 for the Vatican copy, Windberg (Clm 22242), Linz (Hs. 378) and Brussels (KBR 9290, a copy of Namur 53). Read Barlava (2005) and Hoffmann (2006).
+- Collate the closing chapter of the *Passio maior* from available images and printed sources: Vat. lat. 8565, Namur 53, Cologne W 164 and Dublin 19375, with Karlsruhe Aug. perg. 84 and Munich Clm 18955 as controls. Done on 22 December 2026 for the Vatican copy, Windberg (Clm 22242), Linz (Hs. 378) and Brussels (KBR 9290, a copy of Namur 53); the other chapters were compared in the same four copies that day. Read Barlava (2005) and Hoffmann (2006).
 
 ## In Rome · 8–20 March 2027
 Nine scheduled Library opening days. The [daily programme](roma-2027.html) gives the sources and questions for each day.

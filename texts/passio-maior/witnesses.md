@@ -7,7 +7,7 @@ Linz and Brussels: [collation/](collation/README.md).
 | Repository and shelfmark | Date | Pages | Note |
 |---|---|---|---|
 | **Dublin, National Library of Ireland, 19375** | s. x | pp. 17–41 | ⭐ **perhaps Stephen of Novara's autograph** |
-| **Brussels, KBR, ms. 9290** | s. xii | f. 136v–139r | Saint-Laurent, Liège. Copied from Namur 53 (Barlava 2005, p. 40); runs on into the Life of Burchard. CC0 images; last chapter read 22 December 2026 |
+| **Brussels, KBR, ms. 9290** | s. xii | f. 136v–139r | Saint-Laurent, Liège. Copied from Namur 53 (Barlava 2005, p. 40); runs on into the Life of Burchard. CC0 images; read against Vat. lat. 8565 from prologue to end, 22 December 2026: 19 shared places |
 | **Munich, BSB, Clm 22242** | s. xii | f. 25r–29r | Windberg. Public-domain images; last chapter read 22 December 2026 |
 | **Linz, OÖ Landesbibliothek, Hs. 378** | s. xiii | f. 146v–152r | Baumgartenberg. CC BY-SA images; last chapter read 22 December 2026 |
 | **Oxford, Bodleian, MS. Laud Misc. 155b** | s. xii² | from f. 153r | Würzburg, chapters 2–10 only. Not in the repertory’s list; images online |

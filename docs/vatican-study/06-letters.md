@@ -51,7 +51,7 @@ Nicholas Shane Kouns, DO
 
 Madame, Monsieur,
 
-Votre manuscrit Fonds de la ville 53 conserve une copie de la Passion longue de saint Kilian (Passio maior, BHL 4661, f. 165v–170r). Je prépare une étude critique de ce texte, et votre copie y tient une place particulière : une moitié de la dernière phrase de la Passion y ouvre la Vie de saint Burchard. Je souhaite comparer ce passage, mot à mot, avec le manuscrit du Vatican, Vat. lat. 8565, p. 375.
+Votre manuscrit Fonds de la ville 53 conserve une copie de la Passion longue de saint Kilian (Passio maior, BHL 4661, f. 165v–170r). Je prépare une étude critique de ce texte, et votre copie y tient une place particulière : une moitié de la dernière phrase de la Passion y ouvre la Vie de saint Burchard. La copie qui en a été faite, aujourd’hui à Bruxelles (KBR 9290), suit le manuscrit du Vatican, Vat. lat. 8565, dans toute la Passion, jusque dans ses lacunes. Seul votre manuscrit peut montrer d’où vient cette parenté.
 
 La base Medium de l’IRHT signale une reproduction numérique intégrale du volume (533 vues). Me serait-il possible d’obtenir les images des f. 165v–170r, ainsi que du début de la Vie de saint Burchard ? Si l’envoi doit être fait par l’IRHT, que je mets en copie, m’accorderiez-vous l’autorisation nécessaire ?
 

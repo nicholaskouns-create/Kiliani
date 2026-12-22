@@ -11,7 +11,7 @@ again on the Library's photograph the same day.
 - 277 words: 257 alike, 9 spelled otherwise, 7 different, 3 moved, 2 added in the Vatican copy, 1 rubbed.
 - In 41 of the 51 notes the Vatican copy stands with the printed text; in 5 it shares a variant (B1 3, Bb 2, B2 2); in 3 it stands alone.
 - Three manuscripts Emmerich did not use were read on their libraries' photographs the same day: Windberg (Munich, BSB, Clm 22242), Linz (OÖ Landesbibliothek, Hs. 378) and Brussels (KBR, ms. 9290), a copy of Namur 53 (Barlava 2005, p. 40). Their full text of this chapter is in `closing_chapter.py`, under `MORE`.
-- Brussels alone shares *presbyter* and *beati martyris* with the Vatican copy.
+- Through the whole Passion the Vatican copy and Brussels go together at 19 places listed in `whole_passion.py`; at 16 of them no other manuscript read here, and none that Emmerich reports, has the reading.
 - Dublin, NLI 19375, Namur 53 and Cologne W 164 are not in Emmerich. They join when their pages can be read: add their readings to `closing_chapter.py` and run `python3 tools/build_maior.py`.
 
 ## Where the wording differs
@@ -48,6 +48,40 @@ again on the Library's photograph the same day.
 | in vita ipsius | = | = | = | left out |
 | prout poterimus, manifestare curabimus | = | = | = | prout potuerimus manifestabimus |
 | qui cum Patre … saeculorum | = | = | qui vivit et regnat in secula seculorum | left out: the Life follows |
+
+## The Vatican copy and Brussels, whole Passion
+
+Read side by side with Windberg and Linz on 22 December 2026. A list of places, not a full transcription.
+
+| c. | Emmerich, Windberg, Linz | Vatican | p. | Brussels | f. | Also in |
+|---|---|---|---|---|---|---|
+| 1 | sanctorum martyrum certamina | sanctorum certamina | 366b | sanctorum certamina | 136va | Ad |
+| 1 | quamvis culpis retardantibus iter | quamvis retardantibus iter | 366b | quamvis ipse retardans iter | 136va | – |
+| 3 | monasterii fratres in virtutum profectibus | fratres monasterii in profectibus virtutum | 367a | fratres monasterii in profectibus virtutum | 136va | – |
+| 3 | aliquantulum minorari | aliquantulum morari | 367b | aliquantulum morari | 136vb | – |
+| 4 | siquidem olim Pelagiana | siquidem pelagiana olim | 368a | siquidem pelagiana olim | 136vb | – |
+| 6 | Totmanno | tudomanno, by correction | 368b | tudomanno | 137ra | – |
+| 7 | Mirabantur autem omnes | Mirabantur autem | 368b | Mirabantur autem | 137ra | B2 |
+| 7 | efficacia virtutis | efficatia veritatis | 368b | efficatia veritatis | 137ra | – |
+| 7 | Sed cum iam semina | Sed cum semina | 368b | Sed cum semina | 137ra | – |
+| 10 | tale damnare coniugium | tale dampnare constare, the last word half erased | 370a | talem dampnare incestum | 137va | – |
+| 11 | detineris et vereor nimis, ne a recto itinere tali coniugio retarderis; legitur | detineris. Legitur | 370a | detineris. Legitur | 137va | – |
+| 16 | sanguine tuo respersum | sanguine tuo repercussum | 373a | sanguine tuo repercussum | 138rb | – |
+| 16 | Talia diu vociferans | Talia vociferans | 373a | Talia vociferans | 138rb | – |
+| 18 | a propriis servis interemptum | a propriis interemptum | 373b | a propriis interemptum | 138rb | – |
+| 18 | principatu deiectum | a principatu deiectum | 373b | a principatu eius deiectum | 138rb | M |
+| 19 | paternis in regnis latuit | paternis latuit; insidiis added above | 374a | patrem latuit | 138va | – |
+| 21 | Instante aurora | Instante aura | 374b | Instante hora | 138va | – |
+| 22 | Quod cum venerabilis sacerdos | Quod cum venerabilis presbyter | 375a | Quod cum venerabilis presbyter | 138vb | – |
+| 22 | beati Kyliani | beati martyris Kiliani | 375b | beati martyris kyliani | 138vb | – |
+
+Brussels keeps what the Vatican copy has lost or changed:
+
+- c. 10: *noluit tale prohibere coniugium* (f. 137rb); Vatican, p. 370a: *noluit tale habere coniugium*
+- c. 13: *muneribus miserrime executionis* (f. 137vb); Vatican, p. 371b: *muneribus executionis*
+- c. 21: *ab incolis* (f. 138va); Vatican, p. 375a: *ab insulis*
+
+In c. 14 Brussels (f. 138ra) carries words of the shorter Passion, c. 10: *eadem nocte cum omni celeritate* and *illorum capse et crux et euangelium*.
 
 ## Emmerich's notes
 

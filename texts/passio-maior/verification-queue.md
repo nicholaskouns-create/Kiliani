@@ -57,7 +57,8 @@ Read on the page image of p. 11, 22 December 2026:
 
 - [x] Meanwhile, three manuscripts Emmerich did not use were read for the last
       chapter on 22 December 2026: Windberg (Clm 22242), Linz (Hs. 378) and
-      Brussels (KBR 9290). Next online: Düsseldorf C 10b, Paris lat. 5278, Clm 23846.
+      Brussels (KBR 9290). The other chapters were compared the same day; the
+      Vatican copy and Brussels share 19 places. Next online: Düsseldorf C 10b, Paris lat. 5278, Clm 23846.
 
 - [ ] Dublin, National Library of Ireland, 19375, pp. 17–41 [@gq-5446] —
       possibly Stephen of Novara's autograph, and the manuscript on which
