@@ -338,7 +338,7 @@ Six images supplied by Nicholas on 14 December 2026, visually inspected; SHA-256
 
 ## Newspaper clipping · supplied 14 December 2026
 
-A photograph of a newspaper clipping, supplied by Nicholas on 14 December 2026 and quoted in memoir [Chapter IX](../reynolds-hill-branch.md#ix-the-witness). The original image file is held in the conversation, not uploaded by this commit; the hash identifies the file as received.
+A photograph of a newspaper clipping, supplied by Nicholas on 14 December 2026 and quoted in memoir [Chapter IX](../reynolds-hill-branch.md#ix-the-witness). A copy with the street addresses covered is shown on the site's [last page](../../docs/best-of-friends.html), added at his request on 22 December 2026. The original file is not in this repository; the hash identifies the file as received.
 
 | Field | As shown in the photograph |
 |---|---|

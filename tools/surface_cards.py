@@ -1,4 +1,4 @@
-"""Draw the share cards for the ten main surfaces, and write their tags.
+"""Draw the share cards for the main surfaces and the last page, and write their tags.
 
     npm i @fontsource/literata @fontsource/noto-sans-syriac @fontsource/noto-serif-hebrew
     KILIANI_FONTS=path/to/node_modules/@fontsource python3 tools/surface_cards.py
@@ -41,6 +41,9 @@ S = {
  'monas': ('monas/index.html', 'monas/', 'Breath', 'MONAS', 'Documentary invariant and residual analysis',
    'Invariantia et Spatium Negativum: what stays constant across the documents, and what is left over. P + Q = I.',
    'one circle divided into P and Q, which together make the whole'),
+ 'best-of-friends': ('best-of-friends.html', 'best-of-friends.html', 'The last page', 'Best of friends', 'A clipping his mother kept',
+   'A newspaper clipping kept by Anna Rose Killion Kouns: her son Nicky, 12, and his friend Lonnie Lane, 53.',
+   'Nicky Kouns, 12, standing beside his friend Lonnie Lane, in a newspaper photograph'),
  'bibliotheca': ('bibliotheca.html', 'bibliotheca.html', 'The library', 'Bibliotheca Kiliani', 'Digital library and acquisition catalogue',
    'A digital library and acquisition catalogue: manuscripts, prints and family collections to search, open and compare.',
    'an open book with two marked passages'),
@@ -57,6 +60,7 @@ def svg(x): return f'<svg viewBox="0 0 440 630" width="440" height="630" style="
 
 def art(k):
     if k == 'engravers': return photo('assets/family/armorial/rijks-rp-p-2007-179.jpg', (250, 180, 1720, 2060), '100% 30%')
+    if k == 'best-of-friends': return photo('assets/best-of-friends.jpg', (300, 245, 740, 875), '50% 30%')
     if k == 'domus-david': return photo('assets/domus-david/kilian-bible-1758-title.jpg', (300, 120, 2800, 3700), '50% 40%')
     if k == 'iron-and-gold':
         x = ''

@@ -43,7 +43,9 @@
       ['monas/', 'MONAS', 'Documentary invariant and residual analysis: what stays constant, and what is left over.']]],
     ['The library', [
       ['bibliotheca.html', 'Bibliotheca Kiliani', 'Digital library and acquisition catalogue: manuscripts, prints and family papers, searchable.'],
-      ['./#cite', 'Open data and citation', 'Every file behind these pages, and how to cite them.']]]
+      ['./#cite', 'Open data and citation', 'Every file behind these pages, and how to cite them.']]],
+    ['The last page', [
+      ['best-of-friends.html', 'Best of friends', 'A newspaper clipping his mother kept. To be read last.']]]
   ];
   var list = [];
   PARTS.forEach(function (p) { p[1].forEach(function (x) { list.push({ part: p[0], href: x[0], title: x[1], line: x[2], apart: x[3] }); }); });
