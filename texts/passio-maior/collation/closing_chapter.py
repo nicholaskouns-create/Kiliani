@@ -44,7 +44,7 @@ NOTES = [
  (24, 6, "puerilis lingua etiam C", [("puerilis lingua etiam", "C")], T, "etiam puerilis lingua", ""),
  (24, 7, "Interim Ad", [("Interim", "Ad")], T, "Interea", ""),
  (24, 8, "d. B1", [("omitted", "B1")], T, "rusticus", ""),
- (24, 9, "ita CBbB2", [("persequi", "C Bb B2")], T, "persequi", ""),
+ (24, 9, "ita CBbB2", [("persequi", "C Bb B2")], "corrected", "prosequi", "first persequi, as printed; a stroke in darker ink turns per into pro"),
  (24, 10, "posse B2; potuit Ad", [("posse", "B2"), ("potuit", "Ad")], T, "posset", ""),
  (24, 11, "Kylianum ex longinquis B1", [("Kylianum ex longinquis", "B1")], ["B1"], "Kilianum ex longinquis", ""),
  (24, 12, "simul II m Ad", [("simul, by a second hand", "Ad")], T, "simul", ""),
@@ -85,6 +85,61 @@ NOTES = [
  (25, 15, "ponamus ipso adiuvante, qui in trinitate perfecta vivit et regnat Deus per infinita saecula saeculorum Amen B2.", [("ponamus ipso adiuvante, qui in trinitate perfecta vivit et regnat Deus per infinita saecula saeculorum Amen", "B2")], T, "ad laudem … Amen", ""),
 ]
 
+# Three manuscripts Emmerich did not use, read on their libraries' photographs, 22 December 2026.
+# Spelling as written; abbreviations expanded.
+MORE = {
+    "Wi": {"name": "Windberg", "shelfmark": "Munich, BSB, Clm 22242", "date": "s. XII", "folios": "f. 25r–29r", "read": "f. 28v–29r", "origin": "Windberg, Lower Bavaria",
+           "view": "https://daten.digitale-sammlungen.de/bsb00110061/image_63", "rights": "Public Domain Mark 1.0",
+           "text": "obtutus luminis apertis oculis nichil vidit. Intelligens tamen quod sibi somnium pretulerit vaticinium cecitatis ac temeritatem suam ad mentis oculos revocans puerorum preconia presagium intellexit divine operationis. Tunc flens et heiulans cepit dolere non tantum cecitatem corporis quam presumptionem mentis. Hinc ab incolis loci illius in quo morabatur sciscitari cepit quis fuerit kylianus cuius laudes etiam puerilis lingua fatebatur. Interea affuit quidam rusticus qui quamvis dignitatem historie prosequi non posset materiam tamen facti verbis quibus valuit patefecit dicens kylianum ex longinquis partibus advenisse fidemque christiane religionis habitatoribus ipsius provintie ostendisse muliebrique fraude extinctum ignorantia simul vulgi temporisque intersticio aliquantulum oblivione interlitum. Quod cum venerabilis sacerdos audivisset inquisita martyrum sepultura se illuc deducendum poposcit ibique orationibus atque vigiliis instanter poscebat ut intercessione venerabilis martyris sociorumque eius sibi dominus amissum redderet lumen dampnans in se ignorantiam discretionis temeritatemque sermonis. Tandem beneficiis sanctorum recepto lumine non cessabat publice pandere quibus poterat facta in se miracula divine operationis adeo ut venerabilem archipresulem bonifatium qui tunc mogontie preerat ecclesie adiens quanta fecerit sibi deus meritis beati kyliani sociorumque eius diligenti narratione prosequeretur. Erat autem idem attalongus fama et moribus non ignobilis ideoque non solum sancto viro bonifacio verum etiam omnibus recta fateri videbatur. Ex eo itaque tempore investigabat archipresul venerabillimus qualiter oppidum ubi sanctorum corpora posita erant episcopali dignitate sublimaret. Et quia ad finem huius operis tendimus hic terminum narrationis ponamus. Qualiter autem venerabilis burchardus pontifex publicitus episcopalem sedem wirziburch primus promeruit et quomodo martyrum corpora de loco ubi indecenter posita fuerant sustulerit in vita ipsius prout poterimus manifestare curabimus ad laudem et gloriam domini nostri ihesu christi qui cum patre et spiritu sancto vivit et regnat deus per infinita secula seculorum amen"},
+    "Li": {"name": "Linz", "shelfmark": "Linz, Oberösterreichische Landesbibliothek, Hs. 378", "date": "s. XIII", "folios": "f. 146v–152r", "read": "f. 151v–152r", "origin": "Baumgartenberg, Upper Austria",
+           "view": "https://digi.landesbibliothek.at/viewer/image/378/305/", "rights": "CC BY-SA 3.0 AT",
+           "text": "obtutum luminis apertis oculis nichil vidit. intelligens tamen quod sibi somnium pretulerit vaticinium cecitatis ac temeritatem suam ad mentis oculos revocans puerorum preconia presagium intellexit divine operationis. Tunc flens et eiulans cepit dolere non tantum cecitatem corporis quam presumptionem mentis. Hinc ab incolis loci illius in quo morabatur sciscitari cepit quis fuerit kylianus cuius laudes etiam puerilis lingua fatebatur. Interea affuit quidam rusticus qui quamvis dignitatem historie prosequi non posset materiam tamen facti verbis quibus valuit patefecit dicens kylianum ex longinquis partibus advenisse fidemque christiane religionis habitatoribus ipsius provincie ostendisse muliebrique fraude extinctum ignorancia simul vulgi temporisque intersticio aliquantulum oblivione interlitum. Quod cum venerabilis sacerdos audivisset inquisita martirum sepultura se illuc deducendum poposcit ibique orationibus atque vigiliis instanter poscebat ut intercessione venerabilis martiris sociorumque eius sibi dominus amissum redderet lumen dampnans in se ignorantiam discretionis temeritatemque sermonis. Tandem beneficiis sanctorum recepto lumine non cessabat publice pandere quibus poterat facta in se miracula divine operationis adeo ut venerabilem archipresulem bonifacium qui tunc magontine preerat ecclesie audiens quanta sibi fecerit deus meritis beati kyliani sociorumque eius diligenti narratione prosequeretur. Erat autem atalongus fama et moribus non ignobilis ideoque non solum sancto viro bonifacio verum etiam omnibus recta fateri videbatur. Ex eo itaque tempore investigabat archipresul venerabilissimus qualiter oppidum ubi sanctorum corpora posita erant episcopali dignitate sublimaret. Et quia ad finem huius operis tendimus hic terminum narrationis ponamus. Qualiter autem venerabilis burchardus pontifex pollicitus episcopalem wirzburc primus sedem promeruit et quomodo martirum corpora de loco ubi indecenter posita fuerant sustulerit in vita ipsius prout poterimus manifestare curabimus ad laudem et gloriam domini nostri ihesu christi qui vivit et regnat in secula seculorum amen"},
+    "Br": {"name": "Brussels", "shelfmark": "Brussels, KBR, ms. 9290", "date": "s. XII", "folios": "f. 136v–139r", "read": "f. 138v–139r", "origin": "Saint-Laurent, Liège",
+           "view": "https://uurl.kbr.be/1878570", "rights": "CC0 1.0",
+           "text": "obtutum luminis apertis oculis nihil vidit. Intelligens tamen quod sibi somnium pretulerit vaticinium cecitatis ac temeritatem suam ad mentis oculos revocans preconia puerorum presagium intellexit divine operationis. Tunc flens et eiulans cepit dolere non tantum cecitatem corporis quam presumptionem mentis. Hinc ab incolis loci illius in quo morabatur sciscitari cepit quis fuerit kylianus cuius laudes etiam puerilis lingua fatebatur. Interea affuit quidam rusticus qui quamvis dignitatem historie prosequi non posset materiam tamen facti verbis quibus valuit patefecit dicens kylianum ex longinquis partibus advenisse fidemque christiane religionis habitatoribus provincie ipsius ostendisse muliebrique fraude extinctum ignorantia simul vulgi temporisque interstitio aliquantum oblivione interlitum. Quod cum venerabilis presbyter audisset inquisita martyrum sepultura se illic deduci poposcit ibique orationibus atque vigiliis instanter poscebat ut intercessione venerabilis martyris sociorumque eius sibi dominus amissum redderet lumen dampnans in se ignorantiam discretionis temeritatemque sermonis. Tandem beneficiis sanctorum recepto lumine non cessabat publice pandere quibus poterat facta in se miracula divine operationis adeo ut venerabilem archipresulem bonefacium qui tunc mogontie preerat ecclesie adiens quanta sibi fecerit dominus meritis beati martyris kyliani sociorumque eius diligenti narratione prosequeretur. Erat autem idem atalogus fama et moribus non ignobilis ideoque non solum sancto viro bonefacio verum etiam omnibus vera fateri videbatur. Ex eo itaque tempore investigabat archipresul venerabilis qualiter oppidum ubi sanctorum corpora posita erant episcopali dignitate sublimaret. Quomodo autem huius intentionis votum ad dignum effectum perduxerit et quomodo beatus burchardus ipso annitente ipsam sedem episcopatus primus initiaverit et quomodo martyrum corpora idem burchardus de loco ubi indecenter posita fuerant sustulerit prout potuerimus manifestabimus"},
+}
+
+# Where the Vatican copy or one of the three leaves Emmerich's wording: his words, then V, Wi, Li, Br.
+# "=" means as printed. Each quoted reading is checked against the texts above by build_maior.py.
+PLACES = [
+ ("obtutum", "obtutum luminis", "obtutus luminis", "obtutum luminis", "obtutum luminis"),
+ ("ad oculos mentis", "ad mentis oculos", "ad mentis oculos", "ad mentis oculos", "ad mentis oculos"),
+ ("puerorum praeconia", "puerorum praeconio", "=", "=", "preconia puerorum"),
+ ("ab incolis", "ab insulis", "=", "=", "="),
+ ("persequi", "prosequi", "prosequi", "prosequi", "prosequi"),
+ ("Ex longinquis Kylianum", "Kilianum ex longinquis", "kylianum ex longinquis", "kylianum ex longinquis", "kylianum ex longinquis"),
+ ("ipsius provinciae", "=", "=", "=", "provincie ipsius"),
+ ("aliquantulum", "=", "=", "=", "aliquantum"),
+ ("oblivione", "oblivioni", "=", "=", "="),
+ ("sacerdos", "presbyter", "=", "=", "presbyter"),
+ ("audisset", "audivisset", "audivisset", "audivisset", "="),
+ ("illuc deducendum", "=", "=", "=", "illic deduci"),
+ ("Bonifacium", "bonefacium", "bonifatium", "=", "bonefacium"),
+ ("adiens", "=", "=", "audiens", "="),
+ ("sibi fecerit", "=", "fecerit sibi", "=", "="),
+ ("Deus meritis", "=", "=", "=", "dominus meritis"),
+ ("beati Kyliani", "beati martyris Kiliani", "=", "=", "beati martyris kyliani"),
+ ("idem Atalongus", "=", "=", "atalongus, without idem", "idem atalogus"),
+ ("recta", "=", "=", "=", "vera"),
+ ("eo itaque tempore", "eo tempore itaque", "=", "=", "="),
+ ("venerabilissimus", "=", "venerabillimus", "=", "venerabilis"),
+ ("Et quia … ponamus", "=", "=", "=", "left out"),
+ ("publicitus", "[…]", "=", "pollicitus", "recast"),
+ ("sedem Wirziburg primus", "=", "=", "wirzburc primus sedem", "recast"),
+ ("fuerant", "fuerint", "=", "=", "="),
+ ("in vita ipsius", "=", "=", "=", "left out"),
+ ("prout poterimus, manifestare curabimus", "=", "=", "=", "prout potuerimus manifestabimus"),
+ ("qui cum Patre … saeculorum", "=", "=", "qui vivit et regnat in secula seculorum", "left out: the Life follows"),
+]
+
+STRIPS = [
+ ("windberg-f29r-publicitus.jpg", 1209, 305, "Windberg, f. 29r. <i lang=\"la\">pontifex publicitus episcopalem sedem</i>: the word that is rubbed in the Vatican copy.", "Munich, BSB, Clm 22242. Public domain."),
+ ("linz-f152r-pollicitus.jpg", 1209, 151, "Linz, f. 152r. <i lang=\"la\">pontifex pollicitus episcopalem</i>: “having promised”.", "Linz, OÖ Landesbibliothek, Hs. 378. CC BY-SA 3.0 AT."),
+ ("brussels-f138v-presbyter.jpg", 1208, 160, "Brussels, f. 138v. <i lang=\"la\">venerabilis presbyter audisset</i>: <i lang=\"la\">presbyter</i>, as in the Vatican copy.", "Brussels, KBR, ms. 9290. CC0."),
+ ("brussels-f138v-martyris.jpg", 1208, 187, "Brussels, f. 138v. <i lang=\"la\">meritis beati martyris kyliani</i>, as in the Vatican copy.", "Brussels, KBR, ms. 9290. CC0."),
+ ("brussels-f138v-promise.jpg", 1208, 405, "Brussels, f. 138v. The promise recast: <i lang=\"la\">et quomodo martyrum corpora idem burchardus de loco ubi</i>, the words that open the Life at Namur.", "Brussels, KBR, ms. 9290. CC0."),
+]
+
 # Vatican readings that Emmerich has no note for.
 UNNOTED = [
  ("sacerdos", "presbyter", "V375a19"), ("audisset", "audivisset", "V375a20"),
@@ -95,18 +150,21 @@ UNNOTED = [
 SEAM = [
  ("As Emmerich prints it", "Qualiter autem venerabilis Burchardus pontifex publicitus episcopalem sedem Wirziburg primus promeruit, et quomodo martyrum corpora … sustulerit, in vita ipsius, prout poterimus, manifestare curabimus", "Munich and Admont differ in single words. For Karlsruhe and Bamberg he notes only a spelling of Würzburg, in Bamberg.", "Emmerich 1896, p. 25"),
  ("Vatican, Vat. lat. 8565", "Qualiter autem venerabilis Burchardus pontifex […] episcopalem sedem Wuirziburg primus promeruit, et quo modo martyrum corpora de loco ubi indecenter posita fuerint sustulerit, in vita ipsius prout poterimus manifestare curabimus", "Whole, with a rubbed space where publicitus stands in print. The Life follows on the same page.", "photograph, p. 375b, ll. 16–22"),
+ ("Windberg, Clm 22242", "Qualiter autem venerabilis burchardus pontifex publicitus episcopalem sedem wirziburch primus promeruit … in vita ipsius prout poterimus manifestare curabimus", "Whole, with publicitus written out. The next text is another saint’s.", "photograph, f. 29r"),
+ ("Linz, Hs. 378", "Qualiter autem venerabilis burchardus pontifex pollicitus episcopalem wirzburc primus sedem promeruit …", "Pollicitus, having promised, where the others have publicitus, publicly. The Passion of St Vitus follows.", "photograph, f. 152r"),
  ("Bern 598 (B1)", "… Burchardus pontifex primus episcopalem sedem Wirziburc promeruit …", "No publicitus, no in vita ipsius: the promise loses its pointer to the Life.", "Emmerich 1896, p. 25, nn. 6, 7, 13"),
  ("Bern 111 (B2)", "hic terminum narrationis ponamus ipso adiuvante, qui in trinitate perfecta vivit et regnat Deus …", "The promise is gone. The Passion ends at ponamus.", "Emmerich 1896, p. 25, nn. 4, 15"),
  ("Namur 53 (N)", "Et quomodo martyrum corpora idem Burchardus de loco ubi indecenter posita fuerant sustulerit, prout potuerimus manifestabimus", "The second half of the sentence opens the Life, in place of its prologue.", "Barlava 2005, p. 105, note b"),
+ ("Brussels, ms. 9290", "Quomodo autem huius intentionis votum ad dignum effectum perduxerit, et quomodo beatus burchardus ipso annitente ipsam sedem episcopatus primus initiaverit, et quomodo martyrum corpora idem burchardus de loco ubi indecenter posita fuerant sustulerit, prout potuerimus manifestabimus. Hic venerabilis burchardus anglorum genere nobilis …", "The whole promise is recast and runs without a break into the Life. Barlava found that this book was copied from Namur, so it probably shows how the Passion ends there too.", "photograph, f. 138v–139r; Barlava 2005, p. 40"),
 ]
 
 # What only the parchment can settle.
 PARCHMENT = [
- ("V375b17", "What stood between pontifex and episcopalem?", "The space is about 211 pixels on the scan; episcopalē beside it, ten letters with its last one abbreviated, takes about 182. A word of the length of publicitus fits.", "Any stroke above or below the line, for p, b and l; whether the surface is scraped or only stained; the other side of the leaf, p. 376; ultraviolet or raking light, if the Library allows it."),
+ ("V375b17", "What stood between pontifex and episcopalem?", "The space is about 211 pixels on the scan; episcopalē beside it, ten letters with its last one abbreviated, takes about 182. A word of the length of publicitus fits. Windberg has publicitus here; Linz has pollicitus, which would fit as well.", "Any stroke above or below the line. Both words begin with p; the second letter, u or o, and the third, b or l, tell them apart; whether the surface is scraped or only stained; the other side of the leaf, p. 376; ultraviolet or raking light, if the Library allows it."),
  ("V375a4", "Praeconio, or praeconia corrected?", "The i is added above the line and the o is rewritten in darker ink over a rubbed ground. As it stands the reading joins Bamberg.", "The letter under the o."),
  ("V375a3", "Is suam rewritten?", "The word and the strokes over it are darker than the rest of the line, beside the same rubbed patch as line 4.", "Whether the first ink survives beneath, and whether lines 3 and 4 were retouched together."),
  ("V375a8", "What did the scribe first write for sciscitari?", "Sci stands above the line over altered letters. Bern 598 has suscitari.", "The letters under the correction."),
- ("V375b9", "Is one corrector at work through the page?", "The o above bonefatio, the two dots that cancel the n of videbantur in line 10, and the changes in column a.", "Ink colour and pen under one light."),
+ ("V375b9", "Is one corrector at work through the page?", "The o above bonefatio, the two dots that cancel the n of videbantur in line 10, and the changes in column a. In line 12 of that column a darker stroke turns persequi into prosequi, the reading of Windberg, Linz and Brussels.", "Ink colour and pen under one light."),
  ("V375b25", "What is the first word of the red heading?", "Barlava prints Vita. On the photograph the first letters are mostly rubbed away.", "The surviving red, and whether the heading was fitted into space left for it."),
  ("V375b27", "Did the scribe treat the Life as a new work?", "The heading calls it the Life of the same martyrs, and the text begins Et si where other copies have sic.", "Ruling, spacing and the large initial, compared with the opening on p. 366."),
 ]

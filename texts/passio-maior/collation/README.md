@@ -8,9 +8,48 @@ text to the Amen, with his 51 notes, transcribed from the page images on
 again on the Library's photograph the same day.
 [Read it on the site](https://nicholaskouns-create.github.io/Kiliani/passio-maior.html).
 
-- 277 words: 258 alike, 9 spelled otherwise, 6 different, 3 moved, 2 added in the Vatican copy, 1 rubbed.
-- In 42 of the 51 notes the Vatican copy stands with the printed text; in 5 it shares a variant (B1 3, Bb 2, B2 2); in 3 it stands alone.
+- 277 words: 257 alike, 9 spelled otherwise, 7 different, 3 moved, 2 added in the Vatican copy, 1 rubbed.
+- In 41 of the 51 notes the Vatican copy stands with the printed text; in 5 it shares a variant (B1 3, Bb 2, B2 2); in 3 it stands alone.
+- Three manuscripts Emmerich did not use were read on their libraries' photographs the same day: Windberg (Munich, BSB, Clm 22242), Linz (OÖ Landesbibliothek, Hs. 378) and Brussels (KBR, ms. 9290), a copy of Namur 53 (Barlava 2005, p. 40). Their full text of this chapter is in `closing_chapter.py`, under `MORE`.
+- Brussels alone shares *presbyter* and *beati martyris* with the Vatican copy.
 - Dublin, NLI 19375, Namur 53 and Cologne W 164 are not in Emmerich. They join when their pages can be read: add their readings to `closing_chapter.py` and run `python3 tools/build_maior.py`.
+
+## Where the wording differs
+
+"=" means as Emmerich prints.
+
+| Emmerich | Vatican | Windberg | Linz | Brussels |
+|---|---|---|---|---|
+| obtutum | obtutum luminis | obtutus luminis | obtutum luminis | obtutum luminis |
+| ad oculos mentis | ad mentis oculos | ad mentis oculos | ad mentis oculos | ad mentis oculos |
+| puerorum praeconia | puerorum praeconio | = | = | preconia puerorum |
+| ab incolis | ab insulis | = | = | = |
+| persequi | prosequi | prosequi | prosequi | prosequi |
+| Ex longinquis Kylianum | Kilianum ex longinquis | kylianum ex longinquis | kylianum ex longinquis | kylianum ex longinquis |
+| ipsius provinciae | = | = | = | provincie ipsius |
+| aliquantulum | = | = | = | aliquantum |
+| oblivione | oblivioni | = | = | = |
+| sacerdos | presbyter | = | = | presbyter |
+| audisset | audivisset | audivisset | audivisset | = |
+| illuc deducendum | = | = | = | illic deduci |
+| Bonifacium | bonefacium | bonifatium | = | bonefacium |
+| adiens | = | = | audiens | = |
+| sibi fecerit | = | fecerit sibi | = | = |
+| Deus meritis | = | = | = | dominus meritis |
+| beati Kyliani | beati martyris Kiliani | = | = | beati martyris kyliani |
+| idem Atalongus | = | = | atalongus, without idem | idem atalogus |
+| recta | = | = | = | vera |
+| eo itaque tempore | eo tempore itaque | = | = | = |
+| venerabilissimus | = | venerabillimus | = | venerabilis |
+| Et quia … ponamus | = | = | = | left out |
+| publicitus | […] | = | pollicitus | recast |
+| sedem Wirziburg primus | = | = | wirzburc primus sedem | recast |
+| fuerant | fuerint | = | = | = |
+| in vita ipsius | = | = | = | left out |
+| prout poterimus, manifestare curabimus | = | = | = | prout potuerimus manifestabimus |
+| qui cum Patre … saeculorum | = | = | qui vivit et regnat in secula seculorum | left out: the Life follows |
+
+## Emmerich's notes
 
 | Emmerich | His note | Vat. lat. 8565 | Stands | Line |
 |---|---|---|---|---|
@@ -26,7 +65,7 @@ again on the Library's photograph the same day.
 | 24, 6 | puerilis lingua etiam C | etiam puerilis lingua | text | V375a10 |
 | 24, 7 | Interim Ad | Interea | text | V375a10 |
 | 24, 8 | d. B1 | rusticus | text | V375a11 |
-| 24, 9 | ita CBbB2 | persequi | text | V375a12 |
+| 24, 9 | ita CBbB2 | prosequi | corrected | V375a12 |
 | 24, 10 | posse B2; potuit Ad | posset | text | V375a12 |
 | 24, 11 | Kylianum ex longinquis B1 | Kilianum ex longinquis | with B1 | V375a14 |
 | 24, 12 | simul II m Ad | simul | text | V375a17 |

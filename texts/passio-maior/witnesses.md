@@ -1,13 +1,16 @@
 # Passio maior — manuscript witnesses
 
 **The counts differ by source:** Levison counted c. **40**; *Geschichtsquellen* gives shelfmarks for **33**; the IRHT *Légendiers latins* database lists **28**. Of these, the last page
-of the text in Vat. lat. 8565 (p. 375) has been read on the photograph for this archive:
-[collation/](collation/README.md). The four below are the ones the current repertory
-treats as especially important.
+of the text in Vat. lat. 8565 (p. 375) has been read on the photograph for this archive, with the same chapter in Windberg,
+Linz and Brussels: [collation/](collation/README.md).
 
 | Repository and shelfmark | Date | Pages | Note |
 |---|---|---|---|
 | **Dublin, National Library of Ireland, 19375** | s. x | pp. 17–41 | ⭐ **perhaps Stephen of Novara's autograph** |
+| **Brussels, KBR, ms. 9290** | s. xii | f. 136v–139r | Saint-Laurent, Liège. Copied from Namur 53 (Barlava 2005, p. 40); runs on into the Life of Burchard. CC0 images; last chapter read 22 December 2026 |
+| **Munich, BSB, Clm 22242** | s. xii | f. 25r–29r | Windberg. Public-domain images; last chapter read 22 December 2026 |
+| **Linz, OÖ Landesbibliothek, Hs. 378** | s. xiii | f. 146v–152r | Baumgartenberg. CC BY-SA images; last chapter read 22 December 2026 |
+| **Oxford, Bodleian, MS. Laud Misc. 155b** | s. xii² | from f. 153r | Würzburg, chapters 2–10 only. Not in the repertory’s list; images online |
 | **Karlsruhe, BLB, Aug. perg. 84** | s. x | f. 76r–83r | Reichenau |
 | **München, BSB, Clm 18955** | s. xi | — | Tegernsee |
 | **Vatican City, BAV, Vat. lat. 8565** | s. xi/xii | pp. 366–375 | Malmedy |
@@ -31,6 +34,10 @@ Vat. lat. 8565 belongs to the first category only. It is **not** a papal decree,
 a manuscript is kept today does not convert its text into an official papal act.
 
 ## The Dublin manuscript
+
+The repertory dates it to the tenth century. Barlava (2005, p. 31) dates it to the
+eleventh, at Erfurt or Fulda, and records the view that pupils of Otloh wrote it
+(p. 30). On that dating it would not be Stephen’s own hand.
 
 If the attribution to Stephen holds, NLI 19375 may be the author's own copy. That
 makes it the single most consequential witness in the dossier and the obvious

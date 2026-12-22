@@ -67,7 +67,7 @@
       "title": "The space after pontifex",
       "focus": "Vat. lat. 8565 · p. 375b, line 17",
       "first": "Transcribe the line before consulting the edition. Check surface texture, remaining strokes, spacing and the corresponding area on the reverse. Ask staff about existing conservation images.",
-      "second": "Compare publicitus with the scribe’s letter widths and Bern 598’s omission. Retain the gap if the traces do not support a reading.",
+      "second": "Compare publicitus (Windberg) and pollicitus (Linz) with the scribe’s letter widths, and Bern 598’s omission. The second and third letters, u and b or o and l, tell them apart. Retain the gap if the traces support neither.",
       "output": "Diplomatic line, competing readings and region annotation",
       "sources": [
         {
@@ -81,6 +81,10 @@
         {
           "label": "Emmerich 25",
           "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up"
+        },
+        {
+          "label": "Windberg and Linz",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/passio-maior.html#more"
         },
         {
           "label": "Physical evidence",

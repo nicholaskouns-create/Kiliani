@@ -1,6 +1,6 @@
 {
   "schema": "bibliotheca.kiliani.catalogue.v1",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "records": [
     {
       "identifier": "BSB-bsb00033096",
@@ -188,6 +188,96 @@
         "image_url": null,
         "service_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0373_pa_0366.jp2",
         "preview_url": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0373_pa_0366.jp2/full/900,/0/default.jpg"
+      }
+    },
+    {
+      "identifier": "BSB-bsb00110061",
+      "institution": "Bayerische Staatsbibliothek",
+      "shelfmark": "Clm 22242",
+      "title": "Windberg legendary, July and August",
+      "manifest_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00110061/manifest",
+      "canvas_count": 336,
+      "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_note": "Public Domain Mark 1.0",
+      "acquired": false,
+      "language": "Latin",
+      "century": "12th century",
+      "source_url": "https://daten.digitale-sammlungen.de/bsb00110061/image_63",
+      "topics": [
+        "Passio maior",
+        "BHL 4661",
+        "ff. 25r–29r",
+        "Windberg",
+        "publicitus"
+      ],
+      "initial_canvas": 62,
+      "preview": {
+        "id": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00110061/canvas/63",
+        "label": "29r",
+        "image_url": null,
+        "service_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110061_00063",
+        "preview_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110061_00063/full/900,/0/default.jpg"
+      }
+    },
+    {
+      "identifier": "KBR-9290",
+      "institution": "KBR, Royal Library of Belgium",
+      "shelfmark": "ms. 9290",
+      "title": "Lives of saints from Saint-Laurent, Liège, volume 2",
+      "manifest_url": "https://iiif.kbr.be/manifest/v3/71071",
+      "canvas_count": 376,
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_note": "CC0 1.0",
+      "acquired": false,
+      "language": "Latin",
+      "century": "12th century",
+      "source_url": "https://uurl.kbr.be/1878570",
+      "topics": [
+        "Passio maior",
+        "BHL 4661",
+        "ff. 136v–139r",
+        "Vita Burchardi",
+        "BHL 1483",
+        "f. 139r–v",
+        "Liège",
+        "Namur"
+      ],
+      "initial_canvas": 279,
+      "preview": {
+        "id": "https://iiif.kbr.be/71071/canvas/p280",
+        "label": "138v",
+        "image_url": null,
+        "service_url": "https://iiif-image-server.kbr.be/iiif/3/000%2F001%2F799%2F000_001_799_579.tiff",
+        "preview_url": "https://iiif-image-server.kbr.be/iiif/3/000%2F001%2F799%2F000_001_799_579.tiff/full/900,/0/default.jpg"
+      }
+    },
+    {
+      "identifier": "OOeLB-378",
+      "institution": "Oberösterreichische Landesbibliothek",
+      "shelfmark": "Hs. 378",
+      "title": "Vitae sanctorum",
+      "manifest_url": "https://digi.landesbibliothek.at/viewer/api/v1/records/378/manifest/",
+      "canvas_count": 489,
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+      "rights_note": "CC BY-SA 3.0 AT",
+      "acquired": false,
+      "language": "Latin",
+      "century": "13th century",
+      "source_url": "https://digi.landesbibliothek.at/viewer/image/378/305/",
+      "topics": [
+        "Passio maior",
+        "BHL 4661",
+        "ff. 146v–152r",
+        "Baumgartenberg",
+        "pollicitus"
+      ],
+      "initial_canvas": 304,
+      "preview": {
+        "id": "https://digi.landesbibliothek.at/viewer/api/v1/records/378/pages/305/canvas/",
+        "label": "152r",
+        "image_url": null,
+        "service_url": "https://digi.landesbibliothek.at/viewer/api/v1/records/378/files/images/00000305.tif",
+        "preview_url": "https://digi.landesbibliothek.at/viewer/api/v1/records/378/files/images/00000305.tif/full/900,/0/default.jpg"
       }
     },
     {
@@ -412,8 +502,8 @@
     }
   ],
   "counts": {
-    "manifests": 12,
-    "canvases": 2607,
+    "manifests": 15,
+    "canvases": 3808,
     "downloaded_jpegs": 126,
     "local_family_jpegs": 52,
     "local_family_images": 75,

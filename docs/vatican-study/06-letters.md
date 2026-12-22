@@ -45,4 +45,63 @@ Could you advise on access to Codex Admontensis 412, project 9743, particularly 
 Sincerely,  
 Nicholas Shane Kouns, DO
 
+## F. Namur and IRHT | images of Fonds de la ville 53
+**To:** info@lasan.be · **Cc:** reproductions.irht@cnrs-orleans.fr  
+**Objet :** Fonds de la ville 53, f. 165v–170r : demande d’images pour une étude de la Passion de saint Kilian
+
+Madame, Monsieur,
+
+Votre manuscrit Fonds de la ville 53 conserve une copie de la Passion longue de saint Kilian (Passio maior, BHL 4661, f. 165v–170r). Je prépare une étude critique de ce texte, et votre copie y tient une place particulière : une moitié de la dernière phrase de la Passion y ouvre la Vie de saint Burchard. Je souhaite comparer ce passage, mot à mot, avec le manuscrit du Vatican, Vat. lat. 8565, p. 375.
+
+La base Medium de l’IRHT signale une reproduction numérique intégrale du volume (533 vues). Me serait-il possible d’obtenir les images des f. 165v–170r, ainsi que du début de la Vie de saint Burchard ? Si l’envoi doit être fait par l’IRHT, que je mets en copie, m’accorderiez-vous l’autorisation nécessaire ?
+
+Pourriez-vous aussi m’indiquer les frais, et les conditions pour citer le texte et, séparément, pour publier une image ? Mon usage est la recherche, sans but commercial. Je travaillerai à Rome du 8 au 20 mars 2027 et il me serait précieux de recevoir les images avant cette date.
+
+Je vous remercie du soin que vous portez à ce livre et du temps que vous voudrez bien consacrer à ma demande.
+
+Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.
+
+Nicholas Shane Kouns, DO
+
+## G. Historisches Archiv der Stadt Köln | images of W 164 and W 320
+**To:** archiv@stadt-koeln.de  
+**Betreff:** Best. 7010 (W) 164 und W 320: Anfrage zu Aufnahmen der Passio maior Kiliani
+
+Sehr geehrte Damen und Herren,
+
+in Ihrem Haus liegen zwei Abschriften der längeren Passio des heiligen Kilian (Passio maior, BHL 4661), die für meine kritische Untersuchung dieses Textes wichtig sind:
+
+1. Best. 7010 (W) 164, Bl. 200v–202r (1463)
+2. Hs. W 320, Bl. 160v–164r (spätes 12. Jahrhundert, St. Pantaleon)
+
+Desirée Barlava hat W 164 in ihrer Ausgabe der Vita Burchardi (2005) mit der vatikanischen Handschrift Vat. lat. 8565 zusammengestellt. Ich möchte prüfen, ob sich diese Verwandtschaft auch in der Passio zeigt, und beide Texte Wort für Wort vergleichen.
+
+Sind beide Handschriften benutzbar, und gibt es bereits Digitalisate oder Sicherungsfilme? Falls ja, würde ich gern Aufnahmen der genannten Blätter bestellen. Am wichtigsten ist mir jeweils die letzte Seite der Passio. Bitte nennen Sie mir vorab die Kosten sowie die Bedingungen für das Zitieren des Textes und, gesondert, für die Veröffentlichung einer Abbildung. Die Nutzung ist rein wissenschaftlich.
+
+Vom 8. bis 20. März 2027 arbeite ich in Rom. Wenn die Aufnahmen vorher vorliegen könnten, wäre mir sehr geholfen.
+
+Haben Sie herzlichen Dank für Ihre Mühe.
+
+Mit freundlichen Grüßen  
+Nicholas Shane Kouns, DO
+
+## H. National Library of Ireland | images of MS 19375
+**To:** info@nli.ie, or the Library's Copy Enquiry Form  
+**Subject:** MS 19375, pp. 17–41: images of the Passion of St Kilian
+
+Dear Librarian,
+
+The Library holds what may be the most important surviving copy of the longer Passion of St Kilian: MS 19375, pp. 17–41, dated by scholars to the tenth or the eleventh century. It has been suggested that it could be in the hand of the author himself, Stephen of Novara. I am preparing a critical study of the text and would be very grateful for your help in seeing it.
+
+Could you tell me whether the manuscript has already been photographed, and whether it is in a condition to be copied? If ordering it all at once is not practical, the last opening of the Passion matters most. I am comparing its closing sentence, word by word, with Vatican Library, Vat. lat. 8565, p. 375, where one word has been rubbed away.
+
+Two details would also help me: the present order and numbering of the pages, since published descriptions count them differently, and whether pp. 1–13, the Life of St Burchard, are by the same hand.
+
+I am happy to complete the Copy Enquiry Form. Before I do, could you confirm the cost, and the permission needed to quote the text in a free online study and, separately, to publish an image? I will be working in Rome from 8 to 20 March 2027, so images before then would be especially useful.
+
+Thank you for your time, and for keeping this book.
+
+Yours sincerely,  
+Nicholas Shane Kouns, DO
+
 All drafts remain unsigned/unsubmitted. Use current official addresses and any host-specific forms. Do not publish private replies.

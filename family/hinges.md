@@ -251,7 +251,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **likely** · *FamilySearch genealogy:* The FamilySearch pedigree records Johann Killion (1732–1781).
 
-- *passenger list* · read — [*Pennsylvania German Pioneers*, facsimile volume, List 137 C, p. 467](https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p467-Michael-Killian.jpg). Michael Killion, with a cross between the two names: the mark of a man whose name another hand wrote. The Dragon, Philadelphia, 26 September 1749; George Spencer, master, from Rotterdam and last from Deal. The vowel before the final n may be o or a.
+- *passenger list* · read — [*Pennsylvania German Pioneers*, facsimile volume, List 137 C, p. 467](https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p467-Michael-Killian.jpg). Michael Killion, with a cross between the two names: the mark of a man whose name another hand wrote. The Dragon, Philadelphia, 26 September 1749; George Spencer, master, from Rotterdam and last from Deal. The heading on p. 465 counts 503 whole freights, from the Palatinate and Zweibrücken. The vowel before the final n may be o or a.
 - *passenger list* · archive — [Passenger-name index (galliagenealogy.com) and the Strassburger–Hinke voyage index, as recorded in the 10 December audit](https://galliagenealogy.com/Immigration/passenger_karc-kim.htm). Michael Kilian with the Dragon, 1749. The voyage index identifies the Dragon of 26 September 1749 as list 137 (vol. I p. 413, vol. II p. 465), and a secondary transcription names Michael Kilian for that voyage. The Dragon that arrived on 17 October 1749 is a separate voyage, List 143 C.
 - *compiled genealogy* · excerpt — W. Milam, Killian compilation on RootsWeb. Johann Michael Kilian, son of Johannes and Maria Elizabetha Kilian, born 12 September 1732; on the 1749 communicants list at seventeen, leaving on the Dragon; married Anna Gertraut (Balspach), possibly in Lancaster County, Pennsylvania; their first three children born 1756–1759 in Pennsylvania. The compilation writes the town as Ettlingen.
 - *church register* · cited — [Pennsylvania baptism of Maria Margaret, cited on FamilySearch LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781). A Pennsylvania baptism entry for Maria Margaret attached to Johann Michael's profile; the compilation gives her birth as 10 January 1758.
@@ -264,7 +264,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **Leads.**
 
-- Historical immigration publication leads: Rupp, Collection of Upwards of Thirty Thousand Names, pp. 211–212; Names of Foreigners Who Took the Oath of Allegiance, p. 297. Reported Michael Kilian on Dragon, 26 September 1749; the mark is on List 137 C, p. 467. The 17 October voyage is separate.
+- Historical immigration publication leads: Rupp, Collection of Upwards of Thirty Thousand Names, pp. 211–212; Names of Foreigners Who Took the Oath of Allegiance, p. 297. Reported Michael Kilian on Dragon, 26 September 1749; the mark is on List 137 C, p. 467. The 17 October voyage is separate: a second Dragon, Captain Daniel Nicholas, with 244 passengers in the printed table of 1749 arrivals (oocities.org/dtbostwick/shiplists_pa003.html).
 
 **Next records.**
 

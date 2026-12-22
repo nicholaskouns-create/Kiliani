@@ -338,3 +338,11 @@ The lines of p. 375 had been linked in running order to Emmerich's notes on the 
 *Family.* The mark of Michael Killion on List 137 C, p. 467 (*Dragon*, 26 September 1749), in this archive since 20 December, is entered in the hinge ledger (K7). The three measurements of Georg Kilian's portrait (HAB I 7004.3) are added to OR022.
 
 *The site.* One bar, one table of contents and one reading order on every page (`docs/assets/surface.js`, `surface.css`). The front page is a single continuous read; every link and anchor of the earlier one is kept.
+
+*Three more manuscripts.* The same chapter was read on the libraries' photographs in Munich, Clm 22242 (Windberg); Linz, Hs. 378 (Baumgartenberg); and Brussels, KBR 9290 (Liège), a copy of Namur 53 (Barlava 2005, p. 40). Emmerich used none of them. Where the Vatican page is rubbed, Windberg has *publicitus* and Linz *pollicitus*. Brussels alone shares *presbyter* and *beati martyris* with the Vatican copy. The full text of all three is in `closing_chapter.py`; the site shows them at [passio-maior.html#more](../docs/passio-maior.html). Düsseldorf C 10b and Paris lat. 5278 could not be opened that day.
+
+Corrected in p. 375, line a12: *prosequi*, first *persequi*, with a darker stroke that turns *per* into *pro*. It had been read *persequi*.
+
+*Family.* The heading of List 137 C counts 503 whole freights, from the Palatinate and Zweibrücken. The second *Dragon* of 1749, 17 October, was Captain Daniel Nicholas's.
+
+*The library* gains the three manuscripts, with their images. The two catalogue dates for Vienna 552 stand side by side on Rasurae. The three requests for images (Namur, Cologne, Dublin) are drafts F, G and H in the residency letters.
