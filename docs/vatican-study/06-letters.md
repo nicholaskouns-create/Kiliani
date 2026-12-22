@@ -7,7 +7,7 @@ Dear Monsignor Professor Heid,
 
 Following my inquiry of 9 December 2026, I have developed a research plan for the comparative study of the Passio minor and authentic Passio maior Kiliani and the subsequent Roman reception of Saint Kilian. Your 2017 catalogue contribution with G. Kolb on the Kiliansbruderschaft and your 2021 account of the Würzburg scholars' visit identify a particular reason to undertake research at Campo Santo Teutonico.
 
-I would be grateful to be considered for individually funded visiting researcher support, or another category for which my DO and independent research background qualify. I propose a four-to-eight-week stay in 2027, subject to your advice and availability. In addition to the manuscript collation and annotated translation, I would like to examine the Brotherhood register and any relevant associated material, subject to the custodian's authorization.
+I would be grateful to be considered for individually funded visiting researcher support, or another category for which my DO and independent research background qualify. I propose a visit from 8 to 20 March 2027, subject to your advice and availability. In addition to the manuscript collation and annotated translation, I would like to examine the Brotherhood register and any relevant associated material, subject to the custodian's authorization.
 
 May I ask what application documents, references and evidence of qualifications you require, and whether archival consultation, accommodation at or near Campo Santo, and a suitable funding arrangement might be possible?
 
@@ -27,7 +27,7 @@ Nicholas Shane Kouns, DO
 ## C. BAV reader and manuscript permission (after exact holdings identified)
 Dear Admissions Office,
 
-I am an independent researcher and physician holding a DO, planning a research visit to Rome in 2027. My project examines the Kilian hagiographic tradition and Roman ecclesiastical reception. I request advice on reader admission and, separately, authorization to consult [verified shelfmarks and folios, reasons each is necessary]. I can supply the required credentials, introduction and proposed dates privately. No existing reader status is claimed.
+I am an independent researcher and physician holding a DO, planning a research visit to Rome from 8 to 20 March 2027. My project examines the Kilian hagiographic tradition and Roman ecclesiastical reception. I request advice on reader admission and, separately, authorization to consult [verified shelfmarks and folios, reasons each is necessary]. I can supply the required credentials, introduction and proposed dates privately. No existing reader status is claimed.
 
 Sincerely,  
 Nicholas Shane Kouns, DO

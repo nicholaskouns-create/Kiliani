@@ -1,5 +1,5 @@
 # Plan of study | staged work programme
-Dates are proposed, not confirmed. Aim for 20 focused archival/research days in four weeks, or 40 in eight weeks, adjusted for closures and appointments. No paid work or clinical practice in Rome is contemplated by this study plan.
+Research visit to Rome: 8–20 March 2027, adjusted for closures and appointments. No paid work or clinical practice in Rome is contemplated by this study plan.
 
 ## Before arrival (6–10 weeks of part-time preparation)
 - Retrieve Levison MGH 5 pp. 722–728; transcribe the complete ending and reconcile notes 4, 6, 7, 8. Compare Emmerich pp. 3–10.
@@ -7,26 +7,28 @@ Dates are proposed, not confirmed. Aim for 20 focused archival/research days in 
 - Prepare one demonstrative folio transcription and an apparatus extract. Read Heid/Kolb, Heid on transalpine mission, Flachenecker on the Brotherhood, Petersohn and relevant dating literature.
 - Identify actual custodian, shelfmark and access conditions for the Brotherhood register/plate; verify relevant BAV holdings before seeking manuscript authorization.
 - Confirm dates, host status, accommodation, funding, private references and credentials.
+- Collate the closing chapter of the *Passio maior* from available images and printed sources: Vat. lat. 8565, Namur 53, Cologne W 164 and Dublin 19375, with Karlsruhe Aug. perg. 84 and Munich Clm 18955 as controls. Read Barlava (2005) and Hoffmann (2006).
 
-| Week | Work package | Inspectable output |
+## In Rome · 8–20 March 2027
+Nine scheduled Library opening days. The [daily programme](roma-2027.html) gives the sources and questions for each day.
+
+| Dates | Work package | Inspectable output |
 |---|---|---|
-| 1 | Orientation, archive permissions, register inventory, bibliographic verification, consultation | Access log; source inventory; register description if authorized |
-| 2 | Register/plate examination, sample entries and pilgrimage context; local literature | Folio-linked notes; chronology; rights ledger; reading list |
-| 3 | Witness collation; compare Rome/Burchard/Boniface passages and royal titles; authentic maior comparison | Variant table; annotated translations; uncertainty log |
-| 4 | Synthesis of medieval and early modern strands, external review discussion, host report | Four-week interim report and next steps |
-| 5 | Expanded Brotherhood transcription, compare devotional material and secondary literature | Additional record samples; reception analysis |
-| 6 | Extend collation to Admont if available and controls for textual dependence | Updated apparatus; comparison matrix |
-| 7 | Reconcile critical notes, data provenance, export reproducible artifacts | Versioned TEI/CSV and audit instructions |
-| 8 | Draft article, proposed seminar, correction and handover | Final residency report, article draft, permitted archival outputs |
+| 8 March | Admission and orientation at the BAV | Access log; ordered list of requests |
+| 9–12 March | Vat. lat. 8565, pp. 366–380: the book as an object; p. 375b, line 17; Boniface and the episcopal see; the junction with the Life of Burchard | Codicological map; diplomatic line and region annotation; parallel Latin and English; work boundaries |
+| 13–14 March | Brotherhood register and copperplate at Campo Santo Teutonico, by arrangement; review of the first week | Object register with provenance and rights; first-week memorandum |
+| 15–17 March | Vienna, Hannover, St Gallen and Bern by reproduction; the scope of Roman authority | Correction inventory; three-work matrix; claim-by-claim comparison |
+| 18 March | Return to Vat. lat. 8565 for open readings | Final examination memorandum and annotation set |
+| 19–20 March | Independent work; preserve the research record; departure | Portable archive and publication inventory |
 
-## Four-week minimum
-Prioritize actual Rome-dependent materials in weeks 1–2. If the register is unavailable, seek related catalogues or alternative documents with host agreement; record the constraint and avoid inferring from unavailable records. Finish the remote manuscript work after the stay.
+## Priorities
+Put the work that needs Rome first: Vat. lat. 8565 and the Brotherhood register. If the register is unavailable, seek related catalogues or alternative documents with host agreement; record the constraint and avoid inferring from unavailable records. Finish the remote manuscript work after the visit.
 
-## After residency (8–12 weeks proposed)
-Finalize annotated translation, permissions and corrections; send host report and bibliographic citations; prepare article for a suitable scholarly venue (e.g. Römische Quartalschrift, subject to scope and editorial review); publish allowed data and maintain unresolved readings. No promise of acceptance.
+## After the visit (8–12 weeks proposed)
+Expand the Brotherhood transcription and compare devotional material; extend the collation to Admont if available, with controls for textual dependence; reconcile critical notes and export versioned TEI/CSV. Complete the critical analysis of the *Passio maior* and the pilot edition of its closing chapter. Finalize annotated translation, permissions and corrections; send host report and bibliographic citations; prepare article for a suitable scholarly venue (e.g. Römische Quartalschrift, subject to scope and editorial review); publish allowed data and maintain unresolved readings. No promise of acceptance.
 
 ## Assessment
-Weekly memo: sources consulted, location and date, readings verified, uncertainties, changes, next questions. No quotas for historical discoveries. Aim for independent checking of a sample by a Latin/paleography specialist, with reviewer consent and attribution. The host may advise; the independent repository remains under applicant control.
+Memo at the end of each week: sources consulted, location and date, readings verified, uncertainties, changes, next questions. No quotas for historical discoveries. Aim for independent checking of a sample by a Latin/paleography specialist, with reviewer consent and attribution. The host may advise; the independent repository remains under applicant control.
 
 ## Optional companion study · Restitutio Iuris (18 December 2026)
 

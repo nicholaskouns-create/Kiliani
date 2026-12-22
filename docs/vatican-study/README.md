@@ -1,7 +1,7 @@
 # From Mission to Manuscript: Saint Kilian, Roman Ecclesiastical Authority, and the Transmission of Christian Memory in Early Medieval Europe
 ## Comparative Philology, Hagiography and Digital Manuscript Provenance
 
-**Nicholas Shane Kouns, DO · Independent researcher · 2027 proposed research residency**  
+**Nicholas Shane Kouns, DO · Independent researcher · Research visit to Rome, 8–20 March 2027**  
 **Proposed host:** Roman Institute of the Görres Society (RIGG), Campo Santo Teutonico, Vatican City.  
 **Status:** Applicant-prepared study plan, version 1.0, 9 December 2026. No award, affiliation, reader's pass, archival authorization, or accommodation is implied.
 
@@ -12,12 +12,12 @@ The project establishes a source-linked annotated Latin–English translation of
 | Document | Purpose |
 |---|---|
 | [01 Research proposal](01-proposal.md) | Abstract, significance, questions, host rationale, outputs |
-| [02 Plan of study](02-plan-of-study.md) | Preparatory, four-week and eight-week schedules |
+| [02 Plan of study](02-plan-of-study.md) | Preparation, 8–20 March programme and follow-up |
 | [03 Source inventory](03-sources.md) | Shelfmarks, folios, access, editions, host bibliography |
 | [04 Method and evidence](04-method.md) | Philology, collation, provenance, rights, review |
 | [05 Applicant statement and writing samples](05-applicant.md) | Qualifications, public work, limits, CV completion |
 | [06 Application letters](06-letters.md) | RIGG follow-up, archive request, BAV admission and reference templates |
-| [07 Budget and logistics](07-budget.md) | Illustrative four/eight-week scenarios, housing/access |
+| [07 Budget and logistics](07-budget.md) | Planning budget for 8–20 March, housing/access |
 | [08 Submission and review](08-review.md) | Institutional routing, private enclosures, independent review |
 | [09 German and Italian summaries](09-language-summaries.md) | Short host-facing summaries |
 | [10 Research data templates](10-data-templates.md) | TEI, source and claim tracking |
