@@ -12,7 +12,7 @@ withdrawn.
 |---|---|
 | [01-source-plate.md](01-source-plate.md) | The earlier plate **verbatim, errors intact** |
 | [CHANGES.md](CHANGES.md) | Every change, with the reason |
-| [../texts/passio-minor/reading-text-la-en.md](../texts/passio-minor/reading-text-la-en.md) | The current text |
+| [../texts/passio-minor/reading-text-la-en.md](../texts/passio-minor/reading-text-la-en.md) | The current text: Levison's Latin since 21 December 2026 |
 
 ## Why the first plate is kept unaltered
 
@@ -46,3 +46,12 @@ Node 1", "the earliest written trace of the maternal Kilian identity attractor",
 
 The third kind is the hardest and the most to the archive's credit. The first two
 are scholarship. The third is giving something up.
+
+## The rebase on Levison
+
+On 21 December 2026 the reading text's Latin was replaced by Levison's text,
+transcribed from his edition's page images. That closed the four defects the
+September revision had marked rather than repaired, and moved the text from
+class E2 to E1. The abridged Latin it replaced is kept in the history of this
+repository, and [CHANGES.md](CHANGES.md#reading-text--levisons-text--21-december-2026)
+records each difference with its reason.

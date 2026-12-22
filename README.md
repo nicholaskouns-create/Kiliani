@@ -130,22 +130,16 @@ routinely merge them:
 | **Kilian (Chillien) of Aubigny** | c. 670 | 13 November |
 | **Cillíne Droichtech of Iona** | 752 | 3 July |
 
-The *Passio minor* says its subject "was called by another name, **Chilianus**" —
-which is the Aubigny saint's own name. See [`saints/`](saints/).
+The *Passio minor* says its subject "was called by another name": *Kilianus* in
+Levison's text, but **Chilianus** in Emmerich's and in two of Levison's witnesses
+(2b, St Gallen 566; 2c, Vienna 430) — which is the Aubigny saint's own name. See
+[`saints/`](saints/).
 
 ## Open questions
 
 This archive keeps its unresolved problems in the open rather than tidying them
 away. The standing ones are:
 
-- ⚠ **The closing chapter of the *Passio minor*.** This archive's reading text
-  does not carry the genuine c. 15 — it is a different sentence, missing
-  Boniface, "first bishop", and the royal title that carries the dating evidence.
-  Emmerich prints the chapter in full (pp. 9–10; see
-  [emmerich-chapter-15.md](texts/passio-minor/collation/emmerich-chapter-15.md)),
-  so what remains is to read Levison's p. 728 against Emmerich's wording and
-  doxology, then rebase the reading text on Levison. See
-  [texts/passio-minor/apparatus.md](texts/passio-minor/apparatus.md) n. 8.
 - **The witnesses under two descriptions.** Emmerich's seven witnesses and the
   current repertory disagree for six of the seven, in shelfmark, foliation or
   date. The [conspectus siglorum](texts/passio-minor/conspectus-siglorum.md) sets
@@ -160,6 +154,14 @@ away. The standing ones are:
 **Closed in October 2026:** Levison's page range (both figures were right);
 Emmerich's page range (confirmed); the earliest witness (Vienna ÖNB 552);
 "St Clegwallabog Killian" (fiction). Hans Kilian was reinstated as a published candidate on 11 December 2026; see [Augsburg pedigree](family/maternal-killion-line.md#augsburg-pedigree-reopened--11-december-2026).
+
+**Closed in December 2026:** the closing chapter of the *Passio minor*. The
+archive's reading text had carried a different sentence in place of the genuine
+c. 15, without Boniface, "first bishop" or the royal title that carries the
+dating evidence. Levison's p. 728 was read on the page image, and on 21 December
+2026 the reading text was rebased on his text; see
+[texts/passio-minor/apparatus.md](texts/passio-minor/apparatus.md) n. 8 and
+[emmerich-chapter-15.md](texts/passio-minor/collation/emmerich-chapter-15.md).
 
 **Settled in November 2026 under the family's FamilySearch genealogy:** the
 paternal line (Edgar Kouns → Donald Ray Kouns, 1932–2003), George W. Kouns

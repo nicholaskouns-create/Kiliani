@@ -24,8 +24,10 @@ Kilian of Würzburg is covered in [../texts/](../texts/) and [../cult/](../cult/
 
 ## Why this matters here
 
-The *Passio minor* says that Killena "was called by another name, **Chilianus**"
-— and *Chillien* is precisely the name of the Aubigny saint. The two saints
+The *Passio minor* says that Killena "was called by another name" — *Kilianus*
+in Levison's text, **Chilianus** in Emmerich's and in two of Levison's witnesses
+(2b, St Gallen 566; 2c, Vienna 430) — and *Chillien* is precisely the name of
+the Aubigny saint. The two saints
 therefore share a Latin name-form in the sources themselves.
 
 No conflation has been found **in the medieval manuscripts or in the liturgy**.

@@ -99,13 +99,15 @@ not an argument it decides.
 
 ## What it does change
 
-Item 1 of the verification queue is marked ⚠ *blocks everything*, on the grounds
-that the full wording is in hand only at second hand. It is now in hand from a
-printed edition, with an apparatus, and the item has been rewritten to match.
+Item 1 of the verification queue was marked ⚠ *blocks everything*, on the grounds
+that the full wording was in hand only at second hand. Emmerich's printing put it
+in hand from a printed edition, with an apparatus, and the item was rewritten to
+match. It is now marked done.
 Levison's own readings and his doxology were read on 10 December 2026 and
 confirmed on the page image on 21 December 2026
-([queue item 1](../verification-queue.md), first box). What remains of the item
-is **the rebase of the reading text on Levison**.
+([queue item 1](../verification-queue.md), first box). The rest of the item,
+**the rebase of the reading text on Levison**, was done the same day: the
+archive's c. 15 is now Levison's, and Emmerich's sentence stays here beside it.
 
 ---
 

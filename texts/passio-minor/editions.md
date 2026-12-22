@@ -105,9 +105,14 @@ dependence would constrain the date far better than the royal title does.
 
 ## Note on what this archive's text is
 
-The Latin in [reading-text-la-en.md](reading-text-la-en.md) descends from the
-earlier source plate, which described itself as "reconstructed from Emmerich and
-earliest MSS". It is therefore at best a **reading text derived from a
-nineteenth-century printing**, with four known defects marked in the
-[apparatus](apparatus.md). It is not a transcription of any manuscript and not a
-reproduction of Levison.
+Since 21 December 2026 the Latin in [reading-text-la-en.md](reading-text-la-en.md)
+is **Levison's text**, cc. 1–15 (pp. 722–728), transcribed from the page images
+of the archive.org scan and proofread against them. His apparatus and notes are
+not reproduced, so for any reading, and for citation, use Levison. It is not a
+transcription of any manuscript and not a critical edition.
+
+Before that date the Latin descended from the earlier source plate, which
+described itself as "reconstructed from Emmerich and earliest MSS": a reading
+text derived from a nineteenth-century printing, abridged, with four defects
+marked in the [apparatus](apparatus.md). The rebase closed all four, and
+[../../recensions/CHANGES.md](../../recensions/CHANGES.md) records what changed.

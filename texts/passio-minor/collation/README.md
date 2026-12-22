@@ -6,10 +6,10 @@ pp. 3–10 — transcribed entry by entry and parsed into a dataset: **251 lemma
 entries, 361 readings, 7 witnesses.**
 
 **What this is not.** It is **not a collation of manuscripts.** No manuscript was consulted for this original apparatus dataset. Every witness attribution here is Emmerich's, made in
-the 1890s, and inherits whatever he got wrong. It is not an edition, and
-[../reading-text-la-en.md](../reading-text-la-en.md) remains uncollated in the
-sense that file states: the dataset itself does not compare the actual manuscript pages against
-the Latin it prints. What has changed is only that Emmerich's record of the
+the 1890s, and inherits whatever he got wrong. It is not an edition. Since 21 December 2026
+[../reading-text-la-en.md](../reading-text-la-en.md) prints Levison's text, and
+this dataset stands beside it as Emmerich's record; neither compares the
+manuscript pages themselves against the Latin. What has changed is only that Emmerich's record of the
 manuscripts is now queryable instead of being locked in a printed apparatus.
 
 **It is not Levison.** [../editions.md](../editions.md) is right that Levison

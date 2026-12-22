@@ -8,7 +8,7 @@ Items are ordered by how much depends on them.
 
 ---
 
-### 1. Read Levison against Emmerich, then rebase the Latin ⚠ blocks everything
+### ✅ 1. Read Levison against Emmerich, then rebase the Latin — DONE
 
 *MGH Scriptores rerum Merovingicarum* 5 (Hannover, 1910), pp. 722–728
 [@levison1910], online in dMGH [@dmgh].
@@ -16,7 +16,7 @@ Items are ordered by how much depends on them.
 The closing chapter is no longer missing: Emmerich prints c. 15 in full, with an
 apparatus, across pp. 9–10 [@emmerich1896, pp. 9–10] — see
 [collation/emmerich-chapter-15.md](collation/emmerich-chapter-15.md). It carries
-everything this archive's sentence lacks: *mediante Bonifacio archiepiscopo*,
+everything this archive's sentence lacked: *mediante Bonifacio archiepiscopo*,
 *primo Wirciburgensium episcopo*, *de tumulo honorifice sublati sunt* and
 *regnante Pippino primo Orientalium Francorum rege*. What remains:
 
@@ -41,9 +41,14 @@ everything this archive's sentence lacks: *mediante Bonifacio archiepiscopo*,
       saecula saeculorum. Amen*) is **1c's text alone**, given in place of
       *regnante — feliciter*. Emmerich's text ends at *feliciter*, with
       *Per Domin. etc.* only in M².
-- [ ] **Rebase the Latin of [reading-text-la-en.md](reading-text-la-en.md) on
+- [x] **Rebase the Latin of [reading-text-la-en.md](reading-text-la-en.md) on
       Levison's text**, keeping Emmerich's parsed apparatus beside it, and close
-      the four marked defects in the course of it:
+      the four marked defects in the course of it. Done 21 December 2026: the
+      reading text now prints Levison's cc. 1–15, transcribed from the page
+      images of pp. 722–728 and proofread against them, with a facing
+      translation and, for each section, Levison's pages beside Emmerich's.
+      Emmerich's apparatus stays in [collation/](collation/README.md). All four
+      defects are closed, and [apparatus.md](apparatus.md) says how:
   - **n. 8** — the closing chapter and the royal title behind *Pippini regis*,
     the evidence for Levison's c. 840 dating
   - **n. 4** — the missing sentence in which Kilian resolves to go to Rome;
@@ -51,7 +56,9 @@ everything this archive's sentence lacks: *mediante Bonifacio archiepiscopo*,
   - **n. 6** — *Cui dux promittens*, which has no finite verb
   - **n. 7** — the conjunction supplied as ⟨dum⟩
 
-Until the rebase is done the reading text stays class E2 and says so.
+With the rebase done, the reading text moves from class E2 to E1: its Latin is
+Levison's edited text, not a reading derived from a nineteenth-century printing.
+It is still not a critical edition, says so, and directs citation to Levison.
 
 ### ✅ 2. Which witness is earliest — RESOLVED
 
@@ -106,6 +113,10 @@ remains is confirming it **at the repositories themselves**.
 
 - [ ] At present no document in this archive distinguishes them. Until it does,
       the Latin here cannot be attributed to any witness.
+
+Since 21 December 2026 the reading text's Latin is Levison's, and his apparatus
+attributes its readings to his witnesses. The item now concerns Emmerich's
+printed text and the parsed apparatus in [collation/](collation/README.md).
 
 ---
 
@@ -242,3 +253,15 @@ sense it states.
 - [x] Record the [IRHT description of Clm 4585](https://legendiers-latins.irht.cnrs.fr/117389) alongside the differing [repertory](https://geschichtsquellen.de/werk/5445): ff. 115r–119v, 876–900 versus ff. 115r–119r, s. X. Neither is substituted for direct endpoint inspection.
 - [x] Reopen seven archived Vatican study captures; transcribe selective opening readings in four codices, with locus and image references. See [direct-image pilot](collation/boniface-discovery-and-raising.md#direct-image-opening-comparison--12-december-2026).
 - [ ] Complete direct minor collation against Levison; native folio images were not retrievable in this session. Catalogue checks and the Vatican maior/abbreviation pilot do not close this item.
+
+## 21 December 2026 — the reading text rebased on Levison
+
+- [x] Levison's p. 728 confirmed on the page image, with his sigla on pp. 717–718
+      (item 1, first box), and the Vienna date confirmed in the ÖNB catalogue
+      (item 2).
+- [x] The reading text rebased on Levison's cc. 1–15 (item 1, second box).
+      Statements above that call the reading text uncollated describe it before
+      this date; they are left as written.
+- [ ] The open item of 12 December stands: the manuscripts themselves have not
+      been collated against Levison. The rebase reproduces his edited text; it
+      does not check it against any manuscript.
