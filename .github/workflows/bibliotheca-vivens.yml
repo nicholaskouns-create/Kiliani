@@ -23,8 +23,8 @@ jobs:
           pip install -r requirements.txt
       - name: Run incremental discovery
         env:
-          # Google Drive connects when the repository secret GOOGLE_TOKEN holds the
-          # contents of an authorized token.json. LINEAR_API_KEY and NOTION_TOKEN are optional.
+          # Google Drive connects when the repository secret GOOGLE_TOKEN holds a
+          # service-account key file or an authorized token.json, whole. LINEAR_API_KEY and NOTION_TOKEN are optional.
           GOOGLE_TOKEN: ${{ secrets.GOOGLE_TOKEN }}
           LINEAR_API_KEY: ${{ secrets.LINEAR_API_KEY }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}

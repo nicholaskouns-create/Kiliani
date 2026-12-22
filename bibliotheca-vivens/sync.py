@@ -16,14 +16,14 @@ from typing import Any, Dict, List
 # The folder name has a hyphen, so it runs as a script (python -m sync) and is
 # imported as a package elsewhere. Both routes work.
 try:
-    from .drive import DriveAdapter
+    from .drive import DriveAdapter, DriveKeyError
     from .github import GitHubAdapter
     from .linear import LinearAdapter
     from .notion import NotionAdapter
     from .iiif import IIIFResolver
     from .annotations import AnnotationAdapter
 except ImportError:
-    from drive import DriveAdapter
+    from drive import DriveAdapter, DriveKeyError
     from github import GitHubAdapter
     from linear import LinearAdapter
     from notion import NotionAdapter
@@ -75,7 +75,13 @@ class SyncOrchestrator:
 
     def discover_incremental(self) -> List[Dict[str, Any]]:
         """Return new or changed files since last run."""
-        changes = self.drive.get_changes(self.state.get("change_token"))
+        if not self.state.get("change_token"):  # first run: take everything already there
+            token = self.drive.start_token()
+            records = self.full_discover()
+            self.state["change_token"] = token
+            self._save_state()
+            return records
+        changes = self.drive.get_changes(self.state["change_token"])
         new_records = []
         for change in changes.get("changes", []):
             if change.get("removed"):
@@ -138,5 +144,9 @@ if __name__ == "__main__":
     if not drive_connected(load_config(args.config)):
         print("::warning title=Google Drive is not connected::Nothing was read or synced. Add the repository secret GOOGLE_TOKEN to connect it.")
         raise SystemExit(0)
-    orch = SyncOrchestrator(args.config)
+    try:
+        orch = SyncOrchestrator(args.config)
+    except DriveKeyError as error:
+        print(f"::error title=Google Drive key::{error}")
+        raise SystemExit(1)
     print(orch.run(full=args.full))

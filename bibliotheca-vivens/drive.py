@@ -12,10 +12,39 @@ import os
 from typing import Any, Dict, Iterator, List, Optional
 
 from google.auth.transport.requests import Request
+from google.oauth2 import service_account
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
+
+
+class DriveKeyError(ValueError):
+    """The GOOGLE_TOKEN secret is not a usable key. The message never contains the value."""
+
+
+def credentials_from_secret(value: str, scopes: List[str]):
+    """Accept a service-account key file or an authorized token.json."""
+    value = value.strip()
+    try:
+        info = json.loads(value)
+    except ValueError:
+        kinds = {"ya29.": "a one-hour access token", "1//": "a refresh token on its own", "AIza": "an API key",
+                 "GOCSPX-": "a client secret on its own", "4/": "a one-time authorization code"}
+        kind = next((k for start, k in kinds.items() if value.startswith(start)), "not JSON")
+        if value.endswith(".apps.googleusercontent.com"):
+            kind = "a client ID on its own"
+        raise DriveKeyError(f"GOOGLE_TOKEN is {kind}. It must hold the whole JSON key file, from {{ to }}.") from None
+    if not isinstance(info, dict):
+        raise DriveKeyError("GOOGLE_TOKEN is not a JSON key file.")
+    if info.get("type") == "service_account":
+        return service_account.Credentials.from_service_account_info(info, scopes=scopes)
+    if "installed" in info or "web" in info:
+        raise DriveKeyError("GOOGLE_TOKEN is the OAuth client file (credentials.json). It must be a service-account key or an authorized token.json.")
+    missing = [k for k in ("client_id", "client_secret", "refresh_token") if not info.get(k)]
+    if missing:
+        raise DriveKeyError("GOOGLE_TOKEN is JSON without " + ", ".join(missing) + ".")
+    return Credentials.from_authorized_user_info(info, scopes)
 
 
 class DriveAdapter:
@@ -30,7 +59,9 @@ class DriveAdapter:
         scopes = self.config.get("scopes", ["https://www.googleapis.com/auth/drive.readonly"])
 
         if os.environ.get("GOOGLE_TOKEN"):
-            creds = Credentials.from_authorized_user_info(json.loads(os.environ["GOOGLE_TOKEN"]), scopes)
+            creds = credentials_from_secret(os.environ["GOOGLE_TOKEN"], scopes)
+            if not creds.valid:
+                creds.refresh(Request())
         elif os.path.exists(token_path):
             creds = Credentials.from_authorized_user_file(token_path, scopes)
 
@@ -82,6 +113,9 @@ class DriveAdapter:
                 page_token = result.get("nextPageToken")
                 if not page_token:
                     break
+
+    def start_token(self) -> str:
+        return self.service.changes().getStartPageToken().execute()["startPageToken"]
 
     def get_changes(self, page_token: Optional[str] = None) -> Dict[str, Any]:
         """Fetch incremental changes via Changes API."""
