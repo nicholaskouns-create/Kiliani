@@ -273,3 +273,34 @@ Feast. The site's front page links the spectral-kernel plate again, served from
 `interpretive/README.md` no longer holds the moved blocks, the moved-paths table or
 the statements that limited the work.
 
+
+---
+
+# Cod. 552 read word by word — 21 December 2026
+
+The ten pages of the *Passio minor* in Vienna, ÖNB, Cod. 552 (f. 107v–112r) are
+transcribed line by line from the library's page images in
+`texts/passio-minor/collation/vienna-552-transcription.md`: 175 lines. The Living
+Edition aligns that text with Levison's, so that every word of the edition shows
+what Cod. 552 reads there, with its page and line. Of Levison's 1,305 words, 1,226
+stand in Cod. 552 as he prints them, 47 are spelled otherwise and 33 read otherwise
+(11 words not in the manuscript, 13 other words or forms, 5 in another order,
+3 erased, and *dux* written twice at a line end in c. 13).
+
+The transcription was checked against every reading Emmerich (1896) reports for V and
+every reading Levison reports for 1b in the notes transcribed here. Where they differ
+from it, the page image was read again at the library's full resolution and the
+printed page of Emmerich read as well. Three first readings were corrected that way:
+*unianimit(er)* (f. 110r, l. 4; Emmerich p. 7, n. 11), the erasure after *uacabant*
+(f. 109v, l. 16; p. 7, n. 4) and the erasure before *essent* (f. 109r, l. 9; p. 5,
+n. 40). In eight places Emmerich prints for V a reading the page does not have; the
+edition gives each at its word, with his page and note.
+
+Two of the eleven readings recorded in the page map earlier today were wrong and are
+corrected there: f. 108r, l. 6 reads *sequ⟦…⟧ xp(istu)m*, with an erasure of about two
+letters after *sequ*, not *sequere* (Levison p. 722, n. o, gives *sequere* as the first
+hand's reading); and f. 109v, l. 1 opens *confortatus e(ss)& in fide*, not
+*confortatus est*.
+
+The page breaks of Cod. 552 now come from the transcription itself; they agree with
+the opening words read earlier at all nine breaks.

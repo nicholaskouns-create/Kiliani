@@ -1,288 +1,288 @@
 {
- "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/117986CF",
- "viewer": "https://viewer.onb.ac.at/117986CF",
- "catalogue": "https://data.onb.ac.at/rec/AC13957407",
- "image_base": "https://api.onb.ac.at/iiif/image/v3/117986CF/",
- "rights": "Provided by the Österreichische Nationalbibliothek; for image rights the library refers to digital@onb.ac.at (the manifest's requiredStatement).",
- "canvases": {
-  "221": [
-   "uk4nGb4ppF9MagwK",
-   4017,
-   5242
+  "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/117986CF",
+  "viewer": "https://viewer.onb.ac.at/117986CF",
+  "catalogue": "https://data.onb.ac.at/rec/AC13957407",
+  "image_base": "https://api.onb.ac.at/iiif/image/v3/117986CF/",
+  "rights": "Provided by the Österreichische Nationalbibliothek; for image rights the library refers to digital@onb.ac.at (the manifest's requiredStatement).",
+  "canvases": {
+    "221": [
+      "uk4nGb4ppF9MagwK",
+      4017,
+      5242
+    ],
+    "222": [
+      "uk4nGb4ppFFu7X5b",
+      3994,
+      5277
+    ],
+    "223": [
+      "uk4nGb4ppFNSeMDs",
+      3920,
+      5242
+    ],
+    "224": [
+      "uk4nGb4ppFUzBBN9",
+      3994,
+      5277
+    ],
+    "225": [
+      "uk4nGb4ppFbXi1WR",
+      3919,
+      5241
+    ],
+    "226": [
+      "uk4nGb4ppFi5Eqeh",
+      3994,
+      5277
+    ],
+    "227": [
+      "uk4nGb4ppFpcmfny",
+      3919,
+      5220
+    ],
+    "228": [
+      "uk4nGb4ppFwAJVwF",
+      3994,
+      5277
+    ],
+    "229": [
+      "uk4nGb4ppG3hqL5X",
+      3870,
+      5205
+    ],
+    "230": [
+      "uk4nGb4ppjuz8MKf",
+      3995,
+      5277
+    ],
+    "231": [
+      "uk4nGb4ppk2XfBTw",
+      3833,
+      5127
+    ],
+    "232": [
+      "uk4nGb4ppk95C1cD",
+      3995,
+      5277
+    ],
+    "233": [
+      "uk4nGb4ppkFciqkV",
+      3954,
+      5211
+    ],
+    "234": [
+      "uk4nGb4ppkNAFftm",
+      4010,
+      5367
+    ],
+    "235": [
+      "uk4nGb4ppkUhnW33",
+      4143,
+      5691
+    ],
+    "236": [
+      "uk4nGb4kQHXWF3S1",
+      4031,
+      5214
+    ]
+  },
+  "note": "Foliation read from the pencil numbers on the page images, 21 December 2026: scan 222 is f. 107v and scan 231 is f. 112r (scan 2n+7 = f. n r, 2n+8 = f. n v). Chapters are Levison's. The ten pages are given line by line in vienna-552-transcription.md, which the Living Edition aligns with Levison word by word.",
+  "pages": [
+    {
+      "folio": "107v",
+      "scan": 222,
+      "chapters": [
+        1,
+        2
+      ],
+      "opens": "INCIPIT PASSIO SCORUM MARTYRUM KILIANI ET SOCIORUM EIUS · FUIT UIR UITE UENERABILIS NOMINE killena",
+      "starts": [
+        1,
+        2
+      ]
+    },
+    {
+      "folio": "108r",
+      "scan": 223,
+      "chapters": [
+        2,
+        3,
+        4
+      ],
+      "opens": "congregatis in unum suis consociis",
+      "starts": [
+        3,
+        4
+      ]
+    },
+    {
+      "folio": "108v",
+      "scan": 224,
+      "chapters": [
+        4,
+        5
+      ],
+      "opens": "potest dolebat illorum caecitatem",
+      "starts": [
+        5
+      ]
+    },
+    {
+      "folio": "109r",
+      "scan": 225,
+      "chapters": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "opens": "petro principe apostolorum licentiam",
+      "starts": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "folio": "109v",
+      "scan": 226,
+      "chapters": [
+        8,
+        9
+      ],
+      "opens": "confortatus e(ss)& in fide",
+      "starts": [
+        9
+      ]
+    },
+    {
+      "folio": "110r",
+      "scan": 227,
+      "chapters": [
+        9,
+        10,
+        11
+      ],
+      "opens": "olim optatam ut martyrio coronarentur",
+      "starts": [
+        10,
+        11
+      ]
+    },
+    {
+      "folio": "110v",
+      "scan": 228,
+      "chapters": [
+        11,
+        12,
+        13
+      ],
+      "opens": "quam duorum pedum spatium",
+      "starts": [
+        12,
+        13
+      ]
+    },
+    {
+      "folio": "111r",
+      "scan": 229,
+      "chapters": [
+        13
+      ],
+      "opens": "a sancto pontifice ablutus",
+      "starts": []
+    },
+    {
+      "folio": "111v",
+      "scan": 230,
+      "chapters": [
+        13,
+        14,
+        15
+      ],
+      "opens": "usque in praesens",
+      "starts": [
+        14,
+        15
+      ]
+    },
+    {
+      "folio": "112r",
+      "scan": 231,
+      "chapters": [
+        15
+      ],
+      "opens": "ubi illorum corpora sepulta sunt",
+      "starts": [],
+      "ends": "EXPLICIT PASSIO SCI KILIANI ET SOCIORUM EIUS"
+    }
   ],
-  "222": [
-   "uk4nGb4ppFFu7X5b",
-   3994,
-   5277
-  ],
-  "223": [
-   "uk4nGb4ppFNSeMDs",
-   3920,
-   5242
-  ],
-  "224": [
-   "uk4nGb4ppFUzBBN9",
-   3994,
-   5277
-  ],
-  "225": [
-   "uk4nGb4ppFbXi1WR",
-   3919,
-   5241
-  ],
-  "226": [
-   "uk4nGb4ppFi5Eqeh",
-   3994,
-   5277
-  ],
-  "227": [
-   "uk4nGb4ppFpcmfny",
-   3919,
-   5220
-  ],
-  "228": [
-   "uk4nGb4ppFwAJVwF",
-   3994,
-   5277
-  ],
-  "229": [
-   "uk4nGb4ppG3hqL5X",
-   3870,
-   5205
-  ],
-  "230": [
-   "uk4nGb4ppjuz8MKf",
-   3995,
-   5277
-  ],
-  "231": [
-   "uk4nGb4ppk2XfBTw",
-   3833,
-   5127
-  ],
-  "232": [
-   "uk4nGb4ppk95C1cD",
-   3995,
-   5277
-  ],
-  "233": [
-   "uk4nGb4ppkFciqkV",
-   3954,
-   5211
-  ],
-  "234": [
-   "uk4nGb4ppkNAFftm",
-   4010,
-   5367
-  ],
-  "235": [
-   "uk4nGb4ppkUhnW33",
-   4143,
-   5691
-  ],
-  "236": [
-   "uk4nGb4kQHXWF3S1",
-   4031,
-   5214
+  "readings_seen": [
+    {
+      "folio": "107v",
+      "chapter": 1,
+      "word": "nomine",
+      "html": "<i>nomine killena</i>"
+    },
+    {
+      "folio": "107v",
+      "chapter": 1,
+      "word": "Kilianus",
+      "html": "<i>kilianus</i>"
+    },
+    {
+      "folio": "107v",
+      "chapter": 2,
+      "word": "ammonitus,",
+      "html": "<i>ammonitus ubi dicit(ur)</i>, without <i>esset</i>"
+    },
+    {
+      "folio": "108r",
+      "chapter": 2,
+      "word": "sequere",
+      "html": "<i>nudos sequ⟦…⟧ xp(istu)m</i>, an erasure of about two letters after <i>sequ</i>"
+    },
+    {
+      "folio": "108v",
+      "chapter": 4,
+      "word": "sanctorum",
+      "html": "<i>limina s(an)c(t)orum principis apostolorum</i>"
+    },
+    {
+      "folio": "110v",
+      "chapter": 12,
+      "word": "agebat",
+      "html": "<i>agebat</i>"
+    },
+    {
+      "folio": "110v",
+      "chapter": 12,
+      "word": "ferocissima",
+      "html": "<i>igne me ferocissima exurat</i>"
+    },
+    {
+      "folio": "110v",
+      "chapter": 12,
+      "word": "exurat!’",
+      "html": "<i>exurat</i>"
+    },
+    {
+      "folio": "112r",
+      "chapter": 15,
+      "word": "praecepto",
+      "html": "<i>cum consilio &amp; zachariae papae</i>, without <i>praecepto</i>"
+    },
+    {
+      "folio": "112r",
+      "chapter": 15,
+      "word": "Bonifatio",
+      "html": "<i>mediante bonifacio archiep(iscop)o</i>"
+    },
+    {
+      "folio": "112r",
+      "chapter": 15,
+      "word": "Wirziburcgensium",
+      "html": "<i>uuirziburchgensium</i>"
+    }
   ]
- },
- "note": "Foliation read from the pencil numbers on the page images, 21 December 2026: scan 222 is f. 107v and scan 231 is f. 112r (scan 2n+7 = f. n r, 2n+8 = f. n v). Chapters are Levison's.",
- "pages": [
-  {
-   "folio": "107v",
-   "scan": 222,
-   "chapters": [
-    1,
-    2
-   ],
-   "opens": "INCIPIT PASSIO SCORUM MARTYRUM KILIANI ET SOCIORUM EIUS · FUIT UIR UITE UENERABILIS NOMINE killena",
-   "starts": [
-    1,
-    2
-   ]
-  },
-  {
-   "folio": "108r",
-   "scan": 223,
-   "chapters": [
-    2,
-    3,
-    4
-   ],
-   "opens": "congregatis in unum suis consociis",
-   "starts": [
-    3,
-    4
-   ]
-  },
-  {
-   "folio": "108v",
-   "scan": 224,
-   "chapters": [
-    4,
-    5
-   ],
-   "opens": "potest dolebat illorum caecitatem",
-   "starts": [
-    5
-   ]
-  },
-  {
-   "folio": "109r",
-   "scan": 225,
-   "chapters": [
-    5,
-    6,
-    7,
-    8
-   ],
-   "opens": "petro principe apostolorum licentiam",
-   "starts": [
-    6,
-    7,
-    8
-   ]
-  },
-  {
-   "folio": "109v",
-   "scan": 226,
-   "chapters": [
-    8,
-    9
-   ],
-   "opens": "confortatus est in fide",
-   "starts": [
-    9
-   ]
-  },
-  {
-   "folio": "110r",
-   "scan": 227,
-   "chapters": [
-    9,
-    10,
-    11
-   ],
-   "opens": "olim optatam ut martyrio coronarentur",
-   "starts": [
-    10,
-    11
-   ]
-  },
-  {
-   "folio": "110v",
-   "scan": 228,
-   "chapters": [
-    11,
-    12,
-    13
-   ],
-   "opens": "quam duorum pedum spatium",
-   "starts": [
-    12,
-    13
-   ]
-  },
-  {
-   "folio": "111r",
-   "scan": 229,
-   "chapters": [
-    13
-   ],
-   "opens": "a sancto pontifice ablutus",
-   "starts": []
-  },
-  {
-   "folio": "111v",
-   "scan": 230,
-   "chapters": [
-    13,
-    14,
-    15
-   ],
-   "opens": "usque in praesens",
-   "starts": [
-    14,
-    15
-   ]
-  },
-  {
-   "folio": "112r",
-   "scan": 231,
-   "chapters": [
-    15
-   ],
-   "opens": "ubi illorum corpora sepulta sunt",
-   "starts": [],
-   "ends": "EXPLICIT PASSIO SCI KILIANI ET SOCIORUM EIUS"
-  }
- ],
- "readings_seen": [
-  {
-   "folio": "107v",
-   "chapter": 1,
-   "word": "nomine",
-   "html": "<i>nomine killena</i>"
-  },
-  {
-   "folio": "107v",
-   "chapter": 1,
-   "word": "Kilianus",
-   "html": "<i>kilianus</i>"
-  },
-  {
-   "folio": "107v",
-   "chapter": 2,
-   "word": "ammonitus,",
-   "html": "<i>ammonitus ubi dicit(ur)</i>, without <i>esset</i>"
-  },
-  {
-   "folio": "108r",
-   "chapter": 2,
-   "word": "sequere",
-   "html": "<i>nudos sequere xpm</i>"
-  },
-  {
-   "folio": "108v",
-   "chapter": 4,
-   "word": "sanctorum",
-   "html": "<i>limina s(an)c(t)orum principis apostolorum</i>"
-  },
-  {
-   "folio": "110v",
-   "chapter": 12,
-   "word": "agebat",
-   "html": "<i>agebat</i>"
-  },
-  {
-   "folio": "110v",
-   "chapter": 12,
-   "word": "ferocissima",
-   "html": "<i>igne me ferocissima exurat</i>"
-  },
-  {
-   "folio": "110v",
-   "chapter": 12,
-   "word": "exurat!’",
-   "html": "<i>exurat</i>"
-  },
-  {
-   "folio": "112r",
-   "chapter": 15,
-   "word": "praecepto",
-   "html": "<i>cum consilio &amp; zachariae papae</i>, without <i>praecepto</i>"
-  },
-  {
-   "folio": "112r",
-   "chapter": 15,
-   "word": "Bonifatio",
-   "html": "<i>mediante bonifacio archiep(iscop)o</i>"
-  },
-  {
-   "folio": "112r",
-   "chapter": 15,
-   "word": "Wirziburcgensium",
-   "html": "<i>uuirziburchgensium</i>"
-  }
- ]
 }

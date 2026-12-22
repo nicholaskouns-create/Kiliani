@@ -117,6 +117,31 @@ main.surface{width:min(1280px,calc(100% - 36px));margin:22px auto 0;display:grid
 .rd i{font-family:var(--serif);font-size:1.04rem}
 .sg{font-family:var(--mono);font-size:.74rem;font-style:italic;font-weight:600;color:#8a3b2a;margin-left:4px;cursor:help}
 .ty{font-family:var(--mono);font-size:.66rem;color:var(--muted);margin-left:6px}
+/* Cod. 552, as the scribe wrote it */
+.ex{font-style:italic;color:#6d7c79}
+.il{font-size:.72em;vertical-align:.55em;line-height:0;color:#7a2e1f}
+.er{color:#8a6d5a}
+.sp{color:#6d7c79}
+.vblk{background:#f4f1e6;border:1px solid #e1dbc9;border-radius:8px;padding:9px 11px 8px;margin:4px 0 8px}
+.vblk .lbl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.vd{font-family:var(--serif);font-size:1.12rem;line-height:1.45;margin:3px 0 2px}
+.vc{font-family:var(--serif);font-size:.95rem;line-height:1.5;color:#38403f;margin:3px 0 2px}
+.vc b{background:rgba(255,173,104,.38);font-weight:400;border-radius:3px;padding:0 2px}
+.vc .gap{color:#e08a3a;font-weight:700}
+.vk{font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;border-radius:9px;padding:1px 7px}
+.vk.s{background:#e1efe8;color:#10645c}.vk.p{background:#eceedd;color:#535f2d}.vk.x{background:#ffe2c9;color:#7a2e1f}
+.vnote{font-size:.84rem;color:var(--muted);margin:3px 0 0}
+.vemm{font-size:.86rem;line-height:1.5;margin:7px 0 0;border-top:1px dashed #d9d1bd;padding-top:6px}
+.trx{margin:6px 0 0;border-top:1px solid #dcd6c6;padding-top:6px}
+.trx summary{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--deep);cursor:pointer}
+.vtr{list-style:none;margin:6px 0 2px;padding:0;font-family:var(--serif);font-size:.9rem;line-height:1.55;max-height:15rem;overflow:auto;scroll-behavior:smooth}
+.vtr li{display:flex;gap:8px;padding:0 3px;border-radius:4px}
+.vtr li.on{background:rgba(153,244,204,.28)}
+.vl{font-family:var(--mono);font-size:.64rem;color:var(--muted);min-width:1.3rem;text-align:right;padding-top:.24rem;flex:none}
+.vt{cursor:default}
+.vt.on{background:rgba(255,173,104,.5);border-radius:3px}
+.vt.vn{text-decoration:underline dotted #b9a98a;text-underline-offset:3px}
+.vapp{display:none}
 .ro p{line-height:1.55}
 .ro .note-body{font-size:.93rem;line-height:1.58}
 .ro .note-body table{border-collapse:collapse;font-size:.84rem;margin:8px 0}
@@ -163,6 +188,7 @@ footer ul{padding-left:1.1rem;margin:0}
   #lens.open{transform:none}
   #lens .close{display:block;position:sticky;top:0;margin:-6px 0 6px auto;font-family:var(--mono);background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:3px 10px}
   .folio .frame{aspect-ratio:auto;max-height:24vh}
+  .vtr{max-height:8.5rem}
   .folio img{max-height:24vh;object-fit:contain}
   .ch{padding-left:1.9rem}
   .la{font-size:1.12rem;line-height:1.82}
@@ -185,8 +211,12 @@ footer ul{padding-left:1.1rem;margin:0}
   .sec-head h2{font:400 15pt Cardo,serif}
   .sec-head .rn,.sec-head .refs{font:8pt Cardo,serif;color:#555}
   .sec-head .refs a{text-decoration:none;color:#555}
-  .ch{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;padding-left:0;margin:0 0 4mm;break-inside:auto}
+  .ch{display:block;padding-left:0;margin:0 0 4mm;break-inside:auto}
+  .ch .pair{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm}
   .cn{display:none}
+  .vapp{display:block;grid-column:1/-1;font:8.3pt/1.42 Cardo,serif;color:#333;margin:1.6mm 0 0;border-top:.3pt solid #bbb;padding-top:1.1mm;break-before:avoid;break-inside:avoid}
+  .vapp b{font-weight:600;color:#7a2e1f}
+  .vapp .ex{color:#555}
   .la::before{content:attr(data-c);font:600 8.4pt Cardo,serif;color:#7a2e1f;margin-right:2.2mm}
   .la,.en{orphans:2;widows:2}
   .pb{font:6.2pt "DejaVu Sans Mono",monospace;color:#7a2e1f;border-left:.6pt solid #7a2e1f;background:none;padding:0 0 0 1.4pt;vertical-align:super}
@@ -215,9 +245,9 @@ footer ul{padding-left:1.1rem;margin:0}
   <header class="title">
     <p class="kicker">Passio minor Kiliani · BHL 4660</p>
     <h1>The Living Edition</h1>
-    <p class="lede">Levison's text of the Passion, with a facing translation. Emmerich's apparatus placed word by word, Levison's own notes where this archive has transcribed them, and the earliest manuscript, Vienna, Cod. 552, page by page. Every word has an address; select one and its place lights up in the text, the notes, the manuscript and the map above.</p>
-    <p class="figures">{{WORDS}} words · {{READINGS}} readings in {{LEMMAS}} of Emmerich's notes, {{PLACED}} placed on Levison's words by matching and {{UNPLACED}} listed as unplaced · 10 Levison notes · ten pages of Cod. 552, f. 107v–112r</p>
-    <div class="key" aria-label="Key"><span><span class="k w e">dotted</span> Emmerich's notes</span><span><span class="k w l">underlined</span> Levison's notes</span><span><span class="k w v">dotted above</span> read on a page of Cod. 552</span></div>
+    <p class="lede">Levison's text of the Passion, with a facing translation. Emmerich's apparatus placed word by word, Levison's own notes where this archive has transcribed them, and the earliest manuscript, Vienna, Cod. 552, read against Levison word by word, with its page and line. Every word has an address; select one and its place lights up in the text, the notes, the manuscript and the map above.</p>
+    <p class="figures">{{WORDS}} words · {{READINGS}} readings in {{LEMMAS}} of Emmerich's notes, {{PLACED}} placed on Levison's words by matching and {{UNPLACED}} listed as unplaced · 10 Levison notes · ten pages of Cod. 552, f. 107v–112r, read in {{VLINES}} lines: {{VSAME}} words as Levison has them, {{VSPELL}} spelled otherwise, {{VOTHER}} otherwise</p>
+    <div class="key" aria-label="Key"><span><span class="k w e">dotted</span> Emmerich's notes</span><span><span class="k w l">underlined</span> Levison's notes</span><span><span class="k w v">dot above</span> Cod. 552 reads otherwise</span></div>
   </header>
 </div>
 <nav id="atlas" aria-label="Map of the whole surface"><div class="in"><svg id="atlas-svg" role="img" aria-label="Chapters, manuscript pages and the mathematics on one map"></svg><div class="where" id="where">c. 1</div></div></nav>
@@ -232,13 +262,14 @@ footer ul{padding-left:1.1rem;margin:0}
       <div class="frame" id="folio-frame" title="Open the page at full size"><img id="folio-img" alt="" decoding="async"></div>
       <figcaption><button type="button" id="fo-prev" aria-label="Previous page">‹</button><span id="fo-cap"></span><button type="button" id="fo-next" aria-label="Next page">›</button></figcaption>
       <div class="on-page" id="fo-on"></div>
+      <details class="trx" id="fo-trx" open><summary id="fo-trs">The page, line by line</summary><div id="fo-tr"></div></details>
     </figure>
     <section class="ro" id="readout" aria-live="polite"></section>
   </aside>
 </main>
 <section class="band no-print" id="keepsake" aria-labelledby="ks-h">
   <h2 id="ks-h">The keepsake</h2>
-  <p>The same edition set as a book: Levison's Latin on the left, the English on the right, the textual notes at the end. Download it, or print this page, which prints in the same form.</p>
+  <p>The same edition set as a book: Levison's Latin on the left, the English on the right, the readings of Cod. 552 under each chapter, the textual notes at the end. Download it, or print this page, which prints in the same form.</p>
   <div class="actions"><a class="btn" href="passio-minor-kiliani-living-edition.pdf" download>Download the keepsake (PDF)</a><button class="btn ghost" type="button" onclick="window.print()">Print this edition</button></div>
 </section>
 <section class="band" id="e47" aria-labelledby="e47-h">
@@ -252,7 +283,7 @@ footer ul{padding-left:1.1rem;margin:0}
     <li>W. Levison, <i>Passio Kiliani martyris Wirziburgensis</i>, in <i>MGH Scriptores rerum Merovingicarum</i> 5 (Hannover, 1910), pp. 722–728: <a href="https://archive.org/details/passionesvitaequesanctorum3/page/722/mode/1up">page images</a>. His sigla, pp. 717–719.</li>
     <li>F. Emmerich, <i>Der heilige Kilian</i> (Würzburg, 1896), pp. 3–10: <a href="https://archive.org/details/derheiligekilian00emmeuoft/page/3/mode/1up">page images</a>; the apparatus as data in <a href="../collation.html">Apparatus</a>.</li>
     <li>Vienna, Österreichische Nationalbibliothek, Cod. 552, f. 107v–112r: <a href="https://data.onb.ac.at/rec/AC13957407">catalogue</a> · <a href="https://viewer.onb.ac.at/117986CF">viewer</a> · <a href="https://api.onb.ac.at/iiif/presentation/v3/manifest/117986CF">IIIF manifest</a>. Images provided by the Österreichische Nationalbibliothek and served from its own image server; for image rights the library refers to digital@onb.ac.at.</li>
-    <li>Built from <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/reading-text-la-en.md">the reading text</a>, <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/apparatus.md">the textual notes</a>, <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/vienna-552-pages.json">the Cod. 552 page map</a> and <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/tools/build_living_edition.py">its build script</a>.</li>
+    <li>Built from <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/reading-text-la-en.md">the reading text</a>, <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/apparatus.md">the textual notes</a>, <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/vienna-552-pages.json">the Cod. 552 page map</a>, <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/vienna-552-transcription.md">the Cod. 552 transcription, line by line</a> and <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/tools/build_living_edition.py">its build script</a>.</li>
   </ul>
 </footer>
 <div id="zoom" hidden role="dialog" aria-label="Manuscript page at full size"><div class="bar"><span id="zoom-cap"></span><span><a id="zoom-viewer" href="https://viewer.onb.ac.at/117986CF" target="_blank" rel="noopener">ÖNB viewer ↗</a> &nbsp; <button type="button" id="zoom-close">close ✕</button></span></div><div class="pane"><img id="zoom-img" alt=""></div></div>
@@ -277,10 +308,24 @@ footer ul{padding-left:1.1rem;margin:0}
 
   // ---- indexes over the one coordinate system
   var at = {};
-  function slot(a) { return at[a] || (at[a] = {emm: [], lev: [], seen: []}); }
+  function slot(a) { return at[a] || (at[a] = {emm: [], lev: []}); }
   D.emm.forEach(function (e) { if (e.at) slot(e.at).emm.push(e); });
   D.lev.forEach(function (e) { slot(e.at).lev.push(e); });
-  D.seen.forEach(function (e) { slot(e.at).seen.push(e); });
+  // Cod. 552 at every word: [kind, token, second token]; D.vt holds the manuscript's words
+  var F = D.folios.map(function (f) { return f.folio; });
+  function vOf(a) { var p = a.split("."); return D.chapters[p[0]].v[+p[1]]; }
+  function vDiff(a) { var v = vOf(a); return !!v && (v[0] === "d" || v[0] === "o" || v[0] === "r" || v[0] === "e" || !!D.vadd[a]); }
+  function vFolio(a) { var v = vOf(a); return v && v[1] != null ? F[D.vt[v[1]][1]] : pageOf(a); }
+  var VK = {s: ["as Levison", "s"], j: ["written with the word before", "s"], p: ["spelled otherwise", "p"],
+            d: ["otherwise", "x"], o: ["not in Cod. 552", "x"], r: ["in another order", "x"], e: ["erased", "x"]};
+  function vCtx(t, gap) {
+    var out = [];
+    for (var k = Math.max(0, t - 3); k <= Math.min(D.vt.length - 1, t + 3); k++) {
+      if (gap && k === t) out.push('<span class="gap" title="no word here in Cod. 552">‸</span>');
+      out.push(k === t && !gap ? "<b>" + D.vt[k][0] + "</b>" : D.vt[k][0]);
+    }
+    return out.join(" ");
+  }
   var chNums = Object.keys(D.chapters).map(Number).sort(function (a, b) { return a - b; });
   var secOf = {};
   D.sections.forEach(function (s) { s.chapters.forEach(function (c) { secOf[c] = s; }); });
@@ -338,20 +383,31 @@ footer ul{padding-left:1.1rem;margin:0}
         if (s2) {
           if (s2.emm.length) cls += " e" + (s2.emm.length > 1 ? " e2" : "");
           if (s2.lev.length) cls += " l";
-          if (s2.seen.length) cls += " v";
         }
+        if (vDiff(a)) cls += " v";
         if (pbAt[a]) {
           p.appendChild(h("button", {"class": "pb", type: "button", "data-pb": pbAt[a], id: "pb" + pbAt[a],
             title: "Cod. 552, f. " + pbAt[a] + " begins here", "aria-label": "Cod. 552, f. " + pbAt[a] + " begins here"}, pbAt[a]));
           p.appendChild(document.createTextNode(" "));
         }
-        var sp = h("span", {"class": cls, id: "w" + c + "-" + i, "data-a": a, tabindex: s2 ? "0" : "-1"});
+        var sp = h("span", {"class": cls, id: "w" + c + "-" + i, "data-a": a, tabindex: (s2 || vDiff(a)) ? "0" : "-1"});
         sp.textContent = t[0];
         p.appendChild(sp);
         p.appendChild(document.createTextNode(" "));
       });
-      div.appendChild(p);
-      div.appendChild(h("p", {"class": "en"}, ch.en));
+      var pair = h("div", {"class": "pair"});
+      pair.appendChild(p);
+      pair.appendChild(h("p", {"class": "en"}, ch.en));
+      div.appendChild(pair);
+      var app = [];
+      ch.t.forEach(function (t, i) {
+        var v = ch.v[i], lem = "<i>" + esc(t[0].replace(/[.,;:!?’‘“”()]/g, "")) + "</i>]";
+        if (v[0] === "o") app.push((i + 1) + " " + lem + " om.");
+        else if (v[0] === "d" || v[0] === "e") app.push((i + 1) + " " + lem + " " + D.vt[v[1]][0]);
+        else if (v[0] === "r") app.push((i + 1) + " " + lem + " in another order: " + D.vt[Math.max(0, v[1] - 1)][0] + " " + D.vt[v[1]][0] + " " + D.vt[Math.min(D.vt.length - 1, v[1] + 1)][0]);
+        (D.vadd[c + "." + i] || []).forEach(function (t2) { app.push((i + 1) + " " + lem + " add. " + D.vt[t2][0]); });
+      });
+      if (app.length) div.appendChild(h("p", {"class": "vapp"}, "<b>Cod. 552</b> " + app.join(" · ")));
       sec.appendChild(div);
     });
     if (s.roman === "VII") {
@@ -395,6 +451,24 @@ footer ul{padding-left:1.1rem;margin:0}
     document.querySelectorAll(".a-fo").forEach(function (g) { g.classList.toggle("on", g.getAttribute("data-folio") === folio); });
     document.querySelectorAll(".fiber").forEach(function (g) { g.classList.toggle("on", g.getAttribute("data-folio") === folio); });
     document.querySelectorAll(".pb").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-pb") === folio); });
+    $("fo-tr").innerHTML = D.vpages[folio] || "";
+    $("fo-trs").textContent = "f. " + folio + ", line by line · " + ($("fo-tr").querySelectorAll("li").length) + " lines";
+    markV(sel);
+  }
+  // light the selected word, and its line, in the page's transcription
+  function markV(a) {
+    var box = $("fo-tr");
+    box.querySelectorAll(".on").forEach(function (e) { e.classList.remove("on"); });
+    if (!a) return;
+    var v = vOf(a);
+    if (!v || v[1] == null || v[0] === "o") return;
+    var first = null;
+    [v[1], v[2]].forEach(function (t) {
+      if (t == null) return;
+      box.querySelectorAll('[data-n="' + t + '"]').forEach(function (e) { e.classList.add("on"); e.parentNode.classList.add("on"); first = first || e.parentNode; });
+    });
+    var ol = box.querySelector(".vtr");
+    if (first && ol) ol.scrollTop = Math.max(0, first.offsetTop - ol.offsetTop - ol.clientHeight / 3);
   }
   $("fo-prev").onclick = function () { var i = folioIndex[curFolio]; if (i > 0) goFolio(D.folios[i - 1].folio, "smooth"); };
   $("fo-next").onclick = function () { var i = folioIndex[curFolio]; if (i < D.folios.length - 1) goFolio(D.folios[i + 1].folio, "smooth"); };
@@ -424,13 +498,22 @@ footer ul{padding-left:1.1rem;margin:0}
   }
   function word(a) { var p = a.split("."); return D.chapters[p[0]].t[+p[1]][0].replace(/[.,;:!?’‘“”()]/g, ""); }
   function readWord(a) {
-    var c = +a.split(".")[0], s = at[a] || {emm: [], lev: [], seen: []}, sec = secOf[c];
+    var c = +a.split(".")[0], s = at[a] || {emm: [], lev: []}, sec = secOf[c], v = vOf(a);
+    var t = v ? v[1] : null, fo = vFolio(a), ln = t != null ? D.vt[t][2] : null;
     var out = '<h3 lang="la"><i>' + esc(word(a)) + "</i></h3>" +
-      '<p class="addr">c. ' + c + " · word " + (+a.split(".")[1] + 1) + ' · <a href="#f' + pageOf(a) + '" data-folio="' + pageOf(a) + '">Cod. 552 f. ' + pageOf(a) + "</a> · " + sec.roman + ". " + esc(sec.title) + "</p>";
-    s.seen.forEach(function (v) {
-      out += '<div class="blk"><p class="lbl"><a href="#f' + v.folio + '" data-folio="' + v.folio + '">Cod. 552 · f. ' + v.folio + "</a></p>" +
-        '<p class="rd">' + v.html + ' <span class="muted">· read on the page image</span></p></div>';
-    });
+      '<p class="addr">c. ' + c + " · word " + (+a.split(".")[1] + 1) + ' · <a href="#f' + fo + '" data-folio="' + fo + '">Cod. 552 f. ' + fo + (ln ? ", l. " + ln : "") + "</a> · " + sec.roman + ". " + esc(sec.title) + "</p>";
+    if (v) {
+      var k = VK[v[0]] || ["", "s"];
+      out += '<div class="vblk"><p class="lbl"><a href="#f' + fo + '" data-folio="' + fo + '">Cod. 552 · f. ' + fo + ", l. " + ln + '</a><span class="vk ' + k[1] + '">' + k[0] + "</span></p>";
+      if (v[0] === "o") out += '<p class="vc" lang="la">' + vCtx(t, true) + "</p>";
+      else out += '<p class="vd" lang="la">' + D.vt[t][0] + (v[2] != null ? " " + D.vt[v[2]][0] : "") + '</p><p class="vc" lang="la">' + vCtx(t) + "</p>";
+      if (v[0] !== "o") (D.vn[t] || []).forEach(function (n) { out += '<p class="vnote">' + esc(n) + "</p>"; });
+      (D.vadd[a] || []).forEach(function (t2) { out += '<p class="vnote">After this word Cod. 552 adds <span lang="la">' + D.vt[t2][0] + "</span> (f. " + F[D.vt[t2][1]] + ", l. " + D.vt[t2][2] + ").</p>"; });
+      (D.vemm[a] || []).forEach(function (e) {
+        out += '<p class="vemm">Emmerich prints ' + e[2] + ' (<a href="' + EMM + e[0] + '/mode/1up">p. ' + e[0] + ", n. " + e[1] + "</a>). The page reads as above (f. " + e[3] + ", l. " + e[4] + ").</p>";
+      });
+      out += "</div>";
+    }
     s.lev.forEach(function (n) {
       out += '<div class="blk"><p class="lbl"><a href="' + LEV + n.page + '/mode/1up">Levison · p. ' + n.page + ", " + (n.id.indexOf("n.") === 0 ? n.id : "note " + n.id) + "</a></p>" +
         '<p class="rd">' + levSigla(n.html) + "</p></div>";
@@ -443,7 +526,7 @@ footer ul{padding-left:1.1rem;margin:0}
       });
       out += "</div>";
     });
-    if (!s.seen.length && !s.lev.length && !s.emm.length) out += '<p class="muted">No recorded note falls on this word.</p>';
+    if (!s.lev.length && !s.emm.length) out += '<p class="muted">No note of Emmerich or Levison falls on this word.</p>';
     var refs = chapterNotes(c);
     if (refs.length) out += '<div class="blk"><p class="lbl">Textual notes on c. ' + c + '</p><div class="chips">' +
       refs.map(function (n) { return '<button type="button" data-n="' + n + '">n. ' + n + "</button>"; }).join("") + "</div></div>";
@@ -455,9 +538,9 @@ footer ul{padding-left:1.1rem;margin:0}
   }
   function readChapter(c) {
     var sec = secOf[c], ch = D.chapters[c], n = {e: 0, l: 0, v: 0};
-    ch.t.forEach(function (t, i) { var s = at[c + "." + i]; if (s) { n.e += s.emm.length; n.l += s.lev.length; n.v += s.seen.length; } });
+    ch.t.forEach(function (t, i) { var s = at[c + "." + i]; if (s) { n.e += s.emm.length; n.l += s.lev.length; } if (vDiff(c + "." + i)) n.v++; });
     var out = "<h3>Chapter " + c + "</h3><p class=\"addr\">" + sec.roman + ". " + esc(sec.title) + " · Cod. 552 f. " + ch.f.join(", ") + "</p>" +
-      '<p class="rd">' + n.e + " of Emmerich's notes, " + n.l + " of Levison's and " + n.v + " readings seen in Cod. 552 fall on this chapter. Select a marked word to read them.</p>";
+      '<p class="rd">' + n.e + " of Emmerich's notes, " + n.l + " of Levison's fall on this chapter, and Cod. 552 reads otherwise at " + n.v + (n.v === 1 ? " word" : " words") + ". Select any word to see what the manuscript has there.</p>";
     var refs = chapterNotes(c);
     if (refs.length) out += '<div class="blk"><p class="lbl">Textual notes</p><div class="chips">' +
       refs.map(function (k) { return '<button type="button" data-n="' + k + '">n. ' + k + "</button>"; }).join("") + "</div></div>";
@@ -516,7 +599,7 @@ footer ul{padding-left:1.1rem;margin:0}
     el.classList.add("sel");
     var c = +a.split(".")[0], s = at[a];
     readWord(a);
-    var fo = s && s.seen.length ? s.seen[0].folio : pageOf(a);
+    var fo = vFolio(a);
     showFolio(fo);
     markChapter(c);
     placeHere();
@@ -562,7 +645,7 @@ footer ul{padding-left:1.1rem;margin:0}
   chNums.forEach(function (c) {
     words[c] = D.chapters[c].t.length; total += words[c];
     var marks = 0;
-    D.chapters[c].t.forEach(function (t, i) { var s = at[c + "." + i]; if (s) marks += s.emm.length + 2 * s.lev.length + 2 * s.seen.length; });
+    D.chapters[c].t.forEach(function (t, i) { var s = at[c + "." + i]; if (s) marks += s.emm.length + 2 * s.lev.length; if (vDiff(c + "." + i)) marks += 2; });
     density[c] = Math.min(1, marks / words[c] / 0.45);
   });
   function drawAtlas() {

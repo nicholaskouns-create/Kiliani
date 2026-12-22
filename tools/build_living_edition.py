@@ -212,7 +212,246 @@ lev_notes = [{"at": a, "page": p, "id": i, "html": h} for a, p, i, h in LEV_NOTE
 
 # ---------------------------------------------------------------- the Vienna codex
 vienna = json.loads(read("texts/passio-minor/collation/vienna-552-pages.json"))
-seen = [{"at": find(r["chapter"], r["word"]), "folio": r["folio"], "html": r["html"]} for r in vienna["readings_seen"]]
+
+
+# ---------------------------------------------------------------- Cod. 552, word by word
+# texts/passio-minor/collation/vienna-552-transcription.md gives the ten pages line by
+# line, as the scribe wrote them. It is aligned here with Levison's words, so that every
+# word of the text carries what Cod. 552 reads there, with its page and line.
+def vnorm(w: str) -> str:
+    return norm(w.lower().replace("w", "u"))
+
+
+def vnear(w: str) -> str:
+    """Spelling-level identity: d/t at the end and before q, m/n before labials, h, ci/ti, e/i."""
+    w = vnorm(w)
+    w = re.sub(r"ci(?=[aeiou])", "ti", w)
+    w = re.sub(r"d(?=q|$)", "t", w)
+    w = re.sub(r"n(?=[pb])", "m", w)
+    return w.replace("h", "").replace("i", "e")
+
+
+def vletters(dip: str) -> str:
+    s = re.sub(r"\{[^}]*\}", "", dip)
+    s = re.sub(r"〚[^〛]*〛", "", s)
+    s = s.replace("&", "et").replace("\\", "").replace("/", "")
+    s = re.sub(r"[()\[\]?=]", "", s).lower()
+    s = re.sub(r"^xp", "chr", s)
+    return re.sub(r"^ih(es)?u", "iesu", s)
+
+
+def vplain(w: str) -> str:
+    return re.sub(r"[^a-z]", "", w.lower()).replace("v", "u").replace("j", "i")
+
+
+def vhtml(dip: str) -> str:
+    """A diplomatic token as HTML: expansions, letters above the line, erasures, supplied letters."""
+    s = html.escape(re.sub(r"\{[^}]*\}", "", dip), quote=False)
+    s = re.sub(r"\(([^)]*)\)", r'<span class="ex">\1</span>', s)
+    s = re.sub(r"\\(.*?)/", r'<sup class="il">\1</sup>', s)
+    s = re.sub(r"〚([^〛]*)〛", r'<span class="er">⟦\1⟧</span>', s)
+    return re.sub(r"\[([^\]]*)\]", r'<span class="sp">[\1]</span>', s)
+
+
+def v_parse(text: str):
+    toks, lines, folio, carry = [], {}, None, None
+    for raw in text.splitlines():
+        m = re.match(r"^## f\. (\d+[rv]) \(scan (\d+)\)", raw)
+        if m:
+            folio = m.group(1)
+            lines[folio] = []
+            continue
+        m = re.match(r"^(\d+) (.+)$", raw)
+        if not m or not folio:
+            continue
+        ln, row = int(m.group(1)), []
+        parts = re.findall(r"(?:[^\s{]|\{[^}]*\})+", m.group(2))
+        for k, p in enumerate(parts):
+            note = re.findall(r"\{([^}]*)\}", p)
+            if carry is not None:
+                tok, carry = carry, None
+                tok["dip"] += p
+                tok["notes"] += note
+            else:
+                tok = {"dip": p, "folio": folio, "line": ln, "notes": list(note)}
+            shown = p[:-1] if p.endswith("=") and k == len(parts) - 1 else p
+            row.append((shown, tok))
+            if p.endswith("=") and k == len(parts) - 1:
+                tok["dip"] = tok["dip"][:-1]
+                carry = tok
+                continue
+            toks.append(tok)
+        lines[folio].append((ln, row))
+    kept, pending = [], []
+    for t in toks:
+        t["letters"] = vletters(t["dip"])
+        t["doubt"] = "?" in re.sub(r"\{[^}]*\}", "", t["dip"])
+        inside = re.sub(r"[^a-z]", "", "".join(re.findall(r"〚([^〛]*)〛", t["dip"])).lower())
+        erased_only = t["letters"] == "" and "〚" in t["dip"]
+        if erased_only and len(inside) >= 2:
+            erased_only, t["letters"] = False, inside
+        if erased_only:
+            t["shown_only"] = True
+            pending.append(t)
+            continue
+        if pending:
+            t["notes"] = [f'an erasure before this word ({q["folio"]}, l. {q["line"]})' for q in pending] + t["notes"]
+            pending = []
+        t["n"] = vnorm(t["letters"])
+        t["idx"] = len(kept)
+        kept.append(t)
+    return kept, lines
+
+
+def v_align(L: list, V: list) -> list:
+    n, m, band, GAP = len(L), len(V), 60, -0.45
+    score, back = [dict() for _ in range(n + 1)], [dict() for _ in range(n + 1)]
+    score[0][0] = 0.0
+    sim = lambda a, b: 1.0 if a == b else difflib.SequenceMatcher(None, a, b).ratio()
+    for i in range(n + 1):
+        mid = int(i * m / max(n, 1))
+        for j in range(max(0, mid - band), min(m, mid + band) + 1):
+            if i == 0 and j == 0:
+                continue
+            best, arg = -1e9, None
+            if i and j and (j - 1) in score[i - 1]:
+                v = score[i - 1][j - 1] + 2 * sim(L[i - 1][1], V[j - 1]["n"]) - 1
+                if v > best: best, arg = v, "s"
+            if i and j in score[i - 1]:
+                v = score[i - 1][j] + GAP
+                if v > best: best, arg = v, "d"
+            if j and (j - 1) in score[i]:
+                v = score[i][j - 1] + GAP
+                if v > best: best, arg = v, "i"
+            if i > 1 and j and (j - 1) in score[i - 2] and vnear(L[i - 2][1] + L[i - 1][1]) == vnear(V[j - 1]["n"]):
+                v = score[i - 2][j - 1] + 1.6
+                if v > best: best, arg = v, "m2"
+            if i and j > 1 and (j - 2) in score[i - 1] and vnear(L[i - 1][1]) == vnear(V[j - 2]["n"] + V[j - 1]["n"]):
+                v = score[i - 1][j - 2] + 1.6
+                if v > best: best, arg = v, "m1"
+            if arg:
+                score[i][j], back[i][j] = best, arg
+    i, j, out = n, m, []
+    while i or j:
+        a = back[i][j]
+        if a == "s": out.append((i - 1, [j - 1])); i -= 1; j -= 1
+        elif a == "d": out.append((i - 1, None)); i -= 1
+        elif a == "i": out.append((None, [j - 1])); j -= 1
+        elif a == "m2": out.append((i - 1, "join")); out.append((i - 2, [j - 1])); i -= 2; j -= 1
+        else: out.append((i - 1, [j - 2, j - 1])); i -= 1; j -= 2
+    return out[::-1]
+
+
+def v_class(lw: str, toks: list) -> str:
+    if not toks:
+        return "o"
+    if any("〚" in t["dip"] for t in toks):
+        return "e"
+    letters = "".join(t["letters"] for t in toks)
+    if vplain(letters) == vplain(lw):
+        return "s"
+    if vnorm(letters) == vnorm(lw) or vnear(letters) == vnear(lw):
+        return "p"
+    return "d"
+
+
+vtoks, vlines = v_parse(read("texts/passio-minor/collation/vienna-552-transcription.md"))
+v_start = next(k for k, t in enumerate(vtoks) if t["n"] == vnorm("fuit"))
+v_end = max(k for k, t in enumerate(vtoks) if t["n"] == vnorm("feliciter"))
+L = [(f"{c}.{i}", vnorm(w)) for c in sorted(tok_out) for i, (w, _) in enumerate(tok_out[c])]
+LW = {f"{c}.{i}": w for c in sorted(tok_out) for i, (w, _) in enumerate(tok_out[c])}
+body = vtoks[v_start:v_end + 1]
+vw, vadd, last, nxt = {}, defaultdict(list), None, 0
+for li, vj in v_align(L, body):
+    if li is None:
+        vadd[last or "1.0"].append(body[vj[0]]["idx"])
+        continue
+    at = L[li][0]
+    if vj == "join":
+        vw[at] = ["j", vw[last][1]]
+    elif vj is None:
+        vw[at] = ["o", None]
+    else:
+        ts = [body[j] for j in vj]
+        vw[at] = [v_class(LW[at], ts), ts[0]["idx"]] + ([ts[1]["idx"]] if len(ts) > 1 else [])
+    last = at
+# a word written together with the next: judge the pair against the one written word
+for at, v in vw.items():
+    if v[0] == "j":
+        c, i = map(int, at.split("."))
+        prev = f"{c}.{i - 1}"
+        vw[prev][0] = v_class(LW[prev] + LW[at], [vtoks[vw[prev][1]]])
+# neighbours written in the other order, and a word omitted here that stands a little further on
+for at, v in vw.items():
+    c, i = map(int, at.split("."))
+    if v[0] == "d":
+        for k in range(i - 3, i + 4):
+            o = vw.get(f"{c}.{k}")
+            if k != i and o and o[0] in ("d", "r") and vnorm(vtoks[v[1]]["letters"]) == vnorm(LW[f"{c}.{k}"]) \
+                    and vnorm(vtoks[o[1]]["letters"]) == vnorm(LW[at]):
+                v[0] = o[0] = "r"
+    if v[0] == "o":
+        for k in range(i - 4, i + 5):
+            for ti in list(vadd.get(f"{c}.{k}", [])):
+                if vnorm(vtoks[ti]["letters"]) == vnorm(LW[at]):
+                    v[0], v[1] = "r", ti
+                    vadd[f"{c}.{k}"].remove(ti)
+                    break
+            if v[0] == "r":
+                break
+vadd = {k: v for k, v in vadd.items() if v}
+# an omitted word sits before the next word Cod. 552 does have
+order = [a for a, _ in L]
+for n_, at in enumerate(order):
+    if vw[at][1] is None:
+        nx = next((vw[b][1] for b in order[n_ + 1:] if vw[b][1] is not None), len(vtoks) - 1)
+        vw[at] = ["o", nx]
+for t in vtoks:
+    if t["doubt"]:
+        t["notes"] = t["notes"] + ["a doubtful reading"]
+
+# where Emmerich's report of V differs from the page; each read on his printed page and on the image
+def after(c: int, word: str) -> str:
+    ci, i = find(c, word).split(".")
+    return f"{ci}.{int(i) + 1}"
+
+
+EMM_V = [
+    (find(1, "Scottica"), 3, "2", "<i>scottorum</i> V", "107v", 4),
+    (find(2, "Arnuvale"), 4, "3", "<i>atque arnuuale</i> V", "108r", 2),
+    (after(3, "caeli"), 4, "27", "<i>adque</i> V", "108r", 15),
+    (find(9, "ieiuniis,"), 7, "5", "<i>ieiuniis et orationibus unanimiter</i> V", "109v", 17),
+    (after(13, "ergo"), 9, "18", "<i>ergo viderant</i>, sine „<i>cum</i>“ V", "111v", 5),
+    (find(14, "finiebat."), 9, "25", "<i>finiret</i> V M² Ad", "111v", 13),
+    (find(15, "Quotquot"), 9, "37", "<i>quodquod autem</i> V", "112r", 3),
+    (find(15, "Wirziburcgensium"), 10, "3", "<i>Wirciburchgensium</i> V", "112r", 7),
+]
+vemm = defaultdict(list)
+for a, pg, no, txt, fo, ln in EMM_V:
+    vemm[a].append([pg, no, txt, fo, ln])
+
+FOLIOS = [pg["folio"] for pg in vienna["pages"]]
+vpages = {}
+for fo, rows in vlines.items():
+    out = []
+    for ln, row in rows:
+        cells = []
+        for shown, tok in row:
+            ti = tok.get("idx")
+            note = "; ".join(tok["notes"]) if tok.get("notes") else ""
+            attr = (f' data-n="{ti}"' if ti is not None else "") + (f' title="{html.escape(note)}"' if note else "")
+            cells.append(f'<span class="vt{" vn" if note else ""}"{attr}>{vhtml(shown)}</span>')
+        out.append(f'<li><span class="vl">{ln}</span>{" ".join(cells)}</li>')
+    vpages[fo] = '<ol class="vtr">' + "".join(out) + "</ol>"
+
+counts = defaultdict(int)
+for v in vw.values():
+    counts[v[0]] += 1
+vstats = {"same": counts["s"] + counts["j"], "spelling": counts["p"],
+          "other": counts["d"] + counts["o"] + counts["r"] + counts["e"] + sum(len(x) for x in vadd.values()),
+          "lines": sum(len(r) for r in vlines.values())}
+v_words = [[vhtml(t["dip"]), FOLIOS.index(t["folio"]), t["line"]] for t in vtoks]
+v_notes = {t["idx"]: t["notes"] for t in vtoks if t["notes"]}
 
 
 # ---------------------------------------------------------------- the archive's textual notes
@@ -289,9 +528,13 @@ for k, pg in enumerate(vienna["pages"]):
     if k == 0:
         pg["from"] = [pg["chapters"][0], 0]
         continue
-    c, i, q = page_start(pg)
+    # the first of Levison's words that Cod. 552 writes on this page
+    first = next(a for a in order if vw[a][0] != "o" and vtoks[vw[a][1]]["folio"] == pg["folio"])
+    c, i = map(int, first.split("."))
     pg["from"] = [c, i]
-    page_report.append(f'{pg["folio"]} at c. {c} word {i + 1} {tok_out[c][i][0]!r} ({q:.2f})')
+    c2, i2, q = page_start(pg)
+    agree = "" if (c2, i2) == (c, i) else f" (its opening words point to c. {c2} word {i2 + 1})"
+    page_report.append(f'{pg["folio"]} at c. {c} word {i + 1} {tok_out[c][i][0]!r}{agree}')
 
 # ---------------------------------------------------------------- assemble
 chap_folios = defaultdict(list)
@@ -302,8 +545,12 @@ for pg in vienna["pages"]:
 data = {
     "sections": sections,
     "chapters": {c: {"t": tok_out[c], "en": chapters[c]["en_html"], "s": chapters[c]["section"],
-                     "f": chap_folios[c]} for c in sorted(chapters)},
-    "emm": emm, "lev": lev_notes, "seen": seen, "notes": notes,
+                     "f": chap_folios[c], "v": [vw[f"{c}.{i}"] for i in range(len(tok_out[c]))]}
+                 for c in sorted(chapters)},
+    "emm": emm, "lev": lev_notes, "notes": notes,
+    "vt": v_words, "vn": v_notes, "vadd": vadd, "vemm": vemm, "vpages": vpages, "vstats": vstats,
+    "vinc": " ".join(vhtml(t["dip"]) for t in vtoks[:v_start]),
+    "vexp": " ".join(vhtml(t["dip"]) for t in vtoks[v_end + 1:]),
     "folios": vienna["pages"], "canvases": vienna["canvases"],
     "emm_sigla": EMM_SIGLA, "lev_sigla": LEV_SIGLA,
     "incipit": [incipit.group(1).strip(), " ".join(incipit.group(2).split())],
@@ -319,6 +566,8 @@ page = (template
         .replace("{{LEMMAS}}", str(stats["lemmas"])).replace("{{PLACED}}", str(stats["placed"]))
         .replace("{{UNPLACED}}", str(stats["lemmas"] - stats["placed"]))
         .replace("{{READINGS}}", str(stats["readings"])).replace("{{WORDS}}", f'{stats["words"]:,}')
+        .replace("{{VSAME}}", f'{vstats["same"]:,}').replace("{{VSPELL}}", str(vstats["spelling"]))
+        .replace("{{VOTHER}}", str(vstats["other"])).replace("{{VLINES}}", str(vstats["lines"]))
         .replace("{{MATH}}", math_html)
         .replace("{{SOURCES}}", "\n".join(
             f'<li><a href="{(GH.replace("/blob/", "/tree/") + p.rstrip("/")) if p.endswith("/") else GH + p}">'
@@ -327,5 +576,7 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(page, encoding="utf-8")
 print(f"wrote {OUT.relative_to(ROOT)}: {stats['words']} words, {stats['lemmas']} Emmerich notes "
       f"({stats['placed']} placed, {stats['lemmas'] - stats['placed']} unplaced), "
-      f"{len(lev_notes)} Levison notes, {len(seen)} Vienna readings, {len(notes)} textual notes")
+      f"{len(lev_notes)} Levison notes, {len(notes)} textual notes; Cod. 552: {len(vtoks)} words in "
+      f"{vstats['lines']} lines, {vstats['same']} as Levison, {vstats['spelling']} spelled otherwise, "
+      f"{vstats['other']} otherwise")
 print("Cod. 552 pages begin: " + "; ".join(page_report))
