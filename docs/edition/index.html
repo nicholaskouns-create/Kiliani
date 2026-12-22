@@ -506,11 +506,29 @@ footer ul{padding-left:1.1rem;margin:0}
 
   // ---- selection and coordinates
   var sel = null, curChap = 1;
-  function select(a, scroll) {
-    if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); }
-    sel = a;
+  // A scroll the page makes itself (an address, the map, the arrow keys) is held
+  // until it ends, so the chapters it passes on the way do not take the lens.
+  var pinned = false, pinT = null;
+  function pin() { pinned = true; clearTimeout(pinT); pinT = setTimeout(function () { pinned = false; }, 1600); }
+  if ("onscrollend" in window) window.addEventListener("scrollend", function () {
+    if (pinned) { clearTimeout(pinT); pinT = setTimeout(function () { pinned = false; }, 60); }
+  });
+  function sheet() { return window.matchMedia("(max-width:900px)").matches; }
+  function sheetTop() { return window.innerHeight * 0.42; }
+  // Bring an element to the reading place: mid-screen beside the lens, or above
+  // the lens sheet on a phone.
+  function bring(el, smooth) {
+    var H = window.innerHeight, A = ($("atlas") && $("atlas").offsetHeight) || 56;
+    var y = sheet() ? A + (sheetTop() - A) * 0.42 : H * 0.42;
+    pin();
+    window.scrollTo({top: Math.max(0, window.pageYOffset + el.getBoundingClientRect().top - y), behavior: smooth ? "smooth" : "auto"});
+  }
+  function bringStart(el, smooth) { pin(); el.scrollIntoView({block: "start", behavior: smooth ? "smooth" : "auto"}); }
+  function select(a, how) {
     var el = $("w" + a.replace(".", "-"));
     if (!el) return;
+    if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); }
+    sel = a;
     el.classList.add("sel");
     var c = +a.split(".")[0], s = at[a];
     readWord(a);
@@ -518,14 +536,16 @@ footer ul{padding-left:1.1rem;margin:0}
     showFolio(fo);
     markChapter(c);
     openLens();
-    if (scroll) el.scrollIntoView({block: "center", behavior: "smooth"});
+    if (how === "jump") bring(el, false);
+    else if (how) bring(el, true);
+    else if (sheet() && el.getBoundingClientRect().bottom > sheetTop() - 6) bring(el, true);
     setHash("w" + a);
   }
-  function goChapter(c, scroll) {
+  function goChapter(c, how) {
     markChapter(c);
     showFolio(D.chapters[c].f[0]);
     readChapter(c);
-    if (scroll) $("c" + c).scrollIntoView({block: "start", behavior: "smooth"});
+    if (how) bringStart($("c" + c), how !== "jump");
     setHash("c" + c);
   }
   function setHash(hh) { try { history.replaceState(null, "", "#" + hh); } catch (e) { /* file: or sandbox */ } }
@@ -543,7 +563,7 @@ footer ul{padding-left:1.1rem;margin:0}
       var all = Array.prototype.slice.call(document.querySelectorAll(".w.e,.w.l,.w.v"));
       var i = all.indexOf($("w" + sel.replace(".", "-")));
       var nx = all[i + (e.key === "ArrowRight" ? 1 : -1)];
-      if (nx) { e.preventDefault(); select(nx.getAttribute("data-a"), true); nx.focus(); }
+      if (nx) { e.preventDefault(); select(nx.getAttribute("data-a"), "smooth"); nx.focus({preventScroll: true}); }
     }
   });
 
@@ -604,8 +624,8 @@ footer ul{padding-left:1.1rem;margin:0}
   window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(drawAtlas, 120); });
   svg.addEventListener("click", function (e) {
     var c = e.target.closest(".a-ch"), f = e.target.closest(".a-fo"), n = e.target.closest(".a-node");
-    if (c) goChapter(+c.getAttribute("data-c"), true);
-    else if (f) { var fo = f.getAttribute("data-folio"); showFolio(fo); var first = D.folios[folioIndex[fo]].chapters[0]; markChapter(first); $("c" + first).scrollIntoView({block: "start", behavior: "smooth"}); setHash("f" + fo); }
+    if (c) goChapter(+c.getAttribute("data-c"), "smooth");
+    else if (f) goFolio(f.getAttribute("data-folio"), "smooth");
     else if (n) $(n.getAttribute("data-go")).scrollIntoView({block: "start", behavior: "smooth"});
   });
   function markChapter(c) {
@@ -614,9 +634,27 @@ footer ul{padding-left:1.1rem;margin:0}
     $("where").textContent = "c. " + c + " · " + secOf[c].roman + ". " + secOf[c].title.split(" — ")[0];
   }
 
+  // A page of the codex: show it, and bring the text to where that page begins.
+  function goFolio(fo, how) {
+    showFolio(fo);
+    var first = D.folios[folioIndex[fo]].chapters[0];
+    markChapter(first); readChapter(first);
+    openLens();
+    if (how) bringStart($("c" + first), how !== "jump");
+    setHash("f" + fo);
+  }
+  // A textual note: read it, and bring the text to where it is first cited.
+  function goNote(k, how) {
+    var r = document.querySelector('.nref[data-n="' + k + '"]');
+    if (r) { var ch = r.closest(".ch"); if (ch) { markChapter(+ch.getAttribute("data-c")); showFolio(D.chapters[+ch.getAttribute("data-c")].f[0]); } if (how) bring(r, how !== "jump"); }
+    readNote(k);
+    setHash("n" + k);
+  }
   function selVisible() {
     if (!sel) return false;
-    var r = $("w" + sel.replace(".", "-")).getBoundingClientRect();
+    var el = $("w" + sel.replace(".", "-"));
+    if (!el) return false;
+    var r = el.getBoundingClientRect();
     return r.bottom > 0 && r.top < window.innerHeight;
   }
   // ---- scroll keeps the map, the page and the lens on the chapter in view
@@ -625,11 +663,12 @@ footer ul{padding-left:1.1rem;margin:0}
       es.forEach(function (en) {
         if (!en.isIntersecting) return;
         var c = +en.target.getAttribute("data-c");
-        if (selVisible() || c === curChap) return;
+        if (pinned || selVisible() || c === curChap) return;
         if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); sel = null; }
         markChapter(c);
         showFolio(D.chapters[c].f[0]);
         readChapter(c);
+        setHash("c" + c);
       });
     }, {rootMargin: "-30% 0px -60% 0px"});
     document.querySelectorAll(".ch").forEach(function (d) { io.observe(d); });
@@ -647,10 +686,10 @@ footer ul{padding-left:1.1rem;margin:0}
   function arrive() {
     var hh = decodeURIComponent(location.hash.slice(1));
     var m;
-    if ((m = hh.match(/^w(\d+)\.(\d+)$/)) && $("w" + m[1] + "-" + m[2])) select(m[1] + "." + m[2], true);
-    else if ((m = hh.match(/^c(\d+)$/)) && D.chapters[m[1]]) goChapter(+m[1], true);
-    else if ((m = hh.match(/^f(\d+[rv])$/)) && m[1] in folioIndex) { showFolio(m[1]); var c0 = D.folios[folioIndex[m[1]]].chapters[0]; markChapter(c0); readChapter(c0); }
-    else if ((m = hh.match(/^n(\d+)$/)) && D.notes[m[1]]) { goChapter(1, false); readNote(m[1]); }
+    if ((m = hh.match(/^w(\d+)\.(\d+)$/)) && $("w" + m[1] + "-" + m[2])) select(m[1] + "." + m[2], "jump");
+    else if ((m = hh.match(/^c(\d+)$/)) && D.chapters[m[1]]) goChapter(+m[1], "jump");
+    else if ((m = hh.match(/^f(\d+[rv])$/)) && m[1] in folioIndex) goFolio(m[1], "jump");
+    else if ((m = hh.match(/^n(\d+)$/)) && D.notes[m[1]]) goNote(m[1], "jump");
     else { markChapter(1); showFolio("107v"); readChapter(1); }
   }
   drawAtlas();
