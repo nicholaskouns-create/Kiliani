@@ -29,6 +29,18 @@ The existing patrimonial companion inquiry now has independent Roman documentary
 
 **Inspect the evidence:** [Patrimonium · Testimonium Apostolicum](../patrimonium.html#testimonium-apostolicum) · [source receipts JSON](../assets/patrimonium/testimonium-apostolicum.json) · [source ledger CSV](../assets/patrimonium/testimonium-apostolicum.csv). This is an additive public research update, not a resubmission or alteration of the previously transmitted institutional application.
 
+## Connected research · the *Passio maior* and the older Life of Burchard (22 December 2026)
+
+The *Passio maior* (BHL 4661) lacks a modern critical edition. Barlava's 2005 edition of the *Vita Burchardi antiquior* ([MGH SS rer. Germ. 76](https://www.dmgh.de/mgh_ss_rer_germ_76/index.htm#page/29/mode/1up)) offers a control: 15 of her 26 manuscripts carry both works (p. 29). This strand asks whether the relationships she identified for the Life also hold for the *Passio*.
+
+**Hypothesis.** [Vat. lat. 8565](https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382) shares distinctive *Passio* readings with Namur 53 and Cologne W 164 more often than with Dublin 19375. Equal or greater agreement with Dublin would count against it. So would different groupings for the two works.
+
+**Method.** Collate the closing chapter in these four witnesses, with Karlsruhe Aug. perg. 84 and Munich Clm 18955 as controls. Weigh shared errors above spelling, and record contamination.
+
+**In Rome.** Examine Vat. lat. 8565, pp. 375–376: the junction, the rubric and the disturbed area at [p. 375b, line 17](https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b17).
+
+**Output D7.** A critical analysis of the *Passio maior*, with a pilot edition of its closing chapter.
+
 ## Outputs and evaluation
 - D1: Full annotated Latin–English translation of the *minor* against Levison, with explicit unresolved readings.
 - D2: Diplomatic transcription and collation of three online witnesses; Admont added if supplied in time, with exact outstanding folios if not.
@@ -36,7 +48,8 @@ The existing patrimonial companion inquiry now has independent Roman documentary
 - D4: Historical analysis of Roman authorization and the early modern Brotherhood, distinguishing narrative, documentary evidence and inference.
 - D5: Reproducible digital provenance archive with source IDs, citations, hashes when permitted, TEI apparatus, variant tables, rights ledger and revision history.
 - D6: Host-facing research report, proposed seminar and article manuscript, with publication venue subject to editorial acceptance.
+- D7: Critical analysis of the *Passio maior*, with a pilot edition of its closing chapter.
 Each output carries source references, version, scope, uncertainty and any access limitation. No conclusion is prespecified; the applicant will preserve negative and unresolved findings.
 
 ## Scope
-Four to eight weeks in 2027 by agreement; no travel booked. Initial remote work and later editorial completion are integral. The host is asked to consider individually funded visiting researcher support, or another appropriate category. No implied Holy See appointment, canonical proceeding, miracle inquiry, lineage claim, or theological adjudication. The project is historical scholarship.
+Research visit to Rome, 8–20 March 2027; no travel booked. Initial remote work and later editorial completion are integral. The host is asked to consider individually funded visiting researcher support, or another appropriate category. No implied Holy See appointment, canonical proceeding, miracle inquiry, lineage claim, or theological adjudication. The project is historical scholarship.
