@@ -20,29 +20,29 @@
       ['vatican-study/', 'From Mission to Manuscript', 'The research proposal for the Vatican Library.'],
       ['vatican-study/roma-2027.html', 'Roma MMXXVII', '8–20 March 2027, day by day, with a private notebook.']]],
     ['The workshop in Augsburg', [
-      ['engravers.html', 'The Kilian workshop', 'Goldsmiths and engravers: eight chapters and nineteen works.'],
+      ['engravers.html', 'Kilian Workshop', 'Goldsmiths and engravers of Augsburg: eight chapters, 19 annotated works.'],
       ['rome-engravers.html', 'The engravers and Rome', 'The witness dossier for the Roman connection.'],
       ['plates-viewer.html', 'Augsburg plates', 'Seven armorial witnesses at full resolution.'],
       ['genetic-recursion.html', 'Cities in copper and code', 'Augsburg in 1626 and the Mathematical City, side by side.']]],
     ['The family', [
-      ['family.html', 'Iron and Gold', 'The Killion and Kouns lines, and the records that carry them.'],
+      ['family.html', 'Iron and Gold', 'Family documentary history: the Killion and Kouns lines, and the records that carry them.'],
       ['genealogy.html', 'Family images', 'Photographs, trees, migration records and plates.'],
       ['genealogia-aperta.html', 'Search your family history', 'Free tools for a search of your own.'],
       ['family-archive-kit.html', 'Family archive kit', 'A way to keep a family’s records.', 'apart']]],
     ['Land, kings and languages', [
-      ['geographia/', 'Geographia Sacra', 'An atlas of the manuscripts and the places around them.'],
+      ['geographia/', 'Geographia Sacra', 'Historical and manuscript geography: an atlas of the manuscripts and the places around them.'],
       ['dynastic-memory.html', 'Dynastic memory', 'Royal genealogies and the Carolingian use of the saint.'],
-      ['patrimonium.html', 'Patrimonium', 'Land, law and the transmission of authority.'],
-      ['domus-david.html', 'Domus David', 'Anointing and kingship, from Shinar to the Carolingians.'],
+      ['patrimonium.html', 'Patrimonium', 'Property and institutional continuity: land, law and the transmission of authority.'],
+      ['domus-david.html', 'Domus David', 'The transmission of sacred kingship, from Shinar to the Carolingians.'],
       ['domus-david-babylon.html', 'Domus David in Babylon', 'The Babylonian evidence.'],
-      ['linguae/', 'Linguae Kiliani', 'The story across its languages.']]],
+      ['linguae/', 'Linguae Kiliani', 'Comparative philology: one word for spirit and breath, in eight languages.']]],
     ['Breath', [
       ['quantum-theology.html', 'Quantum Theology', 'Joy-bearing sorrow, Pentecost and relational coherence.'],
-      ['sacra-feminina/', 'Sacra Feminina', 'The Spirit over the waters, in five witnesses.'],
-      ['ruha/', 'Rūḥā', 'The word for breath, and a memorial invocation.'],
-      ['monas/', 'MONAS', 'The documentary instrument of the interpretive work.']]],
+      ['sacra-feminina/', 'Sacra Feminina', 'Sacred feminine imagery: the Spirit over the waters, in five witnesses.'],
+      ['ruha/', 'Rūḥā', 'Syriac and Hebrew philology: the word for breath, and a memorial invocation.'],
+      ['monas/', 'MONAS', 'Documentary invariant and residual analysis: what stays constant, and what is left over.']]],
     ['The library', [
-      ['bibliotheca.html', 'Bibliotheca Kiliani', 'Manuscripts, images and memory, searchable.'],
+      ['bibliotheca.html', 'Bibliotheca Kiliani', 'Digital library and acquisition catalogue: manuscripts, prints and family papers, searchable.'],
       ['./#cite', 'Open data and citation', 'Every file behind these pages, and how to cite them.']]]
   ];
   var list = [];
