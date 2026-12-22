@@ -29,7 +29,9 @@ class DriveAdapter:
         credentials_path = self.config.get("credentials_path", "credentials.json")
         scopes = self.config.get("scopes", ["https://www.googleapis.com/auth/drive.readonly"])
 
-        if os.path.exists(token_path):
+        if os.environ.get("GOOGLE_TOKEN"):
+            creds = Credentials.from_authorized_user_info(json.loads(os.environ["GOOGLE_TOKEN"]), scopes)
+        elif os.path.exists(token_path):
             creds = Credentials.from_authorized_user_file(token_path, scopes)
 
         if not creds or not creds.valid:
@@ -38,8 +40,9 @@ class DriveAdapter:
             else:
                 flow = InstalledAppFlow.from_client_secrets_file(credentials_path, scopes)
                 creds = flow.run_local_server(port=0)
-            with open(token_path, "w") as token:
-                token.write(creds.to_json())
+            if not os.environ.get("GOOGLE_TOKEN"):  # a secret is never written to disk
+                with open(token_path, "w") as token:
+                    token.write(creds.to_json())
 
         return build("drive", "v3", credentials=creds)
 

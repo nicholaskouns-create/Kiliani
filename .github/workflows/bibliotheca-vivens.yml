@@ -5,6 +5,9 @@ on:
     - cron: '0 6 * * *'  # Daily at 06:00 UTC
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -20,9 +23,11 @@ jobs:
           pip install -r requirements.txt
       - name: Run incremental discovery
         env:
-          # Secrets for credentials injected via repository secrets
-          # GOOGLE_TOKEN, LINEAR_API_KEY, NOTION_TOKEN, etc.
-          PYTHONPATH: .
+          # Google Drive connects when the repository secret GOOGLE_TOKEN holds the
+          # contents of an authorized token.json. LINEAR_API_KEY and NOTION_TOKEN are optional.
+          GOOGLE_TOKEN: ${{ secrets.GOOGLE_TOKEN }}
+          LINEAR_API_KEY: ${{ secrets.LINEAR_API_KEY }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
         run: |
           cd bibliotheca-vivens
           python -m sync
@@ -32,4 +37,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add bibliotheca-vivens/state.json || true
           git diff --staged --quiet || git commit -m "Update Bibliotheca Vivens discovery state"
+          git pull --rebase origin main
           git push

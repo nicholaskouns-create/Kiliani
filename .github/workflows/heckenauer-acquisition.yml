@@ -120,7 +120,14 @@ jobs:
           git add family/sources/heckenauer catalogue.toml STATUS.md
           if ! git diff --cached --quiet; then
             git commit -m "Acquire Heckenauer public-domain originals and provenance"
-            git push
+            for attempt in 1 2 3 4; do
+              git push && break
+              test "$attempt" = 4 && exit 1
+              git pull --rebase origin main
+              python3 tools/build_dossier.py
+              git add STATUS.md
+              git diff --cached --quiet || git commit --amend --no-edit
+            done
           fi
   manuscript-acceleration:
     runs-on: ubuntu-latest
