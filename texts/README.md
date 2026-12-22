@@ -18,7 +18,7 @@ The one test that separates a medieval witness from a modern assembly:
 
 | Work | Opens |
 |---|---|
-| *minor* | *Fuit vir vitae venerabilis Killena nomine…* |
+| *minor* | *Fuit vir vitae venerabilis nomine Killena…* |
 | *maior*, prologue | *Sanctorum martyrum certamina…* |
 | *maior*, narrative | *Beatus Kylianus, Scotorum genere nobilibus ortus parentibus…* |
 

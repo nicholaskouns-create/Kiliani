@@ -53,6 +53,10 @@ The *Passio minor* of the Würzburg Kilian says of its subject:
 
 "And by then he was called by another name, Chilianus."
 
+That is the reading of Emmerich's text and of two of Levison's witnesses, 2b
+(St Gallen 566) and 2c (Vienna 430). Levison prints *Kilianus*, and 1c has
+*Kylianus* (p. 722, apparatus k).
+
 **Chillenus / Chillien is the Aubigny saint's name.** The two saints therefore
 share a Latin name-form in the primary sources, not merely in modern indexes.
 

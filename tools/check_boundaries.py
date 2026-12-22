@@ -12,7 +12,8 @@ if any of the following stops being true:
   2. No file asserts descent from Saint Kilian.
   3. The conflated *Passio maior* carries its notice.
   4. The superseded source plate carries its notice.
-  5. The working edition does not call itself a critical edition.
+  5. The working edition does not call itself a critical edition, and names
+     the edition whose Latin it prints.
   6. Nothing claims to be a "citable edition".
   7. Internal cross-links resolve.
   8. The corrected translations have not regressed.
@@ -171,9 +172,14 @@ check(
     "not a critical edition" in rt.lower(),
     "minor reading text disclaims being a critical edition",
 )
+# Until 21 December 2026 the reading text was abridged and had to say it was
+# uncollated. Since then its Latin is Levison's, so it must say whose text it
+# prints and send citation to him: a transcription of an edition cannot present
+# itself as an independent text of the Passio.
+rt_flat = flat(rt).lower().replace("\u2019", "'")
 check(
-    "has not yet been collated" in rt.lower() or "not been collated" in rt.lower(),
-    "minor reading text discloses that it is uncollated",
+    "the latin is levison's text" in rt_flat and "for citation, use levison" in rt_flat,
+    "minor reading text names its Latin as Levison's and sends citation to Levison",
 )
 bad_claim = [
     f"{p.relative_to(ROOT)}"

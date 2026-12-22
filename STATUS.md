@@ -22,15 +22,15 @@ tables; the build fails if a file is missing from it or the tables have drifted.
 Files outside these classes are marked **site** (the published pages), **tool**
 (checks, builders, configuration) or **—** (front matter).
 
-**No file in this repository is class E1 as a transcribed medieval text.** Seven supplied captures of four Vatican codices are now available for direct study in the [Vatican manuscript archive](docs/vatican.html). The full manuscript sequences have not been acquired or transcribed; the existing reading texts remain edition-derived.
+**No file in this repository is class E1 as a transcribed medieval text.** The one E1 file, the *Passio minor* reading text, has been Levison's edited text since 21 December 2026: it descends from the manuscripts through his collation, and it transcribes his edition, not a manuscript. Seven supplied captures of four Vatican codices are now available for direct study in the [Vatican manuscript archive](docs/vatican.html). The full manuscript sequences have not been acquired or transcribed; the existing reading texts remain edition-derived.
 
-⚠ **And it is known to have cost something.** The October 2026 research pass
-established that the archive's closing sentence for the *Passio minor* is **not
-the genuine chapter 15** — it is a different sentence, missing the mediation of
-Boniface, missing *primus Wirziburegensium episcopus*, and reducing *Pippino
-primo orientalium Francorum rege* to a bare *Pippini regis*, which deletes the
-evidence for Levison's dating. Emmerich prints the genuine chapter in full; the
-reading text is rebased on Levison when queue item 1 is done. See
+**And it is known to have cost something.** The October 2026 research pass
+established that the archive's closing sentence for the *Passio minor* was **not
+the genuine chapter 15**: a different sentence, missing the mediation of
+Boniface, missing *primus Wirziburcgensium episcopus*, and reducing *Pippino
+primo orientalium Francorum rege* to a bare *Pippini regis*, which deleted the
+evidence for Levison's dating. On 21 December 2026, with queue item 1 done, the
+reading text was rebased on Levison and now prints his chapter 15. See
 [`texts/passio-minor/apparatus.md`](texts/passio-minor/apparatus.md) n. 8.
 
 **Hands.** Who committed or co-authored each file, taken from the repository
@@ -57,14 +57,14 @@ where no author was recorded, it says that too.
 |---|---|---|---|---|
 | `texts/README.md` | E4 | The two works, their dates, and the incipit test that separates a medieval witness from a modern assembly. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/README.md` | E4 | Index of the Passio minor files. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-minor/reading-text-la-en.md` | **E2** | Abridged reading text. **Not collated against Levison.** Four marked defects. Cite Levison, not this. Rebase on Levison is queue item 1. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/reading-text-la-en.md` | **E1** | Levison's text of the *Passio minor*, cc. 1–15 (MGH SS rer. Merov. 5, pp. 722–728), transcribed from the page images and proofread against them, 21 December 2026, with a facing translation; his apparatus not reproduced. Not a critical edition: cite Levison. Rebased from the earlier abridged text (queue item 1). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/revised-reading-edition-notes-2026.md` | E4 | Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects). | N. S. Kouns | 2026-12-09 |
-| `texts/passio-minor/apparatus.md` | E4 | Eight notes; nn. 4, 6, 7, 8 flag defects. n. 8 now answered from Emmerich pp. 9–10; Levison still to read. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/apparatus.md` | E4 | Eleven notes. nn. 4, 6, 7, 8 recorded defects of the abridged Latin, all closed by the rebase on Levison (21 December 2026); nn. 9–11 on Levison's text. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/witnesses.md` | E4 | Nineteen witnesses from the repertory with foliation; the earliest-witness question settled (Vienna 552, its date confirmed in the ÖNB catalogue). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/witness-concordance.json` | E4 | **Master data** for the witnesses: repertory entry, Emmerich's siglum and description, Levison's sigla, the differences, access links as recorded. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/conspectus-siglorum.md` | E4 | Generated from witness-concordance.json: Emmerich's seven witnesses against the repertory; six differ in shelfmark, foliation or date. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/editions.md` | E4 | Printed editions and translations; both page ranges resolved (Levison 711–728 / 722–728; Emmerich 3–10). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-minor/verification-queue.md` | E4 | Open items; Levison's p. 728 readings recorded 10 December and confirmed on the page image 21 December, and the Vienna date confirmed in the ÖNB catalogue; the rebase of the Latin on Levison (item 1) still blocks the rest. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/verification-queue.md` | E4 | Open items. Item 1 done 21 December 2026: Levison's p. 728 confirmed on the page image and the reading text rebased on his text. The Vienna date confirmed in the ÖNB catalogue. Direct collation of the manuscripts against Levison is still open. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/collation/README.md` | E4 | Emmerich's apparatus made machine-readable: what it is, what it is not, the affinity signal and why it is not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/apparatus_verbatim.py` | E4 | **Primary datum**: 251 apparatus entries transcribed from the plates of Emmerich pp. 3–10. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `texts/passio-minor/collation/witnesses_data.py` | E4 | Emmerich's seven witnesses as he lists them, with the two IIIF manifests known so far. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
@@ -80,7 +80,8 @@ where no author was recorded, it says that too.
 | `texts/passio-maior/editions.md` | E4 | No modern critical edition exists. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-maior/verification-queue.md` | E4 | The route to a text of the authentic maior: Emmerich pp. 11–25 first, then Dublin NLI 19375. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/collation/ALIGNMENT_SEQUENCE_STATUS.md` | notes | Status of the TEI and Comparatio alignment sequence. |  |  |
-| `texts/passio-minor/collation/corpora/manifest.json` | E4 | Corpus provenance manifest for the Latin corpus alignment, with explicit acquisition gaps. | N. S. Kouns | 2026-12-20 |
+| `texts/passio-minor/collation/corpora/manifest.json` | E4 | Corpus provenance manifest for the Latin corpus alignment, with explicit acquisition gaps; Levison's chapter 4 filled 21 December 2026. | N. S. Kouns | 2026-12-20 |
+| `texts/passio-minor/collation/corpora/minor4.txt` | E4 | Levison's chapter 4 of the Passio minor, Kilian's resolve to go to Rome, kept as a separate UTF-8 corpus; taken from the reading text rebased on Levison, 21 December 2026. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `texts/passio-minor/collation/corpora/minor15.txt` | E4 | Recovered closing sentence of Emmerich's Passio minor, kept as a separate UTF-8 corpus. | N. S. Kouns | 2026-12-20 |
 | `texts/passio-minor/collation/data/*` (10 files) | E4 | Generated by build_model.py from apparatus_verbatim.py and de-memoria-sacra/ — variants, witnesses, matrices, affinity signal, TEI. Do not edit by hand. | | |
 | `texts/passio-minor/collation/de-memoria-sacra/*` (3 files) | E4 | The De Memoria Sacra deposit of 19 Dec 2026 (commit 099a6f2), first made in docs/data and kept verbatim here as master: concordance tags on 24 readings, the TEI facsimile zones and the TEI back supplement (Vat. lat. 8565 p. 375; Vat. ebr. 191). build_model.py reads it. | | |
@@ -91,7 +92,7 @@ where no author was recorded, it says that too.
 |---|---|---|---|---|
 | `recensions/README.md` | E4 | Why the first plate is kept unaltered; the three kinds of correction. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `recensions/01-source-plate.md` | **E3** | ⚠ Superseded first state, **errors intact by design**. | N. S. Kouns, Claude (Anthropic). *Content:* The compiler's private source plate (references.bib: kouns-plate-minor), kept verbatim. | 2026-10-26 |
-| `recensions/CHANGES.md` | E4 | Complete change record with reasons, including version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `recensions/CHANGES.md` | E4 | Complete change record with reasons, including version 1.0 and the rebase on Levison (21 December 2026). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 
 ### Volume I · Scholarship
 
@@ -188,7 +189,7 @@ where no author was recorded, it says that too.
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
 | `docs/index.html` | site | Front door of the published site. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
-| `docs/reader.html` | site | Searchable reader: the two Passiones, Emmerich's printed pages (OCR, unproofed) and the family chronology. | N. S. Kouns, Codex (OpenAI), Claude (Anthropic) | 2026-11-20 |
+| `docs/reader.html` | site | Searchable reader: Levison's text of the Passio minor with a facing translation (since 21 December 2026), Emmerich's printed pages of both Passiones (OCR, unproofed) and the family chronology. | N. S. Kouns, Codex (OpenAI), Claude (Anthropic) | 2026-11-20 |
 | `docs/collation.html` | site | Apparatus browser over docs/data/. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
@@ -234,6 +235,7 @@ where no author was recorded, it says that too.
 | `docs/assets/og/roma-agenda.png` | site | Spectral Folio share card for Rome · agenda. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/assets/og/roma-authority.png` | site | Spectral Folio share card for Rome · authority. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/assets/og/roma-hands.png` | site | Spectral Folio share card for Rome · hands. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/sacra-feminina/index.html` | site | Sacra Feminina · Ante Lucem: Genesis 1:2 and five ancient witnesses (Rūaḥ, Wisdom, Rūḥā, Mary, Pentecost), with a philological note that keeps grammatical gender, maternal imagery and devotional address distinct. | N. S. Kouns | 2026-12-21 |
 | `docs/data/*` (20 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
 | `docs/assets/**` (413 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
@@ -289,8 +291,10 @@ where no author was recorded, it says that too.
 | `tools/geographia/grid_install_original.py` | tool | Preserved GRID doorway installation script; independent reusable cross-site adapter. | Existing file; original attribution not reaudited |  |
 | `tools/geographia/surfaces.json` | tool | Observed cross-site surface register with repository paths, commit IDs and recorded failures. | Existing file; original attribution not reaudited |  |
 | `.github/workflows/ruha-raster.yml` | tool | Local raster publication using the existing RūḤĀ renderer. |  |  |
+| `.github/workflows/bibliotheca-vivens.yml` | tool | Runs the Bibliotheca Vivens incremental sync daily at 06:00 UTC and on demand, and commits its discovery state when it changes. | N. S. Kouns | 2026-12-21 |
+| `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1025 files; every one is listed above, individually or under a pattern.*
+*1040 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
@@ -308,8 +312,8 @@ Carried on the files that need them, and enforced by
 
 ## What would change this table
 
-A diplomatic transcription from the now-available Vatican captures would supply the first manuscript-derived textual entry. A collation against
-Levison would move the *minor*'s reading text from E2 toward E1. Transcribing
+A diplomatic transcription from the now-available Vatican captures would supply the first manuscript-derived textual entry. The rebase on Levison
+moved the *minor*'s reading text from E2 to E1 on 21 December 2026. Transcribing
 Emmerich's apparatus to the *maior* (pp. 11–25) would give the archive its first
 text of the authentic *maior*. Reading the Augsburg family chronicle would move
 several E6 rows toward **documented**.

@@ -4,6 +4,15 @@
 **Status:** Editorial notes on the abridged reading text. Not a collation against Levison. Not a critical edition.  
 **Source of corrections:** The supplied abridged Latin-English reading edition (Nicholas Kouns, trans., rev. 2026), which itself states it is not a critical edition and directs citation to Levison 1910.
 
+> **21 December 2026.** The reading text these notes describe has been rebased on
+> Levison's text: [reading-text-la-en.md](reading-text-la-en.md) now prints his
+> cc. 1–15 with a facing translation. Corrections 1–3 and 5 carry into it
+> unchanged. Correction 4 is superseded: the clauses it flagged as incomplete,
+> the aftermath it noted as omitted and the journey to Rome it restored only by
+> editorial note are all printed now in Levison's Latin, and
+> [apparatus.md](apparatus.md) records how each note closed. The notes below are
+> kept as the record of the revised edition.
+
 ---
 
 ## Corrections registered
@@ -25,4 +34,4 @@
 
 ## Relationship to existing files
 
-These notes do not replace [`reading-text-la-en.md`](reading-text-la-en.md) or [`apparatus.md`](apparatus.md). They record the additional editorial decisions present in the 2026 revised reading edition. Collation against Levison remains open (see verification-queue.md).
+These notes do not replace [`reading-text-la-en.md`](reading-text-la-en.md) or [`apparatus.md`](apparatus.md). They record the additional editorial decisions present in the 2026 revised reading edition. The reading text has been Levison's since 21 December 2026; direct collation of the manuscripts against Levison remains open (see [verification-queue.md](verification-queue.md)).

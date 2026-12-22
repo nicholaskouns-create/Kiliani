@@ -117,7 +117,8 @@ statement of why these texts mattered politically.
 Two notes here, and the second is a reversal.
 
 **The bare *Pippini regis* appears again**, with no royal title — the same defect
-that removed Levison's dating evidence from the *minor*. See
+that removed Levison's dating evidence from this archive's earlier text of the
+*minor*, closed there on 21 December 2026 by the rebase on Levison. See
 [../passio-minor/apparatus.md](../passio-minor/apparatus.md) n. 8.
 
 **But *mediante sancto archiepiscopo Bonifatio* is not a *maior* addition.** The

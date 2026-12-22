@@ -199,3 +199,50 @@ which had it right, needed no change on this point.
 | Licence statements aligned with [LICENSE](../LICENSE) | The site's citation block said CC BY 4.0 and the site check looked for that token, so it failed; LICENSE says all rights reserved. No licence was changed. |
 | A share card for the reader page | The site check requires one for every page, and the reader had none. |
 | CITATION.cff at version 1.0.0 | A fixed version to cite. |
+
+---
+
+# Reading text → Levison's text — 21 December 2026
+
+The Latin of [the reading text](../texts/passio-minor/reading-text-la-en.md) was
+rebased on Levison's text of the *Passio minor*, *MGH Scriptores rerum
+Merovingicarum* 5 (Hannover, 1910), pp. 722–728, transcribed from the page images
+of the archive.org scan and proofread against them. Emmerich's parsed apparatus
+stays beside it in [collation/](../texts/passio-minor/collation/README.md). The
+record of 24 September above is kept as written.
+
+## The Latin and the four defects
+
+| Was | Now | Reason |
+|---|---|---|
+| An abridged Latin descended from the source plate | Levison's cc. 1–15, with his spelling, punctuation and chapter numbers; his apparatus and notes not reproduced | Queue item 1. The four defects could be closed only from the standard edition, and its page images were in hand. |
+| n. 4: a lacuna before the Roman journey, marked […] | c. 4 in full: Kilian's resolve to go to Rome and the companions' earlier agreement | Closed. |
+| n. 6: *Cui dux promittens se facturum ⟨…⟩ quod ei praeciperet*, without a finite verb | c. 8: the duke answers in direct speech, *respondit et dixit* | Closed. The earlier clause paraphrased that answer. |
+| n. 7: *et, ⟨dum⟩ dux in venatione abesset* | no hunting clause; the duke's absence is implied only when he comes, at c. 12 | Closed, and the supplied ⟨dum⟩ withdrawn with the clause. |
+| n. 8: *praecepto et consilio Zachariae papae et Pippini regis* | c. 15: *cum consilio et praecepto Zachariae papae, mediante Bonifatio archiepiscopo, a Burchardo primo Wirziburcgensium episcopo … regnante Pippino primo orientalium Francorum rege feliciter* | Closed. Boniface, "first bishop" and the royal title behind Levison's dating are back in the text. |
+| Phrases not in Levison's text: Geilana *corrupta suis illecebris*; the burial *in stabulo equorum*; the bodies laid *in ecclesia beatae Mariae in monte*; *Postea vero, cum Burchardus …* | removed | Not in his text. In Passio II, as Levison's note quotes it (p. 726, n. 6), Geilana has a stable built over the grave. |
+
+## Readings of c. 1–2
+
+| Was | Now | Reason |
+|---|---|---|
+| *Killena nomine* | *nomine Killena* | Levison's word order. |
+| *Chilianus* | *Kilianus* | Levison's reading. *Kylianus* 1c; *Chilianus* 2b and 2c, and Emmerich (p. 722, apparatus k). |
+| *ammonitus esset* | *ammonitus* | Levison's reading. |
+| *nudos sequi Christum* | *nudos sequere Christum* | Levison's reading (p. 722, apparatus o: *ita pr. m. 1b. 2b; sequi rell.*). |
+
+## Presentation and class
+
+| Was | Now | Reason |
+|---|---|---|
+| Section VII *Translatio* | *Elevatio — the raising of the relics* | In c. 15 the bodies are raised from the grave, *de tumulo honorifice sublevati sunt*; no translation to another church is in Levison's text. |
+| The 2026 revised translation of the abridged text | Kept where Levison's Latin agrees (cc. 1–2, the first sentence of c. 3, the second of c. 5); the rest translated from his Latin | The English has to follow the Latin it faces. |
+| Class E2, "not collated against Levison" | Class E1, still not a critical edition, citation still to Levison | Its Latin is now Levison's edited text, which descends from the manuscripts through his collation. It transcribes his edition, not a manuscript. |
+| Boundary check 5: "discloses that it is uncollated" | "names its Latin as Levison's and sends citation to Levison" | The old condition stopped being true. The boundary is kept and restated, not dropped. |
+
+Not changed: the superseded source plate, which keeps its errors as evidence;
+the verification queue's earlier records; Emmerich's parsed apparatus. Not
+recomputed: [the Vatican p. 375 sequence alignment](../docs/data/continuous-sequence-alignment.json),
+which was run against the abridged text and says so. Still open: direct
+collation of the manuscripts against Levison.
+
