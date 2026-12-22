@@ -112,7 +112,7 @@
      <span class="sg">M¹</span> Clm 4585 · <span class="sg">M²</span> Clm 4332 ·
      <span class="sg">Ad</span> Admont 412 · <span class="sg">W</span> Würzburg M.p.th.f. 64 ·
      <span class="sg">P</span> Pommersfelden 2896.</p>
-  <p>Emmerich's conventions, as written: <code>„x\"</code> a quoted lemma · <em>deest</em>
+  <p>Emmerich's conventions, as written: <code>„x"</code> a quoted lemma · <em>deest</em>
      is absent from · <em>l.</em> legitur or loco · <em>II. m.</em> a second hand ·
      <em>in rasura</em> over an erasure · <em>m. aeq.</em> by a contemporary hand.</p>
   <p><a href="data/variants.json">variants.json</a> ·
@@ -127,7 +127,7 @@ const ORDER=["Sg","V","M1","M2","Ad","W","P"];
 const el=id=>document.getElementById(id);
 let DATA=[], GROUPS=[], active=new Set();
 
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&","<":"<",">":">",'"':"""}[c]));
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function hi(s,q){ s=esc(s); if(!q) return s;
   try{ return s.replace(new RegExp("("+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"),"<mark>$1</mark>"); }
   catch(e){ return s; } }

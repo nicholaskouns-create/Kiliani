@@ -42,10 +42,29 @@ jobs:
         run: |
           python3 -m pip install 'Pillow>=10'
           python3 tools/build_genealogy.py --check
-          node --check docs/assets/genealogy.js
-          node --check docs/assets/genealogy-offline.js
-          node --check docs/assets/bibliotheca.js
-          node --check docs/assets/bibliotheca-compare.js
+
+      - name: Every script must parse, in files and inside pages
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, subprocess, sys, tempfile
+          tmp = pathlib.Path(tempfile.mkdtemp()) / "inline.js"
+          bad = []
+          def check(path, label):
+              r = subprocess.run(["node", "--check", str(path)], capture_output=True, text=True)
+              if r.returncode:
+                  bad.append(label)
+                  print(f"::error file={label}::{next(l for l in r.stderr.splitlines() if 'Error' in l)}")
+          for js in sorted(pathlib.Path("docs").rglob("*.js")):
+              if "vendor" not in js.parts:
+                  check(js, js)
+          inline = re.compile(r"<script(?![^>]*(?:src=|type=[\"'](?:application/|module)))[^>]*>(.*?)</script>", re.S)
+          for page in sorted(pathlib.Path("docs").rglob("*.html")):
+              for m in inline.finditer(page.read_text(encoding="utf-8")):
+                  tmp.write_text(m[1], encoding="utf-8")
+                  check(tmp, page)
+          print("All scripts parse." if not bad else f"{len(bad)} scripts do not parse.")
+          sys.exit(bool(bad))
+          PY
 
       - name: Every relative link in docs/ must resolve
         shell: bash

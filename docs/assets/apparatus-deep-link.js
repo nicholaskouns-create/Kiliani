@@ -1,32 +1,28 @@
-// External script: reads ?page= or #lemma= and pre-applies the apparatus filters
+// Opens collation.html?page=4#lemma-4.12 on printed page 4, at lemma 12.
 // Include with <script src="assets/apparatus-deep-link.js" defer></script>
+(function () {
+  const select = document.getElementById('page'), out = document.getElementById('out');
+  if (!select || !out) return;
 
-(function() {
-  function applyDeepLink() {
-    const params = new URLSearchParams(location.search);
-    const page = params.get('page');
-    const hash = location.hash;
-    let lemma = null;
-    if (hash && hash.startsWith('#lemma-')) {
-      lemma = hash.slice(7);
-    }
-
-    if (page && document.getElementById('page')) {
-      document.getElementById('page').value = page;
-    }
-    if (lemma && document.getElementById('q')) {
-      document.getElementById('q').value = lemma.split('.')[1] || lemma;
-    }
-
-    // Trigger the existing render if the page has already loaded its data
-    const event = new Event('change');
-    if (document.getElementById('page')) document.getElementById('page').dispatchEvent(event);
-    if (document.getElementById('q')) document.getElementById('q').dispatchEvent(new Event('input'));
+  function open() {
+    const lemma = location.hash.startsWith('#lemma-') ? decodeURIComponent(location.hash.slice(7)) : '';
+    const page = lemma.split('.')[0] || new URLSearchParams(location.search).get('page');
+    if (!page || ![...select.options].some(o => o.value === page)) return;
+    select.value = page;
+    select.dispatchEvent(new Event('change'));
+    if (!lemma) return;
+    const label = 'p. ' + page + ' · lemma ' + lemma.slice(page.length + 1);
+    const loc = [...out.querySelectorAll('.loc')].find(n => n.textContent === label);
+    if (!loc) return;
+    const entry = loc.closest('.lemma');
+    entry.style.outline = '2px solid var(--siglum)';
+    const bar = document.querySelector('.controls'); // sticky, so keep the entry clear of it
+    entry.style.scrollMarginTop = (bar ? bar.offsetHeight : 0) + 12 + 'px';
+    entry.scrollIntoView();
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => setTimeout(applyDeepLink, 300));
-  } else {
-    setTimeout(applyDeepLink, 300);
-  }
+  // The readings arrive after this script runs, so wait for the first render.
+  if (out.children.length) open();
+  else new MutationObserver((_, seen) => { seen.disconnect(); open(); }).observe(out, {childList: true});
+  window.addEventListener('hashchange', open);
 })();

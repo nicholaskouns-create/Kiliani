@@ -1450,7 +1450,7 @@ hands = "Existing file; original attribution not reaudited"
 path = "docs/geographia/local-places.json"
 section = "Site"
 class = "site"
-status = "Fourteen curated places in three layers (Manuscripta 8, Genealogia 4, Sacra 2), each with a GeoNames identifier, coordinates, their source and a link into the archive. The atlas script does not load it yet."
+status = "Fourteen curated places in three layers (Manuscripta 8, Genealogia 4, Sacra 2), each with a GeoNames identifier, coordinates, their source and a link into the archive. The Geographia search in Bibliotheca loads it; the atlas script does not."
 hands = "Existing file; original attribution not reaudited"
 
 [[file]]
@@ -1603,3 +1603,21 @@ path = ".github/workflows/ruha-raster.yml"
 section = "Infrastructure"
 class = "tool"
 status = "Local raster publication using the existing RūḤĀ renderer."
+
+[[group]]
+pattern = "bibliotheca-vivens/**"
+section = "Infrastructure"
+class = "tool"
+status = "Portable adapters from Google Drive to GitHub, Linear, Notion, IIIF and Web Annotations, with example configuration and tests."
+
+[[file]]
+path = ".github/workflows/bibliotheca-vivens.yml"
+section = "Infrastructure"
+class = "tool"
+status = "Daily Bibliotheca Vivens discovery run."
+
+[[file]]
+path = "docs/sacra-feminina/index.html"
+section = "Site"
+class = "site"
+status = "Sacra Feminina · Ante Lucem: contemplative page on five witnesses to sacred feminine imagery."
