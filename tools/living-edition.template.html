@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Living Edition · Passio minor Kiliani · Kiliani</title>
+<link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/edition/">
+<meta name="description" content="Levison's text of the Passio minor Kiliani with a facing translation, Emmerich's apparatus placed word by word, Levison's notes, and the Vienna codex Cod. 552 page by page, on one surface.">
+<meta name="author" content="Nicholas Shane Kouns">
+<meta name="theme-color" content="#f6f4ed">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kiliani">
+<meta property="og:title" content="The Living Edition · Passio minor Kiliani">
+<meta property="og:description" content="Levison's text, the witnesses' readings and the Vienna codex, linked from word to page.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/Kiliani/edition/">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/living-edition.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="The Living Edition · Passio minor Kiliani · Spectral Folio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Living Edition · Passio minor Kiliani">
+<meta name="twitter:description" content="Levison's text, the witnesses' readings and the Vienna codex, linked from word to page.">
+<meta name="twitter:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/living-edition.png">
+<link rel="icon" type="image/svg+xml" href="../assets/og/favicon.svg">
+<link rel="stylesheet" href="../spectral-folio.css">
+<style>
+:root{--paper:#f6f4ed;--ink:#152727;--teal:#103b3c;--deep:#10645c;--mint:#99f4cc;--apricot:#ffad68;--rule:#b5c0b7;
+  --muted:#4f5f5d;--card:#fbfaf5;--atlas:64px;
+  --serif:Georgia,Cardo,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--atlas) + 18px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+a{color:var(--deep)}
+.shell{width:min(1280px,calc(100% - 36px));margin:0 auto}
+nav.site{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;padding:14px 0 0;font-size:.92rem}
+nav.site .brand{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ink);text-decoration:none;margin-right:6px}
+header.title{padding:34px 0 22px;max-width:62rem}
+.kicker{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--deep);margin:0 0 10px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,5.4vw,3.9rem);letter-spacing:-.03em;line-height:1.02;margin:0 0 16px}
+.lede{font-size:1.08rem;line-height:1.6;max-width:56rem;margin:0 0 14px}
+.figures{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin:0 0 14px;line-height:1.7}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.86rem;color:var(--muted);align-items:center}
+.key .k{font-family:var(--serif);font-size:1rem;color:var(--ink)}
+/* atlas */
+#atlas{position:sticky;top:0;z-index:20;background:rgba(246,244,237,.96);backdrop-filter:blur(6px);
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#atlas .in{width:min(1280px,calc(100% - 36px));margin:0 auto;height:var(--atlas);display:flex;align-items:center;gap:12px}
+#atlas svg{flex:1;min-width:0;width:100%;height:52px;display:block;overflow:visible}
+#atlas .where{font-family:var(--mono);font-size:.74rem;color:var(--muted);min-width:9.5rem;text-align:right;white-space:nowrap}
+.a-ch{cursor:pointer}
+.a-ch rect{transition:stroke .2s}
+.a-ch.on rect{stroke:var(--apricot);stroke-width:2.5}
+.a-fo{cursor:pointer}
+.a-fo rect{fill:#e9e4d6;stroke:#cfc7b1}
+.a-fo.on rect{fill:var(--apricot);stroke:#e08a3a}
+.a-fo text,.a-ch text,.a-node text{font-family:var(--mono);font-size:8.5px;fill:var(--muted);pointer-events:none}
+.fiber{fill:none;stroke:#9fb3ad;stroke-width:.7;opacity:.55}
+.fiber.on{stroke:#e08a3a;opacity:1;stroke-width:1.2}
+.a-node{cursor:pointer}
+.a-node circle{fill:var(--paper);stroke:var(--teal);stroke-width:1.3}
+.a-node.on circle{fill:var(--apricot);stroke:#e08a3a}
+/* the surface */
+main.surface{width:min(1280px,calc(100% - 36px));margin:22px auto 0;display:grid;grid-template-columns:minmax(0,1.38fr) minmax(320px,.92fr);gap:38px;align-items:start}
+.sec{margin:0 0 38px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:18px}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:1.62rem;letter-spacing:-.02em;margin:0}
+.sec-head .rn{font-family:var(--mono);font-size:.8rem;color:var(--deep)}
+.sec-head .refs{font-family:var(--mono);font-size:.74rem;color:var(--muted);margin-left:auto}
+.sec-head .refs a{color:var(--muted)}
+.thumbs{display:flex;gap:8px;margin:-6px 0 18px;flex-wrap:wrap}
+.thumbs button{border:1px solid var(--rule);background:var(--card);padding:3px;border-radius:5px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.thumbs img{display:block;width:46px;height:62px;object-fit:cover;border-radius:2px;background:#e9e4d6}
+.thumbs span{font-family:var(--mono);font-size:.66rem;color:var(--muted)}
+.rubric{font-family:var(--serif);font-variant:small-caps;letter-spacing:.04em;color:#7a2e1f;font-size:1.06rem;margin:0 0 4px}
+.rubric+.en{margin-top:0}
+.ch{position:relative;margin:0 0 22px;padding-left:2.4rem}
+.cn{position:absolute;left:0;top:.38rem;font-family:var(--mono);font-size:.74rem;color:var(--deep);background:none;border:0;padding:0;cursor:pointer}
+.la{font-family:var(--serif);font-size:1.19rem;line-height:1.86;margin:0;hyphens:manual}
+.w{cursor:pointer;border-radius:3px;padding:0 .04em;transition:background .15s}
+.w:hover{background:rgba(153,244,204,.45)}
+.w.it{font-style:italic}
+.w.e{text-decoration:underline dotted rgba(16,59,60,.55);text-decoration-thickness:1px;text-underline-offset:.28em}
+.w.e2{text-decoration-thickness:2px;text-decoration-style:solid;text-decoration-color:rgba(16,59,60,.38)}
+.w.l{box-shadow:inset 0 -.16em 0 rgba(255,173,104,.85)}
+.w.v{position:relative}
+.w.v::after{content:"";position:absolute;left:50%;top:-.05em;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--deep)}
+.w.sel{background:var(--mint)!important;outline:1px solid var(--deep)}
+.en{font-size:.99rem;line-height:1.62;color:#33403f;margin:.5rem 0 0;max-width:46rem}
+.nref{font-family:var(--mono);font-size:.74rem;text-decoration:none;border:1px solid var(--rule);border-radius:9px;padding:0 .4em;white-space:nowrap}
+.nref:hover{background:var(--mint)}
+.end-note{font-size:.9rem;color:var(--muted);line-height:1.55;margin:12px 0 0 2.4rem}
+/* lens */
+#lens{position:sticky;top:calc(var(--atlas) + 14px);max-height:calc(100vh - var(--atlas) - 28px);overflow:auto;
+  background:var(--card);border:1px solid var(--rule);border-radius:7px;padding:14px 16px 18px;overscroll-behavior:contain}
+#lens .close{display:none}
+.folio{margin:0 0 14px}
+.folio .frame{position:relative;background:#e9e4d6;border-radius:4px;overflow:hidden;cursor:zoom-in;height:min(44vh,500px)}
+.folio img{display:block;width:100%;height:100%;object-fit:contain}
+.folio figcaption{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:7px;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.folio figcaption button{font-family:var(--mono);border:1px solid var(--rule);background:var(--paper);border-radius:4px;padding:2px 8px;cursor:pointer;color:var(--ink)}
+.folio .on-page{font-size:.8rem;margin-top:6px;color:var(--muted)}
+.folio .on-page button{font:inherit;border:0;background:none;color:var(--deep);cursor:pointer;padding:0 2px;text-decoration:underline;text-underline-offset:.2em}
+.ro h3{font-family:var(--serif);font-weight:400;font-size:1.3rem;margin:0 0 2px;letter-spacing:-.015em}
+.ro .addr{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin:0 0 12px}
+.blk{border-top:1px solid #dcd6c6;padding:10px 0 4px}
+.lbl{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--deep);margin:0 0 5px}
+.lbl a{color:inherit}
+.verb{font-family:var(--mono);font-size:.78rem;color:#38403f;background:#f1eee3;border-radius:4px;padding:5px 7px;margin:4px 0 6px;line-height:1.5}
+.rd{margin:3px 0;font-size:.95rem;line-height:1.5}
+.rd i{font-family:var(--serif);font-size:1.04rem}
+.sg{font-family:var(--mono);font-size:.74rem;font-style:italic;font-weight:600;color:#8a3b2a;margin-left:4px;cursor:help}
+.ty{font-family:var(--mono);font-size:.66rem;color:var(--muted);margin-left:6px}
+.ro p{line-height:1.55}
+.ro .note-body{font-size:.93rem;line-height:1.58}
+.ro .note-body table{border-collapse:collapse;font-size:.84rem;margin:8px 0}
+.ro .note-body td,.ro .note-body th{border:1px solid #dcd6c6;padding:4px 6px;vertical-align:top}
+.ro .note-body blockquote{margin:8px 0;padding-left:10px;border-left:2px solid var(--rule)}
+.muted{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips button{font-family:var(--mono);font-size:.72rem;border:1px solid var(--rule);background:var(--paper);border-radius:10px;padding:2px 8px;cursor:pointer;color:var(--ink)}
+.chips button:hover{background:var(--mint)}
+/* keepsake, mathematics, footer */
+.band{width:min(1280px,calc(100% - 36px));margin:26px auto 0;border-top:1px solid var(--rule);padding:30px 0 10px}
+.band h2{font-family:var(--serif);font-weight:400;font-size:2rem;letter-spacing:-.025em;margin:0 0 10px}
+.band>p{max-width:52rem;line-height:1.6}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.btn{display:inline-block;font-family:var(--sans);font-size:.95rem;padding:9px 15px;border-radius:6px;border:1px solid var(--teal);text-decoration:none;color:var(--paper);background:var(--teal);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--teal)}
+#e47 .math{columns:2 26rem;column-gap:40px}
+#e47 .math>*{break-inside:avoid}
+#e47 blockquote{margin:0 0 18px;padding:12px 14px;border:1px solid var(--rule);border-radius:6px;background:var(--card)}
+#e47 h3,#e47 h4{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;margin:18px 0 6px}
+#e47 h3{font-size:1.35rem}#e47 h4{font-size:1.18rem}
+#e47 p,#e47 li{line-height:1.58}
+#e47 .src{margin-top:22px}
+#e47 .src ul{padding-left:1.1rem;columns:2 22rem}
+#e47 .src li{margin:3px 0;font-size:.93rem}
+footer{width:min(1280px,calc(100% - 36px));margin:30px auto 60px;border-top:1px solid var(--rule);padding-top:16px;font-size:.86rem;color:var(--muted);line-height:1.6}
+footer h2{font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--ink);margin:0 0 6px}
+footer ul{padding-left:1.1rem;margin:0}
+/* zoom */
+#zoom{position:fixed;inset:0;z-index:60;background:rgba(14,20,20,.94);display:flex;flex-direction:column}
+#zoom[hidden]{display:none}
+#zoom .bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;color:#e8e3d4;font-family:var(--mono);font-size:.8rem}
+#zoom .bar a{color:var(--mint)}
+#zoom button{font-family:var(--mono);background:transparent;color:#e8e3d4;border:1px solid #6f7d78;border-radius:5px;padding:4px 10px;cursor:pointer}
+#zoom .pane{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;text-align:center}
+#zoom img{width:min(1700px,180%);max-width:none;height:auto}
+.print-only{display:none}
+@media (max-width:900px){
+  :root{--atlas:56px}
+  main.surface{grid-template-columns:1fr;gap:0}
+  #atlas .where{display:none}
+  #lens{position:fixed;left:0;right:0;bottom:0;top:auto;max-height:58vh;border-radius:12px 12px 0 0;z-index:30;
+    transform:translateY(102%);transition:transform .25s ease;box-shadow:0 -8px 30px rgba(16,59,60,.18);padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+  #lens.open{transform:none}
+  #lens .close{display:block;position:sticky;top:0;margin:-6px 0 6px auto;font-family:var(--mono);background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:3px 10px}
+  .folio .frame{aspect-ratio:auto;max-height:24vh}
+  .folio img{max-height:24vh;object-fit:contain}
+  .ch{padding-left:1.9rem}
+  .la{font-size:1.12rem;line-height:1.82}
+  #e47 .math{columns:1}
+}
+@media print{
+  @page{size:A4;margin:17mm 15mm 18mm}
+  html,body{background:#fff!important;color:#111!important}
+  body{font-family:Cardo,Georgia,serif!important}
+  .sf-imprint,nav.site,header.title,#atlas,#lens,.thumbs,#keepsake,#e47,footer,#zoom,.no-print{display:none!important}
+  .nref{border:0;padding:0;font:7pt Cardo,serif;vertical-align:super;color:#7a2e1f;text-decoration:none}
+  .print-only{display:block}
+  main.surface{display:block;width:auto;margin:0}
+  .ptitle{height:250mm;display:flex;flex-direction:column;justify-content:center;text-align:center;break-after:page}
+  .ptitle .k{font:10pt/1.4 Cardo,serif;letter-spacing:.2em;text-transform:uppercase;color:#7a2e1f}
+  .ptitle h1{font:400 30pt/1.1 Cardo,serif;margin:10mm 0 6mm;letter-spacing:0}
+  .ptitle p{font:12pt/1.5 Cardo,serif;margin:2mm 0}
+  .sec{margin:0 0 6mm;break-inside:auto}
+  .sec-head{border-bottom:.4pt solid #888;margin-bottom:4mm;break-after:avoid}
+  .sec-head h2{font:400 15pt Cardo,serif}
+  .sec-head .rn,.sec-head .refs{font:8pt Cardo,serif;color:#555}
+  .sec-head .refs a{text-decoration:none;color:#555}
+  .ch{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;padding-left:0;margin:0 0 4mm;break-inside:auto}
+  .cn{position:static;grid-column:1/-1;justify-self:start;text-align:left;font:8pt Cardo,serif;color:#7a2e1f}
+  .la{font:10.6pt/1.5 Cardo,serif}
+  .en{font:10.2pt/1.5 Cardo,serif;margin:0;color:#222}
+  .w{text-decoration:none!important;box-shadow:none!important;background:none!important;outline:0!important}
+  .w.v::after{display:none}
+  .rubric{font-size:10.6pt}
+  .end-note{margin:4mm 0 0;font:9pt/1.45 Cardo,serif;color:#333}
+  .pnotes{break-before:page}
+  .pnotes h2{font:400 15pt Cardo,serif;border-bottom:.4pt solid #888;padding-bottom:2mm}
+  .pnotes h3{font:600 10pt Cardo,serif;margin:4mm 0 1mm}
+  .pnotes .nb{font:9.2pt/1.45 Cardo,serif;color:#222}
+  .pnotes .nb table{border-collapse:collapse;font-size:8.6pt}
+  .pnotes .nb td,.pnotes .nb th{border:.3pt solid #999;padding:1mm 1.5mm}
+  .pnotes .nb a{color:#222;text-decoration:none}
+  .colo{break-before:page;font:9.5pt/1.55 Cardo,serif;color:#222}
+  .colo h2{font:400 15pt Cardo,serif}
+}
+</style>
+</head>
+<body>
+<div class="sf-imprint"><span>Nicholas Kouns</span><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-folio/">App Collection ↗</a></div>
+<div class="shell">
+  <nav class="site" aria-label="Kiliani"><a class="brand" href="../">Kiliani</a><a href="../reader.html">Reader</a><a href="../collation.html">Apparatus</a><a href="../witnesses.html">Witnesses</a><a href="../emmerich-chapter-15.html">Chapter 15</a><a href="#e47">E₄₇</a></nav>
+  <header class="title">
+    <p class="kicker">Passio minor Kiliani · BHL 4660</p>
+    <h1>The Living Edition</h1>
+    <p class="lede">Levison's text of the Passion, with a facing translation. Emmerich's apparatus placed word by word, Levison's own notes where this archive has transcribed them, and the earliest manuscript, Vienna, Cod. 552, page by page. Every word has an address; select one and its place lights up in the text, the notes, the manuscript and the map above.</p>
+    <p class="figures">{{WORDS}} words · {{READINGS}} readings in {{LEMMAS}} of Emmerich's notes, {{PLACED}} placed on Levison's words by matching and {{UNPLACED}} listed as unplaced · 10 Levison notes · ten pages of Cod. 552, f. 107v–112r</p>
+    <div class="key" aria-label="Key"><span><span class="k w e">dotted</span> Emmerich's notes</span><span><span class="k w l">underlined</span> Levison's notes</span><span><span class="k w v">dotted above</span> read on a page of Cod. 552</span></div>
+  </header>
+</div>
+<nav id="atlas" aria-label="Map of the whole surface"><div class="in"><svg id="atlas-svg" role="img" aria-label="Chapters, manuscript pages and the mathematics on one map"></svg><div class="where" id="where">c. 1</div></div></nav>
+<main class="surface">
+  <article id="text" aria-label="Levison's text with translation">
+    <div class="print-only ptitle"><p class="k">Passio minor Kiliani</p><h1>The Passion of Kilian<br>and his companions</h1><p>Levison's text, <i>MGH Scriptores rerum Merovingicarum</i> 5 (Hannover, 1910), pp. 722–728,</p><p>with a facing English translation</p><p style="margin-top:14mm">Kiliani · The Living Edition</p></div>
+    <noscript><p>This page builds its text with JavaScript. The same text, without the apparatus, is in the <a href="../reader.html">Reader</a>.</p></noscript>
+  </article>
+  <aside id="lens" aria-label="Lens: manuscript and notes for the selected word">
+    <button class="close" type="button" id="lens-close">close ✕</button>
+    <figure class="folio" id="folio">
+      <div class="frame" id="folio-frame" title="Open the page at full size"><img id="folio-img" alt="" decoding="async"></div>
+      <figcaption><button type="button" id="fo-prev" aria-label="Previous page">‹</button><span id="fo-cap"></span><button type="button" id="fo-next" aria-label="Next page">›</button></figcaption>
+      <div class="on-page" id="fo-on"></div>
+    </figure>
+    <section class="ro" id="readout" aria-live="polite"></section>
+  </aside>
+</main>
+<section class="band no-print" id="keepsake" aria-labelledby="ks-h">
+  <h2 id="ks-h">The keepsake</h2>
+  <p>The same edition set as a book: Levison's Latin on the left, the English on the right, the textual notes at the end. Download it, or print this page, which prints in the same form.</p>
+  <div class="actions"><a class="btn" href="passio-minor-kiliani-living-edition.pdf" download>Download the keepsake (PDF)</a><button class="btn ghost" type="button" onclick="window.print()">Print this edition</button></div>
+</section>
+<section class="band" id="e47" aria-labelledby="e47-h">
+  <h2 id="e47-h">E₄₇</h2>
+  <div class="math">{{MATH}}</div>
+  <div class="src"><p class="lbl">In this repository</p><ul>{{SOURCES}}</ul></div>
+</section>
+<footer>
+  <h2>Sources</h2>
+  <ul>
+    <li>W. Levison, <i>Passio Kiliani martyris Wirziburgensis</i>, in <i>MGH Scriptores rerum Merovingicarum</i> 5 (Hannover, 1910), pp. 722–728: <a href="https://archive.org/details/passionesvitaequesanctorum3/page/722/mode/1up">page images</a>. His sigla, pp. 717–719.</li>
+    <li>F. Emmerich, <i>Der heilige Kilian</i> (Würzburg, 1896), pp. 3–10: <a href="https://archive.org/details/derheiligekilian00emmeuoft/page/3/mode/1up">page images</a>; the apparatus as data in <a href="../collation.html">Apparatus</a>.</li>
+    <li>Vienna, Österreichische Nationalbibliothek, Cod. 552, f. 107v–112r: <a href="https://data.onb.ac.at/rec/AC13957407">catalogue</a> · <a href="https://viewer.onb.ac.at/117986CF">viewer</a> · <a href="https://api.onb.ac.at/iiif/presentation/v3/manifest/117986CF">IIIF manifest</a>. Images provided by the Österreichische Nationalbibliothek and served from its own image server; for image rights the library refers to digital@onb.ac.at.</li>
+    <li>Built from <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/reading-text-la-en.md">the reading text</a>, <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/apparatus.md">the textual notes</a>, <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/vienna-552-pages.json">the Cod. 552 page map</a> and <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/tools/build_living_edition.py">its build script</a>.</li>
+  </ul>
+</footer>
+<div id="zoom" hidden role="dialog" aria-label="Manuscript page at full size"><div class="bar"><span id="zoom-cap"></span><span><a id="zoom-viewer" href="https://viewer.onb.ac.at/117986CF" target="_blank" rel="noopener">ÖNB viewer ↗</a> &nbsp; <button type="button" id="zoom-close">close ✕</button></span></div><div class="pane"><img id="zoom-img" alt=""></div></div>
+<script type="application/json" id="edition-data">/*DATA*/</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("edition-data").textContent);
+  var IIIF = "https://api.onb.ac.at/iiif/image/v3/117986CF/";
+  var LEV = "https://archive.org/details/passionesvitaequesanctorum3/page/";
+  var EMM = "https://archive.org/details/derheiligekilian00emmeuoft/page/";
+  var TYPES = {variant: "variant", omission: "omission", scribal_correction: "correction",
+    alternative_reading: "alternative", orthographic: "spelling", transposition_or_lacuna: "order or lacuna", addition: "addition"};
+  var $ = function (id) { return document.getElementById(id); };
+  function h(tag, attrs, html) {
+    var e = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (html != null) e.innerHTML = html;
+    return e;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+
+  // ---- indexes over the one coordinate system
+  var at = {};
+  function slot(a) { return at[a] || (at[a] = {emm: [], lev: [], seen: []}); }
+  D.emm.forEach(function (e) { if (e.at) slot(e.at).emm.push(e); });
+  D.lev.forEach(function (e) { slot(e.at).lev.push(e); });
+  D.seen.forEach(function (e) { slot(e.at).seen.push(e); });
+  var chNums = Object.keys(D.chapters).map(Number).sort(function (a, b) { return a - b; });
+  var secOf = {};
+  D.sections.forEach(function (s) { s.chapters.forEach(function (c) { secOf[c] = s; }); });
+  var folioIndex = {};
+  D.folios.forEach(function (f, i) { folioIndex[f.folio] = i; });
+  function pagesOf(sec) {
+    var m = sec.emmerich.match(/(\d+)(?:–(\d+))?/);
+    var a = +m[1], b = m[2] ? +m[2] : a, out = [];
+    for (var p = a; p <= b; p++) out.push(p);
+    return out;
+  }
+
+  // ---- render the text
+  var text = $("text");
+  D.sections.forEach(function (s) {
+    var sec = h("section", {"class": "sec", id: "s" + s.roman});
+    var head = h("div", {"class": "sec-head"});
+    head.appendChild(h("span", {"class": "rn"}, s.roman));
+    head.appendChild(h("h2", null, esc(s.title)));
+    var fol = [];
+    s.chapters.forEach(function (c) { D.chapters[c].f.forEach(function (f) { if (fol.indexOf(f) < 0) fol.push(f); }); });
+    head.appendChild(h("span", {"class": "refs"},
+      '<a href="' + s.levison_url + '">Levison ' + s.levison + '</a> · <a href="' + s.emmerich_url + '">Emmerich ' + s.emmerich +
+      '</a> · Cod. 552 f. ' + fol[0] + (fol.length > 1 ? "–" + fol[fol.length - 1] : "")));
+    sec.appendChild(head);
+    var th = h("div", {"class": "thumbs", "aria-label": "Pages of Cod. 552 for this section"});
+    fol.forEach(function (f) {
+      var b = h("button", {type: "button", "data-folio": f, "aria-label": "Show f. " + f},
+        '<img loading="lazy" alt="" src="' + img(f, 120) + '"><span>' + f + "</span>");
+      th.appendChild(b);
+    });
+    sec.appendChild(th);
+    if (s.roman === "I") {
+      sec.appendChild(h("p", {"class": "rubric", lang: "la"}, esc(D.incipit[0])));
+      sec.appendChild(h("p", {"class": "en", style: "margin:0 0 16px 2.4rem"}, esc(D.incipit[1])));
+    }
+    s.chapters.forEach(function (c) {
+      var ch = D.chapters[c];
+      var div = h("div", {"class": "ch", id: "c" + c, "data-c": c});
+      div.appendChild(h("button", {"class": "cn", type: "button", "data-c": c, "aria-label": "Chapter " + c}, String(c)));
+      var p = h("p", {"class": "la", lang: "la"});
+      ch.t.forEach(function (t, i) {
+        var a = c + "." + i, s2 = at[a], cls = "w";
+        if (t[1]) cls += " it";
+        if (s2) {
+          if (s2.emm.length) cls += " e" + (s2.emm.length > 1 ? " e2" : "");
+          if (s2.lev.length) cls += " l";
+          if (s2.seen.length) cls += " v";
+        }
+        var sp = h("span", {"class": cls, id: "w" + c + "-" + i, "data-a": a, tabindex: s2 ? "0" : "-1"});
+        sp.textContent = t[0];
+        p.appendChild(sp);
+        p.appendChild(document.createTextNode(" "));
+      });
+      div.appendChild(p);
+      div.appendChild(h("p", {"class": "en"}, ch.en));
+      sec.appendChild(div);
+    });
+    if (s.roman === "VII") {
+      sec.appendChild(h("p", {"class": "rubric", lang: "la", style: "margin-top:6px"}, esc(D.explicit[0])));
+      sec.appendChild(h("p", {"class": "en", style: "margin:0 0 0 2.4rem"}, esc(D.explicit[1])));
+      sec.appendChild(h("p", {"class": "end-note"}, "Levison's text ends with the <i>Explicit</i>, which is the reading of 1c (Hannover I 189; his note k: <i>ita (sed Kyliani)</i> 1c). The <i>Amen</i> doxology is that codex's text alone, which he gives in his apparatus. The Vienna codex closes <i>Explicit passio sci kiliani et sociorum eius</i> (f. 112r)."));
+    }
+    text.appendChild(sec);
+  });
+  // print-only notes and colophon
+  var pn = h("section", {"class": "print-only pnotes"}, "<h2>Notes</h2>");
+  Object.keys(D.notes).sort(function (a, b) { return a - b; }).forEach(function (n) {
+    pn.appendChild(h("h3", null, "n. " + n + " · " + D.notes[n].head));
+    pn.appendChild(h("div", {"class": "nb"}, D.notes[n].html));
+  });
+  text.appendChild(pn);
+  text.appendChild(h("section", {"class": "print-only colo"},
+    "<h2>Colophon</h2><p>The Latin is Levison's text of the <i>Passio minor</i>, <i>MGH Scriptores rerum Merovingicarum</i> 5 (Hannover, 1910), pp. 722–728, transcribed from the page images of his edition; his apparatus is not reproduced. The English is the facing translation of the Kiliani reading text. The notes are the archive's textual notes.</p>" +
+    "<p>Set from the Living Edition of Kiliani, nicholaskouns-create.github.io/Kiliani/edition/, which links each word to Emmerich's apparatus (1896), to Levison's notes and to the pages of Vienna, Österreichische Nationalbibliothek, Cod. 552.</p>"));
+
+  // ---- manuscript
+  function img(folio, w) {
+    var f = D.folios[folioIndex[folio]], cv = D.canvases[String(f.scan)];
+    return IIIF + cv[0] + "/full/" + w + ",/0/default.jpg";
+  }
+  var curFolio = null;
+  function showFolio(folio) {
+    if (!(folio in folioIndex)) return;
+    curFolio = folio;
+    var f = D.folios[folioIndex[folio]];
+    var im = $("folio-img");
+    im.src = img(folio, 700);
+    im.srcset = img(folio, 500) + " 500w, " + img(folio, 700) + " 700w, " + img(folio, 1000) + " 1000w";
+    im.sizes = "(max-width: 900px) 60vw, 30vw";
+    im.alt = "Vienna, Cod. 552, f. " + folio;
+    $("fo-cap").textContent = "Cod. 552 · f. " + folio + " · scan " + f.scan;
+    var cs = f.chapters;
+    $("fo-on").innerHTML = "On this page: " + cs.map(function (c) {
+      return '<button type="button" data-c="' + c + '">c. ' + c + "</button>"; }).join(" ") +
+      (f.starts && f.starts.length ? ' <span class="muted">· begins ' + f.starts.map(function (c) { return "c. " + c; }).join(", ") + "</span>" : "");
+    document.querySelectorAll(".a-fo").forEach(function (g) { g.classList.toggle("on", g.getAttribute("data-folio") === folio); });
+    document.querySelectorAll(".fiber").forEach(function (g) { g.classList.toggle("on", g.getAttribute("data-folio") === folio); });
+  }
+  $("fo-prev").onclick = function () { var i = folioIndex[curFolio]; if (i > 0) showFolio(D.folios[i - 1].folio); };
+  $("fo-next").onclick = function () { var i = folioIndex[curFolio]; if (i < D.folios.length - 1) showFolio(D.folios[i + 1].folio); };
+  $("folio-frame").onclick = function () { openZoom(curFolio); };
+  function openZoom(folio) {
+    $("zoom-img").src = img(folio, 2000);
+    $("zoom-img").alt = "Vienna, Cod. 552, f. " + folio;
+    $("zoom-cap").textContent = "Vienna, Österreichische Nationalbibliothek, Cod. 552 · f. " + folio;
+    $("zoom").hidden = false;
+    $("zoom-close").focus();
+  }
+  $("zoom-close").onclick = function () { $("zoom").hidden = true; };
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") $("zoom").hidden = true; });
+
+  // ---- the readout
+  var ro = $("readout"), lens = $("lens");
+  function sigla(ws) {
+    return ws.map(function (w) {
+      var name = D.emm_sigla[w] || w;
+      var lab = w.replace("M1", "M¹").replace("M2", "M²");
+      return '<span class="sg" title="' + esc(name) + '">' + lab + "</span>";
+    }).join("");
+  }
+  function levSigla(s) {
+    return s.replace(/\b(1[a-e]|2[abc][¹²]?)\b/g, function (m) {
+      return '<span class="sg" title="' + esc(D.lev_sigla[m] || m) + '" style="margin:0">' + m + "</span>"; });
+  }
+  function word(a) { var p = a.split("."); return D.chapters[p[0]].t[+p[1]][0].replace(/[.,;:!?’‘“”()]/g, ""); }
+  function readWord(a) {
+    var c = +a.split(".")[0], s = at[a] || {emm: [], lev: [], seen: []}, sec = secOf[c];
+    var out = '<h3 lang="la"><i>' + esc(word(a)) + "</i></h3>" +
+      '<p class="addr">c. ' + c + " · word " + (+a.split(".")[1] + 1) + " · " + sec.roman + ". " + esc(sec.title) + "</p>";
+    s.seen.forEach(function (v) {
+      out += '<div class="blk"><p class="lbl"><a href="#f' + v.folio + '" data-folio="' + v.folio + '">Cod. 552 · f. ' + v.folio + "</a></p>" +
+        '<p class="rd">' + v.html + ' <span class="muted">· read on the page image</span></p></div>';
+    });
+    s.lev.forEach(function (n) {
+      out += '<div class="blk"><p class="lbl"><a href="' + LEV + n.page + '/mode/1up">Levison · p. ' + n.page + ", " + (n.id.indexOf("n.") === 0 ? n.id : "note " + n.id) + "</a></p>" +
+        '<p class="rd">' + levSigla(n.html) + "</p></div>";
+    });
+    s.emm.forEach(function (e) {
+      out += '<div class="blk"><p class="lbl"><a href="' + EMM + e.page + '/mode/1up">Emmerich · p. ' + e.page + ", note " + esc(e.lemma) + '</a> · <a href="../reader.html#minor-' + e.page + '">OCR</a></p>' +
+        '<div class="verb">' + esc(e.verbatim) + "</div>";
+      e.readings.forEach(function (r) {
+        out += '<p class="rd"><i>' + esc(r.r) + "</i>" + sigla(r.w) + '<span class="ty">' + (TYPES[r.t] || esc(r.t)) + "</span></p>";
+      });
+      out += "</div>";
+    });
+    if (!s.seen.length && !s.lev.length && !s.emm.length) out += '<p class="muted">No recorded note falls on this word.</p>';
+    var refs = chapterNotes(c);
+    if (refs.length) out += '<div class="blk"><p class="lbl">Textual notes on c. ' + c + '</p><div class="chips">' +
+      refs.map(function (n) { return '<button type="button" data-n="' + n + '">n. ' + n + "</button>"; }).join("") + "</div></div>";
+    ro.innerHTML = out;
+  }
+  function chapterNotes(c) {
+    var m = D.chapters[c].en.match(/data-n="(\d+)"/g) || [];
+    return m.map(function (x) { return x.replace(/\D/g, ""); }).filter(function (v, i, a) { return a.indexOf(v) === i; });
+  }
+  function readChapter(c) {
+    var sec = secOf[c], ch = D.chapters[c], n = {e: 0, l: 0, v: 0};
+    ch.t.forEach(function (t, i) { var s = at[c + "." + i]; if (s) { n.e += s.emm.length; n.l += s.lev.length; n.v += s.seen.length; } });
+    var out = "<h3>Chapter " + c + "</h3><p class=\"addr\">" + sec.roman + ". " + esc(sec.title) + " · Cod. 552 f. " + ch.f.join(", ") + "</p>" +
+      '<p class="rd">' + n.e + " of Emmerich's notes, " + n.l + " of Levison's and " + n.v + " readings seen in Cod. 552 fall on this chapter. Select a marked word to read them.</p>";
+    var refs = chapterNotes(c);
+    if (refs.length) out += '<div class="blk"><p class="lbl">Textual notes</p><div class="chips">' +
+      refs.map(function (k) { return '<button type="button" data-n="' + k + '">n. ' + k + "</button>"; }).join("") + "</div></div>";
+    var un = D.emm.filter(function (e) { return !e.at && pagesOf(sec).indexOf(e.page) >= 0; });
+    if (un.length) {
+      out += '<div class="blk"><p class="lbl">Emmerich, unplaced (pp. ' + sec.emmerich.replace(/^pp?\. /, "") + ")</p>" +
+        '<p class="muted" style="font-size:.86rem;margin:0 0 4px">These notes matched no word of Levison closely enough to be placed.</p>';
+      un.forEach(function (e) { out += '<div class="verb">p. ' + e.page + " · " + esc(e.verbatim) + "</div>"; });
+      out += "</div>";
+    }
+    ro.innerHTML = out;
+  }
+  function readNote(k) {
+    var n = D.notes[k];
+    if (!n) return;
+    ro.innerHTML = '<p class="lbl">Textual note</p><h3>n. ' + k + " · " + n.head + '</h3><div class="note-body">' + n.html + "</div>";
+    openLens();
+  }
+  ro.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-n]"), f = e.target.closest("[data-folio]");
+    if (b) { e.preventDefault(); readNote(b.getAttribute("data-n")); setHash("n" + b.getAttribute("data-n")); }
+    else if (f) { e.preventDefault(); showFolio(f.getAttribute("data-folio")); }
+  });
+  $("fo-on").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-c]");
+    if (b) goChapter(+b.getAttribute("data-c"), true);
+  });
+  function openLens() { lens.classList.add("open"); }
+  $("lens-close").onclick = function () { lens.classList.remove("open"); };
+
+  // ---- selection and coordinates
+  var sel = null, curChap = 1;
+  function select(a, scroll) {
+    if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); }
+    sel = a;
+    var el = $("w" + a.replace(".", "-"));
+    if (!el) return;
+    el.classList.add("sel");
+    var c = +a.split(".")[0], s = at[a];
+    readWord(a);
+    var fo = s && s.seen.length ? s.seen[0].folio : D.chapters[c].f[0];
+    showFolio(fo);
+    markChapter(c);
+    openLens();
+    if (scroll) el.scrollIntoView({block: "center", behavior: "smooth"});
+    setHash("w" + a);
+  }
+  function goChapter(c, scroll) {
+    markChapter(c);
+    showFolio(D.chapters[c].f[0]);
+    readChapter(c);
+    if (scroll) $("c" + c).scrollIntoView({block: "start", behavior: "smooth"});
+    setHash("c" + c);
+  }
+  function setHash(hh) { try { history.replaceState(null, "", "#" + hh); } catch (e) { /* file: or sandbox */ } }
+  text.addEventListener("click", function (e) {
+    var w = e.target.closest(".w"), cn = e.target.closest(".cn"), nb = e.target.closest(".nref"), tb = e.target.closest("[data-folio]");
+    if (w) select(w.getAttribute("data-a"), false);
+    else if (cn) { goChapter(+cn.getAttribute("data-c"), false); openLens(); }
+    else if (nb) { e.preventDefault(); readNote(nb.getAttribute("data-n")); setHash("n" + nb.getAttribute("data-n")); }
+    else if (tb) { showFolio(tb.getAttribute("data-folio")); openZoom(tb.getAttribute("data-folio")); }
+  });
+  text.addEventListener("keydown", function (e) {
+    var w = e.target.closest(".w");
+    if (w && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(w.getAttribute("data-a"), false); }
+    if (sel && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
+      var all = Array.prototype.slice.call(document.querySelectorAll(".w.e,.w.l,.w.v"));
+      var i = all.indexOf($("w" + sel.replace(".", "-")));
+      var nx = all[i + (e.key === "ArrowRight" ? 1 : -1)];
+      if (nx) { e.preventDefault(); select(nx.getAttribute("data-a"), true); nx.focus(); }
+    }
+  });
+
+  // ---- the atlas: chapters below, manuscript pages above, fibres between
+  var svg = $("atlas-svg"), NS = "http://www.w3.org/2000/svg";
+  function s_(tag, attrs) { var e = document.createElementNS(NS, tag); Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); }); return e; }
+  var total = 0, words = {}, density = {};
+  chNums.forEach(function (c) {
+    words[c] = D.chapters[c].t.length; total += words[c];
+    var marks = 0;
+    D.chapters[c].t.forEach(function (t, i) { var s = at[c + "." + i]; if (s) marks += s.emm.length + 2 * s.lev.length + 2 * s.seen.length; });
+    density[c] = Math.min(1, marks / words[c] / 0.45);
+  });
+  function drawAtlas() {
+    var W = Math.max(280, svg.clientWidth || 900), H = 52;
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    var nodes = W > 520 ? 2 : 0, X0 = 0, X1 = W - (nodes ? 92 : 0), x = X0, span = {};
+    chNums.forEach(function (c) {
+      var w = (X1 - X0) * words[c] / total;
+      span[c] = [x, x + w];
+      var g = s_("g", {"class": "a-ch" + (c === curChap ? " on" : ""), "data-c": c});
+      var r = s_("rect", {x: x + 0.6, y: 33, width: Math.max(1, w - 1.2), height: 15, rx: 1.5, fill: "rgba(16,59,60," + (0.16 + 0.74 * density[c]).toFixed(3) + ")"});
+      var tt = s_("title", {}); tt.textContent = "c. " + c + " · " + words[c] + " words";
+      r.appendChild(tt); g.appendChild(r);
+      if (w > 15) { var tx = s_("text", {x: x + w / 2, y: 44.2, "text-anchor": "middle", style: "fill:#f6f4ed"}); tx.textContent = c; g.appendChild(tx); }
+      svg.appendChild(g);
+      x += w;
+    });
+    var fw = (X1 - X0) / D.folios.length;
+    D.folios.forEach(function (f, i) {
+      var cx = X0 + i * fw + fw / 2;
+      f.chapters.forEach(function (c) {
+        var mid = (span[c][0] + span[c][1]) / 2;
+        svg.appendChild(s_("path", {"class": "fiber" + (f.folio === curFolio ? " on" : ""), "data-folio": f.folio,
+          d: "M" + cx.toFixed(1) + " 15 C " + cx.toFixed(1) + " 25, " + mid.toFixed(1) + " 24, " + mid.toFixed(1) + " 33"}));
+      });
+    });
+    D.folios.forEach(function (f, i) {
+      var fx = X0 + i * fw;
+      var g = s_("g", {"class": "a-fo" + (f.folio === curFolio ? " on" : ""), "data-folio": f.folio});
+      var r = s_("rect", {x: fx + 1.5, y: 2, width: fw - 3, height: 13, rx: 1.5});
+      var tt = s_("title", {}); tt.textContent = "Cod. 552, f. " + f.folio + " · cc. " + f.chapters.join(", ");
+      r.appendChild(tt); g.appendChild(r);
+      if (fw > 30) { var tx = s_("text", {x: fx + fw / 2, y: 11.4, "text-anchor": "middle"}); tx.textContent = f.folio; g.appendChild(tx); }
+      svg.appendChild(g);
+    });
+    if (nodes) [["keepsake", W - 58, "PDF"], ["e47", W - 18, "E₄₇"]].forEach(function (n) {
+      var g = s_("g", {"class": "a-node", "data-go": n[0]});
+      g.appendChild(s_("line", {x1: n[1] - 22, y1: 40.5, x2: n[1] - 11, y2: 40.5, stroke: "#b5c0b7", "stroke-dasharray": "2 2"}));
+      g.appendChild(s_("circle", {cx: n[1], cy: 40.5, r: 10}));
+      var tx = s_("text", {x: n[1], y: 43.4, "text-anchor": "middle", style: "font-size:8px;fill:#103b3c"}); tx.textContent = n[2]; g.appendChild(tx);
+      var tt = s_("title", {}); tt.textContent = n[0] === "e47" ? "E₄₇" : "The keepsake"; g.appendChild(tt);
+      svg.appendChild(g);
+    });
+  }
+  var rz = null;
+  window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(drawAtlas, 120); });
+  svg.addEventListener("click", function (e) {
+    var c = e.target.closest(".a-ch"), f = e.target.closest(".a-fo"), n = e.target.closest(".a-node");
+    if (c) goChapter(+c.getAttribute("data-c"), true);
+    else if (f) { var fo = f.getAttribute("data-folio"); showFolio(fo); var first = D.folios[folioIndex[fo]].chapters[0]; markChapter(first); $("c" + first).scrollIntoView({block: "start", behavior: "smooth"}); setHash("f" + fo); }
+    else if (n) $(n.getAttribute("data-go")).scrollIntoView({block: "start", behavior: "smooth"});
+  });
+  function markChapter(c) {
+    curChap = c;
+    document.querySelectorAll(".a-ch").forEach(function (g) { g.classList.toggle("on", +g.getAttribute("data-c") === c); });
+    $("where").textContent = "c. " + c + " · " + secOf[c].roman + ". " + secOf[c].title.split(" — ")[0];
+  }
+
+  function selVisible() {
+    if (!sel) return false;
+    var r = $("w" + sel.replace(".", "-")).getBoundingClientRect();
+    return r.bottom > 0 && r.top < window.innerHeight;
+  }
+  // ---- scroll keeps the map, the page and the lens on the chapter in view
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var c = +en.target.getAttribute("data-c");
+        if (selVisible() || c === curChap) return;
+        if (sel) { var o = $("w" + sel.replace(".", "-")); if (o) o.classList.remove("sel"); sel = null; }
+        markChapter(c);
+        showFolio(D.chapters[c].f[0]);
+        readChapter(c);
+      });
+    }, {rootMargin: "-30% 0px -60% 0px"});
+    document.querySelectorAll(".ch").forEach(function (d) { io.observe(d); });
+    var io2 = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        var g = svg.querySelector('[data-go="' + en.target.id + '"]');
+        if (g) g.classList.toggle("on", en.isIntersecting);
+        if (en.isIntersecting) $("where").textContent = en.target.id === "e47" ? "E₄₇" : "The keepsake";
+      });
+    }, {rootMargin: "-35% 0px -55% 0px"});
+    io2.observe($("keepsake")); io2.observe($("e47"));
+  }
+
+  // ---- arrive at an address
+  function arrive() {
+    var hh = decodeURIComponent(location.hash.slice(1));
+    var m;
+    if ((m = hh.match(/^w(\d+)\.(\d+)$/)) && $("w" + m[1] + "-" + m[2])) select(m[1] + "." + m[2], true);
+    else if ((m = hh.match(/^c(\d+)$/)) && D.chapters[m[1]]) goChapter(+m[1], true);
+    else if ((m = hh.match(/^f(\d+[rv])$/)) && m[1] in folioIndex) { showFolio(m[1]); var c0 = D.folios[folioIndex[m[1]]].chapters[0]; markChapter(c0); readChapter(c0); }
+    else if ((m = hh.match(/^n(\d+)$/)) && D.notes[m[1]]) { goChapter(1, false); readNote(m[1]); }
+    else { markChapter(1); showFolio("107v"); readChapter(1); }
+  }
+  drawAtlas();
+  arrive();
+  window.addEventListener("hashchange", arrive);
+})();
+</script>
+<script src="https://nicholaskouns-create.github.io/Identity/grid/door.js" defer></script>
+</body>
+</html>
