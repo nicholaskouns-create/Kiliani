@@ -45,7 +45,7 @@ where no author was recorded, it says that too.
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
-| `README.md` | — | Front page: what the collection asserts and does not, how it is arranged, how to cite it. | N. S. Kouns, Claude (Anthropic) | 2026-10-25 |
+| `README.md` | — | Front page: what the collection asserts, how it is arranged, how to cite it, and the E₄₇ / KKP-R blocks. | N. S. Kouns, Claude (Anthropic) | 2026-10-25 |
 | `STATUS.md` | — | Editorial status of every file. Its tables are generated from catalogue.toml. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `catalogue.toml` | — | The master list behind STATUS.md: class, status and responsibility for every file. The build fails if a file is missing from it. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `CITATION.cff` | — | Machine-readable citation for version 1.0.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
@@ -168,12 +168,31 @@ where no author was recorded, it says that too.
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
-| `interpretive/README.md` | E4 | States that nothing in the directory is a historical claim; lists every path moved here in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `interpretive/kkp-factual-monograph.pdf` | **E7** | Mathematics. Not hagiography. Not evidence for anything in `texts/` or `family/`. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `interpretive/README.md` | E4 | Index of the interpretive folder and its files. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `interpretive/kkp-factual-monograph.pdf` | **E7** | *Factual Monograph: Logical Deductions of the Kouns–Killion Paradigm*, under the Anna Rose Killion Kouns Foundation imprint. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `interpretive/dynastic-memory.md` | E7 | Relational invariance model for historical graphs; interpretive, not historical evidence. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
 | `interpretive/quantum-theology/validate.py` | tool | Existing Quantum Theology validation script; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
-| `interpretive/e47/**` (33 files) | **E7** | E₄₇ / KKP-R mathematics filed elsewhere between 6 and 29 Nov 2026, moved here in version 1.0 with relative paths unchanged. Not evidence for anything in the dossier. | | |
 | `monas/**` (7 files) | tool | Independent documentary projection instrument, source adapters, tests and artwork. | | |
+
+### Kouns–Killion Paradigm · E₄₇
+
+| File | Class | Status | Hands | Added |
+|---|---|---|---|---|
+| `CANONICAL_BUNDLE.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `E47_PHI4_QSP_LCU.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `KKPR_G47_RESEARCH_LINK.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `docs/KKP_R_ALPHA_FROM_OMEGA_2026-11-22.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `docs/MONORAIL_OPERATIONS_REFERENCE.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `docs/kkp_alpha_certificate.py` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `e47-geometry/index.html` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `research/e47-invariant-transport-gradient-2026-11-20.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `research/e47-qec/README.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `research/history/igu_invariant_grammar_pre_correction_formalism_2026-11-20.md` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `research/history/igu_original_plate_sha256_manifest_2026-11-20.csv` | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). |  |  |
+| `proofs/kkp-r-heron/**` (8 files) | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). | | |
+| `research/e47-quantum-energy/**` (7 files) | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). | | |
+| `omega-ba/**` (3 files) | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). | | |
+| `docs/e47-spectral-kernel/**` (4 files) | KKP-R | E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026). | | |
 
 ### Devotional instruments
 

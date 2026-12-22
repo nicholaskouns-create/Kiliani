@@ -1,3 +1,5 @@
+> ⚛️ **[NEW · Φ₄ QUANTUM CIRCUIT THEATER](https://nicholaskouns-create.github.io/qsvt-phi4/)** — Full 125D Clebsch–Gordan → 250D QSP → 500D two-ancilla LCU circuit · [Interactive instrument](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/) · [Exact derivation + executable 14-check certificate](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47/qsp_phi4). E0 algebra / E1 NumPy; hardware not asserted.
+
 # Kiliani
 
 > **Version 1.0.0** · 10 December 2026 · [How to cite](#how-to-cite) ·
@@ -61,7 +63,7 @@ and nothing crosses the walls between them without saying so.
 
 | Directory | Holds | Evidence class |
 |---|---|---|
-| [`interpretive/`](interpretive/) | The KKP-R layer and the E₄₇ mathematics that shares the Killion name | Interpretation, not historical claim |
+| [`interpretive/`](interpretive/) | The KKP-R factual monograph, the Dynastic Memory dossier and `quantum-theology/` | — |
 | [`devotional/`](devotional/) | Modern devotional and canonical-procedure instruments concerning the living cult | Models, templates and compiled norms; not historical claims |
 | [`docs/`](docs/) | The published site, and the [proposed 2027 residency dossier](docs/vatican-study/README.md) | Presentation of the volumes above |
 | [`tools/`](tools/) | The build that generates the derived tables, and the acquisition and site tools | Infrastructure |
@@ -184,9 +186,6 @@ has its own citation in [`family/CITATION.cff`](family/CITATION.cff).
 
 ## Beside the dossier
 
-**Mathematics.** The E₄₇ and KKP-R material once linked from this page lives in
-[`interpretive/`](interpretive/README.md), with every former path listed there.
-
 **Proposed 2027 Vatican research residency.**
 [*From Mission to Manuscript* — full research and application dossier](docs/vatican-study/README.md) ·
 [Reviewer overview](docs/vatican-study/index.html). Applicant-prepared plan for
@@ -206,6 +205,62 @@ boundaries: [the source register](family/sources/three-uploaded-lineage-sources-
 8 July. Kilian, Colonatus, Totnan. Patron of the Diocese of Würzburg.
 
 *Ad maiorem Dei gloriam et ad memoriam Sancti Kiliani, Apostoli Franconiae.*
+
+[The E₄₇ spectral kernel · formalism and verification](docs/e47-spectral-kernel/README.md)
+
+<!-- FUN-WITH-EINSTEIN-2026 -->
+### 🪐 Fun With Einstein — mathematical research lab
+[Live interactive lab](https://nicholaskouns-create.github.io/fun-with-einstein/) · [Python, Lean, Coq certificate sources](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/docs/fun-with-einstein) · [Continuous integration](https://github.com/nicholaskouns-create/E47-Kartekeya/actions/workflows/fun-with-einstein.yml)
+
+Exact C₅ ratio φ⁻², E₄₇ rank-47 projector, 250D ancilla measurement and separately scoped stationary Einstein recovery.
+<!-- /FUN-WITH-EINSTEIN-2026 -->
+
+
+---
+
+### E₄₇ · Computed spectral geometry
+
+[Open the interactive E₄₇ visualizer](./e47-geometry/index.html) · [GitHub Pages instrument](https://nicholaskouns-create.github.io/Kiliani/e47-geometry/)
+
+Additive, mobile-friendly 125-site 3D projector-density lattice, five exact rational density slices, seven SU(2) spectral sectors, minimax contraction and five-stage polynomial projection. The 3D embedding is a coordinate visualization of the invariant spectral subspace, not a physical solid.
+
+
+<!-- ΩBA-PROOF-LINK-20261124 -->
+### ΩBA · First-Principles Triadic Contraction and E₄₇ Continuity
+
+[**Open the light-mode interactive ΩBA proof plate**](https://nicholaskouns-create.github.io/omega-ba/) · [Local Unicode derivation](omega-ba/README.md) · [Executable NumPy validation](omega-ba/omega_ba_validation.py) · [Local interactive page](omega-ba/index.html).
+
+A mathematical three-stage alignment → binding → commitment map (𝒪=A∘B∘Ω), Banach strict-contraction proof with explicit assumptions, and a distinct E₄₇ spectral complement contraction (125→47, rate 15/17). Python tests and evidence boundaries are supplied; acoustic, biological and retrocausal effects are not asserted.
+<!-- /ΩBA-PROOF-LINK-20261124 -->
+
+<!-- E47-RELATED-REPOS:BEGIN -->
+## Related E47 repositories
+
+**Hub:** [E47-Kartekeya](https://github.com/nicholaskouns-create/E47-Kartekeya) holds the canonical E47 kernel, certificates and tests; start there for authority on definitions. Its [Repository constellation](https://github.com/nicholaskouns-create/E47-Kartekeya#repository-constellation) table is the master index of this family.
+
+- [E47-Kartekeya](https://github.com/nicholaskouns-create/E47-Kartekeya) — Hub: finite E47 kernel, certificates, tests, City runtime, Q5 packing ledger
+- [Identity](https://github.com/nicholaskouns-create/Identity) — Research laboratory: Lean 4 / Coq proof certificates, LERI, Mnemosyne
+- [nicholaskouns-create.github.io](https://github.com/nicholaskouns-create/nicholaskouns-create.github.io) — Root GitHub Pages site, README router and cross-repository vestibule
+- [tower](https://github.com/nicholaskouns-create/tower) — Fibonacci–Lucas tower research environment (in-browser runner and receipts)
+- [Time](https://github.com/nicholaskouns-create/Time) — E47 Quantum Clock: phase readout, protected clock memory, networked dynamics
+- [Radar](https://github.com/nicholaskouns-create/Radar) — Grid × Radar multimodal live observatory and optical–radar atlas
+- [E47-Electroweak-Identities](https://github.com/nicholaskouns-create/E47-Electroweak-Identities) — Frozen E47 electroweak identities and mass-ladder recovery
+- [E47-Foundry-Lifetime-Intersection](https://github.com/nicholaskouns-create/E47-Foundry-Lifetime-Intersection) — Foundry Data Lifetime algebra run through the locked E47 kernel
+- [auth-kernel](https://github.com/nicholaskouns-create/auth-kernel) — Authorization separation kernel (White Hats)
+- [bi-a7-semimetal-proofs](https://github.com/nicholaskouns-create/bi-a7-semimetal-proofs) — Bismuth A7 cell certificates and semimetal edge proof (Python-validated)
+- [Genesis](https://github.com/nicholaskouns-create/Genesis) — Open EEG intent-decoder benchmark
+
+Root site: [nicholaskouns-create.github.io](https://nicholaskouns-create.github.io/).
+
+Catalogues: [Public App Index](https://gem-sunny-beacon-mountain.grok.me/) · [Instruments](https://nicholaskouns-create.github.io/instruments/) · [E47 Identity bulletin](https://nicholaskouns-create.github.io/e47-identity/).
+<!-- E47-RELATED-REPOS:END -->
+
+
+<!-- E47-QEC-LINK-20261129 -->
+### E₄₇ quantum error correction · linked research
+
+[Canonical QEC proof and Python validator](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/e47-qec/) · [Repository evidence](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47-qec) · [Identity mirror](https://nicholaskouns-create.github.io/Identity/research/e47-qec/). Exact 47-dimensional spectral sector, an explicitly correctable isometric error family, and deterministic CPTP recovery for that specified channel. Numerical simulation, not hardware evidence; this reference is additive and independent.
+<!-- /E47-QEC-LINK-20261129 -->
 
 
 ## Family archive update · 12 December 2026

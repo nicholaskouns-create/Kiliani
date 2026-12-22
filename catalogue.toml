@@ -12,13 +12,13 @@
 [catalogue]
 version = "1.0.0"
 date = "2026-12-10"
-sections = ["Front matter", "Volume I · Texts", "Volume I · Recensions", "Volume I · Scholarship", "Volume I · Saints", "Volume I · Cult", "Volume II · Family (companion)", "Interpretive layer", "Devotional instruments", "Site", "Residency dossier", "Infrastructure"]
+sections = ["Front matter", "Volume I · Texts", "Volume I · Recensions", "Volume I · Scholarship", "Volume I · Saints", "Volume I · Cult", "Volume II · Family (companion)", "Interpretive layer", "Kouns–Killion Paradigm · E₄₇", "Devotional instruments", "Site", "Residency dossier", "Infrastructure"]
 
 [[file]]
 path = "README.md"
 section = "Front matter"
 class = "—"
-status = "Front page: what the collection asserts and does not, how it is arranged, how to cite it."
+status = "Front page: what the collection asserts, how it is arranged, how to cite it, and the E₄₇ / KKP-R blocks."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-10-25"
 commit = "ffc5106"
@@ -663,7 +663,7 @@ commit = "755c410"
 path = "interpretive/README.md"
 section = "Interpretive layer"
 class = "E4"
-status = "States that nothing in the directory is a historical claim; lists every path moved here in version 1.0."
+status = "Index of the interpretive folder and its files."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-10-26"
 commit = "3a446ed"
@@ -672,7 +672,7 @@ commit = "3a446ed"
 path = "interpretive/kkp-factual-monograph.pdf"
 section = "Interpretive layer"
 class = "**E7**"
-status = "Mathematics. Not hagiography. Not evidence for anything in `texts/` or `family/`."
+status = "*Factual Monograph: Logical Deductions of the Kouns–Killion Paradigm*, under the Anna Rose Killion Kouns Foundation imprint."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-10-26"
 commit = "3a446ed"
@@ -946,12 +946,6 @@ pattern = "family/plates/*.jpg"
 section = "Volume II · Family (companion)"
 class = "**E3**"
 status = "The family's own charts, kept as issued with their errors listed."
-
-[[group]]
-pattern = "interpretive/e47/**"
-section = "Interpretive layer"
-class = "**E7**"
-status = "E₄₇ / KKP-R mathematics filed elsewhere between 6 and 29 Nov 2026, moved here in version 1.0 with relative paths unchanged. Not evidence for anything in the dossier."
 
 [[group]]
 pattern = "docs/vatican-study/**"
@@ -1616,3 +1610,93 @@ class = "site"
 status = "Sacra Feminina · Ante Lucem: Genesis 1:2 and five ancient witnesses (Rūaḥ, Wisdom, Rūḥā, Mary, Pentecost), with a philological note that keeps grammatical gender, maternal imagery and devotional address distinct."
 hands = "N. S. Kouns"
 added = "2026-12-21"
+
+[[group]]
+pattern = "proofs/kkp-r-heron/**"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[group]]
+pattern = "research/e47-quantum-energy/**"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[group]]
+pattern = "omega-ba/**"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[group]]
+pattern = "docs/e47-spectral-kernel/**"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "CANONICAL_BUNDLE.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "E47_PHI4_QSP_LCU.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "KKPR_G47_RESEARCH_LINK.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "docs/KKP_R_ALPHA_FROM_OMEGA_2026-11-22.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "docs/MONORAIL_OPERATIONS_REFERENCE.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "docs/kkp_alpha_certificate.py"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "e47-geometry/index.html"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "research/e47-invariant-transport-gradient-2026-11-20.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "research/e47-qec/README.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "research/history/igu_invariant_grammar_pre_correction_formalism_2026-11-20.md"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."
+
+[[file]]
+path = "research/history/igu_original_plate_sha256_manifest_2026-11-20.csv"
+section = "Kouns–Killion Paradigm · E₄₇"
+class = "KKP-R"
+status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (restored 21 December 2026)."

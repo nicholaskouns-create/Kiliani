@@ -258,3 +258,18 @@ STATUS.md; and the boundary sentences of both citation files. The dossier build
 now reports files missing from the catalogue instead of failing on them. Earlier
 records in this file that mention the boundaries are left as written.
 
+---
+
+# E₄₇ / KKP-R work restored — 21 December 2026
+
+At N. S. Kouns's instruction, the 33 E₄₇ / KKP-R files that version 1.0 moved
+under `interpretive/e47/` are back at the paths they had before 10 December 2026,
+by `git mv`, so each keeps its history. `CANONICAL_BUNDLE.md` has its earlier text
+again. The seven README blocks are back in the README where they stood: the Φ₄
+line at the top, and the spectral-kernel link, Fun With Einstein, Computed spectral
+geometry, ΩBA, Related E47 repositories and E₄₇ quantum error correction after the
+Feast. The site's front page links the spectral-kernel plate again, served from
+`docs/e47-spectral-kernel/`, and carries the Levinthal's Paradox block at its foot.
+`interpretive/README.md` no longer holds the moved blocks, the moved-paths table or
+the statements that limited the work.
+
