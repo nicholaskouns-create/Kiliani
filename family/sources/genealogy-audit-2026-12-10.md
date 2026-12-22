@@ -346,7 +346,7 @@ A photograph of a newspaper clipping, supplied by Nicholas on 14 December 2026 a
 | Byline | Frank Brown Jr., Regional News Staff |
 | Dateline | Flatwoods |
 | Photograph | Staff photo by Frank Brown Jr., captioned "Best of Friends" |
-| Newspaper and date | Not shown. Nicholas dates the article to 1977. |
+| Newspaper and date | Not shown. First dated 1977; corrected 22 December 2026 to autumn 1978: he was twelve until 8 December 1978, in eighth grade, and it was football season. |
 
 What it records: Nicky Kouns, 12, an eighth grader at Russell Middle School, and his friend Lonnie Lane, 53, whose left side had been paralyzed by a stroke in 1973. After reading at the Flatwoods Public Library about recording signals from nerves to move paralyzed muscles, Nicky sent the suggestion to UCLA. It reached the Rancho Los Amigos Rehabilitation Engineering Center in Downey, California, and a letter came back with a report, *Experimental Correction of Footdrop by Electrical Stimulation of the Peroneal Nerve*. The caption names Kouns as a son of Mr. and Mrs. Don Kouns of Russell; this archive enters that as a newspaper witness at [P1](../hinges.md#p1).
 

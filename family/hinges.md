@@ -333,7 +333,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 - *family papers* · archive — The family's own account, in both family ledgers. The compiler's father; both ledgers grade this generation documented.
 - *newspaper* · archive — [Caniff Funeral Home obituary of Anna Kouns](https://www.canifffuneralhome.com/obituaries/Anna-Kouns?obId=816068). Names Donald Ray Kouns as Anna Rose's husband.
-- *newspaper* · read — Article and staff photograph by Frank Brown Jr., Regional News Staff, headlined "Youth Seeks Cybernatic Knowledge In Effort To Aid Semi-Paralyzed Pal"; newspaper and date not shown in the photograph supplied 14 December 2026, which Nicholas dates to 1977. The caption names "Nicky Kouns, 12" as "a son of Mr. and Mrs. Don Kouns of … Russell."
+- *newspaper* · read — Article and staff photograph by Frank Brown Jr., Regional News Staff, headlined "Youth Seeks Cybernatic Knowledge In Effort To Aid Semi-Paralyzed Pal"; newspaper and date not shown in the photograph supplied 14 December 2026, placed in autumn 1978: he was twelve until 8 December 1978, in eighth grade, and it was football season. The caption names "Nicky Kouns, 12" as "a son of Mr. and Mrs. Don Kouns of … Russell."
 
 **Next records.**
 

@@ -351,4 +351,6 @@ Corrected in p. 375, line a12: *prosequi*, first *persequi*, with a darker strok
 
 *Share cards.* Ten surfaces have one family of cards, drawn from their own material by `tools/surface_cards.py`, with complete tags; earlier card files are kept. Patrimonium, MONAS and the Bibliotheca have full places on the front page, and the contents list uses the author's subject for each.
 
-*The last page.* At N. S. Kouns's request the 1977 clipping his mother kept, "Best of Friends", has a page of its own at the very end of the reading order: [best-of-friends.html](../docs/best-of-friends.html). It stands last so that it does not colour the evidence before it. In the picture the street addresses are covered, and the phone's selection mark is painted out of the bare background.
+*The last page.* At N. S. Kouns's request the clipping his mother kept, "Best of Friends", has a page of its own at the very end of the reading order: [best-of-friends.html](../docs/best-of-friends.html). It stands last so that it does not colour the evidence before it. In the picture the street addresses are covered, and the phone's selection mark is painted out of the bare background.
+
+*Two dates.* The clipping is placed in autumn 1978: he was twelve until 8 December 1978, in eighth grade, and it was football season. Eighth grade in 1978–79 also agrees with his freshman year at Centre College in 1983. It had been dated 1977. The poem "this dream, my urn" is dated 1983, on his word; it was printed in *Limestone* in 2006.
