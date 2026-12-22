@@ -123,11 +123,12 @@ function initRegionExplorer(containerId) {
       if (currentLink && currentLink.app_n && currentLink.app_n.length) {
         const links = currentLink.app_n.map(n => {
           const [page] = n.split('.');
-          return `<a href="collation.html?page=${page}#lemma-${n}">${n}</a>`;
+          const href = linksData.href ? linksData.href.replace('{n}', n) : `collation.html?page=${page}#lemma-${n}`;
+          return `<a href="${href}">${n.replace('.', ', n. ')}</a>`;
         }).join(', ');
-        info.innerHTML = `<strong>${reg.id}</strong> — linked lemmas: ${links} (p. ${currentLink.apparatus_pages.join(', ')})`;
+        info.innerHTML = `<strong>${reg.id}</strong> — Emmerich on these words, p. ${links}`;
       } else {
-        info.innerHTML = `<strong>${reg.id}</strong> — no linked lemmas`;
+        info.innerHTML = `<strong>${reg.id}</strong> — no note in Emmerich`;
       }
       history.replaceState(null, '', '#region=' + reg.id);
     }

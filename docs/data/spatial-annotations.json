@@ -16,12 +16,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.1; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 23, n. 33: obtutum luminis BbB1B2"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.2; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 23, n. 34: in M deest folium cap. XXI „apertis - praeerat“ cap. XXII"
         }
       ],
       "target": {
@@ -50,12 +50,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.3; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 23, n. 35: tandem l. tamen B2"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.4; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 23, n. 36: somnum B1B2"
         }
       ],
       "target": {
@@ -84,7 +84,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.5; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 1: mentis oculos B2; ante oculos mentis B1"
         }
       ],
       "target": {
@@ -113,12 +113,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.6; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.7; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 2: praeconio praesagum Bb"
         }
       ],
       "target": {
@@ -143,16 +138,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a5; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.8; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.9; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -177,11 +162,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a6; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.10; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -206,6 +186,16 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a7; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 3: tunc B2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 4: ab acolis B1"
         }
       ],
       "target": {
@@ -230,6 +220,11 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a8; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 5: suscitari B1"
         }
       ],
       "target": {
@@ -278,6 +273,16 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a10; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 6: puerilis lingua etiam C"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 7: Interim Ad"
         }
       ],
       "target": {
@@ -302,6 +307,11 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a11; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 8: d. B1"
         }
       ],
       "target": {
@@ -326,6 +336,16 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a12; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 9: ita CBbB2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 10: posse B2; potuit Ad"
         }
       ],
       "target": {
@@ -374,6 +394,11 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a14; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 11: Kylianum ex longinquis B1"
         }
       ],
       "target": {
@@ -446,6 +471,16 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a17; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 12: simul II m Ad"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 13: volgi B1"
         }
       ],
       "target": {
@@ -470,6 +505,21 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a18; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 14: intervallo BbAd"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 15: aliquantulum B2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 16: oblivioni B1"
         }
       ],
       "target": {
@@ -518,6 +568,11 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a20; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 17: sepulchra Bb"
         }
       ],
       "target": {
@@ -566,6 +621,11 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a22; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 18: vigiliis et orationibus B1"
         }
       ],
       "target": {
@@ -614,6 +674,11 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a24; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 19: lumen redderet Ad"
         }
       ],
       "target": {
@@ -662,6 +727,11 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375a26; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 20: laudem beneficiis l. tandem Bb"
         }
       ],
       "target": {
@@ -734,16 +804,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b1; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.11; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.12; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -772,17 +832,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.13; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 3.14; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.1; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 21: bonefatium B2"
         }
       ],
       "target": {
@@ -811,12 +861,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.2; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 22: mogonciae C; mogontiae (n ead. man.) Bb; magonciae B1; maguncie B2; mogontie Ad"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.3; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 23: ecclesiis B2"
         }
       ],
       "target": {
@@ -845,12 +895,17 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.4; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 24: fecerat B2; fecerit sibi M"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.5; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 25: „sibi“ d. Ad"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 26: sancti B1"
         }
       ],
       "target": {
@@ -875,16 +930,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b5; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.6; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.7; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -909,16 +954,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b6; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.8; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.9; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -943,16 +978,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b7; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.10; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.11; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -977,21 +1002,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b8; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.12; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 4.13; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 5.1; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -1020,12 +1030,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 5.2; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 5.3; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 27: „bonifacio“ d. B2"
         }
       ],
       "target": {
@@ -1054,12 +1059,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 5.4; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 28: „eo itaque“ d. B2"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 5.5; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 29: vestigabat C; vestigat Bb; cupiebat B1"
         }
       ],
       "target": {
@@ -1088,7 +1093,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 5.6; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 29: vestigabat C; vestigat Bb; cupiebat B1"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 30: venerabillimus M; venerabilis B1B2"
         }
       ],
       "target": {
@@ -1117,12 +1127,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 5.7; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 6.1; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 31: opidum CB1B2"
         }
       ],
       "target": {
@@ -1151,12 +1156,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 6.2; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 6.3; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 32: sublimare B1"
         }
       ],
       "target": {
@@ -1185,12 +1185,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 6.4; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 24, n. 32: sublimare B1"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 6.5; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 1: „huius operis“ d. B1"
         }
       ],
       "target": {
@@ -1219,12 +1219,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 6.6; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 2: „narrationis“ d. B1"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 7.1; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 3: inponamus M"
         }
       ],
       "target": {
@@ -1253,12 +1253,17 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 7.2; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 3: inponamus M"
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 7.3; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 4: „Qualiter“ (-usque in finem) d. B2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 5: purchardus Ad"
         }
       ],
       "target": {
@@ -1287,7 +1292,17 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 7.4; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 5: purchardus Ad"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 7: „publicitus“ d. B1"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 8: pontificalem Ad"
         }
       ],
       "target": {
@@ -1316,12 +1331,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 7.5; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 6: primus episcopalem sedem wirziburc B1; wirzeburc Bb; uuirziburc M; wirzburc Ad."
         },
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 8.1; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 9: promeruerit Ad"
         }
       ],
       "target": {
@@ -1350,12 +1365,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 8.2; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 8.3; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 10: in quo M"
         }
       ],
       "target": {
@@ -1384,7 +1394,12 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 8.4; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 11: erant Ad"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "commenting",
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 12: sustulerint M"
         }
       ],
       "target": {
@@ -1413,12 +1428,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 8.5; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 9.1; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 13: ipsa M; „in vita ipsius“ d. B1"
         }
       ],
       "target": {
@@ -1443,16 +1453,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b22; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 9.2; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 9.3; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -1481,7 +1481,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 9.4; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 14: „Deus“ d. B1"
         }
       ],
       "target": {
@@ -1510,12 +1510,7 @@
         {
           "type": "TextualBody",
           "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 9.5; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 10.1; not a verified witness-specific alignment."
+          "value": "Emmerich 1896, Passio maior, p. 25, n. 15: ponamus ipso adiuvante, qui in trinitate perfecta vivit et regnat Deus per infinita saecula saeculorum Amen B2."
         }
       ],
       "target": {
@@ -1540,16 +1535,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b25; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 10.2; not a verified witness-specific alignment."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 10.3; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -1574,11 +1559,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b26; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 10.4; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -1603,11 +1583,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b27; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 10.5; not a verified witness-specific alignment."
         }
       ],
       "target": {
@@ -1632,11 +1607,6 @@
           "type": "TextualBody",
           "purpose": "describing",
           "value": "Recorded TEI region V375b28; Vat.lat.8565_0382.jpg. Coordinates inherited from repository; manuscript reading not newly verified."
-        },
-        {
-          "type": "TextualBody",
-          "purpose": "commenting",
-          "value": "Existing proposed cross-reference to Emmerich lemma 10.6; not a verified witness-specific alignment."
         }
       ],
       "target": {

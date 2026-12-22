@@ -481,6 +481,8 @@ def check_site_data() -> None:
         "geographia-index.json",
         # Independent itinerary, catalogued in the residency dossier.
         "roma-2027.json",
+        # Written by tools/build_maior.py from texts/passio-maior/collation/closing_chapter.py.
+        "maior-closing.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):

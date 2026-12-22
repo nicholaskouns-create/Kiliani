@@ -16,6 +16,9 @@ narrative incipit *Beatus Kylianus, Scotorum genere nobilibus ortus parentibus*
 The page images are public (archive.org, `derheiligekilian00emmeuoft`, the scan
 already linked page by page from [docs/reader.html](../../docs/reader.html)).
 
+- [x] The close, pp. 23 (end)–25: text and 51 notes, from the page images,
+      22 December 2026, set word by word beside Vat. lat. 8565, p. 375:
+      [collation/](collation/README.md).
 - [ ] Transcribe every apparatus entry on pp. 11–25 **from the page images**,
       verbatim, as was done for the *minor* on pp. 3–10
       ([../passio-minor/collation/](../passio-minor/collation/README.md)), and
@@ -29,19 +32,20 @@ page shows dozens.
 
 ### 2. Emmerich's witnesses to the *maior*
 
-As the OCR of p. 11 renders his list — **to be confirmed from the page image**:
+Read on the page image of p. 11, 22 December 2026:
 
 | Siglum | Witness as Emmerich gives it | Date |
 |---|---|---|
 | M | Monacensis 18955 (Munich, BSB, Clm 18955) | s. XI |
-| Bb | Bambergensis C. VI. 59 (the OCR reads "Hb" in the list, "Bb" in the apparatus) | s. XI |
+| Bb | Bambergensis C. VI. 59, f. 151b–154b | s. XI |
 | C | Carlsruhensis, Reichenau LXXXIIII (Karlsruhe, BLB, Aug. perg. 84) | s. X–XI |
-| Bl | Bernensis 598 | s. XII |
+| B1 | Bernensis 598, f. 190b–197a | s. XII |
 | Ad | Admontensis 393 | s. XII |
-| B² | Bernensis 111, *mutilus ab initio* (begins in c. 6) | s. XII/XIII |
-| W | Wirceburgensis 10, a lectionary, ends in c. 9 | s. XIII |
+| B2 | Bernensis 111, *mutilus ab initio* (begins in c. 6) | s. XII/XIII |
+| W | Wirceburgensis 10, a lectionary, f. 84–85, ends in c. 9 | s. XIII |
 
-- [ ] Confirm the list from the page image, and enter it in a witness file on
+- [x] The list confirmed from the page image.
+- [ ] Enter it in a witness file on
       the model of [../passio-minor/witness-concordance.json](../passio-minor/witness-concordance.json),
       against the 34 manuscripts of the current repertory [@gq-5446].
 - [ ] **Identify Emmerich's W.** If his *Wirceburgensis 10* is Würzburg UB

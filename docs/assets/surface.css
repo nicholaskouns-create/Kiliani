@@ -1,0 +1,32 @@
+/* Kiliani · one surface: the bar, the contents and the way on, the same on every page. */
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+.sf-on .sf-imprint,.sf-on nav.site,.sf-on .kn-own{display:none!important}
+.kn-bar,.kn-next,.kn-toc{--kp:#f6f4ed;--ki:#152727;--kt:#103b3c;--kr:#b5c0b7;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ki);text-align:left;letter-spacing:0}
+.kn-bar *,.kn-next *,.kn-toc *{box-sizing:border-box}
+.kn-bar{view-transition-name:kn-bar;display:flex;align-items:center;gap:.4rem 1.1rem;width:min(1180px,100%);margin:0 auto 1.6rem;padding:.2rem 0;border-bottom:1px solid var(--kr);position:relative;background:none}
+.kn-bar a,.kn-bar button{display:inline-flex;align-items:center;min-height:44px;background:none;border:0;padding:0;margin:0;color:var(--ki);text-decoration:none;font:14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;box-shadow:none}
+.kn-bar .kn-home{font:italic 1.45rem/1 Georgia,"Times New Roman",serif;color:var(--kt)}
+.kn-bar .kn-here{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;color:#445858}
+.kn-bar button{font-weight:600;color:var(--kt)!important}.kn-bar button::after{content:"";width:.5em;height:.5em;border-right:2px solid;border-bottom:2px solid;transform:translateY(-.15em) rotate(45deg);margin-left:.5em}
+.kn-bar a:hover,.kn-next a:hover,.kn-toc a:hover{text-decoration:underline}
+.kn-bar :focus-visible,.kn-next :focus-visible,.kn-toc :focus-visible{outline:2px solid var(--kt);outline-offset:2px}
+dialog.kn-toc{width:min(1060px,calc(100% - 20px));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:1px solid var(--kr);border-radius:8px;background:var(--kp);overflow:auto;overscroll-behavior:contain}
+dialog.kn-toc::backdrop{background:#152727a6}
+.kn-toc header{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;margin:0;padding:.4rem 1.2rem;background:var(--kp);border-bottom:1px solid var(--kr)}
+.kn-toc header b{font:italic 400 1.4rem/1.2 Georgia,serif;color:var(--kt)}
+.kn-toc header button{min-width:44px;min-height:44px;border:0;background:none;font-size:1.5rem;color:var(--ki);cursor:pointer}
+.kn-toc .kn-parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:1.2rem 2rem;padding:1.1rem 1.2rem 1.6rem}
+.kn-toc h2{font:400 1.12rem/1.3 Georgia,serif!important;color:var(--kt);margin:0 0 .2rem;letter-spacing:0!important}
+.kn-toc a{display:block;padding:.48rem 0;border-top:1px solid #d9dfd6;color:var(--ki);text-decoration:none;font-size:15px;line-height:1.4}
+.kn-toc a[aria-current]{font-weight:650;color:#8b3f26}
+.kn-next{view-transition-name:kn-next;width:min(1180px,100%);margin:3.5rem auto 0;padding:1.4rem 0 4.5rem;border-top:1px solid var(--kr);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 2rem}
+.kn-next a{color:var(--kt);text-decoration:none;max-width:34rem}
+.kn-next small{display:block;color:#445858;font-size:14px;margin-bottom:.2rem}
+.kn-next .kn-on strong{display:block;font:400 clamp(1.6rem,4.4vw,2.3rem)/1.15 Georgia,serif;letter-spacing:-.02em}
+.kn-next .kn-on span{display:block;margin-top:.35rem;font-size:15px;line-height:1.5;color:var(--ki)}
+.kn-next .kn-back{font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.kn-gut .kn-bar,.kn-gut .kn-next{width:min(1180px,calc(100% - 32px))}
+.kn-next small{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-weight:400!important}
+@media(max-width:560px){.kn-bar{gap:.4rem .8rem;margin-bottom:1rem}.kn-next{margin-top:2.5rem}}
+@media print{.kn-bar,.kn-next,.kn-toc{display:none}}

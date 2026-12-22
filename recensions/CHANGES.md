@@ -326,3 +326,15 @@ An erasure inside a word whose remaining letters agree with Levison is now treat
 
 The edition is linked from the front page's menu, the Witnesses page (V), Rasurae, Authority, the Rome agenda for 15 March, Chapter 15 and the App Collection. Rasurae’s Vienna section now says that its leads are read on the library’s photographs in the Living Edition.
 
+
+# The close of the *Passio maior* — 22 December 2026
+
+At N. S. Kouns's instruction. Emmerich's pp. 23 (end)–25, text and 51 notes, were transcribed from the page images and set word by word beside Vat. lat. 8565, p. 375: [passio-maior.html](../docs/passio-maior.html), built by `tools/build_maior.py`.
+
+The transcription of p. 375 was read again on the Library's photograph. Corrected, by line: a3 *temeritatē*; a4 *pręcon⌜i⌝o*, had *pręconi[o?]*; a6 *tantū*; a7 *insulis*, no longer in doubt; a9 *laudes*, had *laudis*; a17 *extinctum*; a20 *audiuiss⁊*, had *audisset*; a28 *licę*; b2 *bonefacium* and b9 *b⌜o⌝nefatio*, had *bonifacium* and *bonifacio*; b10 *uideba⟦n⟧tur*, the *n* cancelled by two dots; b20 *fuerint*, had *fuerant*; b25 *[UITA]*, mostly rubbed.
+
+The lines of p. 375 had been linked in running order to Emmerich's notes on the other work, the *Passio minor*. They now lead to his notes on the words they carry.
+
+*Family.* The mark of Michael Killion on List 137 C, p. 467 (*Dragon*, 26 September 1749), in this archive since 20 December, is entered in the hinge ledger (K7). The three measurements of Georg Kilian's portrait (HAB I 7004.3) are added to OR022.
+
+*The site.* One bar, one table of contents and one reading order on every page (`docs/assets/surface.js`, `surface.css`). The front page is a single continuous read; every link and anchor of the earlier one is kept.

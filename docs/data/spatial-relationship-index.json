@@ -1,5 +1,5 @@
 {
-  "note": "Derived bidirectional lookup; proposed cross-work links are not witness-specific manuscript evidence. Null transcription means not retrieved. Unlinked records retained.",
+  "note": "Each manuscript line and the notes on its words. Lines of Vat. lat. 8565 carry Emmerich's notes on the Passio maior; the 361 readings listed by variant belong to the Passio minor.",
   "sources": {
     "spatial-annotations": "36a33878bc3af3245f0ed5fa65ad004602144fe0",
     "variant-witness-resolver": "9de47c7b11de95b03022e6964c4ea2b196994e9d",
@@ -11,8 +11,9 @@
     "regions": 61,
     "variants": 361,
     "witnesses": 7,
-    "region_variant_edges": 100,
-    "reciprocal": true
+    "region_variant_edges": 0,
+    "reciprocal": true,
+    "region_maior_note_edges": 55
   },
   "byRegion": {
     "V375a1": {
@@ -20,121 +21,93 @@
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,424,795,101",
       "lemmas": [
-        "3.1",
-        "3.2"
+        "23.33",
+        "23.34"
       ],
-      "variants": [
-        "PMK-3-1-0",
-        "PMK-3-2-1",
-        "PMK-3-2-2",
-        "PMK-3-2-3"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a2": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,514,795,101",
       "lemmas": [
-        "3.3",
-        "3.4"
+        "23.35",
+        "23.36"
       ],
-      "variants": [
-        "PMK-3-3-4",
-        "PMK-3-3-5",
-        "PMK-3-3-6",
-        "PMK-3-3-7",
-        "PMK-3-3-8",
-        "PMK-3-4-9"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a3": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,609,795,101",
       "lemmas": [
-        "3.5"
+        "24.1"
       ],
-      "variants": [
-        "PMK-3-5-10",
-        "PMK-3-5-11",
-        "PMK-3-5-12"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a4": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,692,795,101",
       "lemmas": [
-        "3.6",
-        "3.7"
+        "24.2"
       ],
-      "variants": [
-        "PMK-3-6-13",
-        "PMK-3-7-14",
-        "PMK-3-7-15",
-        "PMK-3-7-16",
-        "PMK-3-7-17"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a5": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,769,795,101",
-      "lemmas": [
-        "3.8",
-        "3.9"
-      ],
-      "variants": [
-        "PMK-3-8-18",
-        "PMK-3-9-19",
-        "PMK-3-9-20",
-        "PMK-3-9-21"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375a6": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,852,795,101",
-      "lemmas": [
-        "3.10"
-      ],
-      "variants": [
-        "PMK-3-10-22",
-        "PMK-3-10-23",
-        "PMK-3-10-24",
-        "PMK-3-10-25",
-        "PMK-3-10-26"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375a7": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,930,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.3",
+        "24.4"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a8": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,1009,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.5"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a9": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -149,28 +122,39 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,1182,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.6",
+        "24.7"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a11": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,1272,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.8"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a12": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,1358,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.9",
+        "24.10"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a13": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -185,10 +169,13 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,1514,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.11"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a15": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -212,19 +199,28 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,1768,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.12",
+        "24.13"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a18": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,1849,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.14",
+        "24.15",
+        "24.16"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a19": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -239,10 +235,13 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,2020,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.17"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a21": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -257,10 +256,13 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,2183,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.18"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a23": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -275,10 +277,13 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,2353,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.19"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a25": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -293,10 +298,13 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:534,2517,795,101",
-      "lemmas": [],
+      "lemmas": [
+        "24.20"
+      ],
       "variants": [],
-      "status": "unlinked",
-      "transcription": null
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375a27": {
       "surface": "Vat.lat.8565_0382.jpg",
@@ -320,15 +328,9 @@
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,442,835,101",
-      "lemmas": [
-        "3.11",
-        "3.12"
-      ],
-      "variants": [
-        "PMK-3-11-27",
-        "PMK-3-12-28"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b2": {
@@ -336,116 +338,74 @@
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,528,835,101",
       "lemmas": [
-        "3.13",
-        "3.14",
-        "4.1"
+        "24.21"
       ],
-      "variants": [
-        "PMK-3-13-29",
-        "PMK-3-14-30",
-        "PMK-4-1-35",
-        "PMK-4-1-36"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b3": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,609,835,101",
       "lemmas": [
-        "4.2",
-        "4.3"
+        "24.22",
+        "24.23"
       ],
-      "variants": [
-        "PMK-4-2-37",
-        "PMK-4-2-38",
-        "PMK-4-3-39",
-        "PMK-4-3-40",
-        "PMK-4-3-41"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b4": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,695,835,101",
       "lemmas": [
-        "4.4",
-        "4.5"
+        "24.24",
+        "24.25",
+        "24.26"
       ],
-      "variants": [
-        "PMK-4-4-42",
-        "PMK-4-5-43",
-        "PMK-4-5-44"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b5": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,778,835,101",
-      "lemmas": [
-        "4.6",
-        "4.7"
-      ],
-      "variants": [
-        "PMK-4-6-45",
-        "PMK-4-7-46"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b6": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,854,835,101",
-      "lemmas": [
-        "4.8",
-        "4.9"
-      ],
-      "variants": [
-        "PMK-4-8-47",
-        "PMK-4-8-48",
-        "PMK-4-8-49",
-        "PMK-4-8-50",
-        "PMK-4-9-51"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b7": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,933,835,101",
-      "lemmas": [
-        "4.10",
-        "4.11"
-      ],
-      "variants": [
-        "PMK-4-10-52",
-        "PMK-4-11-53"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b8": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1011,835,101",
-      "lemmas": [
-        "4.12",
-        "4.13",
-        "5.1"
-      ],
-      "variants": [
-        "PMK-4-12-54",
-        "PMK-4-13-55",
-        "PMK-5-1-97"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b9": {
@@ -453,215 +413,174 @@
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1099,835,101",
       "lemmas": [
-        "5.2",
-        "5.3"
+        "24.27"
       ],
-      "variants": [
-        "PMK-5-2-98",
-        "PMK-5-3-99"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b10": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1186,835,101",
       "lemmas": [
-        "5.4",
-        "5.5"
+        "24.28",
+        "24.29"
       ],
-      "variants": [
-        "PMK-5-4-100",
-        "PMK-5-4-101",
-        "PMK-5-5-102"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b11": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1273,835,101",
       "lemmas": [
-        "5.6"
+        "24.29",
+        "24.30"
       ],
-      "variants": [
-        "PMK-5-6-103",
-        "PMK-5-6-104"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b12": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1365,835,101",
       "lemmas": [
-        "5.7",
-        "6.1"
+        "24.31"
       ],
-      "variants": [
-        "PMK-5-7-105",
-        "PMK-5-7-106",
-        "PMK-6-1-151"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b13": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1439,835,101",
       "lemmas": [
-        "6.2",
-        "6.3"
+        "24.32"
       ],
-      "variants": [
-        "PMK-6-2-152",
-        "PMK-6-2-153",
-        "PMK-6-3-154"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b14": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1516,835,101",
       "lemmas": [
-        "6.4",
-        "6.5"
+        "24.32",
+        "25.1"
       ],
-      "variants": [
-        "PMK-6-4-155",
-        "PMK-6-4-156",
-        "PMK-6-5-157",
-        "PMK-6-5-158"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b15": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1602,835,101",
       "lemmas": [
-        "6.6",
-        "7.1"
+        "25.2",
+        "25.3"
       ],
-      "variants": [
-        "PMK-6-6-159",
-        "PMK-6-6-160",
-        "PMK-7-1-206",
-        "PMK-7-1-207"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b16": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1690,835,101",
       "lemmas": [
-        "7.2",
-        "7.3"
+        "25.3",
+        "25.4",
+        "25.5"
       ],
-      "variants": [
-        "PMK-7-2-208",
-        "PMK-7-3-209"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b17": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1777,835,101",
       "lemmas": [
-        "7.4"
+        "25.5",
+        "25.7",
+        "25.8"
       ],
-      "variants": [
-        "PMK-7-4-210",
-        "PMK-7-4-211"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b18": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1851,835,101",
       "lemmas": [
-        "7.5",
-        "8.1"
+        "25.6",
+        "25.9"
       ],
-      "variants": [
-        "PMK-7-5-212",
-        "PMK-8-1-251"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b19": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,1937,835,101",
       "lemmas": [
-        "8.2",
-        "8.3"
+        "25.10"
       ],
-      "variants": [
-        "PMK-8-2-252",
-        "PMK-8-2-253",
-        "PMK-8-3-254",
-        "PMK-8-3-255"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b20": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2026,835,101",
       "lemmas": [
-        "8.4"
+        "25.11",
+        "25.12"
       ],
-      "variants": [
-        "PMK-8-4-256"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b21": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2101,835,101",
       "lemmas": [
-        "8.5",
-        "9.1"
+        "25.13"
       ],
-      "variants": [
-        "PMK-8-5-257",
-        "PMK-9-1-302",
-        "PMK-9-1-303"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b22": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2183,835,101",
-      "lemmas": [
-        "9.2",
-        "9.3"
-      ],
-      "variants": [
-        "PMK-9-2-304",
-        "PMK-9-3-305"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b23": {
@@ -669,81 +588,59 @@
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2265,835,101",
       "lemmas": [
-        "9.4"
+        "25.14"
       ],
-      "variants": [
-        "PMK-9-4-306"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b24": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2353,835,101",
       "lemmas": [
-        "9.5",
-        "10.1"
+        "25.15"
       ],
-      "variants": [
-        "PMK-9-5-307",
-        "PMK-10-1-353",
-        "PMK-10-1-354"
-      ],
-      "status": "proposed-cross-work",
-      "transcription": null
+      "variants": [],
+      "status": "emmerich-maior",
+      "transcription": null,
+      "work": "BHL 4661"
     },
     "V375b25": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2429,835,101",
-      "lemmas": [
-        "10.2",
-        "10.3"
-      ],
-      "variants": [
-        "PMK-10-2-355",
-        "PMK-10-3-356",
-        "PMK-10-3-357",
-        "PMK-10-3-358"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b26": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2512,835,101",
-      "lemmas": [
-        "10.4"
-      ],
-      "variants": [
-        "PMK-10-4-359",
-        "PMK-10-4-360"
-      ],
-      "status": "proposed-cross-work",
+      "lemmas": [],
+      "variants": [],
+      "status": "unlinked",
       "transcription": null
     },
     "V375b27": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1360,2480,860,280",
-      "lemmas": [
-        "10.5"
-      ],
+      "lemmas": [],
       "variants": [],
-      "status": "proposed-cross-work",
+      "status": "unlinked",
       "transcription": null
     },
     "V375b28": {
       "surface": "Vat.lat.8565_0382.jpg",
       "source": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.8565/Vat.lat.8565_0382_pa_0375.jp2/full/full/0/default.jpg",
       "selector": "xywh=pixel:1390,2668,835,101",
-      "lemmas": [
-        "10.6"
-      ],
+      "lemmas": [],
       "variants": [],
-      "status": "proposed-cross-work",
+      "status": "unlinked",
       "transcription": null
     },
     "Pico1": {
@@ -799,9 +696,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375a1"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-2-1": {
@@ -810,9 +705,7 @@
       "witnesses": [
         "V"
       ],
-      "regions": [
-        "V375a1"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-2-2": {
@@ -821,9 +714,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375a1"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-2-3": {
@@ -832,9 +723,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375a1"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-3-4": {
@@ -844,9 +733,7 @@
         "W",
         "Ad"
       ],
-      "regions": [
-        "V375a2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-3-5": {
@@ -855,9 +742,7 @@
       "witnesses": [
         "Sg"
       ],
-      "regions": [
-        "V375a2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-3-6": {
@@ -866,9 +751,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375a2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-3-7": {
@@ -877,9 +760,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375a2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-3-8": {
@@ -888,9 +769,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375a2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-4-9": {
@@ -902,9 +781,7 @@
         "Ad",
         "P"
       ],
-      "regions": [
-        "V375a2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-5-10": {
@@ -914,9 +791,7 @@
         "Sg",
         "M2"
       ],
-      "regions": [
-        "V375a3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-5-11": {
@@ -927,9 +802,7 @@
         "M1",
         "W"
       ],
-      "regions": [
-        "V375a3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-5-12": {
@@ -939,9 +812,7 @@
         "Ad",
         "P"
       ],
-      "regions": [
-        "V375a3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-6-13": {
@@ -950,9 +821,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375a4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-7-14": {
@@ -962,9 +831,7 @@
         "Sg",
         "M1"
       ],
-      "regions": [
-        "V375a4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-7-15": {
@@ -973,9 +840,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375a4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-7-16": {
@@ -984,9 +849,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375a4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-7-17": {
@@ -995,9 +858,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375a4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-8-18": {
@@ -1006,9 +867,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375a5"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-9-19": {
@@ -1017,9 +876,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375a5"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-9-20": {
@@ -1028,9 +885,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375a5"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-9-21": {
@@ -1039,9 +894,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375a5"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-10-22": {
@@ -1050,9 +903,7 @@
       "witnesses": [
         "V"
       ],
-      "regions": [
-        "V375a6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-10-23": {
@@ -1061,9 +912,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375a6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-10-24": {
@@ -1072,9 +921,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375a6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-10-25": {
@@ -1083,9 +930,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375a6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-10-26": {
@@ -1094,9 +939,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375a6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-11-27": {
@@ -1107,9 +950,7 @@
         "M1",
         "W"
       ],
-      "regions": [
-        "V375b1"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-12-28": {
@@ -1118,9 +959,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b1"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-13-29": {
@@ -1129,9 +968,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-14-30": {
@@ -1140,9 +977,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-3-15-31": {
@@ -1187,9 +1022,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-1-36": {
@@ -1198,18 +1031,14 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b2"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-2-37": {
       "lemma": "4.2",
       "reading": "„gallo\" in Sg syllaba „ne\" rasura deleta est",
       "witnesses": [],
-      "regions": [
-        "V375b3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-2-38": {
@@ -1218,9 +1047,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-3-39": {
@@ -1232,9 +1059,7 @@
         "Ad",
         "P"
       ],
-      "regions": [
-        "V375b3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-3-40": {
@@ -1243,9 +1068,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375b3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-3-41": {
@@ -1254,9 +1077,7 @@
       "witnesses": [
         "V"
       ],
-      "regions": [
-        "V375b3"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-4-42": {
@@ -1265,9 +1086,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-5-43": {
@@ -1277,9 +1096,7 @@
         "W",
         "M2"
       ],
-      "regions": [
-        "V375b4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-5-44": {
@@ -1288,9 +1105,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b4"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-6-45": {
@@ -1300,9 +1115,7 @@
         "W",
         "M2"
       ],
-      "regions": [
-        "V375b5"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-7-46": {
@@ -1311,9 +1124,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b5"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-8-47": {
@@ -1322,9 +1133,7 @@
       "witnesses": [
         "Sg"
       ],
-      "regions": [
-        "V375b6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-8-48": {
@@ -1333,9 +1142,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-8-49": {
@@ -1344,9 +1151,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-8-50": {
@@ -1355,9 +1160,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375b6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-9-51": {
@@ -1368,9 +1171,7 @@
         "Ad",
         "P"
       ],
-      "regions": [
-        "V375b6"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-10-52": {
@@ -1379,9 +1180,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b7"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-11-53": {
@@ -1391,9 +1190,7 @@
         "V",
         "P"
       ],
-      "regions": [
-        "V375b7"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-12-54": {
@@ -1402,9 +1199,7 @@
       "witnesses": [
         "Sg"
       ],
-      "regions": [
-        "V375b8"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-13-55": {
@@ -1413,9 +1208,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375b8"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-4-14-56": {
@@ -1804,9 +1597,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b8"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-2-98": {
@@ -1815,9 +1606,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375b9"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-3-99": {
@@ -1826,9 +1615,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b9"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-4-100": {
@@ -1837,9 +1624,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375b10"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-4-101": {
@@ -1848,9 +1633,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b10"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-5-102": {
@@ -1859,9 +1642,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b10"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-6-103": {
@@ -1871,9 +1652,7 @@
         "M2",
         "P"
       ],
-      "regions": [
-        "V375b11"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-6-104": {
@@ -1882,9 +1661,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b11"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-7-105": {
@@ -1895,9 +1672,7 @@
         "W",
         "M2"
       ],
-      "regions": [
-        "V375b12"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-7-106": {
@@ -1906,9 +1681,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b12"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-5-8-107": {
@@ -2321,9 +2094,7 @@
         "M2",
         "P"
       ],
-      "regions": [
-        "V375b12"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-2-152": {
@@ -2332,9 +2103,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b13"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-2-153": {
@@ -2343,9 +2112,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b13"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-3-154": {
@@ -2358,9 +2125,7 @@
         "M1",
         "M2"
       ],
-      "regions": [
-        "V375b13"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-4-155": {
@@ -2369,9 +2134,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b14"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-4-156": {
@@ -2380,9 +2143,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b14"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-5-157": {
@@ -2391,9 +2152,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b14"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-5-158": {
@@ -2403,9 +2162,7 @@
         "Ad",
         "P"
       ],
-      "regions": [
-        "V375b14"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-6-159": {
@@ -2414,9 +2171,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b15"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-6-160": {
@@ -2425,9 +2180,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b15"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-6-7-161": {
@@ -2843,9 +2596,7 @@
       "witnesses": [
         "Ad"
       ],
-      "regions": [
-        "V375b15"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-7-1-207": {
@@ -2854,9 +2605,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b15"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-7-2-208": {
@@ -2865,9 +2614,7 @@
       "witnesses": [
         "P"
       ],
-      "regions": [
-        "V375b16"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-7-3-209": {
@@ -2876,9 +2623,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b16"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-7-4-210": {
@@ -2887,9 +2632,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375b17"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-7-4-211": {
@@ -2898,9 +2641,7 @@
       "witnesses": [
         "V"
       ],
-      "regions": [
-        "V375b17"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-7-5-212": {
@@ -2909,9 +2650,7 @@
       "witnesses": [
         "V"
       ],
-      "regions": [
-        "V375b18"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-7-6-213": {
@@ -3266,9 +3005,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375b18"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-8-2-252": {
@@ -3277,9 +3014,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b19"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-8-2-253": {
@@ -3288,9 +3023,7 @@
       "witnesses": [
         "M1"
       ],
-      "regions": [
-        "V375b19"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-8-3-254": {
@@ -3299,9 +3032,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b19"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-8-3-255": {
@@ -3310,9 +3041,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375b19"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-8-4-256": {
@@ -3321,9 +3050,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375b20"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-8-5-257": {
@@ -3332,9 +3059,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b21"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-8-6-258": {
@@ -3752,9 +3477,7 @@
       "witnesses": [
         "Sg"
       ],
-      "regions": [
-        "V375b21"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-9-1-303": {
@@ -3765,9 +3488,7 @@
         "W",
         "M2"
       ],
-      "regions": [
-        "V375b21"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-9-2-304": {
@@ -3777,9 +3498,7 @@
         "M1",
         "Ad"
       ],
-      "regions": [
-        "V375b22"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-9-3-305": {
@@ -3788,9 +3507,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b22"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-9-4-306": {
@@ -3799,9 +3516,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375b23"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-9-5-307": {
@@ -3810,9 +3525,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b24"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-9-6-308": {
@@ -4231,9 +3944,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b24"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-10-1-354": {
@@ -4242,9 +3953,7 @@
       "witnesses": [
         "V"
       ],
-      "regions": [
-        "V375b24"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-10-2-355": {
@@ -4253,9 +3962,7 @@
       "witnesses": [
         "W"
       ],
-      "regions": [
-        "V375b25"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-10-3-356": {
@@ -4265,9 +3972,7 @@
         "M2",
         "Ad"
       ],
-      "regions": [
-        "V375b25"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-10-3-357": {
@@ -4276,9 +3981,7 @@
       "witnesses": [
         "Sg"
       ],
-      "regions": [
-        "V375b25"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-10-3-358": {
@@ -4287,9 +3990,7 @@
       "witnesses": [
         "V"
       ],
-      "regions": [
-        "V375b25"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-10-4-359": {
@@ -4299,9 +4000,7 @@
         "W",
         "Ad"
       ],
-      "regions": [
-        "V375b26"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     },
     "PMK-10-4-360": {
@@ -4310,9 +4009,7 @@
       "witnesses": [
         "M2"
       ],
-      "regions": [
-        "V375b26"
-      ],
+      "regions": [],
       "status": "printed-apparatus"
     }
   },

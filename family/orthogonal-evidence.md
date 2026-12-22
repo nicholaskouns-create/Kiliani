@@ -369,7 +369,7 @@ Augsburg archival staff reported a Leonhard entry in 1660 and two in 1681. Selin
 
 **1729 painting; 1770 print · Augsburg / Wolfenbüttel / Leipzig**
 
-Georg draws the arms of the family founder, goldsmith Bartholomäus I; legend states that he was father of Lucas and Wolfgang and that Georg Christoph was the sixth descendant.
+Georg draws the arms of the family founder, goldsmith Bartholomäus I; legend states that he was father of Lucas and Wolfgang and that Georg Christoph was the sixth descendant. The print is catalogued as I 7004.3, A 26667. Sheet 225 × 176 mm; plate 201 × 160 mm; image 179 × 149 mm.
 
 **Family connection:** A historical family-authored testimony of arms and named relationships; its death date 1583 is retained as inscribed, separately from the later 1587/88 archival reading.
 

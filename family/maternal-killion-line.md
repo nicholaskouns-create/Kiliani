@@ -344,7 +344,7 @@ The records behind [chapter IV of the family memoir](reynolds-hill-branch.md#iv-
 
 | Person | Relation | Record | Seen | What it shows | Standing |
 |---|---|---|---|---|---|
-| Johann Michael Killion (bapt. 1732, d. c. 1781) | 4th great-grandfather | Passenger index, *Dragon*, 1749 | index only | A Michael Kilian on the ship | **likely** (K7) |
+| Johann Michael Killion (bapt. 1732, d. c. 1781) | 4th great-grandfather | Oath of abjuration, *Dragon*, 26 September 1749, List 137 C | read (facsimile, p. 467) | Michael Killion, with his mark | **likely** (K7) |
 | | | Killian compilation (W. Milam) | excerpt only | Orange County estate sale, 1772; constable, 1777 | **likely**; the county records are not yet seen |
 | | | British pay list, 1781, printed in M. J. Clark, *Loyalists in the Southern Campaign of the Revolution* (1981) | cited in the R5918 transcription | Michael Killion, North Carolina militia, Colonel Fields's company; pay stopped 24 June–24 August 1781 at His Majesty's Hospital, Wilmington | identity with the Ittlingen man not established; side **open** |
 | John Killion (d. February 1816, Surry County) | son of "Michel" by his widow's account; William's brother is not established | Pension file [R5918](https://revwarapps.org/r5918.pdf): Becky Killion's declaration, 29 September 1858, Scott County, Virginia | read (transcription) | Drafted "from Stokes County" (Surry until 1789); Guilford Court House, the Horse Shoe, Two Sisters, Monks Old Field; shoulder wound; "his father Michel Killion was killed, both served together" | the declaration **documented**; the service uncorroborated, and the claim rejected (R) |

@@ -1,7 +1,8 @@
 # Passio maior — manuscript witnesses
 
-**The counts differ by source:** Levison counted c. **40**; *Geschichtsquellen* gives shelfmarks for **33**; the IRHT *Légendiers latins* database lists **28**. None has been
-inspected for this archive. The four below are the ones the current repertory
+**The counts differ by source:** Levison counted c. **40**; *Geschichtsquellen* gives shelfmarks for **33**; the IRHT *Légendiers latins* database lists **28**. Of these, the last page
+of the text in Vat. lat. 8565 (p. 375) has been read on the photograph for this archive:
+[collation/](collation/README.md). The four below are the ones the current repertory
 treats as especially important.
 
 | Repository and shelfmark | Date | Pages | Note |

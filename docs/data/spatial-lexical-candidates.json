@@ -91,7 +91,7 @@
     },
     {
       "id": "V375a3",
-      "diplomatic": "cęcitatis · ac temeritate suā ad mentis oculos",
+      "diplomatic": "cęcitatis · ac temeritatē suā ad mentis oculos",
       "expanded": "caecitatis, ac temeritatem suam ad mentis oculos",
       "normalized": [
         "caecitatis",
@@ -119,8 +119,8 @@
     },
     {
       "id": "V375a4",
-      "diplomatic": "reuocans · puerorū pręconi[o?] pręsagiū intel",
-      "expanded": "revocans, puerorum praeconia [?] praesagium intel-",
+      "diplomatic": "reuocans · puerorū pręcon⌜i⌝o pręsagiū intel",
+      "expanded": "revocans, puerorum praeconio praesagium intel-",
       "normalized": [
         "reuocans",
         "puerorum",
@@ -155,7 +155,7 @@
     },
     {
       "id": "V375a6",
-      "diplomatic": "cœpit dolere non tamtū cęcitatem corporis",
+      "diplomatic": "cœpit dolere non tantū cęcitatem corporis",
       "expanded": "coepit dolere non tantum caecitatem corporis",
       "normalized": [
         "coepit",
@@ -182,8 +182,8 @@
     },
     {
       "id": "V375a7",
-      "diplomatic": "quā pręsumptionē mentis · Hinc ab insulis [?]",
-      "expanded": "quam praesumptionem mentis. Hinc ab in[sulis?]",
+      "diplomatic": "quā pręsumptionē mentis · Hinc ab insulis",
+      "expanded": "quam praesumptionem mentis. Hinc ab insulis",
       "normalized": [
         "quam",
         "praesumptionem",
@@ -252,8 +252,8 @@
     },
     {
       "id": "V375a9",
-      "diplomatic": "quis fuerit kilianus · cuius laudis ⁊iam pu",
-      "expanded": "quis fuerit Kilianus, cuius laudis [laudes?] etiam pu-",
+      "diplomatic": "quis fuerit kilianus · cuius laudes ⁊iam pu",
+      "expanded": "quis fuerit Kilianus, cuius laudes etiam pu-",
       "normalized": [
         "quis",
         "fuerit",
@@ -419,8 +419,8 @@
     },
     {
       "id": "V375a17",
-      "diplomatic": "exstinctum · ignorantia simul uulgi tem",
-      "expanded": "exstinctum, ignorantia simul vulgi tem-",
+      "diplomatic": "extinctum · ignorantia simul uulgi tem",
+      "expanded": "extinctum, ignorantia simul vulgi tem-",
       "normalized": [
         "exstinctum",
         "ignorantia",
@@ -516,8 +516,8 @@
     },
     {
       "id": "V375a20",
-      "diplomatic": "audisset · inquisita martyrum sepultura ·",
-      "expanded": "audisset, inquisita martyrum sepultura,",
+      "diplomatic": "audiuiss⁊ · inquisita martyrum sepultura ·",
+      "expanded": "audivisset, inquisita martyrum sepultura,",
       "normalized": [
         "audisset",
         "inquisita",
@@ -735,7 +735,7 @@
     },
     {
       "id": "V375a28",
-      "diplomatic": "lice pandere quibus poterat facta in se",
+      "diplomatic": "licę pandere quibus poterat facta in se",
       "expanded": "lice pandere quibus poterat facta in se",
       "normalized": [
         "lice",
@@ -769,8 +769,8 @@
     },
     {
       "id": "V375b2",
-      "diplomatic": "rabilem archipręsulem bonifacium ·",
-      "expanded": "rabilem archipraesulem Bonifacium,",
+      "diplomatic": "rabilem archipręsulem bonefacium ·",
+      "expanded": "rabilem archipraesulem Bonefacium,",
       "normalized": [
         "rabilem",
         "archipraesulem",
@@ -1022,8 +1022,8 @@
     },
     {
       "id": "V375b9",
-      "diplomatic": "bonifacio · uerū ⁊iam omnib· recta fateri",
-      "expanded": "Bonifacio, verum etiam omnibus recta fateri",
+      "diplomatic": "b⌜o⌝nefatio · uerū ⁊iam omnib· recta fateri",
+      "expanded": "Bonefatio, verum etiam omnibus recta fateri",
       "normalized": [
         "bonifacio",
         "uerum",
@@ -1050,7 +1050,7 @@
     },
     {
       "id": "V375b10",
-      "diplomatic": "uidebatur · Ex eo tempore itaq; in",
+      "diplomatic": "uideba⟦n⟧tur · Ex eo tempore itaq; in",
       "expanded": "videbatur. Ex eo tempore itaque in-",
       "normalized": [
         "uidebatur",
@@ -1350,8 +1350,8 @@
     },
     {
       "id": "V375b20",
-      "diplomatic": "indecenter posita fuerant sustulerit · in ui",
-      "expanded": "indecenter posita fuerant sustulerit, in vi-",
+      "diplomatic": "indecenter posita fuerint sustulerit · in ui",
+      "expanded": "indecenter posita fuerint sustulerit, in vi-",
       "normalized": [
         "indecenter",
         "posita",
@@ -1481,8 +1481,8 @@
     },
     {
       "id": "V375b25",
-      "diplomatic": "[…] EORVNDĒ MARTIRŪ",
-      "expanded": "[…] eorundem martirum",
+      "diplomatic": "[UITA] EORVNDĒ MARTIRŪ",
+      "expanded": "[Vita] eorundem martirum",
       "normalized": [
         "eorundem",
         "martirum"
