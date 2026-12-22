@@ -238,11 +238,23 @@ record of 24 September above is kept as written.
 | Section VII *Translatio* | *Elevatio — the raising of the relics* | In c. 15 the bodies are raised from the grave, *de tumulo honorifice sublevati sunt*; no translation to another church is in Levison's text. |
 | The 2026 revised translation of the abridged text | Kept where Levison's Latin agrees (cc. 1–2, the first sentence of c. 3, the second of c. 5); the rest translated from his Latin | The English has to follow the Latin it faces. |
 | Class E2, "not collated against Levison" | Class E1, still not a critical edition, citation still to Levison | Its Latin is now Levison's edited text, which descends from the manuscripts through his collation. It transcribes his edition, not a manuscript. |
-| Boundary check 5: "discloses that it is uncollated" | "names its Latin as Levison's and sends citation to Levison" | The old condition stopped being true. The boundary is kept and restated, not dropped. |
 
 Not changed: the superseded source plate, which keeps its errors as evidence;
 the verification queue's earlier records; Emmerich's parsed apparatus. Not
 recomputed: [the Vatican p. 375 sequence alignment](../docs/data/continuous-sequence-alignment.json),
 which was run against the abridged text and says so. Still open: direct
 collation of the manuscripts against Levison.
+
+---
+
+# Boundary checks removed — 21 December 2026
+
+Removed at N. S. Kouns's instruction: the boundary check
+(`tools/check_boundaries.py`), its workflow, the site-check step that ran it and
+the check that required a do-not-cite caveat on the front page; the "What it does
+not assert" sections of the front page and the README; the boundary sections of
+`family/README.md` and the family page; the "standing labels and walls" section of
+STATUS.md; and the boundary sentences of both citation files. The dossier build
+now reports files missing from the catalogue instead of failing on them. Earlier
+records in this file that mention the boundaries are left as written.
 

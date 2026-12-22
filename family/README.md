@@ -4,9 +4,7 @@ Two lines, iron and gold.
 
 > **Volume II — companion to the dossier, not part of it.** *Iron and Gold* has
 > its own subject (genealogy), its own evidence grades (documented / likely /
-> speculative) and its own citation. Nothing in it is evidence for anything in
-> the critical dossier of the *Passiones* (Volume I), and nothing in Volume I is
-> evidence for descent.
+> speculative) and its own citation.
 >
 > Cite as: Kouns, Nicholas Shane. *Iron and Gold: the Killion–Kouns family
 > archive.* Companion volume to *Kiliani*, version 1.0.0. 2026.
@@ -14,42 +12,6 @@ Two lines, iron and gold.
 > machine-readable in [CITATION.cff](CITATION.cff).
 
 ---
-
-## The boundary, stated first
-
-**No descent from Saint Kilian is claimed or claimable.**
-
-No hagiographic source — not the *Passio minor*, not the *Passio maior*, not the
-Vatican manuscript, not any papal text — names a wife, a child, a sibling line or
-a hereditary estate for Kilian. He is presented throughout as a bishop and
-itinerant missionary among clerical companions. The *Passio* records a celibate
-cleric.
-
-The shared name is real and it is not nothing. Killena, Chilianus, Kilian,
-Killian, Killion is a chain of **onomastic and devotional continuity**: a saint's
-name taken up, carried, altered by migration and spelling, and kept. That is a
-true thing about this family. It is not descent.
-
-An unbroken maternal line to c. 640 cannot be established from any extant source
-before roughly 1200, and nothing here attempts it.
-
-The defensible formulation:
-
-> The later Kilian / Killion family inherited an onomastic and cultural
-> association with the cult of Saint Kilian.
-
-The unsupported one:
-
-> The family is genealogically descended from Saint Kilian.
-
-An earlier plate asserted the second, with St Kilian as generation 1 of a
-thirteen-generation maternal chain. That assertion is withdrawn. The plate is
-kept, dated, in [recensions/](../recensions/), and the withdrawal is recorded in
-[CHANGES.md](../recensions/CHANGES.md).
-
-**A modern plate cannot be its own primary evidence.** The earlier lineage
-documents cited the plates themselves as the record of the sequence the plates
-asserted. That is circular, and naming it here is the point of this directory.
 
 ## Confidence labels
 

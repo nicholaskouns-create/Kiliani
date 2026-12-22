@@ -136,7 +136,7 @@ where no author was recorded, it says that too.
 | `family/hinges.json` | E6 | **Master data** for the hinge ledger: each parent–child link, the records bearing on it with their makers and how far each was seen, the conflicts, and the record that would close it. | Claude (Anthropic) for N. S. Kouns | 2026-12-11 |
 | `family/hinges.md` | E6 | Generated from hinges.json: the pedigree traversed link by link, with independent record classes counted at each hinge. | Claude (Anthropic) for N. S. Kouns | 2026-12-11 |
 | `family/sources/genealogy-audit-2026-12-10.md` | E6 | Audited genealogy addendum: separates inspected sources, tree leads, and open identity and parentage links; excludes private records. | N. S. Kouns (research) / ChatGPT (audit); Claude (Anthropic) | 2026-12-10 |
-| `family/README.md` | E4 | **States the claim boundary** and the companion-volume status. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `family/README.md` | E4 | The companion-volume status, its citation and its confidence labels. Read before anything else in that directory. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/CITATION.cff` | — | Machine-readable citation for the companion volume. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `family/maternal-killion-line.md` | **E6** | December 2026 FamilySearch pedigree connects the Augsburg and American generations; includes dated source concordance. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/paternal-kouns-line.md` | **E6** | Graded. Generation 5 fully documented; the two-plates conflict and George W. Kouns recorded in FamilySearch. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
@@ -257,12 +257,10 @@ where no author was recorded, it says that too.
 |---|---|---|---|---|
 | `.gitignore` | tool | Ignored paths. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `docs/.nojekyll` | tool | Serves docs/ without Jekyll. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
-| `tools/check_boundaries.py` | tool | The boundary check: the labels and walls the archive's argument depends on (CI). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `tools/build_dossier.py` | tool | Generates STATUS.md tables, the conspectus, the citation concordance and the discrepancy scorecard; `--check` fails on drift (CI). | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `tools/make_family_plate.py` | tool | Historical November 2026 two-line plate renderer; current plates use make_lineage_plates.mjs. | Claude (Anthropic) | 2026-11-19 |
 | `tools/make_share_cards.py` | tool | Draws the 1200×630 link-share cards. | Claude (Anthropic) | 2026-11-18 |
 | `tools/make_plates_manifest.py` | tool | Builds docs/exports/manifest.json and its thumbnails from the armorial inventory; writes nothing if any image differs from its recorded SHA-256, size or dimensions. | Claude (Anthropic) for N. S. Kouns | 2026-12-19 |
-| `.github/workflows/boundaries.yml` | tool | CI: runs the boundary check on every push. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `.github/workflows/site.yml` | tool | CI: validates the site served from docs/. | Claude (Anthropic) | 2026-11-18 |
 | `.github/workflows/dossier.yml` | tool | CI: fails if any generated table or copy has drifted from its master. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `.github/workflows/share-metadata-once.yml` | tool | One-off workflow for page share metadata. |  | 2026-12-10 |
@@ -294,21 +292,10 @@ where no author was recorded, it says that too.
 | `.github/workflows/bibliotheca-vivens.yml` | tool | Runs the Bibliotheca Vivens incremental sync daily at 06:00 UTC and on demand, and commits its discovery state when it changes. | N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1040 files; every one is listed above, individually or under a pattern.*
+*1038 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
-
-## The standing labels and walls
-
-Carried on the files that need them, and enforced by
-[`tools/check_boundaries.py`](tools/check_boundaries.py) on every push:
-
-1. The *maior* text is a modern conflation.
-2. The first source plate is superseded, with its errors intact.
-3. No descent from Saint Kilian is claimed or claimable.
-4. The E₄₇ / KKP-R mathematics stays inside [`interpretive/`](interpretive/).
-5. Every citation resolves to [`scholarship/references.bib`](scholarship/references.bib).
 
 ## What would change this table
 

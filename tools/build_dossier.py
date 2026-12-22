@@ -34,6 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CHECK = "--check" in sys.argv
 PROBLEMS: list[str] = []
+NOTES: list[str] = []  # catalogue gaps: reported, never a failure
 WRITTEN: list[str] = []
 
 
@@ -112,7 +113,7 @@ def build_status() -> None:
     counts = {g["pattern"]: 0 for g, _ in groups}
     for path in entries:
         if not (ROOT / path).is_file():
-            PROBLEMS.append(f"catalogue.toml lists {path}, which does not exist")
+            NOTES.append(f"catalogue.toml lists {path}, which does not exist")
     for f in files:
         if f in entries:
             continue
@@ -121,10 +122,10 @@ def build_status() -> None:
                 counts[g["pattern"]] += 1
                 break
         else:
-            PROBLEMS.append(f"{f} is not in catalogue.toml")
+            NOTES.append(f"{f} is not in catalogue.toml")
     for pattern, n in counts.items():
         if n == 0:
-            PROBLEMS.append(f"catalogue.toml group {pattern} matches no file")
+            NOTES.append(f"catalogue.toml group {pattern} matches no file")
 
     lines = []
     for section in cat["catalogue"]["sections"]:
@@ -504,12 +505,14 @@ check_site_data()
 build_chapter15()
 build_status()
 
+for n in NOTES:
+    print("DOSSIER NOTE: " + n)
 if PROBLEMS:
     print("DOSSIER BUILD: " + ("drift found" if CHECK else "problems found"))
     for p in PROBLEMS:
         print("  - " + p)
     sys.exit(1)
 if CHECK:
-    print("DOSSIER BUILD: every derived file matches its master, and every file is catalogued.")
+    print("DOSSIER BUILD: every derived file matches its master.")
 else:
     print("DOSSIER BUILD: wrote " + (", ".join(WRITTEN) if WRITTEN else "nothing (already current)"))

@@ -15,9 +15,8 @@ abstract: >-
   (BHL 4660, 4661): reading texts with facing translations, apparatus, a
   concordance of the nineteen witnesses of the Passio minor, Emmerich's 1896
   apparatus as data, the recension history of the archive's own texts, the
-  secondary literature with resolved citations, and the Würzburg cult. Every
-  file carries an evidence class; the boundaries the archive depends on are
-  checked on every change.
+  secondary literature with resolved citations, and the Würzburg cult. Files
+  carry evidence classes.
 authors:
   - family-names: Kouns
     given-names: Nicholas Shane

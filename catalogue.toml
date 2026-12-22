@@ -501,7 +501,7 @@ added = "2026-12-10"
 path = "family/README.md"
 section = "Volume II · Family (companion)"
 class = "E4"
-status = "**States the claim boundary** and the companion-volume status. Read before anything else in that directory."
+status = "The companion-volume status, its citation and its confidence labels. Read before anything else in that directory."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-10-26"
 commit = "3a446ed"
@@ -829,15 +829,6 @@ added = "2026-10-28"
 commit = "cd892b1"
 
 [[file]]
-path = "tools/check_boundaries.py"
-section = "Infrastructure"
-class = "tool"
-status = "The boundary check: the labels and walls the archive's argument depends on (CI)."
-hands = "N. S. Kouns, Claude (Anthropic)"
-added = "2026-10-26"
-commit = "3a446ed"
-
-[[file]]
 path = "tools/build_dossier.py"
 section = "Infrastructure"
 class = "tool"
@@ -872,15 +863,6 @@ status = "Builds docs/exports/manifest.json and its thumbnails from the armorial
 hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-19"
 commit = "—"
-
-[[file]]
-path = ".github/workflows/boundaries.yml"
-section = "Infrastructure"
-class = "tool"
-status = "CI: runs the boundary check on every push."
-hands = "N. S. Kouns, Claude (Anthropic)"
-added = "2026-10-26"
-commit = "3a446ed"
 
 [[file]]
 path = ".github/workflows/site.yml"

@@ -34,30 +34,6 @@ Kuntze / Kouns family were real Siegerland ironworkers who entered Virginia with
 the Germanna migration of 1714. That the two lines meet in twentieth-century
 Kentucky.
 
-## What this collection does not assert
-
-**No descent from Saint Kilian.** No hagiographic source gives Kilian a wife, a
-child, a sibling line or a hereditary estate. He is presented throughout as a
-celibate cleric among clerical companions. The shared name — Killena, Chilianus,
-Kilian, Killian, Killion — is onomastic and devotional continuity, not biological
-continuity. An unbroken maternal line to the seventh century cannot be
-established from any source known to this archive, and nothing here should be
-read as establishing one.
-
-**No eyewitness authority for the seventh century.** Neither *Passio* is a
-contemporary record. The *minor* postdates the events by at least decades and
-probably by a century; the *maior* by roughly three.
-
-**No papal canonisation act.** No authentic medieval canonisation bull for Kilian
-has been located, and none should be expected: his cult predates centralised
-papal canonisation.
-
-**No mathematical claim.** The Kouns–Killion Paradigm is a separate body of work
-and lives in separate repositories. Where it appears here it is confined to
-[`interpretive/`](interpretive/) and labelled as interpretation, never as a
-finding of the medieval sources. Since version 1.0 a boundary check enforces
-this.
-
 ---
 
 ## How the collection is arranged
@@ -88,7 +64,7 @@ and nothing crosses the walls between them without saying so.
 | [`interpretive/`](interpretive/) | The KKP-R layer and the E₄₇ mathematics that shares the Killion name | Interpretation, not historical claim |
 | [`devotional/`](devotional/) | Modern devotional and canonical-procedure instruments concerning the living cult | Models, templates and compiled norms; not historical claims |
 | [`docs/`](docs/) | The published site, and the [proposed 2027 residency dossier](docs/vatican-study/README.md) | Presentation of the volumes above |
-| [`tools/`](tools/) | The boundary check and the build that generates the derived tables | Infrastructure |
+| [`tools/`](tools/) | The build that generates the derived tables, and the acquisition and site tools | Infrastructure |
 
 [`STATUS.md`](STATUS.md) gives the editorial status of every file. Its tables are
 generated from [`catalogue.toml`](catalogue.toml), which also records who produced
@@ -180,9 +156,8 @@ Queues: [texts/passio-minor/verification-queue.md](texts/passio-minor/verificati
 the English mark words with no Latin equivalent. Numbered notes in the
 translations refer to [the apparatus](texts/passio-minor/apparatus.md).
 
-Citations take the form `[@key, locator]`; every key resolves in
-[`scholarship/references.bib`](scholarship/references.bib), and the boundary
-check fails on any that does not.
+Citations take the form `[@key, locator]`, with the keys in
+[`scholarship/references.bib`](scholarship/references.bib).
 
 Three confidence labels are used throughout the family material, and they mean
 the same thing everywhere:
@@ -196,8 +171,8 @@ the same thing everywhere:
 ## How to cite
 
 Cite this dossier for its editorial apparatus, its recension history and its
-analyses. Do not cite it for the Latin text of either *Passio*: for the *minor*
-cite Levison (1910); for the *maior* no modern critical edition exists.
+analyses. The Latin of the *Passio minor* is Levison's (1910); for the *maior* no
+modern critical edition exists.
 
 > Kouns, Nicholas Shane. *Kiliani: a critical dossier of the Passiones of St
 > Kilian and the Würzburg cult, with the Killion–Kouns family archive as a
