@@ -2,9 +2,9 @@ cff-version: 1.2.0
 title: "Kiliani: a critical dossier of the Passiones of St Kilian and the Würzburg cult, with the Killion-Kouns family archive as a companion volume"
 message: >-
   Cite this archive for its editorial apparatus, its recension history and its
-  analyses. Do NOT cite it for the Latin text of either Passio. For the Passio
-  minor cite Levison, MGH Scriptores rerum Merovingicarum 5 (Hannover, 1910).
-  For the Passio maior no modern critical edition exists; see
+  analyses. The Latin of the Passio minor is Levison's, MGH Scriptores rerum
+  Merovingicarum 5 (Hannover, 1910). For the Passio maior no modern critical
+  edition exists; see
   texts/passio-maior/editions.md. The companion family volume has its own
   citation in family/CITATION.cff.
 type: dataset
