@@ -7,6 +7,7 @@ Notion, and other destinations. Maintains local state for incremental runs.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -28,6 +29,12 @@ except ImportError:
     from notion import NotionAdapter
     from iiif import IIIFResolver
     from annotations import AnnotationAdapter
+
+
+def fingerprint(file_id: str) -> str:
+    """state.json is committed to a public repository, and a Drive ID opens any file
+    shared by link, so only a one-way SHA-256 of each ID is stored."""
+    return hashlib.sha256(file_id.encode()).hexdigest()
 
 
 def load_config(path: str) -> Dict[str, Any]:
@@ -74,9 +81,9 @@ class SyncOrchestrator:
             if change.get("removed"):
                 continue
             file = change.get("file")
-            if file and file["id"] not in self.state["known_ids"]:
+            if file and fingerprint(file["id"]) not in self.state["known_ids"]:
                 new_records.append(file)
-                self.state["known_ids"].append(file["id"])
+                self.state["known_ids"].append(fingerprint(file["id"]))
         self.state["change_token"] = changes.get("newStartPageToken") or changes.get("nextPageToken")
         self._save_state()
         return new_records
@@ -84,7 +91,7 @@ class SyncOrchestrator:
     def full_discover(self) -> List[Dict[str, Any]]:
         """One-time full recursive discovery."""
         records = list(self.drive.recursive_discover())
-        self.state["known_ids"] = [r["id"] for r in records]
+        self.state["known_ids"] = [fingerprint(r["id"]) for r in records]
         self._save_state()
         return records
 
