@@ -111,7 +111,7 @@ const W=[
   note:"Written by Iso (d. 871) or a contemporary. Emmerich's base text — cited least of the seven.",
   manifest:"https://www.e-codices.unifr.ch/metadata/iiif/csg-0566/manifest.json",
   start:"212", page:"https://www.e-codices.unifr.ch/en/list/one/csg/0566", rights:"CC BY-NC · e-codices"},
- {id:"V",lab:"V",name:"Vindobonensis 552",shelf:"Cod. 552",
+ {id:"V",lab:"V",edition:"edition/#c1",name:"Vindobonensis 552",shelf:"Cod. 552",
   repo:"Österreichische Nationalbibliothek, Vienna",date:"s. X in.",locus:"f. 107v–112r",
   extent:"112 ff., 15.5 × 21 cm, 18 lines",cited:45,
   inc:"Incipit Passio Scorum Martyrum Kiliani Et Sociorum Eius",
@@ -168,7 +168,7 @@ document.getElementById("list").innerHTML =
     ${w.manifest?`
       <div class="vbar">
         <button class="chip" data-open="${w.id}" aria-pressed="false">Open the folios</button>
-        <a class="chip" style="text-decoration:none" href="${esc(w.page)}">At the library</a>
+        <a class="chip" style="text-decoration:none" href="${esc(w.page)}">At the library</a>${w.edition?`<a class="chip" style="text-decoration:none" href="${esc(w.edition)}">Read word by word</a>`:""}
         <span class="lbl">${esc(w.rights||"")}</span>
       </div>
       <div class="viewer" id="v-${w.id}" hidden><div class="msg">Loading the manifest…</div></div>`

@@ -345,9 +345,15 @@ def v_align(L: list, V: list) -> list:
 def v_class(lw: str, toks: list) -> str:
     if not toks:
         return "o"
-    if any("〚" in t["dip"] for t in toks):
-        return "e"
     letters = "".join(t["letters"] for t in toks)
+    if any("〚" in t["dip"] for t in toks):
+        # an erasure inside a word whose remaining letters agree with Levison is a
+        # correction, not a different reading; an erased word, or remaining letters
+        # that differ, is classed as erased
+        outside = "".join(vletters(t["dip"]) for t in toks)
+        if not outside or not (vplain(outside) == vplain(lw) or vnorm(outside) == vnorm(lw)
+                               or vnear(outside) == vnear(lw)):
+            return "e"
     if vplain(letters) == vplain(lw):
         return "s"
     if vnorm(letters) == vnorm(lw) or vnear(letters) == vnear(lw):

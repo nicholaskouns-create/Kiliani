@@ -304,3 +304,25 @@ hand's reading); and f. 109v, l. 1 opens *confortatus e(ss)& in fide*, not
 
 The page breaks of Cod. 552 now come from the transcription itself; they agree with
 the opening words read earlier at all nine breaks.
+
+# Cod. 552 checked against Levison's notes — 21 December 2026
+
+Every reading Levison reports for 1b (his pp. 722–728) was compared with the transcription of f. 107v–112r and, wherever he records an erasure, a correction or a different form, with the library's photographs. The check of the same day had covered every Emmerich note but only the 10 Levison notes transcribed in this archive. Twelve places were corrected or annotated (folio and line; Levison's page and note):
+
+- 107v, l. 6: *et* erased after *litteras* (722 f). The edition had given it as omitted.
+- 108r, l. 2: *arnuuuale*, with three u's (723 g). It had been read *arnuuale*.
+- 108r, l. 8: *patria*, the final *m* erased (723 d).
+- 108v, l. 2: *uidetis*, corrected from *uidetes* (723 d).
+- 108v, l. 9: *reuertamur*, the final R by correction (723 l).
+- 108v, l. 12: *inue⟦…⟧nientes*, an erasure inside the word (724 c). It had been described as a flaw in the parchment.
+- 109r, l. 8: *inprimitis* (724 k). It had been read *inprimitus*.
+- 110r, l. 8: *init⟦a⟧e*, from the first hand's *initae* (726 h).
+- 110v, l. 7: *consumptu(m)*, corrected from *consumptus* (726 l).
+- 111r, l. 11: *ist⟦…⟧um*, a letter erased (727 k). It had been described as a stain.
+- 112r, l. 1: *receser(unt)*, a long s for p (728 a). It had been read *receper(unt)*.
+- 112r, l. 3: *infirmitatibus*, corrected from *infirmatatibus* (728 c); the *t* of *Quo\t/quod* is by another hand (728 b).
+
+An erasure inside a word whose remaining letters agree with Levison is now treated as a correction, not a different reading. Cod. 552 now reads: 1,310 words in 175 lines; 1,223 as Levison, 48 spelled otherwise, 35 otherwise.
+
+The edition is linked from the front page's menu, the Witnesses page (V), Rasurae, Authority, the Rome agenda for 15 March, Chapter 15 and the App Collection.
+

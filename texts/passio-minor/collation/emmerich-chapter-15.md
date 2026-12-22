@@ -23,6 +23,8 @@ Zacharias, through the mediation of Archbishop Boniface, they were honourably
 raised from the tomb by Burchard, first bishop of the people of Würzburg, in the
 happy reign of Pippin, first king of the East Franks."
 
+In the Vienna codex, the earliest copy, this passage stands on f. 112r, lines 5–6: *praecepto* is missing, and Boniface's name is rewritten in a lighter ink from *-acio* on. Both can be read on the library's photograph, word by word, in the [Living Edition](https://nicholaskouns-create.github.io/Kiliani/edition/#w15.46).
+
 ### Apparatus, p. 10
 
 | n. | reading | witnesses |
