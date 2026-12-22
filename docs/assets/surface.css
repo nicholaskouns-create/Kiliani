@@ -30,3 +30,5 @@ dialog.kn-toc::backdrop{background:#152727a6}
 .kn-next small{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-weight:400!important}
 @media(max-width:560px){.kn-bar{gap:.4rem .8rem;margin-bottom:1rem}.kn-next{margin-top:2.5rem}}
 @media print{.kn-bar,.kn-next,.kn-toc{display:none}}
+
+aside.note .refs{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}
