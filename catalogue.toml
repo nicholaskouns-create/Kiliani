@@ -1435,7 +1435,7 @@ hands = "Existing file; original attribution not reaudited"
 path = "docs/geographia/local-places.json"
 section = "Site"
 class = "site"
-status = "Fourteen curated places in three layers (Manuscripta 8, Genealogia 4, Sacra 2), each with a GeoNames identifier, coordinates, their source and a link into the archive. The atlas script does not load it yet."
+status = "Fourteen curated places in three layers (Manuscripta 8, Genealogia 4, Sacra 2), each with a GeoNames identifier, coordinates, their source and a link into the archive. The Geographia search in Bibliotheca loads it; the atlas script does not."
 hands = "Existing file; original attribution not reaudited"
 
 [[file]]
