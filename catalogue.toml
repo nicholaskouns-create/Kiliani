@@ -1839,3 +1839,11 @@ class = "tool"
 status = "Computes the parchment in the Kilian manuscripts and each library’s number on the Quantum Clock; writes docs/data/skins.json, the map records and the section in Geographia Sacra."
 hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-22"
+
+[[file]]
+path = "tools/name_locator.py"
+section = "Tools"
+class = "tool"
+status = "Tests the spelling of Würzburg as a locator of the manuscript and records its predictions; writes docs/data/name-locator.json, the map records and the section in Geographia Sacra."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-22"

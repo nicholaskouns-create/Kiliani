@@ -489,6 +489,8 @@ def check_site_data() -> None:
         "consensus.json",
         # Written by tools/skins.py: parchment and clock numbers.
         "skins.json",
+        # Written by tools/name_locator.py: the spelling of Würzburg.
+        "name-locator.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):

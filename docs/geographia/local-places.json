@@ -3,7 +3,7 @@
     {
       "id": "geonames-2658822",
       "label": "St. Gallen · Cod. Sang. 566",
-      "description": "Stiftsbibliothek St. Gallen · Sg · Skin: Cod. Sang. 566, 19–29 animals (Kilian’s pages are calf) · Clock 6 of 235",
+      "description": "Stiftsbibliothek St. Gallen · Sg · Würzburg spelled uuirziburc (St Gallen 566, St Gallen) · Skin: Cod. Sang. 566, 19–29 animals (Kilian’s pages are calf) · Clock 6 of 235",
       "latitude": 47.42391,
       "longitude": 9.37477,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -27,12 +27,17 @@
           0.45,
           0.68
         ]
+      },
+      "name": {
+        "manuscript": "St Gallen 566",
+        "spelling": "uuirziburc",
+        "origin": "St Gallen"
       }
     },
     {
       "id": "geonames-2761369",
       "label": "Vienna · Cod. 552",
-      "description": "Österreichische Nationalbibliothek · V · Latin: wavers between ae and e; catalogue 825–849; spelled like 945–1170 · Skin: Cod. 552, 9–13 animals · Clock 11 of 235",
+      "description": "Österreichische Nationalbibliothek · V · Latin: wavers between ae and e; catalogue 825–849; spelled like 945–1170 · Würzburg spelled uuirziburch (Vienna 552, Bavaria) · Skin: Cod. 552, 9–13 animals · Clock 11 of 235",
       "latitude": 48.20849,
       "longitude": 16.37208,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -68,12 +73,17 @@
           0.39,
           0.59
         ]
+      },
+      "name": {
+        "manuscript": "Vienna 552",
+        "spelling": "uuirziburch",
+        "origin": "Bavaria"
       }
     },
     {
       "id": "geonames-2867714",
       "label": "Munich · Clm 4585 / Clm 4332 / Clm 22242",
-      "description": "Bayerische Staatsbibliothek · M¹ / M² · Latin: Clm 22242 (Windberg) writes e for ae; catalogue 12th c.; spelled like 1185–1430 · Skin: Clm 4585, 15–23 animals · Clock 8 of 235",
+      "description": "Bayerische Staatsbibliothek · M¹ / M² · Latin: Clm 22242 (Windberg) writes e for ae; catalogue 12th c.; spelled like 1185–1430 · Würzburg spelled wirziburch (Clm 22242, Windberg) · Skin: Clm 4585, 15–23 animals · Clock 8 of 235",
       "latitude": 48.13743,
       "longitude": 11.57549,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -109,12 +119,17 @@
           0.45,
           0.68
         ]
+      },
+      "name": {
+        "manuscript": "Clm 22242",
+        "spelling": "wirziburch",
+        "origin": "Windberg"
       }
     },
     {
       "id": "geonames-2782979",
       "label": "Admont · Cod. 412",
-      "description": "Stiftsbibliothek Admont · Ad · Clock 9 of 235",
+      "description": "Stiftsbibliothek Admont · Ad · Würzburg spelled uuirzpurch (Admont 412, Admont) · Clock 9 of 235",
       "latitude": 47.57537,
       "longitude": 14.46075,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -125,12 +140,17 @@
         "n": 9,
         "ring47": 9,
         "ring5": 4
+      },
+      "name": {
+        "manuscript": "Admont 412",
+        "spelling": "uuirzpurch",
+        "origin": "Admont"
       }
     },
     {
       "id": "geonames-2805615",
       "label": "Würzburg · M.p.th.f. 64",
-      "description": "Universitätsbibliothek Würzburg · W · Skin: M.p.th. 64, 48–72 animals · Clock 6 of 235",
+      "description": "Universitätsbibliothek Würzburg · W · Würzburg spelled uuirziburg (Würzburg 64, Würzburg) · Skin: M.p.th. 64, 48–72 animals · Clock 6 of 235",
       "latitude": 49.79391,
       "longitude": 9.95121,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -154,12 +174,17 @@
           0.45,
           0.68
         ]
+      },
+      "name": {
+        "manuscript": "Würzburg 64",
+        "spelling": "uuirziburg",
+        "origin": "Würzburg"
       }
     },
     {
       "id": "geonames-2852757",
       "label": "Pommersfelden · Cod. 2896",
-      "description": "Graf von Schönborn’sche Bibliothek · P · Skin: Cod. 2896, 73–110 animals · Clock 7 of 235",
+      "description": "Graf von Schönborn’sche Bibliothek · P · Würzburg spelled wirzeburg (Pommersfelden 2896, Fritzlar) · Skin: Cod. 2896, 73–110 animals · Clock 7 of 235",
       "latitude": 49.76667,
       "longitude": 10.81667,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -183,12 +208,17 @@
           0.3,
           0.46
         ]
+      },
+      "name": {
+        "manuscript": "Pommersfelden 2896",
+        "spelling": "wirzeburg",
+        "origin": "Fritzlar"
       }
     },
     {
       "id": "geonames-6691831",
       "label": "Vatican · Vat. lat. 8565",
-      "description": "Biblioteca Apostolica Vaticana · Latin: keeps ae; catalogue 11th–12th c.; spelled like 925–1110 · Clock 8 of 235",
+      "description": "Biblioteca Apostolica Vaticana · Latin: keeps ae; catalogue 11th–12th c.; spelled like 925–1110 · Würzburg spelled uuirziburg (Vat. lat. 8565, Malmedy) · Clock 8 of 235",
       "latitude": 41.90268,
       "longitude": 12.45414,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/vatican.html",
@@ -211,6 +241,11 @@
         "n": 8,
         "ring47": 8,
         "ring5": 3
+      },
+      "name": {
+        "manuscript": "Vat. lat. 8565",
+        "spelling": "uuirziburg",
+        "origin": "Malmedy"
       }
     },
     {
@@ -260,7 +295,7 @@
     {
       "id": "pleiades-118803",
       "label": "Linz · Hs. 378",
-      "description": "Oberösterreichische Landesbibliothek · Latin: writes e for ae; catalogue 13th c.; spelled like 1185–1430 · Skin: Hs. 378, 38–56 animals · Clock 9 of 235",
+      "description": "Oberösterreichische Landesbibliothek · Latin: writes e for ae; catalogue 13th c.; spelled like 1185–1430 · Würzburg spelled wirzburc (Linz 378, Baumgartenberg) · Skin: Hs. 378, 38–56 animals · Clock 9 of 235",
       "latitude": 48.304564,
       "longitude": 14.2884245,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/passio-maior.html",
@@ -296,6 +331,11 @@
           0.94,
           1.41
         ]
+      },
+      "name": {
+        "manuscript": "Linz 378",
+        "spelling": "wirzburc",
+        "origin": "Baumgartenberg"
       }
     }
   ],

@@ -360,3 +360,5 @@ Corrected in p. 375, line a12: *prosequi*, first *persequi*, with a darker strok
 *The agreement operator.* At N. S. Kouns's request the seven witnesses' groupings at Emmerich's substantive notes are made one averaging operator, with its consensus projector proved in exact rational arithmetic (E + KQ = I) and a depth for every reading: [verification.html#consensus](../docs/verification.html#consensus), built by `tools/consensus.py`. It is run twice, on Emmerich's silence and with Vienna taken from the parchment.
 
 *Skins and clock.* At N. S. Kouns's request the parchment of six Kilian manuscripts is measured in animals, and every library on the map has its number on the E47 Quantum Clock (235 = 47 × 5): [Geographia Sacra](../docs/geographia/index.html#skins), built by `tools/skins.py`. The map records in GRID carry both.
+
+*The city's name.* The endings of *Würzburg* in twelve located manuscripts of the two Passions are tested as a locator, with predictions for manuscripts not yet read: [Geographia Sacra](../docs/geographia/index.html#name), built by `tools/name_locator.py`.
