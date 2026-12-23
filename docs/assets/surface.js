@@ -45,6 +45,7 @@
       ['bibliotheca.html', 'Bibliotheca Kiliani', 'Digital library and acquisition catalogue: manuscripts, prints and family papers, searchable.'],
       ['./#cite', 'Open data and citation', 'Every file behind these pages, and how to cite them.']]],
     ['The last page', [
+      ['not-one-leaf.html', 'Not one leaf', 'The whole story in one scroll: what was buried, who saw it, and who kept the pages.'],
       ['best-of-friends.html', 'Best of friends', 'A newspaper clipping his mother kept. To be read last.']]]
   ];
   var list = [];

@@ -41,6 +41,9 @@ S = {
  'monas': ('monas/index.html', 'monas/', 'Breath', 'MONAS', 'Documentary invariant and residual analysis',
    'Invariantia et Spatium Negativum: what stays constant across the documents, and what is left over. P + Q = I.',
    'one circle divided into P and Q, which together make the whole'),
+ 'not-one-leaf': ('not-one-leaf.html', 'not-one-leaf.html', 'The whole story', 'Not one leaf', 'What was buried, who saw it, and who kept the pages',
+   'The Passion of Kilian told in one scroll: books buried in wet ground, the woman who saw it, a missing word, and the family papers Anna Rose Killion Kouns kept.',
+   'a tongue of flame above an unharmed page, with the words nec unum folium'),
  'best-of-friends': ('best-of-friends.html', 'best-of-friends.html', 'The last page', 'Best of friends', 'A clipping his mother kept',
    'A newspaper clipping kept by Anna Rose Killion Kouns: her son Nicky, 12, and his friend Lonnie Lane, 53.',
    'Nicky Kouns, 12, standing beside his friend Lonnie Lane, in a newspaper photograph'),
@@ -60,6 +63,9 @@ def svg(x): return f'<svg viewBox="0 0 440 630" width="440" height="630" style="
 
 def art(k):
     if k == 'engravers': return photo('assets/family/armorial/rijks-rp-p-2007-179.jpg', (250, 180, 1720, 2060), '100% 30%')
+    if k == 'not-one-leaf':
+        l = ''.join(f'<path d="M104 {y}H336" stroke="{M}" stroke-opacity=".45" stroke-width="2"/>' for y in (344, 372, 484, 512, 540))
+        return svg(f'<path d="M220 66C262 122 280 154 262 194C252 220 188 220 178 194C160 154 206 134 220 66Z" fill="{A}"/><path d="M222 140C240 166 244 180 236 194C228 206 212 206 206 194C200 180 216 168 222 140Z" fill="{C}"/><path d="M70 280H330L370 320V640H70Z" fill="none" stroke="{C}" stroke-width="3" stroke-linejoin="round"/><path d="M330 280V320H370" fill="none" stroke="{C}" stroke-width="3" stroke-linejoin="round"/>{l}<text x="220" y="438" text-anchor="middle" font-size="37" font-style="italic" fill="{C}">nec unum folium</text>')
     if k == 'best-of-friends': return photo('assets/best-of-friends.jpg', (300, 245, 740, 875), '50% 30%')
     if k == 'domus-david': return photo('assets/domus-david/kilian-bible-1758-title.jpg', (300, 120, 2800, 3700), '50% 40%')
     if k == 'iron-and-gold':
@@ -108,7 +114,7 @@ def art(k):
         l = lambda x0, x1, s: ''.join(f'<path d="M{x0} {250+i*24+s*6} Q {(x0+x1)/2} {238+i*24} {x1} {250+i*24-s*6}" fill="none" stroke="{M}" stroke-opacity=".75" stroke-width="2"/>' for i in range(7))
         return svg(f'<path d="M220 222C170 188 100 188 46 208V432C100 412 170 412 220 446C270 412 340 412 394 432V208C340 188 270 188 220 222V446" fill="none" stroke="{C}" stroke-width="3" stroke-linejoin="round"/>{l(72,194,-1)}{l(246,368,1)}<rect x="66" y="262" width="58" height="22" fill="{M}" opacity=".9"/><rect x="300" y="334" width="66" height="22" fill="{A}"/>')
 
-def draw():
+def draw(only=S):
     from playwright.sync_api import sync_playwright
     F = pathlib.Path(os.environ.get('KILIANI_FONTS', '/tmp/fnt/node_modules/@fontsource'))
     face = lambda fam, p, st='normal', rng='': f"@font-face{{font-family:{fam};font-style:{st};src:url(data:font/woff2;base64,{b64(F/p)});{rng}}}"
@@ -120,6 +126,7 @@ def draw():
     with sync_playwright() as p:
         b = p.chromium.launch(); g = b.new_page(viewport={'width': 1200, 'height': 630})
         for k, (_, url, part, name, sub, *_r) in S.items():
+            if k not in only: continue
             size = 92 if len(name) < 14 else 84
             g.set_content(f'''<style>{css}body{{margin:0;width:1200px;height:630px;background:{C};color:#152727;font-family:L,H,Y,serif;position:relative;overflow:hidden}}
             .l{{position:absolute;left:70px;top:58px;bottom:54px;width:640px;display:flex;flex-direction:column}}.r{{position:absolute;right:0;top:0;width:440px;height:630px;background:{G};overflow:hidden}}
@@ -145,5 +152,5 @@ if __name__ == '__main__':
     if '--check' in sys.argv:
         bad = [S[k][0] for k in S if page(k)[1] != page(k)[2] or struct.unpack('>II', (OG / file(k)).read_bytes()[16:24]) != (1200, 630)]
         print('surface cards:', 'differ: ' + ', '.join(bad) if bad else f'{len(S)} pages and cards agree'); sys.exit(bool(bad))
-    if '--tags' not in sys.argv: draw()
+    if '--tags' not in sys.argv: draw([x for x in sys.argv[1:] if x in S] or S)
     for k in S: p, _, new = page(k); p.write_text(new)
