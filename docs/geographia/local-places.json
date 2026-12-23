@@ -3,18 +3,36 @@
     {
       "id": "geonames-2658822",
       "label": "St. Gallen · Cod. Sang. 566",
-      "description": "Stiftsbibliothek St. Gallen · Sg",
+      "description": "Stiftsbibliothek St. Gallen · Sg · Skin: Cod. Sang. 566, 19–29 animals (Kilian’s pages are calf) · Clock 6 of 235",
       "latitude": 47.42391,
       "longitude": 9.37477,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
       "coordinateSource": "https://www.geonames.org/2658822/",
       "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
-      "precision": "city-level reference; not exact building or residence"
+      "precision": "city-level reference; not exact building or residence",
+      "clock": {
+        "n": 6,
+        "ring47": 6,
+        "ring5": 1
+      },
+      "skin": {
+        "shelfmark": "Cod. Sang. 566",
+        "book_m2": 7.65,
+        "book_skins": [
+          19,
+          29
+        ],
+        "passion_m2": 0.1789,
+        "passion_skins": [
+          0.45,
+          0.68
+        ]
+      }
     },
     {
       "id": "geonames-2761369",
       "label": "Vienna · Cod. 552",
-      "description": "Österreichische Nationalbibliothek · V · Latin: wavers between ae and e; catalogue 825–849; spelled like 945–1170",
+      "description": "Österreichische Nationalbibliothek · V · Latin: wavers between ae and e; catalogue 825–849; spelled like 945–1170 · Skin: Cod. 552, 9–13 animals · Clock 11 of 235",
       "latitude": 48.20849,
       "longitude": 16.37208,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -32,12 +50,30 @@
           1110,
           1170
         ]
+      },
+      "clock": {
+        "n": 11,
+        "ring47": 11,
+        "ring5": 1
+      },
+      "skin": {
+        "shelfmark": "Cod. 552",
+        "book_m2": 3.48,
+        "book_skins": [
+          9,
+          13
+        ],
+        "passion_m2": 0.1554,
+        "passion_skins": [
+          0.39,
+          0.59
+        ]
       }
     },
     {
       "id": "geonames-2867714",
       "label": "Munich · Clm 4585 / Clm 4332 / Clm 22242",
-      "description": "Bayerische Staatsbibliothek · M¹ / M² · Latin: Clm 22242 (Windberg) writes e for ae; catalogue 12th c.; spelled like 1185–1430",
+      "description": "Bayerische Staatsbibliothek · M¹ / M² · Latin: Clm 22242 (Windberg) writes e for ae; catalogue 12th c.; spelled like 1185–1430 · Skin: Clm 4585, 15–23 animals · Clock 8 of 235",
       "latitude": 48.13743,
       "longitude": 11.57549,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
@@ -55,45 +91,104 @@
           1285,
           1430
         ]
+      },
+      "clock": {
+        "n": 8,
+        "ring47": 8,
+        "ring5": 3
+      },
+      "skin": {
+        "shelfmark": "Clm 4585",
+        "book_m2": 6.08,
+        "book_skins": [
+          15,
+          23
+        ],
+        "passion_m2": 0.18,
+        "passion_skins": [
+          0.45,
+          0.68
+        ]
       }
     },
     {
       "id": "geonames-2782979",
       "label": "Admont · Cod. 412",
-      "description": "Stiftsbibliothek Admont · Ad",
+      "description": "Stiftsbibliothek Admont · Ad · Clock 9 of 235",
       "latitude": 47.57537,
       "longitude": 14.46075,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
       "coordinateSource": "https://www.geonames.org/2782979/",
       "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
-      "precision": "city-level reference; not exact building or residence"
+      "precision": "city-level reference; not exact building or residence",
+      "clock": {
+        "n": 9,
+        "ring47": 9,
+        "ring5": 4
+      }
     },
     {
       "id": "geonames-2805615",
       "label": "Würzburg · M.p.th.f. 64",
-      "description": "Universitätsbibliothek Würzburg · W",
+      "description": "Universitätsbibliothek Würzburg · W · Skin: M.p.th. 64, 48–72 animals · Clock 6 of 235",
       "latitude": 49.79391,
       "longitude": 9.95121,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
       "coordinateSource": "https://www.geonames.org/2805615/",
       "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
-      "precision": "city-level reference; not exact building or residence"
+      "precision": "city-level reference; not exact building or residence",
+      "clock": {
+        "n": 6,
+        "ring47": 6,
+        "ring5": 1
+      },
+      "skin": {
+        "shelfmark": "M.p.th. 64",
+        "book_m2": 19.14,
+        "book_skins": [
+          48,
+          72
+        ],
+        "passion_m2": 0.1794,
+        "passion_skins": [
+          0.45,
+          0.68
+        ]
+      }
     },
     {
       "id": "geonames-2852757",
       "label": "Pommersfelden · Cod. 2896",
-      "description": "Graf von Schönborn’sche Bibliothek · P",
+      "description": "Graf von Schönborn’sche Bibliothek · P · Skin: Cod. 2896, 73–110 animals · Clock 7 of 235",
       "latitude": 49.76667,
       "longitude": 10.81667,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/witnesses.html",
       "coordinateSource": "https://www.geonames.org/2852757/",
       "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
-      "precision": "city-level reference; not exact building or residence"
+      "precision": "city-level reference; not exact building or residence",
+      "clock": {
+        "n": 7,
+        "ring47": 7,
+        "ring5": 2
+      },
+      "skin": {
+        "shelfmark": "Cod. 2896",
+        "book_m2": 29.02,
+        "book_skins": [
+          73,
+          110
+        ],
+        "passion_m2": 0.1206,
+        "passion_skins": [
+          0.3,
+          0.46
+        ]
+      }
     },
     {
       "id": "geonames-6691831",
       "label": "Vatican · Vat. lat. 8565",
-      "description": "Biblioteca Apostolica Vaticana · Latin: keeps ae; catalogue 11th–12th c.; spelled like 925–1110",
+      "description": "Biblioteca Apostolica Vaticana · Latin: keeps ae; catalogue 11th–12th c.; spelled like 925–1110 · Clock 8 of 235",
       "latitude": 41.90268,
       "longitude": 12.45414,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/vatican.html",
@@ -111,23 +206,33 @@
           1035,
           1110
         ]
+      },
+      "clock": {
+        "n": 8,
+        "ring47": 8,
+        "ring5": 3
       }
     },
     {
       "id": "geonames-2806914",
       "label": "Wolfenbüttel · Herzog August Bibliothek",
-      "description": "Family and manuscript research institution",
+      "description": "Family and manuscript research institution · Clock 7 of 235",
       "latitude": 52.16442,
       "longitude": 10.54095,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html",
       "coordinateSource": "https://www.geonames.org/2806914/",
       "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
-      "precision": "city-level reference; not exact building or residence"
+      "precision": "city-level reference; not exact building or residence",
+      "clock": {
+        "n": 7,
+        "ring47": 7,
+        "ring5": 2
+      }
     },
     {
       "id": "geonames-2800866",
       "label": "Brussels · KBR 9290",
-      "description": "KBR, Royal Library of Belgium · Latin: writes e for ae; catalogue 12th c.; spelled like 1085–1500",
+      "description": "KBR, Royal Library of Belgium · Latin: writes e for ae; catalogue 12th c.; spelled like 1085–1500 · Clock 3 of 235",
       "latitude": 50.85045,
       "longitude": 4.34878,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/passio-maior.html",
@@ -145,12 +250,17 @@
           1360,
           1500
         ]
+      },
+      "clock": {
+        "n": 3,
+        "ring47": 3,
+        "ring5": 3
       }
     },
     {
       "id": "pleiades-118803",
       "label": "Linz · Hs. 378",
-      "description": "Oberösterreichische Landesbibliothek · Latin: writes e for ae; catalogue 13th c.; spelled like 1185–1430",
+      "description": "Oberösterreichische Landesbibliothek · Latin: writes e for ae; catalogue 13th c.; spelled like 1185–1430 · Skin: Hs. 378, 38–56 animals · Clock 9 of 235",
       "latitude": 48.304564,
       "longitude": 14.2884245,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/passio-maior.html",
@@ -167,6 +277,24 @@
           1185,
           1285,
           1430
+        ]
+      },
+      "clock": {
+        "n": 9,
+        "ring47": 9,
+        "ring5": 4
+      },
+      "skin": {
+        "shelfmark": "Hs. 378",
+        "book_m2": 14.87,
+        "book_skins": [
+          38,
+          56
+        ],
+        "passion_m2": 0.3717,
+        "passion_skins": [
+          0.94,
+          1.41
         ]
       }
     }

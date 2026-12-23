@@ -1831,3 +1831,11 @@ class = "tool"
 status = "Resamples the places and simulates hidden differences to test the patterns found by tools/consensus.py."
 hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-22"
+
+[[file]]
+path = "tools/skins.py"
+section = "Tools"
+class = "tool"
+status = "Computes the parchment in the Kilian manuscripts and each library’s number on the Quantum Clock; writes docs/data/skins.json, the map records and the section in Geographia Sacra."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-22"

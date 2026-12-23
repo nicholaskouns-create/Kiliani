@@ -487,6 +487,8 @@ def check_site_data() -> None:
         "latin-habits.json",
         # Written by tools/consensus.py: the agreement operator and its certificate.
         "consensus.json",
+        # Written by tools/skins.py: parchment and clock numbers.
+        "skins.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):
