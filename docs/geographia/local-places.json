@@ -251,7 +251,7 @@
     {
       "id": "geonames-2806914",
       "label": "Wolfenbüttel · Herzog August Bibliothek",
-      "description": "Family and manuscript research institution · Clock 7 of 235",
+      "description": "Family and manuscript research institution · Würzburg spelled wirziburg (Wolfenbüttel, 38 Weiss., origin not recorded) · Clock 7 of 235",
       "latitude": 52.16442,
       "longitude": 10.54095,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html",
@@ -262,6 +262,11 @@
         "n": 7,
         "ring47": 7,
         "ring5": 2
+      },
+      "name": {
+        "manuscript": "Wolfenbüttel, 38 Weiss.",
+        "spelling": "wirziburg",
+        "origin": "origin not recorded"
       }
     },
     {

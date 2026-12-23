@@ -4,8 +4,13 @@
   {
    "manuscript": "St Gallen 566",
    "passion": "shorter",
-   "spelling": "uuirziburc",
-   "ending": "c",
+   "readings": [
+    {
+     "spelling": "uuirziburc",
+     "ending": "c",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "St Gallen",
    "basis": "library",
    "lat": 47.42,
@@ -14,8 +19,13 @@
   {
    "manuscript": "Vienna 552",
    "passion": "shorter",
-   "spelling": "uuirziburch",
-   "ending": "ch",
+   "readings": [
+    {
+     "spelling": "uuirziburch",
+     "ending": "ch",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Bavaria",
    "basis": "catalogue",
    "lat": 48.8,
@@ -24,8 +34,13 @@
   {
    "manuscript": "Clm 4585",
    "passion": "shorter",
-   "spelling": "uuirziburc",
-   "ending": "c",
+   "readings": [
+    {
+     "spelling": "uuirziburc",
+     "ending": "c",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Regensburg",
    "basis": "IRHT",
    "lat": 49.02,
@@ -34,8 +49,13 @@
   {
    "manuscript": "Admont 412",
    "passion": "shorter",
-   "spelling": "uuirzpurch",
-   "ending": "ch",
+   "readings": [
+    {
+     "spelling": "uuirzpurch",
+     "ending": "ch",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Admont",
    "basis": "library",
    "lat": 47.58,
@@ -44,8 +64,13 @@
   {
    "manuscript": "Würzburg 64",
    "passion": "shorter",
-   "spelling": "uuirziburg",
-   "ending": "g",
+   "readings": [
+    {
+     "spelling": "uuirziburg",
+     "ending": "g",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Würzburg",
    "basis": "library",
    "lat": 49.79,
@@ -54,8 +79,13 @@
   {
    "manuscript": "Pommersfelden 2896",
    "passion": "shorter",
-   "spelling": "wirzeburg",
-   "ending": "g",
+   "readings": [
+    {
+     "spelling": "wirzeburg",
+     "ending": "g",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Fritzlar",
    "basis": "Emmerich",
    "lat": 51.13,
@@ -64,8 +94,13 @@
   {
    "manuscript": "Vat. lat. 8565",
    "passion": "longer",
-   "spelling": "uuirziburg",
-   "ending": "g",
+   "readings": [
+    {
+     "spelling": "uuirziburg",
+     "ending": "g",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Malmedy",
    "basis": "repertory",
    "lat": 50.43,
@@ -74,8 +109,13 @@
   {
    "manuscript": "Clm 22242",
    "passion": "longer",
-   "spelling": "wirziburch",
-   "ending": "ch",
+   "readings": [
+    {
+     "spelling": "wirziburch",
+     "ending": "ch",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Windberg",
    "basis": "repertory",
    "lat": 48.94,
@@ -84,8 +124,13 @@
   {
    "manuscript": "Linz 378",
    "passion": "longer",
-   "spelling": "wirzburc",
-   "ending": "c",
+   "readings": [
+    {
+     "spelling": "wirzburc",
+     "ending": "c",
+     "source": "Emmerich 1896"
+    }
+   ],
    "origin": "Baumgartenberg",
    "basis": "repertory",
    "lat": 48.21,
@@ -94,8 +139,18 @@
   {
    "manuscript": "Bamberg, Hist. 139",
    "passion": "longer",
-   "spelling": "wirzeburc",
-   "ending": "c",
+   "readings": [
+    {
+     "spelling": "wirceburc",
+     "ending": "c",
+     "source": "Emmerich 1896 p. 13"
+    },
+    {
+     "spelling": "wirzeburc",
+     "ending": "c",
+     "source": "Emmerich 1896 p. 25"
+    }
+   ],
    "origin": "Bamberg",
    "basis": "library",
    "lat": 49.89,
@@ -104,8 +159,18 @@
   {
    "manuscript": "Admont 393",
    "passion": "longer",
-   "spelling": "wirzburc",
-   "ending": "c",
+   "readings": [
+    {
+     "spelling": "wirzburc",
+     "ending": "c",
+     "source": "Emmerich 1896 p. 13"
+    },
+    {
+     "spelling": "wirzburc",
+     "ending": "c",
+     "source": "Emmerich 1896 p. 25"
+    }
+   ],
    "origin": "Admont",
    "basis": "library",
    "lat": 47.58,
@@ -114,41 +179,182 @@
   {
    "manuscript": "Clm 18955",
    "passion": "longer",
-   "spelling": "uuirziburc",
-   "ending": "c",
+   "readings": [
+    {
+     "spelling": "uuirziburg",
+     "ending": "g",
+     "source": "Emmerich 1896 p. 13"
+    },
+    {
+     "spelling": "guirziburch",
+     "ending": "ch",
+     "source": "Emmerich 1896 p. 14"
+    },
+    {
+     "spelling": "uuirziburc",
+     "ending": "c",
+     "source": "Emmerich 1896 p. 25"
+    }
+   ],
    "origin": "Tegernsee",
    "basis": "repertory",
    "lat": 47.71,
    "lon": 11.76
+  },
+  {
+   "manuscript": "Karlsruhe, Aug. perg. 84",
+   "passion": "longer",
+   "readings": [
+    {
+     "spelling": "uuirziburg",
+     "ending": "g",
+     "source": "Emmerich 1896 p. 13"
+    }
+   ],
+   "origin": "Reichenau",
+   "basis": "library",
+   "lat": 47.7,
+   "lon": 9.06
+  },
+  {
+   "manuscript": "Frankfurt, Ms. Barth. 3",
+   "passion": "shorter",
+   "readings": [
+    {
+     "spelling": "Wirziburg",
+     "ending": "g",
+     "source": "leaf f. 164r"
+    }
+   ],
+   "origin": "Frankfurt, St Bartholomew",
+   "basis": "old library",
+   "lat": 50.11,
+   "lon": 8.68
+  },
+  {
+   "manuscript": "Trier, HS 689/251",
+   "passion": "shorter",
+   "readings": [
+    {
+     "spelling": "…zeburg",
+     "ending": "g",
+     "source": "leaf, DFG viewer p. 293"
+    }
+   ],
+   "origin": "Trier, St Matthias",
+   "basis": "old library",
+   "lat": 49.75,
+   "lon": 6.64
   }
  ],
  "origin_not_recorded": [
-  [
-   "Clm 4332",
-   "shorter",
-   "wirzipurch",
-   "ch"
-  ],
-  [
-   "Bern 598",
-   "longer",
-   "wirziburc",
-   "c"
-  ]
+  {
+   "manuscript": "Clm 4332",
+   "passion": "shorter",
+   "readings": [
+    {
+     "spelling": "wirzipurch",
+     "ending": "ch",
+     "source": "Emmerich 1896"
+    }
+   ]
+  },
+  {
+   "manuscript": "Bern 598",
+   "passion": "longer",
+   "readings": [
+    {
+     "spelling": "wirciburc",
+     "ending": "c",
+     "source": "Emmerich 1896 p. 13"
+    },
+    {
+     "spelling": "wirziburc",
+     "ending": "c",
+     "source": "Emmerich 1896 p. 25"
+    }
+   ]
+  },
+  {
+   "manuscript": "Emmerich's W, longer Passion",
+   "passion": "longer",
+   "readings": [
+    {
+     "spelling": "wirtzeburg",
+     "ending": "g",
+     "source": "Emmerich 1896 p. 13"
+    }
+   ]
+  },
+  {
+   "manuscript": "Wolfenbüttel, 38 Weiss.",
+   "passion": "shorter",
+   "readings": [
+    {
+     "spelling": "wirziburg",
+     "ending": "g",
+     "source": "leaf f. 112r"
+    }
+   ]
+  }
  ],
- "g_only_north_of_49_7": {
-  "north": 4,
-  "all": 12,
-  "g": 3,
-  "chance": 0.0182
+ "adjective": [
+  {
+   "manuscript": "St Gallen 566",
+   "spelling": "uuirziburgensium"
+  },
+  {
+   "manuscript": "Vienna 552",
+   "spelling": "Wirciburchgensium"
+  }
+ ],
+ "burch_only_in_bavaria_austria": {
+  "bavaria_austria": 7,
+  "all": 15,
+  "burch_writers": 4,
+  "chance": 0.0256,
+  "noticed_before_tested": true
  },
+ "burg_outside_bavaria_austria": {
+  "write_burg": 6,
+  "of": 8
+ },
+ "burg_inside_bavaria_austria": [
+  "Clm 18955"
+ ],
  "hidden_in_turn_km": {
-  "by_name_mean": 182,
-  "ignoring_name_mean": 210,
-  "by_name_median": 204,
-  "ignoring_name_median": 205,
-  "shuffles_as_good": 0.02425
+  "by_name_mean": 181,
+  "ignoring_name_mean": 227,
+  "by_name_median": 198,
+  "ignoring_name_median": 214,
+  "shuffles_as_good": 0.00395
  },
+ "results_after_first_version": [
+  {
+   "manuscript": "Frankfurt, Ms. Barth. 3",
+   "said": "north, so -burg",
+   "read": "Wirziburg",
+   "outcome": "held"
+  },
+  {
+   "manuscript": "Trier, HS 689/251",
+   "said": "north, so -burg",
+   "read": "…zeburg",
+   "outcome": "held"
+  },
+  {
+   "manuscript": "Karlsruhe, Aug. perg. 84 (Reichenau)",
+   "said": "-burc or -burch",
+   "read": "uuirziburg",
+   "outcome": "failed"
+  },
+  {
+   "manuscript": "Clm 18955 (Tegernsee), two more places",
+   "said": "-burc, as at p. 25",
+   "read": "-burg at p. 13, -burch at p. 14",
+   "outcome": "the manuscript writes all three"
+  }
+ ],
  "predictions": {
   "-burg": [
    "Trier, HS 1372/138 (St Martin, Trier)",
@@ -157,8 +363,7 @@
    "Brussels, Bollandistes 72 (Mönchengladbach)",
    "Wolfenbüttel, 475 Helmst. (Lamspringe)"
   ],
-  "-burc or -burch": [
-   "Karlsruhe, Aug. perg. 84 (Reichenau)",
+  "-burch or -burc": [
    "Vienna, Cod. 577 (Niederaltaich)"
   ],
   "-burch, so a Bavarian or Austrian home": [
