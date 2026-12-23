@@ -485,6 +485,8 @@ def check_site_data() -> None:
         "maior-closing.json",
         # Written by tools/latin_habits.py: counts from dated manuscripts.
         "latin-habits.json",
+        # Written by tools/consensus.py: the agreement operator and its certificate.
+        "consensus.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):

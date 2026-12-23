@@ -1815,3 +1815,11 @@ class = "tool"
 status = "Carries the counts, affinities, silences and spelling dates to the pages and map records that already hold their subject."
 hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-22"
+
+[[file]]
+path = "tools/consensus.py"
+section = "Tools"
+class = "tool"
+status = "Builds the agreement operator of the seven Passio minor witnesses, proves its consensus projector exactly in rational arithmetic, and gives every reading a depth; writes docs/data/consensus.json."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-22"
