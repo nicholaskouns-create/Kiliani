@@ -1823,3 +1823,11 @@ class = "tool"
 status = "Builds the agreement operator of the seven Passio minor witnesses, proves its consensus projector exactly in rational arithmetic, and gives every reading a depth; writes docs/data/consensus.json."
 hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-22"
+
+[[file]]
+path = "tools/consensus_stress.py"
+section = "Tools"
+class = "tool"
+status = "Resamples the places and simulates hidden differences to test the patterns found by tools/consensus.py."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-22"
