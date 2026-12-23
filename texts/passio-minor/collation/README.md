@@ -164,8 +164,7 @@ of the Emmerich transcription.
 Entries where Emmerich's own prose note is split by a semicolon, so the parser
 could not attribute a witness. Each is transcribed correctly; only the machine
 attribution is missing. They are listed with `parsed: false` in
-`data/variants.json`, at p. 4 n. 2; p. 5 n. 40; p. 6 nn. 28, 29; p. 7 n. 25;
-p. 8 n. 15; p. 9 n. 29.
+`data/variants.json`, at p. 4 n. 2; p. 5 n. 40; p. 6 n. 28; p. 6 n. 29; p. 7 n. 9; p. 7 n. 25; p. 8 n. 15.
 
 ## Still open
 
