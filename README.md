@@ -6,6 +6,8 @@
 > **Licence:** [All rights reserved](LICENSE) for owned original material. No new
 > reuse permission. Earlier licences and third-party/public-domain rights remain
 > unaffected.
+>
+> **Proof files are open:** the Lean and Coq proofs here are licensed under [Apache 2.0](LICENSE-PROOFS). Use them, share them and build on them.
 
 A critical dossier of the two medieval *Passiones* of St Kilian of Würzburg, the
 history of their transmission, and the Würzburg cult — with the Killion–Kouns
