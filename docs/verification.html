@@ -151,12 +151,13 @@ footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
     <p class="lbl">Verification record</p>
     <h1>Passio minor Kiliani — witness collation</h1>
     <p class="standfirst">Emmerich's apparatus criticus, transcribed from the plates
-      and parsed. 251 lemma entries, 361 readings, seven witnesses.</p>
+      and parsed. 247 notes, 361 readings, seven witnesses.</p>
     <div class="meta">
       <div><span class="lbl">Source</span><span>Franz Emmerich, <em>Der heilige Kilian,
         Regionarbischof und Martyrer</em> (Würzburg 1896), pp. 3–10</span></div>
       <div><span class="lbl">Work</span><span>Passio minor Kiliani, BHL 4660</span></div>
       <div><span class="lbl">Built</span><span class="num">2026-10-28</span></div>
+      <div><span class="lbl">Proofread</span><span class="num">2026-12-22</span></div>
     </div>
     <p>Closes the open item in <em>From Passio minor Kiliani to the Modern Archive</em>
       §2.1 — <em>“the conceptual stemma must be replaced by a witness-by-witness
@@ -178,6 +179,8 @@ footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
       checked against the plate without re-reading the whole apparatus. Everything else —
       the split into readings, witness attribution, and type — is <strong>derived</strong>
       from that string by <code>build_model.py</code> and can be regenerated.</p>
+    <p>On 22 December 2026 every note was read again against the enlarged page. The readings, sigla,
+      second-hand marks and, on p. 9, the note numbers were corrected in the data.</p>
     <div class="scroll">
       <table>
         <thead><tr><th>Layer</th><th>Provenance</th></tr></thead>
@@ -194,28 +197,33 @@ footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
 
   <section>
     <h2>Counts</h2>
+<!-- BEGIN counts (tools/build_exact.py) -->
     <div class="scroll">
       <table>
         <thead><tr><th>Measure</th><th>Value</th></tr></thead>
         <tbody>
-          <tr><td>Lemma entries, across 8 pages</td><td class="num">251</td></tr>
+          <tr><td>Notes, across 8 pages</td><td class="num">247</td></tr>
           <tr><td>Readings</td><td class="num">361</td></tr>
-          <tr><td>Carrying a parsed witness attribution</td><td class="num">354 &nbsp;(98%)</td></tr>
+          <tr><td>Carrying a witness</td><td class="num">354 &nbsp;(98%)</td></tr>
         </tbody>
       </table>
     </div>
-    <p><span class="lbl">Reading types</span></p>
+    <p>Each reading is measured against the text Emmerich prints, typed from the same pages:</p>
     <div class="scroll">
       <table>
-        <thead><tr><th>Type</th><th>n</th><th>Type</th><th>n</th></tr></thead>
+        <thead><tr><th>Kind</th><th>What it means</th><th>n</th></tr></thead>
         <tbody>
-          <tr><td><code>variant</code></td><td class="num">249</td><td><code>alternative_reading</code></td><td class="num">13</td></tr>
-          <tr><td><code>omission</code></td><td class="num">70</td><td><code>orthographic</code></td><td class="num">12</td></tr>
-          <tr><td><code>scribal_correction</code></td><td class="num">14</td><td><code>transposition_or_lacuna</code></td><td class="num">2</td></tr>
-          <tr><td><code>addition</code></td><td class="num">1</td><td></td><td></td></tr>
+          <tr><td>wording</td><td>another word or form</td><td class="num">178</td></tr>
+          <tr><td>omission</td><td>words left out</td><td class="num">73</td></tr>
+          <tr><td>spelling</td><td>the same word, spelled another way</td><td class="num">46</td></tr>
+          <tr><td>order</td><td>the same words, in another order</td><td class="num">32</td></tr>
+          <tr><td>second hand</td><td>a later correction is reported</td><td class="num">14</td></tr>
+          <tr><td>note</td><td>his remark on the page itself</td><td class="num">12</td></tr>
+          <tr><td>as printed</td><td>only confirms his text</td><td class="num">6</td></tr>
         </tbody>
       </table>
     </div>
+<!-- END counts -->
   </section>
 
   <section>
@@ -225,19 +233,19 @@ footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
         <thead><tr><th>Siglum</th><th>Shelfmark</th><th>Date</th><th>Locus</th><th>Cited</th></tr></thead>
         <tbody>
           <tr><td><span class="sg">Sg</span></td><td>Cod. Sang. 566</td><td class="num">s. IX</td><td class="num">pp. 212–219</td>
-              <td><span class="bar"><span class="num">24</span><i style="--w:.216"></i></span></td></tr>
+              <td><span class="bar"><span class="num">24</span><i style="--w:0.214"></i></span></td></tr>
           <tr><td><span class="sg">V</span></td><td>Cod. 552</td><td class="num">s. X in.</td><td class="num">f. 107v–112r</td>
-              <td><span class="bar"><span class="num">45</span><i style="--w:.405"></i></span></td></tr>
+              <td><span class="bar"><span class="num">47</span><i style="--w:0.420"></i></span></td></tr>
           <tr><td><span class="sg">M¹</span></td><td>Clm 4585</td><td class="num">s. IX–XI</td><td class="num">f. 115r–119v</td>
-              <td><span class="bar"><span class="num">41</span><i style="--w:.369"></i></span></td></tr>
+              <td><span class="bar"><span class="num">40</span><i style="--w:0.357"></i></span></td></tr>
           <tr><td><span class="sg">M²</span></td><td>Clm 4332</td><td class="num">s. XII</td><td class="num">f. 68r–70v</td>
-              <td><span class="bar"><span class="num">82</span><i style="--w:.739"></i></span></td></tr>
+              <td><span class="bar"><span class="num">81</span><i style="--w:0.723"></i></span></td></tr>
           <tr><td><span class="sg">Ad</span></td><td>Cod. 412</td><td class="num">s. XII</td><td class="num">f. 118r–120v</td>
-              <td><span class="bar"><span class="num">81</span><i style="--w:.730"></i></span></td></tr>
+              <td><span class="bar"><span class="num">81</span><i style="--w:0.723"></i></span></td></tr>
           <tr><td><span class="sg">W</span></td><td>M.p.th.f. 64</td><td class="num">s. XI</td><td class="num">f. 304r–307</td>
-              <td><span class="bar"><span class="num">111</span><i style="--w:1"></i></span></td></tr>
+              <td><span class="bar"><span class="num">112</span><i style="--w:1.000"></i></span></td></tr>
           <tr><td><span class="sg">P</span></td><td>Cod. 2896</td><td class="num">s. XIII–XIV</td><td class="num">f. 182v–183v</td>
-              <td><span class="bar"><span class="num">57</span><i style="--w:.514"></i></span></td></tr>
+              <td><span class="bar"><span class="num">58</span><i style="--w:0.518"></i></span></td></tr>
         </tbody>
       </table>
     </div>
@@ -249,7 +257,7 @@ footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
       <p><strong><span class="sg">Sg</span> is cited 24 times — the fewest of the seven,
         by a wide margin.</strong> Emmerich's base text is St Gallen 566, and the count
         says so without his having to.</p>
-      <p><strong><span class="sg">W</span> is cited 111 times — the most.</strong>
+      <p><strong><span class="sg">W</span> is cited 112 times — the most.</strong>
         Emmerich notes of that manuscript: <em>“Aliquibus locis omittuntur, quae pertinent
         ad ornatum orationis.”</em> The Würzburg copy abridges rhetorical ornament, and
         the apparatus registers every omission. The editor's prose note and the citation
@@ -260,39 +268,38 @@ footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
   <section>
     <h2>Affinity, and what it is not</h2>
     <p><code>agreement_matrix.csv</code> counts lemmas where two witnesses are cited
-      <strong>in the same reading</strong>; <code>opposition_matrix.csv</code> counts
+      <strong>with the same reading</strong>; <code>opposition_matrix.csv</code> counts
       lemmas where they are cited in <strong>different</strong> readings. Affinity is
       agreements ÷ (agreements + oppositions).</p>
+    <!-- BEGIN affinity (tools/build_exact.py) -->
     <div class="scroll">
       <table>
-        <thead><tr><th>Pair</th><th>Agree</th><th>Oppose</th><th>Affinity</th></tr></thead>
+        <thead><tr><th>Pair</th><th>Agree</th><th>Oppose</th><th>Affinity</th><th>95% range</th></tr></thead>
         <tbody>
-          <tr><td><span class="sg">Sg</span>–<span class="sg">M¹</span></td><td class="num">8</td><td class="num">3</td>
-              <td><span class="bar"><span class="num"><strong>0.727</strong></span><i style="--w:1"></i></span></td></tr>
-          <tr><td><span class="sg">V</span>–<span class="sg">M¹</span></td><td class="num">9</td><td class="num">6</td>
-              <td><span class="bar"><span class="num">0.600</span><i style="--w:.825"></i></span></td></tr>
-          <tr><td><span class="sg">V</span>–<span class="sg">M²</span></td><td class="num">9</td><td class="num">9</td>
-              <td><span class="bar"><span class="num">0.500</span><i style="--w:.688"></i></span></td></tr>
-          <tr><td><span class="sg">V</span>–<span class="sg">W</span></td><td class="num">9</td><td class="num">11</td>
-              <td><span class="bar"><span class="num">0.450</span><i style="--w:.619"></i></span></td></tr>
-          <tr><td><span class="sg">M²</span>–<span class="sg">W</span></td><td class="num">14</td><td class="num">18</td>
-              <td><span class="bar"><span class="num">0.438</span><i style="--w:.602"></i></span></td></tr>
+          <tr><td><span class="sg">Sg</span>–<span class="sg">M¹</span></td><td class="num">9</td><td class="num">3</td>
+              <td><span class="bar"><span class="num">0.750</span><i style="--w:1.000"></i></span></td><td class="num">0.47–0.91</td></tr>
+          <tr><td><span class="sg">V</span>–<span class="sg">M¹</span></td><td class="num">12</td><td class="num">7</td>
+              <td><span class="bar"><span class="num">0.632</span><i style="--w:0.843"></i></span></td><td class="num">0.41–0.81</td></tr>
+          <tr><td><span class="sg">V</span>–<span class="sg">W</span></td><td class="num">9</td><td class="num">10</td>
+              <td><span class="bar"><span class="num">0.474</span><i style="--w:0.632"></i></span></td><td class="num">0.27–0.68</td></tr>
+          <tr><td><span class="sg">M²</span>–<span class="sg">W</span></td><td class="num">15</td><td class="num">18</td>
+              <td><span class="bar"><span class="num">0.455</span><i style="--w:0.607"></i></span></td><td class="num">0.30–0.62</td></tr>
+          <tr><td><span class="sg">V</span>–<span class="sg">M²</span></td><td class="num">8</td><td class="num">10</td>
+              <td><span class="bar"><span class="num">0.444</span><i style="--w:0.592"></i></span></td><td class="num">0.25–0.66</td></tr>
           <tr><td><span class="sg">Ad</span>–<span class="sg">P</span></td><td class="num">7</td><td class="num">9</td>
-              <td><span class="bar"><span class="num">0.438</span><i style="--w:.602"></i></span></td></tr>
-          <tr><td><span class="sg">M¹</span>–<span class="sg">W</span></td><td class="num">6</td><td class="num">10</td>
-              <td><span class="bar"><span class="num">0.375</span><i style="--w:.516"></i></span></td></tr>
-          <tr><td><span class="sg">Ad</span>–<span class="sg">W</span></td><td class="num">10</td><td class="num">18</td>
-              <td><span class="bar"><span class="num">0.357</span><i style="--w:.491"></i></span></td></tr>
-          <tr><td><span class="sg">M²</span>–<span class="sg">Ad</span></td><td class="num">8</td><td class="num">15</td>
-              <td><span class="bar"><span class="num">0.348</span><i style="--w:.479"></i></span></td></tr>
+              <td><span class="bar"><span class="num">0.438</span><i style="--w:0.584"></i></span></td><td class="num">0.23–0.67</td></tr>
+          <tr><td><span class="sg">Sg</span>–<span class="sg">M²</span></td><td class="num">5</td><td class="num">8</td>
+              <td><span class="bar"><span class="num">0.385</span><i style="--w:0.513"></i></span></td><td class="num">0.18–0.64</td></tr>
+          <tr><td><span class="sg">Ad</span>–<span class="sg">W</span></td><td class="num">10</td><td class="num">20</td>
+              <td><span class="bar"><span class="num">0.333</span><i style="--w:0.444"></i></span></td><td class="num">0.19–0.51</td></tr>
+          <tr><td><span class="sg">M²</span>–<span class="sg">Ad</span></td><td class="num">8</td><td class="num">17</td>
+              <td><span class="bar"><span class="num">0.320</span><i style="--w:0.427"></i></span></td><td class="num">0.17–0.52</td></tr>
         </tbody>
       </table>
     </div>
-    <p><strong><span class="sg">Sg</span>–<span class="sg">M¹</span> = 0.727</strong>
-      stands clear of everything else, and <span class="sg">V</span>–<span class="sg">M¹</span>
-      = 0.600 behind it. The two ninth-century witnesses pair, with the Vienna copy near
-      them. <span class="sg">Ad</span>–<span class="sg">P</span> = 0.438 pairs the two
-      latest.</p>
+    <p><span class="sg">Sg</span>–<span class="sg">M¹</span> = 0.75 stands first, and <span class="sg">V</span>–<span class="sg">M¹</span> = 0.63 behind it: the three oldest copies group through
+      Clm 4585. Two of the three places where <span class="sg">Sg</span> and <span class="sg">M¹</span> part are only <em>Ch-</em> or <em>K-</em> in Kilian's name. The ranges are wide because the pairs meet in few notes.</p>
+<!-- END affinity -->
 
     <div class="caution">
       <p class="lbl">Limit</p>
@@ -315,6 +322,30 @@ footer{border-top:1px solid var(--rule);padding-top:1.3rem;font-size:.86rem;
         a substitute for it.</p>
     </div>
   </section>
+
+<!-- BEGIN silences (tools/build_exact.py) -->
+  <section id="silences">
+    <h2>When Emmerich is silent</h2>
+    <p>Emmerich names a manuscript only where it departs from his text. Does his silence mean that it agrees?
+      For Vienna, Cod. 552 the parchment can answer, because it has been <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/texts/passio-minor/collation/vienna-552-transcription.md">read line by line</a>.</p>
+    <p><strong>Vienna differs from his text in 48 places that are more than spelling. His notes report 29 of them.</strong>
+      In 14 his note names other manuscripts and not <span class="sg">V</span>; in 5 there is no note at all. So his silence about a manuscript is not evidence that it agrees with him,
+      and the affinities above, which count only what he names, are drawn from part of the record.</p>
+    <details><summary>The 19 places he does not report</summary>
+      <div class="scroll"><table>
+        <thead><tr><th>Emmerich</th><th>He prints</th><th>Vienna has</th><th>Leaf</th></tr></thead>
+        <tbody><tr><td class="num">p. 3 n. 1</td><td lang="la">Killena nomine</td><td lang="la">nomine killena</td><td class="num">f. 107v, l. 3</td></tr><tr><td class="num">p. 3</td><td lang="la">et</td><td lang="la">—</td><td class="num">f. 107v, l. 6</td></tr><tr><td class="num">p. 3</td><td lang="la">ad</td><td lang="la">—</td><td class="num">f. 107v, l. 11</td></tr><tr><td class="num">p. 4 n. 12</td><td lang="la">ammonitioni</td><td lang="la">ammonitione</td><td class="num">f. 108r, l. 6</td></tr><tr><td class="num">p. 5</td><td lang="la">praedicemus</td><td lang="la">praedicamus</td><td class="num">f. 108v, l. 9</td></tr><tr><td class="num">p. 5 n. 21</td><td lang="la">a</td><td lang="la">—</td><td class="num">f. 108v, l. 18</td></tr><tr><td class="num">p. 5 n. 36, 37</td><td lang="la">in primitus</td><td lang="la">inprimitis</td><td class="num">f. 109r, l. 7</td></tr><tr><td class="num">p. 6 n. 6</td><td lang="la">Domini</td><td lang="la">dei</td><td class="num">f. 109r, l. 11</td></tr><tr><td class="num">p. 6 n. 22</td><td lang="la">te non oportet</td><td lang="la">non oportet te</td><td class="num">f. 109v, l. 5</td></tr><tr><td class="num">p. 6 n. 31</td><td lang="la">—</td><td lang="la">praedicasti et</td><td class="num">f. 109v, l. 8</td></tr><tr><td class="num">p. 6 n. 32</td><td lang="la">mihi fuerant</td><td lang="la">fuerunt</td><td class="num">f. 109v, l. 9</td></tr><tr><td class="num">p. 7</td><td lang="la">Dominus</td><td lang="la">deus</td><td class="num">f. 110r, l. 2</td></tr><tr><td class="num">p. 7 n. 24</td><td lang="la">corpus occidunt</td><td lang="la">occidunt corpus</td><td class="num">f. 110r, l. 10</td></tr><tr><td class="num">p. 8 n. 7</td><td lang="la">ipsorum</td><td lang="la">eorum</td><td class="num">f. 110v, l. 7</td></tr><tr><td class="num">p. 8 n. 33</td><td lang="la">bonis bona</td><td lang="la">bona bonis</td><td class="num">f. 111r, l. 9</td></tr><tr><td class="num">p. 9 n. 9</td><td lang="la">Factum est quoque</td><td lang="la">factumque est</td><td class="num">f. 111v, l. 1</td></tr><tr><td class="num">p. 9 n. 11</td><td lang="la">miser ille</td><td lang="la">ille miser</td><td class="num">f. 111v, l. 2</td></tr><tr><td class="num">p. 9 n. 24</td><td lang="la">eam</td><td lang="la">illam</td><td class="num">f. 111v, l. 12</td></tr><tr><td class="num">p. 10</td><td lang="la">sublati</td><td lang="la">subleuati</td><td class="num">f. 112r, l. 8</td></tr></tbody>
+      </table></div>
+    </details>
+    <details><summary>6 readings he gives for Vienna that the parchment does not show</summary>
+      <div class="scroll"><table>
+        <thead><tr><th>Note</th><th>He reports</th><th>The codex has</th><th>Leaf</th></tr></thead>
+        <tbody><tr><td class="num">p. 3 n. 2</td><td lang="la">scottorum</td><td lang="la">scottica</td><td class="num">f. 107v, l. 4</td></tr><tr><td class="num">p. 4 n. 3</td><td lang="la">atque arnuuale</td><td lang="la">&amp; arnuuuale</td><td class="num">f. 108r, l. 2</td></tr><tr><td class="num">p. 4 n. 27</td><td lang="la">adque (terrae)</td><td lang="la">et terrae</td><td class="num">f. 108r, l. 15</td></tr><tr><td class="num">p. 7 n. 5</td><td lang="la">ieiuniis et orationibus unanimiter</td><td lang="la">ieiuniis et orationib(us) leti</td><td class="num">f. 109v, l. 17</td></tr><tr><td class="num">p. 9 n. 18</td><td lang="la">ergo viderant, without cum</td><td lang="la">ergo cum uiderant</td><td class="num">f. 111v, l. 5</td></tr><tr><td class="num">p. 9 n. 25</td><td lang="la">finiret</td><td lang="la">finiebat</td><td class="num">f. 111v, l. 13</td></tr></tbody>
+      </table></div>
+    </details>
+    <p><a href="data/vienna-silences.json">All the places, as data</a></p>
+  </section>
+<!-- END silences -->
 
   <section>
     <h2>Residue — 7 readings that need autopsy</h2>

@@ -18,12 +18,13 @@ against its reading), facsimile.xml (the TEI <facsimile> surfaces and zones) and
 back.xml (the TEI <back> supplement of expansions and readings).
 """
 from __future__ import annotations
-import csv, json, re, sys, itertools
+import csv, json, math, re, sys, itertools
 from collections import defaultdict
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from apparatus_verbatim import PAGES
 from witnesses_data import WITNESSES
+from emmerich_text import TEXT
 
 SIGLA = ["Sg", "Ad", "M¹", "M²", "W", "P", "V"]       # longest-first for greedy match
 ID = {"Sg":"Sg","Ad":"Ad","M¹":"M1","M²":"M2","W":"W","P":"P","V":"V"}
@@ -63,7 +64,7 @@ def split_sigla(run: str):
 
 def classify(text: str) -> str:
     t = text.lower()
-    if "deest" in t or "sine " in t:                     return "omission"
+    if "deest" in t or "sine „" in t or "(sine" in t:                     return "omission"
     if "addit" in t:                                     return "addition"
     if "rasura" in t or "ii. m." in t or "ii m." in t \
        or "manus" in t or "mauus" in t or "m. aeq" in t \
@@ -81,6 +82,77 @@ def skeleton(w: str) -> str:
     s = w.lower()
     for a,b in ORTHO: s = s.replace(a,b)
     return s
+
+def spelled(w: str) -> str:
+    """One word with its spelling habits set aside, so that praedicans = predicans,
+    Kyliano = Chiliano, uuirziburch = Wirziburg."""
+    w = re.sub(r"[^a-z]", "", w.lower().replace("æ", "ae"))
+    for a, b in (("uu", "w"), ("v", "u"), ("j", "i"), ("y", "i"), ("ae", "e"), ("oe", "e"),
+                 ("ph", "f"), ("ch", "c"), ("k", "c"), ("h", ""), ("mpn", "mn"), ("mpt", "mt"), ("mb", "nb")):
+        w = w.replace(a, b)
+    w = re.sub(r"n(?=[pm])", "m", w)
+    w = re.sub(r"^w(?=u)|(?<=.)w", "u", w)
+    w = re.sub(r"^(ad|ob|con)(?=[cpqt])", lambda m: m[1][0] + {"ad": "", "ob": "p", "con": "m"}[m[1]], w)
+    w = re.sub(r"ti(?=[aeou])", "ci", w)
+    w = re.sub(r"([^i])\1+", r"\1", w)
+    w = re.sub(r"(bur)[cgp]*$", r"\1", re.sub(r"^wirz[ei]?[bp]ur", "wirzibur", w))
+    return re.sub(r"d$", "t", w)
+
+def printed():
+    """Emmerich's text page by page: its words, and where each note stands."""
+    pages, notes, pg = {}, {}, 0
+    for tok in TEXT.split():
+        if tok[0] == "@":
+            pg = int(tok[1:]); pages[pg] = []; continue
+        pages[pg].append(re.sub(r"\{\d+\}", "", tok))
+        for n in re.findall(r"\{(\d+)\}", tok):
+            notes[(pg, n)] = len(pages[pg])          # words up to and including the noted one
+    return pages, notes
+
+NOTE_WORDS = re.compile(r"[„\"“]|\bl\.|rasura|reliqui|omnes|omnibus|marg|\bcf\.|syllaba|sine „|\(sine|addit")
+# Read one by one where the rule below cannot see what the note means.
+BY_EYE = {
+    (3, "3", "didicit"): "as printed", (7, "9", "die"): "as printed", (9, "1", "sicut et"): "as printed",
+    (4, "19", "Gozperto"): "spelling", (4, "20", "baethenis"): "spelling", (4, "36", "eligantem"): "spelling",
+    (4, "3", "aruuale"): "spelling", (4, "4", "thotmanno"): "spelling",
+    (5, "25", "adque"): "spelling", (5, "37", "imprimitus"): "spelling", (6, "8", "acquiescens"): "spelling",
+    (6, "13", "maherimonia"): "spelling", (7, "11", "unianimiter"): "spelling", (7, "16", "Gelanae"): "spelling",
+    (8, "8", "putridine"): "spelling", (8, "15", "infreniticus"): "spelling", (9, "28", "Hetanium"): "spelling",
+    (9, "37", "quodquod autem"): "spelling",
+    (10, "3", "uuirziburgensium"): "spelling", (10, "3", "Wirciburchgensium"): "spelling",
+    (4, "40", "principis"): "omission", (5, "37", "primitus"): "omission",
+    (4, "42", "iohannis"): "wording", (7, "28", "et crux"): "wording", (5, "40", "„essent\""): "wording",
+    (7, "25", "legitur „decollati sunt\""): "wording",
+}
+
+def kind_of(v, pages, notes) -> str:
+    """What sort of difference a reading is, measured against the text he prints:
+    spelling, order, omission or wording; 'second hand' where the note reports a
+    correction; 'as printed' where it only confirms his text."""
+    r = v["reading"]
+    seen = BY_EYE.get((v["page_printed"], v["lemma_no"], r))
+    if v["marginal_note"]: return "second hand"
+    if seen: return seen
+    if v["type"] == "omission" or re.search(r"\bdeest\b", v["verbatim"]) and re.match(r"^[„\"]", r) and not v["parsed"]:
+        return "omission"
+    if re.fullmatch(r"ita:?", r):
+        return "as printed"
+    if NOTE_WORDS.search(r):
+        return "wording" if re.search(r"\bl\.|loco|addit", r) else "note"
+    at = notes[(v["page_printed"], v["lemma_no"])]
+    here = [spelled(w) for w in pages[v["page_printed"]][max(0, at - 9):at + 6]]
+    r = [spelled(w) for w in r.replace(",", " ").split()]
+    n = len(r)
+    runs = [here[i:i + n] for i in range(len(here) - n + 1)]
+    if r in runs: return "spelling"
+    if any(sorted(r) == sorted(x) for x in runs): return "order"
+    return "wording"
+
+def interval(k: int, n: int, z: float = 1.96) -> list:
+    """Wilson's 95% range for k out of n."""
+    p, d = k / n, 1 + z * z / n
+    c, h = p + z * z / (2 * n), z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
+    return [round((c - h) / d, 2), round((c + h) / d, 2)]
 
 def main():
     out = Path("data")
@@ -102,6 +174,9 @@ def main():
                     cand = split_sigla(sm.group(1))
                     if cand:
                         wits, reading, ok = cand, chunk[:sm.start()].strip(), True
+                if ok and not reading and variants and variants[-1]["verbatim"] == raw and not variants[-1]["parsed"]:
+                    variants[-1].update(witnesses=wits, parsed=True)      # "finivit; P": one reading, a stray semicolon
+                    continue
                 variants.append(dict(
                     variant_id=f"PMK-{page}-{lemma_no}-{len(variants)}",
                     work="Passio minor Kiliani (BHL 4660)",
@@ -124,6 +199,8 @@ def main():
         for v, s in zip(group, skels):
             if v["type"] == "variant" and sum(1 for t in skels if t == s) > 1:
                 v["type"] = "orthographic"
+    pages, notes = printed()
+    for v in variants: v["kind"] = kind_of(v, pages, notes)
     apply_concordance(variants)
 
     # ---- witness citation counts
@@ -131,16 +208,18 @@ def main():
     for v in variants:
         for w in v["witnesses"]: cites[w] += 1
 
-    # ---- agreement (cited in the SAME reading) and opposition (different readings, same lemma)
+    # ---- agreement (the SAME reading at a lemma) and opposition (different readings)
+    # Emmerich sometimes gives one reading twice at a note, once for each manuscript,
+    # because a later hand has touched one of them (p. 3 n. 3, "didicit Sg; didicit M1").
+    # Those are one reading: witnesses are pooled by the words before they are counted.
     agree = defaultdict(int); oppose = defaultdict(int)
-    for v in variants:
-        for a, b in itertools.combinations(sorted(set(v["witnesses"])), 2):
-            agree[(a,b)] += 1
     for group in bylem.values():
-        for v1, v2 in itertools.combinations(group, 2):
-            for a in set(v1["witnesses"]):
-                for b in set(v2["witnesses"]):
-                    if a != b: oppose[tuple(sorted((a,b)))] += 1
+        same = defaultdict(set)
+        for v in group: same[v["reading"].casefold()] |= set(v["witnesses"])
+        for wits in same.values():
+            for a, b in itertools.combinations(sorted(wits), 2): agree[(a, b)] += 1
+        for x, y in itertools.combinations(same.values(), 2):
+            for pair in {tuple(sorted((a, b))) for a in x for b in y if a != b}: oppose[pair] += 1
 
     # ---- write
     json.dump(WITNESSES, open(out/"witnesses.json","w"), indent=2, ensure_ascii=False)
@@ -151,9 +230,9 @@ def main():
                                      encoding="utf-8")
     with open(out/"variants.csv","w",newline="") as f:
         wr = csv.writer(f)
-        wr.writerow(["variant_id","page_printed","lemma_no","type","reading","witnesses","marginal_note","verbatim"])
+        wr.writerow(["variant_id","page_printed","lemma_no","type","kind","reading","witnesses","marginal_note","verbatim"])
         for v in variants:
-            wr.writerow([v["variant_id"],v["page_printed"],v["lemma_no"],v["type"],
+            wr.writerow([v["variant_id"],v["page_printed"],v["lemma_no"],v["type"],v["kind"],
                          v["reading"],"|".join(v["witnesses"]),v["marginal_note"] or "",v["verbatim"]])
     def matrix(d, path):
         with open(out/path,"w",newline="") as f:
@@ -166,7 +245,7 @@ def main():
     for a,b in itertools.combinations(ORDER,2):
         k=(min(a,b),max(a,b)); ag=agree.get(k,0); op=oppose.get(k,0)
         if ag+op: ranked.append(dict(pair=f"{a}-{b}", agreements=ag, oppositions=op,
-                                     affinity=round(ag/(ag+op),3)))
+                                     affinity=round(ag/(ag+op),3), range_95=interval(ag, ag+op)))
     ranked.sort(key=lambda r:-r["affinity"])
     json.dump(dict(citations=dict(sorted(cites.items(), key=lambda kv:-kv[1])),
                    pairs=ranked), open(out/"stemma_signal.json","w"), indent=2)
@@ -205,6 +284,9 @@ def main():
     print(f"lemma entries (from plate) : {sum(len(v) for v in PAGES.values())}")
     print(f"readings parsed            : {len(variants)}  witness-attributed: {n_ok} ({100*n_ok/len(variants):.0f}%)")
     print("types                      : " + ", ".join(f"{k}={v}" for k,v in sorted(types.items(), key=lambda kv:-kv[1])))
+    kinds = defaultdict(int)
+    for v in variants: kinds[v["kind"]] += 1
+    print("kinds                      : " + ", ".join(f"{k}={v}" for k,v in sorted(kinds.items(), key=lambda kv:-kv[1])))
     print("citations per witness      : " + ", ".join(f"{w}={cites.get(w,0)}" for w in ORDER))
     print("\ntop witness affinities (shared readings / all co-occurrences):")
     for r in ranked[:8]:

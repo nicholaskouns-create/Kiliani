@@ -120,7 +120,7 @@
     </app>
     <app n="3.9">
       <rdg wit="#M1" type="scribal_correction">„cessa" in rasura „ret" II m.</rdg>
-      <rdg wit="#W" type="variant">cessabat</rdg>
+      <rdg wit="#W" type="scribal_correction">cessabat</rdg>
       <rdg wit="#P" type="variant">cessaret</rdg>
     </app>
     <app n="3.10">
@@ -179,7 +179,7 @@
       <rdg wit="#P" type="variant">eis</rdg>
     </app>
     <app n="4.8">
-      <rdg wit="#Sg" type="variant">contempni</rdg>
+      <rdg wit="#Sg" type="scribal_correction">contempni</rdg>
       <rdg wit="#W" type="orthographic">contempnere</rdg>
       <rdg wit="#P" type="variant">propriam contempnere</rdg>
       <rdg wit="#M2" type="orthographic">contemnere</rdg>
@@ -194,7 +194,7 @@
       <rdg wit="#V #P" type="variant">namque sacrae statim</rdg>
     </app>
     <app n="4.12">
-      <rdg wit="#Sg" type="variant">ammonitioni</rdg>
+      <rdg wit="#Sg" type="scribal_correction">ammonitioni</rdg>
     </app>
     <app n="4.13">
       <rdg wit="#M1" type="variant">obtemperantes beati viri</rdg>
@@ -265,14 +265,14 @@
       <rdg wit="#W #P" type="transposition_or_lacuna">pulcherrimum populum ... obsessum</rdg>
     </app>
     <app n="4.33">
-      <rdg wit="#V #M2" type="variant">ultra quod</rdg>
+      <rdg wit="#V #M1" type="variant">ultra quod</rdg>
     </app>
     <app n="4.34">
       <rdg wit="#Ad" type="variant">illorum dolebat</rdg>
     </app>
     <app n="4.35">
       <rdg wit="#V" type="variant">initque consilium</rdg>
-      <rdg wit="#P" type="variant">et inlit</rdg>
+      <rdg wit="#P" type="variant">et iniit</rdg>
     </app>
     <app n="4.36">
       <rdg wit="#M1" type="variant">elegantem</rdg>
@@ -292,7 +292,7 @@
       <rdg wit="#M2" type="variant">principum apostolorum</rdg>
     </app>
     <app n="4.41">
-      <rdg wit="#Sg #M1" type="variant">ita</rdg>
+      <rdg wit="#Sg #V #M1" type="variant">ita</rdg>
     </app>
     <app n="4.42">
       <rdg wit="#V" type="omission">„papae" deest</rdg>
@@ -308,7 +308,7 @@
       <rdg wit="#W" type="variant">nec</rdg>
     </app>
     <app n="5.4">
-      <rdg wit="#M1" type="variant">compleverunt</rdg>
+      <rdg wit="#M1" type="variant">conpleverunt</rdg>
       <rdg wit="#Ad" type="variant">dicta compleverunt</rdg>
     </app>
     <app n="5.5">
@@ -342,7 +342,7 @@
       <rdg wit="#Sg" type="scribal_correction">in margine: temporibus iustiniani imperatoris primi</rdg>
     </app>
     <app n="5.13">
-      <rdg wit="#Sg" type="variant">canon</rdg>
+      <rdg wit="#Sg" type="scribal_correction">canon</rdg>
     </app>
     <app n="5.14">
       <rdg wit="#W" type="variant">audiret</rdg>
@@ -373,7 +373,7 @@
       <rdg wit="#W #M2" type="omission">„principe apostolorum" deest</rdg>
     </app>
     <app n="5.23">
-      <rdg wit="#W" type="omission">„et quoscunque faceret" deest</rdg>
+      <rdg wit="#W" type="omission">„et quoscunque - faceret" deest</rdg>
     </app>
     <app n="5.24">
       <rdg wit="#Ad" type="variant">posset</rdg>
@@ -396,11 +396,11 @@
       <rdg wit="#Ad" type="variant">corporaliter non tamen</rdg>
     </app>
     <app n="5.30">
-      <rdg wit="#Ad" type="variant">adhaerebant autem</rdg>
+      <rdg wit="#Ad" type="variant">adherebant autem</rdg>
     </app>
     <app n="5.31">
-      <rdg wit="#Sg #M1" type="orthographic">Chiliano</rdg>
-      <rdg wit="#M2" type="orthographic">Kiliano</rdg>
+      <rdg wit="#Sg #M2" type="orthographic">Chiliano</rdg>
+      <rdg wit="#V #M1" type="orthographic">Kiliano</rdg>
       <rdg wit="#P" type="orthographic">Kyliano</rdg>
     </app>
     <app n="5.32">
@@ -419,14 +419,14 @@
       <rdg wit="#Ad" type="variant">praedicabant</rdg>
     </app>
     <app n="5.37">
-      <rdg wit="#Sg" type="variant">imprimitis</rdg>
+      <rdg wit="#Sg" type="variant">imprimitus</rdg>
       <rdg wit="#W #P" type="variant">primitus</rdg>
     </app>
     <app n="5.38">
       <rdg wit="#W #Ad" type="variant">Dei</rdg>
     </app>
     <app n="5.39">
-      <rdg wit="#M2" type="alternative_reading">cum que l. cum autem</rdg>
+      <rdg wit="#M2" type="alternative_reading">cumque l. cum autem</rdg>
     </app>
     <app n="5.40">
       <rdg wit="#V #W" type="variant">„essent"</rdg>
@@ -455,7 +455,7 @@
       <rdg wit="#Ad" type="variant">prefatus episcopus</rdg>
     </app>
     <app n="6.7">
-      <rdg wit="#P" type="variant">fieri Christianus</rdg>
+      <rdg wit="#P" type="variant">fieri Christianum</rdg>
     </app>
     <app n="6.8">
       <rdg wit="#M2 #Ad" type="variant">acquiescens</rdg>
@@ -474,7 +474,7 @@
     </app>
     <app n="6.13">
       <rdg wit="#M2" type="variant">maherimonia</rdg>
-      <rdg wit="#M2" type="variant">cf. Bull. II. Jul. f. 614. ann. h.</rdg>
+      <rdg wit="#M2" type="variant">cf. Boll. II. Jul. f. 614. ann. h.</rdg>
     </app>
     <app n="6.14">
       <rdg wit="#W #Ad" type="variant">consuetudo erat</rdg>
@@ -495,7 +495,7 @@
     <app n="6.18">
       <rdg wit="#W" type="variant">eum alloquitur sermonibus</rdg>
       <rdg wit="#M2" type="variant">sermonibus locutus est</rdg>
-      <rdg wit="#Ad" type="variant">eum sermonibus alloquitur locutus est</rdg>
+      <rdg wit="#Ad" type="variant">eum sermonibus allocutus est</rdg>
     </app>
     <app n="6.19">
       <rdg wit="#P" type="omission">„christianus - factus es" deest</rdg>
@@ -515,13 +515,15 @@
     </app>
     <app n="6.24">
       <rdg wit="#Ad" type="omission">„Gozbertus" deest</rdg>
-      <rdg wit="#M1" type="variant">„dux gozberti"</rdg>
-      <rdg wit="#M1" type="variant">„respondit et dixit"</rdg>
+    </app>
+    <app n="6.25">
+      <rdg wit="#M1" type="omission">„de" deest</rdg>
       <rdg wit="#M2" type="omission">„quasi" deest</rdg>
     </app>
     <app n="6.26">
       <rdg wit="#M2" type="omission">„quasi de - dixit" deest</rdg>
       <rdg wit="#W" type="alternative_reading">„ait" l. respondit et dixit</rdg>
+      <rdg wit="#P" type="omission">„respondit et dixit" deest</rdg>
     </app>
     <app n="6.27">
       <rdg wit="#M2" type="variant">gozbertus: modo graviora</rdg>
@@ -542,14 +544,14 @@
     </app>
     <app n="6.32">
       <rdg wit="#W" type="variant">et habenda</rdg>
-      <rdg wit="#M2" type="variant">fuerunt ad habenda</rdg>
+      <rdg wit="#M1" type="variant">fuerunt ad habenda</rdg>
     </app>
     <app n="6.33">
       <rdg wit="#Ad" type="omission">deest „et"</rdg>
     </app>
     <app n="6.34">
       <rdg wit="#W" type="variant">licet</rdg>
-      <rdg wit="#Ad" type="variant">habere licitum est</rdg>
+      <rdg wit="#Ad" type="variant">habere licitum non est</rdg>
     </app>
     <app n="6.35">
       <rdg wit="#V" type="omission">„mihi" deest</rdg>
@@ -585,8 +587,11 @@
     </app>
     <app n="7.9">
       <rdg wit="#V #W" type="variant">die</rdg>
-      <rdg wit="#P" type="transposition_or_lacuna">reliqui „nocte" - 10 voluit</rdg>
-      <rdg wit="#W" type="variant">velut</rdg>
+      <rdg wit="" type="variant">reliqui „nocte"</rdg>
+    </app>
+    <app n="7.10">
+      <rdg wit="#P" type="variant">voluit</rdg>
+      <rdg wit="#W" type="variant">vellet</rdg>
     </app>
     <app n="7.11">
       <rdg wit="#V #M1" type="variant">unianimiter</rdg>
@@ -625,7 +630,7 @@
       <rdg wit="#M2" type="variant">inite mecum</rdg>
     </app>
     <app n="7.21">
-      <rdg wit="#W" type="omission">et sine</rdg>
+      <rdg wit="#W" type="variant">et sine</rdg>
     </app>
     <app n="7.22">
       <rdg wit="#M2" type="omission">deest: „sine trepidatione"</rdg>
@@ -713,31 +718,31 @@
     </app>
     <app n="8.13">
       <rdg wit="#M2" type="alternative_reading">„erat" l. tenebatur</rdg>
-      <rdg wit="#M1" type="variant">„eos necaverat"</rdg>
+      <rdg wit="#W" type="alternative_reading">„eos necaverat" l. „necis - tenebatur"</rdg>
     </app>
     <app n="8.14">
-      <rdg wit="#M1 #W" type="variant">hic et illic</rdg>
+      <rdg wit="#M1 #W" type="scribal_correction">hic et illic</rdg>
       <rdg wit="#M2" type="variant">et illuc</rdg>
     </app>
     <app n="8.15">
-      <rdg wit="#V #M1" type="variant">infronitious</rdg>
+      <rdg wit="#V #M1" type="variant">infreniticus</rdg>
       <rdg wit="" type="scribal_correction">Sg. l. „in" rasura</rdg>
       <rdg wit="#W #M2 #Ad" type="variant">freneticus</rdg>
     </app>
     <app n="8.16">
-      <rdg wit="#V #M2" type="variant">agebat</rdg>
+      <rdg wit="#V #M1" type="variant">agebat</rdg>
     </app>
     <app n="8.17">
       <rdg wit="#Ad" type="variant">Kyllena</rdg>
     </app>
     <app n="8.18">
-      <rdg wit="#Sg" type="orthographic">exurat</rdg>
+      <rdg wit="#Sg" type="scribal_correction">exurat</rdg>
       <rdg wit="#V" type="variant">ferocissima exurat</rdg>
       <rdg wit="#M1" type="orthographic">exurat</rdg>
       <rdg wit="#W" type="variant">incendis me</rdg>
     </app>
     <app n="8.19">
-      <rdg wit="#V #W #M1" type="variant">simul cum illo</rdg>
+      <rdg wit="#V #W #M2" type="variant">simul cum illo</rdg>
     </app>
     <app n="8.20">
       <rdg wit="#M2" type="omission">„erat" deest</rdg>
@@ -762,14 +767,12 @@
     </app>
     <app n="8.27">
       <rdg wit="#V #M1 #M2" type="variant">inquid</rdg>
-    </app>
-    <app n="8.28">
       <rdg wit="#Ad" type="variant">dixit</rdg>
     </app>
-    <app n="8.29">
+    <app n="8.28">
       <rdg wit="#V #M2 #W" type="variant">et de</rdg>
     </app>
-    <app n="8.29b">
+    <app n="8.29">
       <rdg wit="#M2" type="omission">„qui simul" deest</rdg>
     </app>
     <app n="8.30">
@@ -794,140 +797,129 @@
     <app n="9.1">
       <rdg wit="#Sg" type="variant">sicut et</rdg>
       <rdg wit="#V #W #M2" type="omission">sine „et"</rdg>
-    </app>
-    <app n="9.2">
       <rdg wit="#M1 #Ad" type="variant">dixerunt et illi</rdg>
     </app>
-    <app n="9.3">
+    <app n="9.2">
       <rdg wit="#W" type="variant">descendit</rdg>
     </app>
-    <app n="9.4">
-      <rdg wit="#M2" type="scribal_correction">vindicat</rdg>
+    <app n="9.3">
+      <rdg wit="#M2" type="variant">vindicet</rdg>
     </app>
-    <app n="9.5">
+    <app n="9.4">
       <rdg wit="#W" type="omission">„alias" deest</rdg>
     </app>
-    <app n="9.6">
+    <app n="9.5">
       <rdg wit="#Sg" type="variant">omnes praeter</rdg>
     </app>
-    <app n="9.7">
+    <app n="9.6">
       <rdg wit="#M2" type="variant">patres fecerunt</rdg>
     </app>
-    <app n="9.8">
+    <app n="9.7">
       <rdg wit="#M1" type="variant">in ea</rdg>
-    </app>
-    <app n="9.9">
       <rdg wit="#W" type="omission">„in eo" deest</rdg>
     </app>
-    <app n="9.10">
+    <app n="9.8">
       <rdg wit="#M2" type="variant">usque nunc</rdg>
     </app>
-    <app n="9.11">
+    <app n="9.9">
       <rdg wit="#W" type="alternative_reading">„autem" l. quoque</rdg>
     </app>
-    <app n="9.12">
+    <app n="9.10">
       <rdg wit="#V" type="variant">hominis dictum</rdg>
     </app>
-    <app n="9.13">
-      <rdg wit="#W #M2" type="variant">ille, miser</rdg>
+    <app n="9.11">
+      <rdg wit="#W #M2" type="variant">ille miser</rdg>
     </app>
-    <app n="9.14">
+    <app n="9.12">
       <rdg wit="#Ad" type="variant">de medio</rdg>
     </app>
-    <app n="9.15">
+    <app n="9.13">
       <rdg wit="#M1" type="omission">„vero" deest</rdg>
     </app>
-    <app n="9.16">
+    <app n="9.14">
       <rdg wit="#W" type="variant">fuisset</rdg>
     </app>
-    <app n="9.17">
+    <app n="9.15">
       <rdg wit="#W" type="variant">dentibus laniare</rdg>
     </app>
-    <app n="9.18">
+    <app n="9.16">
       <rdg wit="#W" type="variant">quoadusque</rdg>
     </app>
-    <app n="9.19">
+    <app n="9.17">
       <rdg wit="#W #Ad" type="variant">finiret</rdg>
-    </app>
-    <app n="9.20">
       <rdg wit="#Ad" type="omission">„praesentem" deest</rdg>
     </app>
-    <app n="9.21">
-      <rdg wit="#M1" type="variant">viderant</rdg>
+    <app n="9.18">
+      <rdg wit="#M1" type="scribal_correction">viderant</rdg>
       <rdg wit="#V" type="omission">ergo viderant, sine „cum"</rdg>
       <rdg wit="#W" type="alternative_reading">audirent l. viderent</rdg>
     </app>
-    <app n="9.22">
+    <app n="9.19">
       <rdg wit="#Ad" type="variant">sacro baptismate</rdg>
     </app>
-    <app n="9.23">
+    <app n="9.20">
       <rdg wit="#V" type="variant">fuerunt</rdg>
-    </app>
-    <app n="9.24">
       <rdg wit="#Ad" type="variant">erant</rdg>
     </app>
-    <app n="9.25">
-      <rdg wit="#W" type="variant">alia laudantes Domino spondebant se velle oboedire</rdg>
+    <app n="9.21">
+      <rdg wit="#W" type="variant">atque laudantes Domino spondebant se velle oboedire</rdg>
     </app>
-    <app n="9.26">
+    <app n="9.22">
       <rdg wit="#Sg" type="scribal_correction">„clamabant", manus posterior</rdg>
       <rdg wit="#M2 #Ad" type="variant">doctrinae clamabant</rdg>
     </app>
-    <app n="9.27">
+    <app n="9.23">
       <rdg wit="#V" type="variant">perfectis</rdg>
     </app>
-    <app n="9.28">
+    <app n="9.24">
       <rdg wit="#M1 #M2 #W" type="variant">illam</rdg>
     </app>
-    <app n="9.29">
-      <rdg wit="" type="variant">finivit</rdg>
-      <rdg wit="#P" type="variant"></rdg>
+    <app n="9.25">
+      <rdg wit="#P" type="variant">finivit</rdg>
       <rdg wit="#V #M2 #Ad" type="variant">finiret</rdg>
     </app>
-    <app n="9.30">
+    <app n="9.26">
       <rdg wit="#P" type="variant">Judicem vero</rdg>
     </app>
-    <app n="9.31">
+    <app n="9.27">
       <rdg wit="#W" type="variant">ita in omnibus mmss., sui servi occiderunt</rdg>
       <rdg wit="#V" type="variant">gladio suo occiderunt servi</rdg>
     </app>
-    <app n="9.32">
-      <rdg wit="#M1" type="variant">Hetanium</rdg>
+    <app n="9.28">
+      <rdg wit="#M2" type="variant">Hetanium</rdg>
     </app>
-    <app n="9.33">
+    <app n="9.29">
       <rdg wit="#W" type="variant">eius filium</rdg>
     </app>
-    <app n="9.34">
+    <app n="9.30">
       <rdg wit="#W" type="variant">populi</rdg>
     </app>
-    <app n="9.35">
+    <app n="9.31">
       <rdg wit="#P" type="variant">eiecit</rdg>
     </app>
-    <app n="9.36">
+    <app n="9.32">
       <rdg wit="#W" type="variant">progeniem illius</rdg>
     </app>
-    <app n="9.37">
+    <app n="9.33">
       <rdg wit="#W" type="variant">unus quidem de stirpe eius</rdg>
     </app>
-    <app n="9.38">
+    <app n="9.34">
       <rdg wit="#V" type="variant">remanebat</rdg>
     </app>
-    <app n="9.39">
+    <app n="9.35">
       <rdg wit="#Ad" type="variant">in illo loco</rdg>
     </app>
-    <app n="9.40">
-      <rdg wit="#W" type="alternative_reading">requieverant l. sepulta sunt</rdg>
+    <app n="9.36">
+      <rdg wit="#W" type="alternative_reading">requieverunt l. sepulta sunt</rdg>
     </app>
-    <app n="9.41">
+    <app n="9.37">
       <rdg wit="#V" type="variant">quodquod autem</rdg>
     </app>
-    <app n="9.42">
+    <app n="9.38">
       <rdg wit="#M2" type="variant">illo</rdg>
-    </app>
-    <app n="9.43">
       <rdg wit="#Ad" type="variant">venientes</rdg>
     </app>
-    <app n="9.44">
+    <app n="9.39">
       <rdg wit="#M2" type="alternative_reading">ergo l. autem</rdg>
     </app>
     <app n="10.1">

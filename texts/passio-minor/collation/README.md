@@ -2,8 +2,8 @@
 
 **What this is.** Franz Emmerich's apparatus criticus to the *Passio minor
 Kiliani* — *Der heilige Kilian, Regionarbischof und Martyrer* (Würzburg 1896),
-pp. 3–10 — transcribed entry by entry and parsed into a dataset: **251 lemma
-entries, 361 readings, 7 witnesses.**
+pp. 3–10 — transcribed entry by entry and parsed into a dataset: **247
+notes, 361 readings, 7 witnesses.**
 
 **What this is not.** It is **not a collation of manuscripts.** No manuscript was consulted for this original apparatus dataset. Every witness attribution here is Emmerich's, made in
 the 1890s, and inherits whatever he got wrong. It is not an edition. Since 21 December 2026
@@ -16,6 +16,12 @@ manuscripts is now queryable instead of being locked in a printed apparatus.
 (1910) is the standard text. Emmerich is earlier, independent, and in hand.
 
 ---
+
+**Proofread on 22 December 2026.** Every note was read again against the enlarged
+page. About thirty were corrected in the data: readings (*infreniticus*, not
+*infronitious*), sigla (p. 8 n. 16 is VM¹, not VM²), second-hand marks, and the
+note numbers of p. 9. Each reading now also carries a `kind`: spelling, order,
+omission or wording, measured against the text Emmerich prints.
 
 ## Why the plates and not the OCR
 
@@ -44,12 +50,12 @@ Transcribed from Emmerich's manuscript list, with his foliation.
 | siglum | shelfmark | repository | date | locus | cited |
 |---|---|---|---|---|---|
 | **Sg** | Cod. Sang. 566 | Stiftsbibliothek St Gallen | s. IX | pp. 212–219 | 24 |
-| **V** | Cod. 552 | ÖNB Vienna | s. X in. | f. 107v–112r | 45 |
-| **M¹** | Clm 4585 | BSB Munich | s. IX–XI | f. 115r–119v | 41 |
-| **M²** | Clm 4332 | BSB Munich | s. XII | f. 68r–70v | 82 |
+| **V** | Cod. 552 | ÖNB Vienna | s. X in. | f. 107v–112r | 47 |
+| **M¹** | Clm 4585 | BSB Munich | s. IX–XI | f. 115r–119v | 40 |
+| **M²** | Clm 4332 | BSB Munich | s. XII | f. 68r–70v | 81 |
 | **Ad** | Cod. 412 | Stiftsbibliothek Admont | s. XII | f. 118r–120v | 81 |
-| **W** | M.p.th.f. 64 | UB Würzburg | s. XI | f. 304r–307 | 111 |
-| **P** | Cod. 2896 | Schönborn, Pommersfelden | s. XIII–XIV | f. 182v–183v | 57 |
+| **W** | M.p.th.f. 64 | UB Würzburg | s. XI | f. 304r–307 | 112 |
+| **P** | Cod. 2896 | Schönborn, Pommersfelden | s. XIII–XIV | f. 182v–183v | 58 |
 
 [../witnesses.md](../witnesses.md) records nineteen witnesses from the
 repertory. These seven are the ones Emmerich actually collated.
@@ -63,11 +69,20 @@ citation count runs *inverse* to how closely his text follows a manuscript.
 **Sg is cited 24 times, the fewest by a wide margin.** His base is St Gallen 566.
 The arithmetic says so without his having stated it.
 
-**W is cited 111 times, the most** — and Emmerich notes of that manuscript,
+**W is cited 112 times, the most** — and Emmerich notes of that manuscript,
 *"Aliquibus locis omittuntur, quae pertinent ad ornatum orationis."* The Würzburg
 copy abridges rhetorical ornament and the apparatus registers every omission. His
 prose note and the citation count agree, which is the best available check that
 the transcription is sound.
+
+## What his silence means
+
+Emmerich names a manuscript only where it departs from his text. Vienna 552 has
+been read line by line, so his silence about it can be tested. It differs from his
+text in **48** places that are more than spelling; his notes report **29**. In 14
+his note names other manuscripts and not V, and in 5 there is no note. Six readings
+he gives for V are not on the parchment. His silence is not evidence of agreement.
+[The places, one by one](data/vienna-silences.json).
 
 ## Affinity, and the three reasons it is not a stemma
 
@@ -75,17 +90,21 @@ the transcription is sound.
 same reading**; `data/opposition_matrix.csv` counts lemmas where they are cited
 in **different** readings. Affinity is agreements ÷ (agreements + oppositions).
 
-| pair | agree | oppose | affinity |
-|---|---|---|---|
-| Sg–M¹ | 8 | 3 | **0.727** |
-| V–M¹ | 9 | 6 | 0.600 |
-| V–M² | 9 | 9 | 0.500 |
-| V–W | 9 | 11 | 0.450 |
-| M²–W | 14 | 18 | 0.438 |
-| Ad–P | 7 | 9 | 0.438 |
+<!-- BEGIN affinity (tools/build_exact.py) -->
+| pair | agree | oppose | affinity | 95% range |
+|---|---|---|---|---|
+| Sg–M¹ | 9 | 3 | 0.750 | 0.47–0.91 |
+| V–M¹ | 12 | 7 | 0.632 | 0.41–0.81 |
+| V–W | 9 | 10 | 0.474 | 0.27–0.68 |
+| M²–W | 15 | 18 | 0.455 | 0.30–0.62 |
+| V–M² | 8 | 10 | 0.444 | 0.25–0.66 |
+| Ad–P | 7 | 9 | 0.438 | 0.23–0.67 |
+<!-- END affinity -->
 
-Sg–M¹ stands clear, with V–M¹ behind it: the early witnesses group, and the two
-latest (Ad, P) pair at the other end. **This is a signal and must not be
+Sg–M¹ stands first, with V–M¹ behind it: the three oldest copies group through
+Clm 4585. Two of the three places where Sg and M¹ part are only *Ch-* or *K-* in
+Kilian's name. A reading that Emmerich prints twice at one note, once for each
+manuscript, is counted once. **This is a signal and must not be
 published as a stemma**, for three reasons:
 
 1. The apparatus is mixed, so agreement with the base text is invisible. Sg's
@@ -117,7 +136,9 @@ possessions and becomes their country.
 
 | file | contents |
 |---|---|
-| [apparatus_verbatim.py](apparatus_verbatim.py) | **the primary datum** — 251 entries transcribed from the plates |
+| [apparatus_verbatim.py](apparatus_verbatim.py) | **the primary datum** — 247 entries transcribed from the plates |
+| [emmerich_text.py](emmerich_text.py) | the text he prints, pp. 3–10, typed from the pages with each note number in its place |
+| [silences.py](silences.py) | where Vienna 552 differs from that text, and whether his notes say so; writes `data/vienna-silences.json` |
 | [witnesses_data.py](witnesses_data.py) | the seven witnesses, from Emmerich's manuscript list |
 | [build_model.py](build_model.py) | parser; regenerates everything in `data/` |
 | [de-memoria-sacra/](de-memoria-sacra/) | the De Memoria Sacra deposit of 19 Dec 2026, kept verbatim and read by `build_model.py`: concordance tags on 24 readings, TEI facsimile zones, TEI back supplement |

@@ -24,7 +24,7 @@ for N. S. Kouns).
 words with no Latin equivalent, and ⟨angle brackets⟩ enclose a word supplied
 where the Latin has none. Numbered notes refer to [apparatus.md](apparatus.md).
 
-**Emmerich beside Levison.** Emmerich's apparatus (1896), parsed as data — 251
+**Emmerich beside Levison.** Emmerich's apparatus (1896), parsed as data — 247
 entries, 361 readings, seven witnesses — stays beside this text in
 [collation/](collation/README.md). Each section below gives Levison's pages and
 Emmerich's; Emmerich numbers his chapters differently, so the pages are the common

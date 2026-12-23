@@ -919,7 +919,7 @@
       "variant_id": "PMK-4-33-83",
       "lemma": "4.33",
       "reading": "ultra quod",
-      "witness": "M2",
+      "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
@@ -942,7 +942,7 @@
     {
       "variant_id": "PMK-4-35-86",
       "lemma": "4.35",
-      "reading": "et inlit",
+      "reading": "et iniit",
       "witness": "P",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1031,6 +1031,14 @@
       "variant_id": "PMK-4-41-94",
       "lemma": "4.41",
       "reading": "ita",
+      "witness": "V",
+      "evidence": "printed-apparatus",
+      "spatial_status": "not-localized"
+    },
+    {
+      "variant_id": "PMK-4-41-94",
+      "lemma": "4.41",
+      "reading": "ita",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1086,7 +1094,7 @@
     {
       "variant_id": "PMK-5-4-100",
       "lemma": "5.4",
-      "reading": "compleverunt",
+      "reading": "conpleverunt",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1350,7 +1358,7 @@
     {
       "variant_id": "PMK-5-23-127",
       "lemma": "5.23",
-      "reading": "„et quoscunque faceret\" deest",
+      "reading": "„et quoscunque - faceret\" deest",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1430,7 +1438,7 @@
     {
       "variant_id": "PMK-5-30-136",
       "lemma": "5.30",
-      "reading": "adhaerebant autem",
+      "reading": "adherebant autem",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1447,7 +1455,7 @@
       "variant_id": "PMK-5-31-137",
       "lemma": "5.31",
       "reading": "Chiliano",
-      "witness": "M1",
+      "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
@@ -1455,7 +1463,15 @@
       "variant_id": "PMK-5-31-138",
       "lemma": "5.31",
       "reading": "Kiliano",
-      "witness": "M2",
+      "witness": "V",
+      "evidence": "printed-apparatus",
+      "spatial_status": "not-localized"
+    },
+    {
+      "variant_id": "PMK-5-31-138",
+      "lemma": "5.31",
+      "reading": "Kiliano",
+      "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
@@ -1518,7 +1534,7 @@
     {
       "variant_id": "PMK-5-37-145",
       "lemma": "5.37",
-      "reading": "imprimitis",
+      "reading": "imprimitus",
       "witness": "Sg",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1558,7 +1574,7 @@
     {
       "variant_id": "PMK-5-39-148",
       "lemma": "5.39",
-      "reading": "cum que l. cum autem",
+      "reading": "cumque l. cum autem",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1710,7 +1726,7 @@
     {
       "variant_id": "PMK-6-7-161",
       "lemma": "6.7",
-      "reading": "fieri Christianus",
+      "reading": "fieri Christianum",
       "witness": "P",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1782,7 +1798,7 @@
     {
       "variant_id": "PMK-6-13-168",
       "lemma": "6.13",
-      "reading": "cf. Bull. II. Jul. f. 614. ann. h.",
+      "reading": "cf. Boll. II. Jul. f. 614. ann. h.",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1878,7 +1894,7 @@
     {
       "variant_id": "PMK-6-18-179",
       "lemma": "6.18",
-      "reading": "eum sermonibus alloquitur locutus est",
+      "reading": "eum sermonibus allocutus est",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -1948,31 +1964,23 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-6-24-187",
-      "lemma": "6.24",
-      "reading": "„dux gozberti\"",
+      "variant_id": "PMK-6-25-187",
+      "lemma": "6.25",
+      "reading": "„de\" deest",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-6-24-188",
-      "lemma": "6.24",
-      "reading": "„respondit et dixit\"",
-      "witness": "M1",
-      "evidence": "printed-apparatus",
-      "spatial_status": "not-localized"
-    },
-    {
-      "variant_id": "PMK-6-24-189",
-      "lemma": "6.24",
+      "variant_id": "PMK-6-25-188",
+      "lemma": "6.25",
       "reading": "„quasi\" deest",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-6-26-190",
+      "variant_id": "PMK-6-26-189",
       "lemma": "6.26",
       "reading": "„quasi de - dixit\" deest",
       "witness": "M2",
@@ -1980,10 +1988,18 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-6-26-191",
+      "variant_id": "PMK-6-26-190",
       "lemma": "6.26",
       "reading": "„ait\" l. respondit et dixit",
       "witness": "W",
+      "evidence": "printed-apparatus",
+      "spatial_status": "not-localized"
+    },
+    {
+      "variant_id": "PMK-6-26-191",
+      "lemma": "6.26",
+      "reading": "„respondit et dixit\" deest",
+      "witness": "P",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
@@ -2055,7 +2071,7 @@
       "variant_id": "PMK-6-32-200",
       "lemma": "6.32",
       "reading": "fuerunt ad habenda",
-      "witness": "M2",
+      "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
@@ -2078,7 +2094,7 @@
     {
       "variant_id": "PMK-6-34-203",
       "lemma": "6.34",
-      "reading": "habere licitum est",
+      "reading": "habere licitum non est",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -2196,23 +2212,23 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-9-217",
-      "lemma": "7.9",
-      "reading": "reliqui „nocte\" - 10 voluit",
+      "variant_id": "PMK-7-10-218",
+      "lemma": "7.10",
+      "reading": "voluit",
       "witness": "P",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-9-218",
-      "lemma": "7.9",
-      "reading": "velut",
+      "variant_id": "PMK-7-10-219",
+      "lemma": "7.10",
+      "reading": "vellet",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-11-219",
+      "variant_id": "PMK-7-11-220",
       "lemma": "7.11",
       "reading": "unianimiter",
       "witness": "V",
@@ -2220,7 +2236,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-11-219",
+      "variant_id": "PMK-7-11-220",
       "lemma": "7.11",
       "reading": "unianimiter",
       "witness": "M1",
@@ -2228,7 +2244,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-12-220",
+      "variant_id": "PMK-7-12-221",
       "lemma": "7.12",
       "reading": "persistebant",
       "witness": "W",
@@ -2236,7 +2252,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-13-221",
+      "variant_id": "PMK-7-13-222",
       "lemma": "7.13",
       "reading": "addit: quem Geylana corruperat suis illecebris",
       "witness": "P",
@@ -2244,7 +2260,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-14-222",
+      "variant_id": "PMK-7-14-223",
       "lemma": "7.14",
       "reading": "accuto",
       "witness": "W",
@@ -2252,7 +2268,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-15-223",
+      "variant_id": "PMK-7-15-224",
       "lemma": "7.15",
       "reading": "Dei amicos iugulare",
       "witness": "W",
@@ -2260,7 +2276,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-15-224",
+      "variant_id": "PMK-7-15-225",
       "lemma": "7.15",
       "reading": "Dei amicos ad iugulandum",
       "witness": "P",
@@ -2268,7 +2284,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-16-225",
+      "variant_id": "PMK-7-16-226",
       "lemma": "7.16",
       "reading": "Gelanae",
       "witness": "Ad",
@@ -2276,7 +2292,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-16-226",
+      "variant_id": "PMK-7-16-227",
       "lemma": "7.16",
       "reading": "Geylane",
       "witness": "P",
@@ -2284,7 +2300,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-16-227",
+      "variant_id": "PMK-7-16-228",
       "lemma": "7.16",
       "reading": "conplens",
       "witness": "M1",
@@ -2292,7 +2308,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-17-228",
+      "variant_id": "PMK-7-17-229",
       "lemma": "7.17",
       "reading": "regis l. ducis",
       "witness": "Ad",
@@ -2300,7 +2316,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-18-229",
+      "variant_id": "PMK-7-18-230",
       "lemma": "7.18",
       "reading": "„Killena\" deest",
       "witness": "M2",
@@ -2308,7 +2324,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-18-230",
+      "variant_id": "PMK-7-18-231",
       "lemma": "7.18",
       "reading": "Kyllena",
       "witness": "Ad",
@@ -2316,7 +2332,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-18-231",
+      "variant_id": "PMK-7-18-232",
       "lemma": "7.18",
       "reading": "Kylianus",
       "witness": "P",
@@ -2324,7 +2340,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-19-232",
+      "variant_id": "PMK-7-19-233",
       "lemma": "7.19",
       "reading": "deest „diu\"",
       "witness": "Ad",
@@ -2332,7 +2348,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-19-233",
+      "variant_id": "PMK-7-19-234",
       "lemma": "7.19",
       "reading": "diu optata dies",
       "witness": "W",
@@ -2340,7 +2356,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-20-234",
+      "variant_id": "PMK-7-20-235",
       "lemma": "7.20",
       "reading": "inite mecum",
       "witness": "M2",
@@ -2348,7 +2364,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-21-235",
+      "variant_id": "PMK-7-21-236",
       "lemma": "7.21",
       "reading": "et sine",
       "witness": "W",
@@ -2356,7 +2372,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-22-236",
+      "variant_id": "PMK-7-22-237",
       "lemma": "7.22",
       "reading": "deest: „sine trepidatione\"",
       "witness": "M2",
@@ -2364,7 +2380,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-23-237",
+      "variant_id": "PMK-7-23-238",
       "lemma": "7.23",
       "reading": "vocem Domini",
       "witness": "M2",
@@ -2372,7 +2388,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-24-238",
+      "variant_id": "PMK-7-24-239",
       "lemma": "7.24",
       "reading": "occidunt corpus",
       "witness": "M2",
@@ -2380,7 +2396,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-24-238",
+      "variant_id": "PMK-7-24-239",
       "lemma": "7.24",
       "reading": "occidunt corpus",
       "witness": "W",
@@ -2388,7 +2404,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-25-240",
+      "variant_id": "PMK-7-25-241",
       "lemma": "7.25",
       "reading": "legitur „decollati sunt\"",
       "witness": "W",
@@ -2396,7 +2412,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-26-241",
+      "variant_id": "PMK-7-26-242",
       "lemma": "7.26",
       "reading": "„etenim\" deest",
       "witness": "M2",
@@ -2404,7 +2420,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-26-241",
+      "variant_id": "PMK-7-26-242",
       "lemma": "7.26",
       "reading": "„etenim\" deest",
       "witness": "Ad",
@@ -2412,7 +2428,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-27-242",
+      "variant_id": "PMK-7-27-243",
       "lemma": "7.27",
       "reading": "in eodem loco",
       "witness": "W",
@@ -2420,7 +2436,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-27-243",
+      "variant_id": "PMK-7-27-244",
       "lemma": "7.27",
       "reading": "deest: eodem in loco",
       "witness": "Ad",
@@ -2428,7 +2444,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-28-244",
+      "variant_id": "PMK-7-28-245",
       "lemma": "7.28",
       "reading": "et crux",
       "witness": "W",
@@ -2436,7 +2452,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-29-245",
+      "variant_id": "PMK-7-29-246",
       "lemma": "7.29",
       "reading": "alia simul",
       "witness": "Ad",
@@ -2444,7 +2460,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-30-246",
+      "variant_id": "PMK-7-30-247",
       "lemma": "7.30",
       "reading": "„quaedam\" deest",
       "witness": "M2",
@@ -2452,7 +2468,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-30-246",
+      "variant_id": "PMK-7-30-247",
       "lemma": "7.30",
       "reading": "„quaedam\" deest",
       "witness": "Ad",
@@ -2460,7 +2476,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-31-247",
+      "variant_id": "PMK-7-31-248",
       "lemma": "7.31",
       "reading": "consuetudo",
       "witness": "W",
@@ -2468,7 +2484,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-31-247",
+      "variant_id": "PMK-7-31-248",
       "lemma": "7.31",
       "reading": "consuetudo",
       "witness": "M2",
@@ -2476,7 +2492,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-32-248",
+      "variant_id": "PMK-7-32-249",
       "lemma": "7.32",
       "reading": "in verno l. et verno",
       "witness": "W",
@@ -2484,7 +2500,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-33-249",
+      "variant_id": "PMK-7-33-250",
       "lemma": "7.33",
       "reading": "„temporeque aestivo\" deest",
       "witness": "W",
@@ -2492,7 +2508,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-7-34-250",
+      "variant_id": "PMK-7-34-251",
       "lemma": "7.34",
       "reading": "quod quando",
       "witness": "Ad",
@@ -2500,7 +2516,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-1-251",
+      "variant_id": "PMK-8-1-252",
       "lemma": "8.1",
       "reading": "duum",
       "witness": "M2",
@@ -2508,7 +2524,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-2-252",
+      "variant_id": "PMK-8-2-253",
       "lemma": "8.2",
       "reading": "fodi",
       "witness": "W",
@@ -2516,7 +2532,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-2-253",
+      "variant_id": "PMK-8-2-254",
       "lemma": "8.2",
       "reading": "fodi ras. spatii „ri\"",
       "witness": "M1",
@@ -2524,7 +2540,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-3-254",
+      "variant_id": "PMK-8-3-255",
       "lemma": "8.3",
       "reading": "eruperit",
       "witness": "W",
@@ -2532,7 +2548,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-3-255",
+      "variant_id": "PMK-8-3-256",
       "lemma": "8.3",
       "reading": "erumpet",
       "witness": "M2",
@@ -2540,7 +2556,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-4-256",
+      "variant_id": "PMK-8-4-257",
       "lemma": "8.4",
       "reading": "de sepulchro",
       "witness": "M2",
@@ -2548,7 +2564,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-5-257",
+      "variant_id": "PMK-8-5-258",
       "lemma": "8.5",
       "reading": "sublevare honorem voluit",
       "witness": "W",
@@ -2556,7 +2572,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-6-258",
+      "variant_id": "PMK-8-6-259",
       "lemma": "8.6",
       "reading": "„unum\" deest",
       "witness": "Ad",
@@ -2564,7 +2580,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-6-259",
+      "variant_id": "PMK-8-6-260",
       "lemma": "8.6",
       "reading": "folium librorum",
       "witness": "Ad",
@@ -2572,7 +2588,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-7-260",
+      "variant_id": "PMK-8-7-261",
       "lemma": "8.7",
       "reading": "„ipsorum\" deest",
       "witness": "W",
@@ -2580,7 +2596,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-7-261",
+      "variant_id": "PMK-8-7-262",
       "lemma": "8.7",
       "reading": "eorum",
       "witness": "M2",
@@ -2588,7 +2604,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-8-262",
+      "variant_id": "PMK-8-8-263",
       "lemma": "8.8",
       "reading": "putridine",
       "witness": "V",
@@ -2596,7 +2612,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-9-263",
+      "variant_id": "PMK-8-9-264",
       "lemma": "8.9",
       "reading": "consumptum est",
       "witness": "V",
@@ -2604,7 +2620,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-9-263",
+      "variant_id": "PMK-8-9-264",
       "lemma": "8.9",
       "reading": "consumptum est",
       "witness": "M1",
@@ -2612,7 +2628,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-9-264",
+      "variant_id": "PMK-8-9-265",
       "lemma": "8.9",
       "reading": "consumeretur",
       "witness": "W",
@@ -2620,7 +2636,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-9-265",
+      "variant_id": "PMK-8-9-266",
       "lemma": "8.9",
       "reading": "consumptum sit",
       "witness": "M2",
@@ -2628,7 +2644,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-9-266",
+      "variant_id": "PMK-8-9-267",
       "lemma": "8.9",
       "reading": "consumpta esset",
       "witness": "Ad",
@@ -2636,7 +2652,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-10-267",
+      "variant_id": "PMK-8-10-268",
       "lemma": "8.10",
       "reading": "suprascripti",
       "witness": "V",
@@ -2644,7 +2660,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-11-268",
+      "variant_id": "PMK-8-11-269",
       "lemma": "8.11",
       "reading": "servi dei essent",
       "witness": "M2",
@@ -2652,7 +2668,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-12-269",
+      "variant_id": "PMK-8-12-270",
       "lemma": "8.12",
       "reading": "neci",
       "witness": "V",
@@ -2660,7 +2676,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-12-269",
+      "variant_id": "PMK-8-12-270",
       "lemma": "8.12",
       "reading": "neci",
       "witness": "M1",
@@ -2668,7 +2684,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-13-270",
+      "variant_id": "PMK-8-13-271",
       "lemma": "8.13",
       "reading": "„erat\" l. tenebatur",
       "witness": "M2",
@@ -2676,25 +2692,9 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-13-271",
+      "variant_id": "PMK-8-13-272",
       "lemma": "8.13",
-      "reading": "„eos necaverat\"",
-      "witness": "M1",
-      "evidence": "printed-apparatus",
-      "spatial_status": "not-localized"
-    },
-    {
-      "variant_id": "PMK-8-14-272",
-      "lemma": "8.14",
-      "reading": "hic et illic",
-      "witness": "M1",
-      "evidence": "printed-apparatus",
-      "spatial_status": "not-localized"
-    },
-    {
-      "variant_id": "PMK-8-14-272",
-      "lemma": "8.14",
-      "reading": "hic et illic",
+      "reading": "„eos necaverat\" l. „necis - tenebatur\"",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
@@ -2702,29 +2702,45 @@
     {
       "variant_id": "PMK-8-14-273",
       "lemma": "8.14",
+      "reading": "hic et illic",
+      "witness": "M1",
+      "evidence": "printed-apparatus",
+      "spatial_status": "not-localized"
+    },
+    {
+      "variant_id": "PMK-8-14-273",
+      "lemma": "8.14",
+      "reading": "hic et illic",
+      "witness": "W",
+      "evidence": "printed-apparatus",
+      "spatial_status": "not-localized"
+    },
+    {
+      "variant_id": "PMK-8-14-274",
+      "lemma": "8.14",
       "reading": "et illuc",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-15-274",
+      "variant_id": "PMK-8-15-275",
       "lemma": "8.15",
-      "reading": "infronitious",
+      "reading": "infreniticus",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-15-274",
+      "variant_id": "PMK-8-15-275",
       "lemma": "8.15",
-      "reading": "infronitious",
+      "reading": "infreniticus",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-15-276",
+      "variant_id": "PMK-8-15-277",
       "lemma": "8.15",
       "reading": "freneticus",
       "witness": "W",
@@ -2732,7 +2748,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-15-276",
+      "variant_id": "PMK-8-15-277",
       "lemma": "8.15",
       "reading": "freneticus",
       "witness": "M2",
@@ -2740,7 +2756,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-15-276",
+      "variant_id": "PMK-8-15-277",
       "lemma": "8.15",
       "reading": "freneticus",
       "witness": "Ad",
@@ -2748,7 +2764,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-16-277",
+      "variant_id": "PMK-8-16-278",
       "lemma": "8.16",
       "reading": "agebat",
       "witness": "V",
@@ -2756,15 +2772,15 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-16-277",
+      "variant_id": "PMK-8-16-278",
       "lemma": "8.16",
       "reading": "agebat",
-      "witness": "M2",
+      "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-17-278",
+      "variant_id": "PMK-8-17-279",
       "lemma": "8.17",
       "reading": "Kyllena",
       "witness": "Ad",
@@ -2772,7 +2788,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-18-279",
+      "variant_id": "PMK-8-18-280",
       "lemma": "8.18",
       "reading": "exurat",
       "witness": "Sg",
@@ -2780,7 +2796,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-18-280",
+      "variant_id": "PMK-8-18-281",
       "lemma": "8.18",
       "reading": "ferocissima exurat",
       "witness": "V",
@@ -2788,7 +2804,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-18-281",
+      "variant_id": "PMK-8-18-282",
       "lemma": "8.18",
       "reading": "exurat",
       "witness": "M1",
@@ -2796,7 +2812,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-18-282",
+      "variant_id": "PMK-8-18-283",
       "lemma": "8.18",
       "reading": "incendis me",
       "witness": "W",
@@ -2804,7 +2820,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-19-283",
+      "variant_id": "PMK-8-19-284",
       "lemma": "8.19",
       "reading": "simul cum illo",
       "witness": "V",
@@ -2812,7 +2828,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-19-283",
+      "variant_id": "PMK-8-19-284",
       "lemma": "8.19",
       "reading": "simul cum illo",
       "witness": "W",
@@ -2820,15 +2836,15 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-19-283",
+      "variant_id": "PMK-8-19-284",
       "lemma": "8.19",
       "reading": "simul cum illo",
-      "witness": "M1",
+      "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-20-284",
+      "variant_id": "PMK-8-20-285",
       "lemma": "8.20",
       "reading": "„erat\" deest",
       "witness": "M2",
@@ -2836,7 +2852,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-21-285",
+      "variant_id": "PMK-8-21-286",
       "lemma": "8.21",
       "reading": "sacro baptismate",
       "witness": "Ad",
@@ -2844,7 +2860,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-22-286",
+      "variant_id": "PMK-8-22-287",
       "lemma": "8.22",
       "reading": "baptizatus",
       "witness": "W",
@@ -2852,7 +2868,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-23-287",
+      "variant_id": "PMK-8-23-288",
       "lemma": "8.23",
       "reading": "„eos\" deest",
       "witness": "M2",
@@ -2860,7 +2876,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-24-288",
+      "variant_id": "PMK-8-24-289",
       "lemma": "8.24",
       "reading": "erat enim",
       "witness": "Ad",
@@ -2868,7 +2884,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-25-289",
+      "variant_id": "PMK-8-25-290",
       "lemma": "8.25",
       "reading": "„uxoris Gozberti\" deest",
       "witness": "W",
@@ -2876,7 +2892,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-25-289",
+      "variant_id": "PMK-8-25-290",
       "lemma": "8.25",
       "reading": "„uxoris Gozberti\" deest",
       "witness": "Ad",
@@ -2884,7 +2900,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-26-290",
+      "variant_id": "PMK-8-26-291",
       "lemma": "8.26",
       "reading": "„taliter\" deest",
       "witness": "W",
@@ -2892,7 +2908,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-27-291",
+      "variant_id": "PMK-8-27-292",
       "lemma": "8.27",
       "reading": "inquid",
       "witness": "V",
@@ -2900,7 +2916,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-27-291",
+      "variant_id": "PMK-8-27-292",
       "lemma": "8.27",
       "reading": "inquid",
       "witness": "M1",
@@ -2908,7 +2924,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-27-291",
+      "variant_id": "PMK-8-27-292",
       "lemma": "8.27",
       "reading": "inquid",
       "witness": "M2",
@@ -2916,47 +2932,47 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-28-292",
-      "lemma": "8.28",
+      "variant_id": "PMK-8-27-293",
+      "lemma": "8.27",
       "reading": "dixit",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-29-293",
-      "lemma": "8.29",
+      "variant_id": "PMK-8-28-294",
+      "lemma": "8.28",
       "reading": "et de",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-29-293",
-      "lemma": "8.29",
+      "variant_id": "PMK-8-28-294",
+      "lemma": "8.28",
       "reading": "et de",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-29-293",
-      "lemma": "8.29",
+      "variant_id": "PMK-8-28-294",
+      "lemma": "8.28",
       "reading": "et de",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-29b-294",
-      "lemma": "8.29b",
+      "variant_id": "PMK-8-29-295",
+      "lemma": "8.29",
       "reading": "„qui simul\" deest",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-30-295",
+      "variant_id": "PMK-8-30-296",
       "lemma": "8.30",
       "reading": "suscepimus ab ipsis",
       "witness": "V",
@@ -2964,7 +2980,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-31-296",
+      "variant_id": "PMK-8-31-297",
       "lemma": "8.31",
       "reading": "deest „ab illis\"",
       "witness": "W",
@@ -2972,7 +2988,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-32-297",
+      "variant_id": "PMK-8-32-298",
       "lemma": "8.32",
       "reading": "„tam praepotens sit\" deest",
       "witness": "W",
@@ -2980,7 +2996,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-32-298",
+      "variant_id": "PMK-8-32-299",
       "lemma": "8.32",
       "reading": "„tam fortis\" deest",
       "witness": "Ad",
@@ -2988,7 +3004,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-33-299",
+      "variant_id": "PMK-8-33-300",
       "lemma": "8.33",
       "reading": "bona bonis",
       "witness": "W",
@@ -2996,7 +3012,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-33-299",
+      "variant_id": "PMK-8-33-300",
       "lemma": "8.33",
       "reading": "bona bonis",
       "witness": "M2",
@@ -3004,7 +3020,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-34-300",
+      "variant_id": "PMK-8-34-301",
       "lemma": "8.34",
       "reading": "et mala malis „in novissimis - nisi\" deest",
       "witness": "M2",
@@ -3012,7 +3028,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-8-35-301",
+      "variant_id": "PMK-8-35-302",
       "lemma": "8.35",
       "reading": "poenitentiam se",
       "witness": "M2",
@@ -3020,7 +3036,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-1-302",
+      "variant_id": "PMK-9-1-303",
       "lemma": "9.1",
       "reading": "sicut et",
       "witness": "Sg",
@@ -3028,7 +3044,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-1-303",
+      "variant_id": "PMK-9-1-304",
       "lemma": "9.1",
       "reading": "sine „et\"",
       "witness": "V",
@@ -3036,7 +3052,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-1-303",
+      "variant_id": "PMK-9-1-304",
       "lemma": "9.1",
       "reading": "sine „et\"",
       "witness": "W",
@@ -3044,7 +3060,7 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-1-303",
+      "variant_id": "PMK-9-1-304",
       "lemma": "9.1",
       "reading": "sine „et\"",
       "witness": "M2",
@@ -3052,448 +3068,448 @@
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-2-304",
-      "lemma": "9.2",
+      "variant_id": "PMK-9-1-305",
+      "lemma": "9.1",
       "reading": "dixerunt et illi",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-2-304",
-      "lemma": "9.2",
+      "variant_id": "PMK-9-1-305",
+      "lemma": "9.1",
       "reading": "dixerunt et illi",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-3-305",
-      "lemma": "9.3",
+      "variant_id": "PMK-9-2-306",
+      "lemma": "9.2",
       "reading": "descendit",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-4-306",
-      "lemma": "9.4",
-      "reading": "vindicat",
+      "variant_id": "PMK-9-3-307",
+      "lemma": "9.3",
+      "reading": "vindicet",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-5-307",
-      "lemma": "9.5",
+      "variant_id": "PMK-9-4-308",
+      "lemma": "9.4",
       "reading": "„alias\" deest",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-6-308",
-      "lemma": "9.6",
+      "variant_id": "PMK-9-5-309",
+      "lemma": "9.5",
       "reading": "omnes praeter",
       "witness": "Sg",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-7-309",
-      "lemma": "9.7",
+      "variant_id": "PMK-9-6-310",
+      "lemma": "9.6",
       "reading": "patres fecerunt",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-8-310",
-      "lemma": "9.8",
+      "variant_id": "PMK-9-7-311",
+      "lemma": "9.7",
       "reading": "in ea",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-9-311",
-      "lemma": "9.9",
+      "variant_id": "PMK-9-7-312",
+      "lemma": "9.7",
       "reading": "„in eo\" deest",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-10-312",
-      "lemma": "9.10",
+      "variant_id": "PMK-9-8-313",
+      "lemma": "9.8",
       "reading": "usque nunc",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-11-313",
-      "lemma": "9.11",
+      "variant_id": "PMK-9-9-314",
+      "lemma": "9.9",
       "reading": "„autem\" l. quoque",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-12-314",
-      "lemma": "9.12",
+      "variant_id": "PMK-9-10-315",
+      "lemma": "9.10",
       "reading": "hominis dictum",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-13-315",
-      "lemma": "9.13",
-      "reading": "ille, miser",
+      "variant_id": "PMK-9-11-316",
+      "lemma": "9.11",
+      "reading": "ille miser",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-13-315",
-      "lemma": "9.13",
-      "reading": "ille, miser",
+      "variant_id": "PMK-9-11-316",
+      "lemma": "9.11",
+      "reading": "ille miser",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-14-316",
-      "lemma": "9.14",
+      "variant_id": "PMK-9-12-317",
+      "lemma": "9.12",
       "reading": "de medio",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-15-317",
-      "lemma": "9.15",
+      "variant_id": "PMK-9-13-318",
+      "lemma": "9.13",
       "reading": "„vero\" deest",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-16-318",
-      "lemma": "9.16",
+      "variant_id": "PMK-9-14-319",
+      "lemma": "9.14",
       "reading": "fuisset",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-17-319",
-      "lemma": "9.17",
+      "variant_id": "PMK-9-15-320",
+      "lemma": "9.15",
       "reading": "dentibus laniare",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-18-320",
-      "lemma": "9.18",
+      "variant_id": "PMK-9-16-321",
+      "lemma": "9.16",
       "reading": "quoadusque",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-19-321",
-      "lemma": "9.19",
+      "variant_id": "PMK-9-17-322",
+      "lemma": "9.17",
       "reading": "finiret",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-19-321",
-      "lemma": "9.19",
+      "variant_id": "PMK-9-17-322",
+      "lemma": "9.17",
       "reading": "finiret",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-20-322",
-      "lemma": "9.20",
+      "variant_id": "PMK-9-17-323",
+      "lemma": "9.17",
       "reading": "„praesentem\" deest",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-21-323",
-      "lemma": "9.21",
+      "variant_id": "PMK-9-18-324",
+      "lemma": "9.18",
       "reading": "viderant",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-21-324",
-      "lemma": "9.21",
+      "variant_id": "PMK-9-18-325",
+      "lemma": "9.18",
       "reading": "ergo viderant, sine „cum\"",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-21-325",
-      "lemma": "9.21",
+      "variant_id": "PMK-9-18-326",
+      "lemma": "9.18",
       "reading": "audirent l. viderent",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-22-326",
-      "lemma": "9.22",
+      "variant_id": "PMK-9-19-327",
+      "lemma": "9.19",
       "reading": "sacro baptismate",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-23-327",
-      "lemma": "9.23",
+      "variant_id": "PMK-9-20-328",
+      "lemma": "9.20",
       "reading": "fuerunt",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-24-328",
-      "lemma": "9.24",
+      "variant_id": "PMK-9-20-329",
+      "lemma": "9.20",
       "reading": "erant",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-25-329",
-      "lemma": "9.25",
-      "reading": "alia laudantes Domino spondebant se velle oboedire",
+      "variant_id": "PMK-9-21-330",
+      "lemma": "9.21",
+      "reading": "atque laudantes Domino spondebant se velle oboedire",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-26-330",
-      "lemma": "9.26",
+      "variant_id": "PMK-9-22-331",
+      "lemma": "9.22",
       "reading": "„clamabant\", manus posterior",
       "witness": "Sg",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-26-331",
-      "lemma": "9.26",
+      "variant_id": "PMK-9-22-332",
+      "lemma": "9.22",
       "reading": "doctrinae clamabant",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-26-331",
-      "lemma": "9.26",
+      "variant_id": "PMK-9-22-332",
+      "lemma": "9.22",
       "reading": "doctrinae clamabant",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-27-332",
-      "lemma": "9.27",
+      "variant_id": "PMK-9-23-333",
+      "lemma": "9.23",
       "reading": "perfectis",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-28-333",
-      "lemma": "9.28",
+      "variant_id": "PMK-9-24-334",
+      "lemma": "9.24",
       "reading": "illam",
       "witness": "M1",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-28-333",
-      "lemma": "9.28",
+      "variant_id": "PMK-9-24-334",
+      "lemma": "9.24",
       "reading": "illam",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-28-333",
-      "lemma": "9.28",
+      "variant_id": "PMK-9-24-334",
+      "lemma": "9.24",
       "reading": "illam",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-29-335",
-      "lemma": "9.29",
-      "reading": "",
+      "variant_id": "PMK-9-25-335",
+      "lemma": "9.25",
+      "reading": "finivit",
       "witness": "P",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-29-336",
-      "lemma": "9.29",
+      "variant_id": "PMK-9-25-336",
+      "lemma": "9.25",
       "reading": "finiret",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-29-336",
-      "lemma": "9.29",
+      "variant_id": "PMK-9-25-336",
+      "lemma": "9.25",
       "reading": "finiret",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-29-336",
-      "lemma": "9.29",
+      "variant_id": "PMK-9-25-336",
+      "lemma": "9.25",
       "reading": "finiret",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-30-337",
-      "lemma": "9.30",
+      "variant_id": "PMK-9-26-337",
+      "lemma": "9.26",
       "reading": "Judicem vero",
       "witness": "P",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-31-338",
-      "lemma": "9.31",
+      "variant_id": "PMK-9-27-338",
+      "lemma": "9.27",
       "reading": "ita in omnibus mmss., sui servi occiderunt",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-31-339",
-      "lemma": "9.31",
+      "variant_id": "PMK-9-27-339",
+      "lemma": "9.27",
       "reading": "gladio suo occiderunt servi",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-32-340",
-      "lemma": "9.32",
+      "variant_id": "PMK-9-28-340",
+      "lemma": "9.28",
       "reading": "Hetanium",
-      "witness": "M1",
+      "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-33-341",
-      "lemma": "9.33",
+      "variant_id": "PMK-9-29-341",
+      "lemma": "9.29",
       "reading": "eius filium",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-34-342",
-      "lemma": "9.34",
+      "variant_id": "PMK-9-30-342",
+      "lemma": "9.30",
       "reading": "populi",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-35-343",
-      "lemma": "9.35",
+      "variant_id": "PMK-9-31-343",
+      "lemma": "9.31",
       "reading": "eiecit",
       "witness": "P",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-36-344",
-      "lemma": "9.36",
+      "variant_id": "PMK-9-32-344",
+      "lemma": "9.32",
       "reading": "progeniem illius",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-37-345",
-      "lemma": "9.37",
+      "variant_id": "PMK-9-33-345",
+      "lemma": "9.33",
       "reading": "unus quidem de stirpe eius",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-38-346",
-      "lemma": "9.38",
+      "variant_id": "PMK-9-34-346",
+      "lemma": "9.34",
       "reading": "remanebat",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-39-347",
-      "lemma": "9.39",
+      "variant_id": "PMK-9-35-347",
+      "lemma": "9.35",
       "reading": "in illo loco",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-40-348",
-      "lemma": "9.40",
-      "reading": "requieverant l. sepulta sunt",
+      "variant_id": "PMK-9-36-348",
+      "lemma": "9.36",
+      "reading": "requieverunt l. sepulta sunt",
       "witness": "W",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-41-349",
-      "lemma": "9.41",
+      "variant_id": "PMK-9-37-349",
+      "lemma": "9.37",
       "reading": "quodquod autem",
       "witness": "V",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-42-350",
-      "lemma": "9.42",
+      "variant_id": "PMK-9-38-350",
+      "lemma": "9.38",
       "reading": "illo",
       "witness": "M2",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-43-351",
-      "lemma": "9.43",
+      "variant_id": "PMK-9-38-351",
+      "lemma": "9.38",
       "reading": "venientes",
       "witness": "Ad",
       "evidence": "printed-apparatus",
       "spatial_status": "not-localized"
     },
     {
-      "variant_id": "PMK-9-44-352",
-      "lemma": "9.44",
+      "variant_id": "PMK-9-39-352",
+      "lemma": "9.39",
       "reading": "ergo l. autem",
       "witness": "M2",
       "evidence": "printed-apparatus",

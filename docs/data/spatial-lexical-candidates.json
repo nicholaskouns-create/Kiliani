@@ -52,7 +52,7 @@
           ]
         },
         {
-          "id": "PMK-7-34-250",
+          "id": "PMK-7-34-251",
           "reading": "quod quando",
           "lemma": "7.34",
           "score": 0.5,
@@ -240,7 +240,7 @@
           ]
         },
         {
-          "id": "PMK-9-36-344",
+          "id": "PMK-9-32-344",
           "reading": "progeniem illius",
           "lemma": "9.36",
           "score": 0.5,
@@ -431,7 +431,7 @@
       "existing": [],
       "candidates": [
         {
-          "id": "PMK-7-29-245",
+          "id": "PMK-7-29-246",
           "reading": "alia simul",
           "lemma": "7.29",
           "score": 0.5,
@@ -440,18 +440,9 @@
           ]
         },
         {
-          "id": "PMK-8-19-283",
+          "id": "PMK-8-19-284",
           "reading": "simul cum illo",
           "lemma": "8.19",
-          "score": 0.3333333333333333,
-          "matches": [
-            "simul"
-          ]
-        },
-        {
-          "id": "PMK-8-29b-294",
-          "reading": "„qui simul\" deest",
-          "lemma": "8.29b",
           "score": 0.3333333333333333,
           "matches": [
             "simul"
@@ -495,7 +486,7 @@
           ]
         },
         {
-          "id": "PMK-7-34-250",
+          "id": "PMK-7-34-251",
           "reading": "quod quando",
           "lemma": "7.34",
           "score": 0.5,
@@ -551,7 +542,7 @@
           ]
         },
         {
-          "id": "PMK-8-14-273",
+          "id": "PMK-8-14-274",
           "reading": "et illuc",
           "lemma": "8.14",
           "score": 0.5,
@@ -652,7 +643,7 @@
       "existing": [],
       "candidates": [
         {
-          "id": "PMK-9-33-341",
+          "id": "PMK-9-29-341",
           "reading": "eius filium",
           "lemma": "9.33",
           "score": 0.5,
@@ -670,7 +661,7 @@
           ]
         },
         {
-          "id": "PMK-9-37-345",
+          "id": "PMK-9-33-345",
           "reading": "unus quidem de stirpe eius",
           "lemma": "9.37",
           "score": 0.2,
@@ -855,7 +846,7 @@
       ],
       "candidates": [
         {
-          "id": "PMK-9-33-341",
+          "id": "PMK-9-29-341",
           "reading": "eius filium",
           "lemma": "9.33",
           "score": 0.5,
@@ -864,7 +855,7 @@
           ]
         },
         {
-          "id": "PMK-9-37-345",
+          "id": "PMK-9-33-345",
           "reading": "unus quidem de stirpe eius",
           "lemma": "9.37",
           "score": 0.2,
@@ -926,7 +917,7 @@
           ]
         },
         {
-          "id": "PMK-8-20-284",
+          "id": "PMK-8-20-285",
           "reading": "„erat\" deest",
           "lemma": "8.20",
           "score": 0.5,
@@ -963,16 +954,7 @@
           ]
         },
         {
-          "id": "PMK-5-30-136",
-          "reading": "adhaerebant autem",
-          "lemma": "5.30",
-          "score": 0.5,
-          "matches": [
-            "autem"
-          ]
-        },
-        {
-          "id": "PMK-9-41-349",
+          "id": "PMK-9-37-349",
           "reading": "quodquod autem",
           "lemma": "9.41",
           "score": 0.5,
@@ -990,7 +972,7 @@
           ]
         },
         {
-          "id": "PMK-9-11-313",
+          "id": "PMK-9-9-314",
           "reading": "„autem\" l. quoque",
           "lemma": "9.11",
           "score": 0.3333333333333333,
@@ -1038,7 +1020,7 @@
       ],
       "candidates": [
         {
-          "id": "PMK-9-31-338",
+          "id": "PMK-9-27-338",
           "reading": "ita in omnibus mmss., sui servi occiderunt",
           "lemma": "9.31",
           "score": 0.14285714285714285,
@@ -1114,7 +1096,7 @@
       ],
       "candidates": [
         {
-          "id": "PMK-9-24-328",
+          "id": "PMK-9-20-329",
           "reading": "erant",
           "lemma": "9.24",
           "score": 1,
@@ -1196,16 +1178,7 @@
           ]
         },
         {
-          "id": "PMK-5-30-136",
-          "reading": "adhaerebant autem",
-          "lemma": "5.30",
-          "score": 0.5,
-          "matches": [
-            "autem"
-          ]
-        },
-        {
-          "id": "PMK-9-41-349",
+          "id": "PMK-9-37-349",
           "reading": "quodquod autem",
           "lemma": "9.41",
           "score": 0.5,
@@ -1223,7 +1196,7 @@
           ]
         },
         {
-          "id": "PMK-9-11-313",
+          "id": "PMK-9-9-314",
           "reading": "„autem\" l. quoque",
           "lemma": "9.11",
           "score": 0.3333333333333333,
@@ -1320,7 +1293,7 @@
           ]
         },
         {
-          "id": "PMK-7-27-242",
+          "id": "PMK-7-27-243",
           "reading": "in eodem loco",
           "lemma": "7.27",
           "score": 0.3333333333333333,
@@ -1329,7 +1302,7 @@
           ]
         },
         {
-          "id": "PMK-9-39-347",
+          "id": "PMK-9-35-347",
           "reading": "in illo loco",
           "lemma": "9.39",
           "score": 0.3333333333333333,
@@ -1338,7 +1311,7 @@
           ]
         },
         {
-          "id": "PMK-7-27-243",
+          "id": "PMK-7-27-244",
           "reading": "deest: eodem in loco",
           "lemma": "7.27",
           "score": 0.25,
@@ -1413,7 +1386,7 @@
           ]
         },
         {
-          "id": "PMK-7-23-237",
+          "id": "PMK-7-23-238",
           "reading": "vocem Domini",
           "lemma": "7.23",
           "score": 0.5,
@@ -1508,7 +1481,7 @@
       ],
       "candidates": [
         {
-          "id": "PMK-9-33-341",
+          "id": "PMK-9-29-341",
           "reading": "eius filium",
           "lemma": "9.33",
           "score": 0.5,
@@ -1517,7 +1490,7 @@
           ]
         },
         {
-          "id": "PMK-9-37-345",
+          "id": "PMK-9-33-345",
           "reading": "unus quidem de stirpe eius",
           "lemma": "9.37",
           "score": 0.2,

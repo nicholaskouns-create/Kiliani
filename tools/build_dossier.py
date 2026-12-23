@@ -483,6 +483,8 @@ def check_site_data() -> None:
         "roma-2027.json",
         # Written by tools/build_maior.py from texts/passio-maior/collation/closing_chapter.py.
         "maior-closing.json",
+        # Written by tools/latin_habits.py: counts from dated manuscripts.
+        "latin-habits.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):

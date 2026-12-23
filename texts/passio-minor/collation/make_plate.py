@@ -33,7 +33,7 @@ gs=fig.add_gridspec(3,2,height_ratios=[.92,1.5,.72],hspace=.36,wspace=.20,
 fig.text(.5,.968,"Passio minor Kiliani — Witness Collation",ha="center",
          fontsize=25,weight="bold",color=INK)
 fig.text(.5,.945,"Emmerich, $Der$ $heilige$ $Kilian$ (Würzburg 1896), pp. 3–10  ·  "
-                 "251 lemma entries · 361 readings · 7 witnesses",
+                 "247 notes · 361 readings · 7 witnesses",
          ha="center",fontsize=11.5,color="#5a5244",style="italic")
 fig.add_artist(plt.Line2D([.065,.955],[.936,.936],color=RULE,lw=1.1))
 

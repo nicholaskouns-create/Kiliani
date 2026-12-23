@@ -1,139 +1,223 @@
 {
   "citations": {
-    "W": 111,
-    "M2": 82,
+    "W": 112,
+    "M2": 81,
     "Ad": 81,
-    "P": 57,
-    "V": 45,
-    "M1": 41,
+    "P": 58,
+    "V": 47,
+    "M1": 40,
     "Sg": 24
   },
   "pairs": [
     {
       "pair": "Sg-M1",
-      "agreements": 8,
+      "agreements": 9,
       "oppositions": 3,
-      "affinity": 0.727
+      "affinity": 0.75,
+      "range_95": [
+        0.47,
+        0.91
+      ]
     },
     {
       "pair": "V-M1",
-      "agreements": 9,
-      "oppositions": 6,
-      "affinity": 0.6
-    },
-    {
-      "pair": "V-M2",
-      "agreements": 9,
-      "oppositions": 9,
-      "affinity": 0.5
+      "agreements": 12,
+      "oppositions": 7,
+      "affinity": 0.632,
+      "range_95": [
+        0.41,
+        0.81
+      ]
     },
     {
       "pair": "V-W",
       "agreements": 9,
-      "oppositions": 11,
-      "affinity": 0.45
+      "oppositions": 10,
+      "affinity": 0.474,
+      "range_95": [
+        0.27,
+        0.68
+      ]
     },
     {
       "pair": "M2-W",
-      "agreements": 14,
+      "agreements": 15,
       "oppositions": 18,
-      "affinity": 0.438
+      "affinity": 0.455,
+      "range_95": [
+        0.3,
+        0.62
+      ]
+    },
+    {
+      "pair": "V-M2",
+      "agreements": 8,
+      "oppositions": 10,
+      "affinity": 0.444,
+      "range_95": [
+        0.25,
+        0.66
+      ]
     },
     {
       "pair": "Ad-P",
       "agreements": 7,
       "oppositions": 9,
-      "affinity": 0.438
+      "affinity": 0.438,
+      "range_95": [
+        0.23,
+        0.67
+      ]
     },
     {
-      "pair": "M1-W",
-      "agreements": 6,
-      "oppositions": 10,
-      "affinity": 0.375
+      "pair": "Sg-M2",
+      "agreements": 5,
+      "oppositions": 8,
+      "affinity": 0.385,
+      "range_95": [
+        0.18,
+        0.64
+      ]
     },
     {
       "pair": "Ad-W",
       "agreements": 10,
-      "oppositions": 18,
-      "affinity": 0.357
+      "oppositions": 20,
+      "affinity": 0.333,
+      "range_95": [
+        0.19,
+        0.51
+      ]
     },
     {
       "pair": "M2-Ad",
       "agreements": 8,
-      "oppositions": 15,
-      "affinity": 0.348
-    },
-    {
-      "pair": "Sg-M2",
-      "agreements": 4,
-      "oppositions": 9,
-      "affinity": 0.308
+      "oppositions": 17,
+      "affinity": 0.32,
+      "range_95": [
+        0.17,
+        0.52
+      ]
     },
     {
       "pair": "W-P",
       "agreements": 7,
       "oppositions": 16,
-      "affinity": 0.304
+      "affinity": 0.304,
+      "range_95": [
+        0.16,
+        0.51
+      ]
     },
     {
       "pair": "M1-M2",
       "agreements": 5,
-      "oppositions": 14,
-      "affinity": 0.263
+      "oppositions": 13,
+      "affinity": 0.278,
+      "range_95": [
+        0.12,
+        0.51
+      ]
+    },
+    {
+      "pair": "M1-W",
+      "agreements": 5,
+      "oppositions": 13,
+      "affinity": 0.278,
+      "range_95": [
+        0.12,
+        0.51
+      ]
+    },
+    {
+      "pair": "Sg-V",
+      "agreements": 2,
+      "oppositions": 7,
+      "affinity": 0.222,
+      "range_95": [
+        0.06,
+        0.55
+      ]
     },
     {
       "pair": "M2-P",
       "agreements": 4,
-      "oppositions": 14,
-      "affinity": 0.222
-    },
-    {
-      "pair": "V-Ad",
-      "agreements": 2,
-      "oppositions": 8,
-      "affinity": 0.2
+      "oppositions": 15,
+      "affinity": 0.211,
+      "range_95": [
+        0.09,
+        0.43
+      ]
     },
     {
       "pair": "V-P",
       "agreements": 2,
       "oppositions": 9,
-      "affinity": 0.182
+      "affinity": 0.182,
+      "range_95": [
+        0.05,
+        0.48
+      ]
     },
     {
       "pair": "M1-Ad",
       "agreements": 2,
-      "oppositions": 10,
-      "affinity": 0.167
+      "oppositions": 9,
+      "affinity": 0.182,
+      "range_95": [
+        0.05,
+        0.48
+      ]
     },
     {
-      "pair": "Sg-V",
-      "agreements": 1,
-      "oppositions": 6,
-      "affinity": 0.143
+      "pair": "V-Ad",
+      "agreements": 2,
+      "oppositions": 11,
+      "affinity": 0.154,
+      "range_95": [
+        0.04,
+        0.42
+      ]
     },
     {
       "pair": "Sg-Ad",
       "agreements": 1,
-      "oppositions": 6,
-      "affinity": 0.143
+      "oppositions": 7,
+      "affinity": 0.125,
+      "range_95": [
+        0.02,
+        0.47
+      ]
     },
     {
       "pair": "M1-P",
       "agreements": 1,
       "oppositions": 7,
-      "affinity": 0.125
+      "affinity": 0.125,
+      "range_95": [
+        0.02,
+        0.47
+      ]
     },
     {
       "pair": "Sg-W",
       "agreements": 1,
       "oppositions": 8,
-      "affinity": 0.111
+      "affinity": 0.111,
+      "range_95": [
+        0.02,
+        0.44
+      ]
     },
     {
       "pair": "Sg-P",
       "agreements": 1,
       "oppositions": 8,
-      "affinity": 0.111
+      "affinity": 0.111,
+      "range_95": [
+        0.02,
+        0.44
+      ]
     }
   ]
 }
