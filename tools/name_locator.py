@@ -63,7 +63,7 @@ for m in D["manuscripta"]:
         m["description"] = a+f" · Würzburg spelled {w[2]} ({w[0]}, {w[4]})"+(z[0] if z else "")
 LP.write_text(json.dumps(D, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
 X = lambda lo: (lo-5)*(372/11)+8; Y = lambda la: (51.6-la)*(230/4.6)+8; col = {"g": "#934526", "c": "#477c9b", "ch": "#103b3c"}
-off = {"Admont 393": None, "Clm 4585": (6, 13), "Bamberg, Hist. 139": (8, 4), "Würzburg 64": (-8, -8), "Vienna 552": (-8, 5), "Clm 22242": (8, -7), "Clm 18955": (-8, -5), "Admont 412": (-8, 15)}
+off = {"Admont 393": None, "Clm 4585": (6, 13), "Bamberg, Hist. 139": (8, 4), "Würzburg 64": (-8, -8), "Vienna 552": (-8, 5), "Clm 22242": (8, -7), "Clm 18955": (-8, -5), "Admont 412": (-8, 21)}
 dots = ""
 for w in W:
     x, y = X(w[7]), Y(w[6]); 
