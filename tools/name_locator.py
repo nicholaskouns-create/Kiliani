@@ -96,7 +96,6 @@ LP.write_text(json.dumps(D, indent=2, ensure_ascii=False)+"\n", encoding="utf-8"
 X = lambda lo: (lo-5)*(372/11)+8; Y = lambda la: (51.6-la)*(230/4.6)+8; col = {"g": "#934526", "c": "#477c9b", "ch": "#103b3c"}
 off = {"Clm 4585": (0, -9), "Bamberg, Hist. 139": (8, 4), "Würzburg 64": (8, 14), "Vienna 552": (-8, 5), "Clm 22242": (8, 4), "Vat. lat. 8565": (0, -9),
        "Clm 18955": (0, -10), "Admont 412": (0, 20), "St Gallen 566": (8, 14), "Karlsruhe, Aug. perg. 84": (-8, -7), "Trier, HS 689/251": (8, 12), "Frankfurt, Ms. Barth. 3": (8, -6), "Linz 378": (-8, 4)}
-       "Clm 18955": (0, 18), "Admont 412": (-8, 21), "St Gallen 566": (8, 14), "Karlsruhe, Aug. perg. 84": (-8, -7), "Trier, HS 689/251": (8, 12), "Frankfurt, Ms. Barth. 3": (-8, -6)}
 end = lambda w, k: "-" + ("purch" if k == "ch" and any("purch" in x[0] for x in w[2]) else "bur"+k)
 dots = ""
 for w in W:
