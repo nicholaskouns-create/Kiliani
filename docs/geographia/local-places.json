@@ -394,13 +394,26 @@
     {
       "id": "geonames-2805615",
       "label": "Würzburg · Kilian cult",
-      "description": "Historical cult and Passio research locality",
+      "description": "Historical cult and Passio research locality · Verbum: Nephilim, Old Latin Bible, 5th century, written in Italy",
       "latitude": 49.79391,
       "longitude": 9.95121,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/collation.html",
       "coordinateSource": "https://www.geonames.org/2805615/",
       "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
-      "precision": "city-level reference; not exact building or residence"
+      "precision": "city-level reference; not exact building or residence",
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "wuerzburg-64a"
+        ],
+        "readings": [
+          "witness"
+        ],
+        "when": [
+          400,
+          499
+        ]
+      }
     },
     {
       "id": "geonames-6691831",
@@ -412,6 +425,264 @@
       "coordinateSource": "https://www.geonames.org/6691831/",
       "source": "Kiliani documentary locality · GeoNames CC BY 4.0",
       "precision": "city-level reference; not exact building or residence"
+    },
+    {
+      "id": "pleiades-727070",
+      "label": "Alexandria · Nephilim",
+      "description": "Traditional home of the Greek Torah · Verbum: Septuagint, 3rd century BCE, γίγαντες; Septuagint, 3rd century BCE, τοὺς γίγαντας; Septuagint, 2nd century BCE",
+      "latitude": 31.201435,
+      "longitude": 29.909773,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#lxx-gen",
+      "coordinateSource": "https://pleiades.stoa.org/places/727070",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -280,
+        -100
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "lxx-gen",
+          "lxx-num",
+          "lxx-ezek"
+        ],
+        "readings": [
+          "giants",
+          "warriors"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-688011",
+      "label": "Qumran · Nephilim",
+      "description": "Where the Aramaic copies were found · Verbum: Book of Giants, Second Temple period; copies from Qumran",
+      "latitude": 31.741827999999998,
+      "longitude": 35.459407,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#giants-qumran",
+      "coordinateSource": "https://pleiades.stoa.org/places/688011",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -200,
+        68
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "giants-qumran"
+        ],
+        "readings": [
+          "angels"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-678431",
+      "label": "Tiberias · Nephilim",
+      "description": "Stands for the Galilee, where the midrash was gathered · Verbum: Genesis Rabbah, About the 5th century, נְפִלִים",
+      "latitude": 32.787692,
+      "longitude": 35.542294,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#genesis-rabbah",
+      "coordinateSource": "https://pleiades.stoa.org/places/678431",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        400,
+        500
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "genesis-rabbah"
+        ],
+        "readings": [
+          "falling"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-687856",
+      "label": "Bethlehem · Nephilim",
+      "description": "Where Jerome worked · Verbum: Jerome, About 392, Annaphilim; Jerome, About 400, gigantes; Jerome, About 400, monstra",
+      "latitude": 31.70699866360772,
+      "longitude": 35.20315257930402,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#jerome-qhg",
+      "coordinateSource": "https://pleiades.stoa.org/places/687856",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        389,
+        405
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "jerome-qhg",
+          "vulgate-gen",
+          "vulgate-num"
+        ],
+        "readings": [
+          "falling",
+          "giants"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-305090",
+      "label": "Hippo Regius · Nephilim",
+      "description": "Augustine's see · Verbum: Augustine, 413–426, gigantes",
+      "latitude": 36.882539297027535,
+      "longitude": 7.750145881225379,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#augustine",
+      "coordinateSource": "https://pleiades.stoa.org/places/305090",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        413,
+        426
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "augustine"
+        ],
+        "readings": [
+          "giants"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-256210",
+      "label": "Seville · Nephilim",
+      "description": "Isidore's see · Verbum: Isidore of Seville, Before 636, Gigantes",
+      "latitude": 37.382668,
+      "longitude": -5.996293,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#isidore",
+      "coordinateSource": "https://pleiades.stoa.org/places/256210",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        615,
+        636
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "isidore"
+        ],
+        "readings": [
+          "giants"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-108775",
+      "label": "Troyes · Nephilim",
+      "description": "Rashi's city · Verbum: Rashi, Died 1105, נָפְלוּ וְהִפִּילוּ; Rashi, Died 1105, הַנְּפִילִים",
+      "latitude": 48.297473,
+      "longitude": 4.074806,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#rashi-gen",
+      "coordinateSource": "https://pleiades.stoa.org/places/108775",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        1070,
+        1105
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "rashi-gen",
+          "rashi-num"
+        ],
+        "readings": [
+          "falling",
+          "angels"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-246347",
+      "label": "Narbonne · Nephilim",
+      "description": "Radak's city · Verbum: Radak (David Kimhi), Died about 1235, שֶׁיִּפֹּל הָרוֹאֶה",
+      "latitude": 43.1836165,
+      "longitude": 3.004203,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#radak",
+      "coordinateSource": "https://pleiades.stoa.org/places/246347",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        1190,
+        1235
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "radak"
+        ],
+        "readings": [
+          "hearts"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "pleiades-246406",
+      "label": "Girona · Nephilim",
+      "description": "Ramban's city · Verbum: Ramban (Nahmanides), 13th century, died 1270, הַנָּאוֹת בִּלְשׁוֹן הַכָּתוּב",
+      "latitude": 41.987346,
+      "longitude": 2.826608,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#ramban",
+      "coordinateSource": "https://pleiades.stoa.org/places/246406",
+      "source": "Kiliani, Nephilim · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        1230,
+        1270
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "ramban"
+        ],
+        "readings": [
+          "lesser"
+        ]
+      },
+      "verbum_only": true
+    },
+    {
+      "id": "geonames-2658822",
+      "label": "St. Gallen · Nephilim",
+      "description": "Where the copy was probably written · Verbum: Isidore's Etymologies, Early to middle 9th century, Gigantes",
+      "latitude": 47.42391,
+      "longitude": 9.37477,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/nephilim/#zofingen",
+      "coordinateSource": "https://www.geonames.org/2658822/",
+      "source": "Kiliani, Nephilim · GeoNames CC BY 4.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        800,
+        850
+      ],
+      "verbum": {
+        "thread": "nephilim",
+        "entries": [
+          "zofingen"
+        ],
+        "readings": [
+          "giants"
+        ]
+      },
+      "verbum_only": true
     }
   ]
 }

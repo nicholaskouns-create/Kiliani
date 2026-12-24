@@ -362,3 +362,11 @@ Corrected in p. 375, line a12: *prosequi*, first *persequi*, with a darker strok
 *Skins and clock.* At N. S. Kouns's request the parchment of six Kilian manuscripts is measured in animals, and every library on the map has its number on the E47 Quantum Clock (235 = 47 × 5): [Geographia Sacra](../docs/geographia/index.html#skins), built by `tools/skins.py`. The map records in GRID carry both.
 
 *The city's name.* The endings of *Würzburg* in fifteen located manuscripts of the two Passions, every occurrence kept, are tested as a locator: *-burch* is written only in Bavaria and Austria (1 in 39 by chance, noticed first), *-burg* is the form of the north and west, and the hidden-manuscript test places a book 181 km from home against 227 km (shuffles 0.4%). The first version's rule that *-burg* is only northern was broken by Reichenau and Tegernsee and is replaced; Frankfurt and Trier, read afterwards, held. Predictions for manuscripts not yet read: [Geographia Sacra](../docs/geographia/index.html#name), built by `tools/name_locator.py`.
+
+# Nephilim: one word followed — 24 December 2026
+
+At N. S. Kouns's request, from his timeline of the Nephilim in Jewish texts. The word is followed from Genesis 6:4 through Greek, Aramaic, Latin and Middle Irish in 27 entries, each with its form, place, date, citation, relation to earlier entries and source: [nephilim](../docs/nephilim/index.html), built by `tools/verbum.py` with `docs/data/verbum.json`. Its places stand in Geographia Sacra ([verbum](../docs/geographia/index.html#verbum)) and in the atlas layer Sacra, and its forms in [Linguae](../docs/linguae/index.html#verbum). The reading of the scouts' report as a strategic narrative is his.
+
+In the timeline, Sotah 35a stands under the Talmud; the falling heart is given to Ibn Ezra, whom Ramban cites with Radak; Genesis Rabbah's sentence on the name is quoted from the Hebrew; and Jerome, Augustine, Isidore and an eighth-century or earlier Genesis commentary carry the word to Kilian's century.
+
+The same schema carries three words from files already here: *rūaḥ* to *spiritus*, the name of Würzburg, and *publicitus*. *Folium* and *Diana* are ready for it.

@@ -32,6 +32,9 @@ S = {
  'linguae': ('linguae/index.html', 'linguae/', 'Land, kings and languages', 'Linguae Kiliani', 'Comparative philology',
    'Verbum per Saecula: the word for spirit and breath in eight languages, a parallel reader and an alphabet atlas.',
    'the word for spirit in eight languages, on eight strands from one point'),
+ 'nephilim': ('nephilim/index.html', 'nephilim/', 'Land, kings and languages', 'Nephilim', 'One word through the ages',
+   'A Hebrew word that sounds like falling, followed from Genesis through Greek, Aramaic and Latin to the books of Kilian’s world and the Irish after him.',
+   'the Hebrew letters nun, pe and lamed, each lower than the last'),
  'sacra-feminina': ('sacra-feminina/index.html', 'sacra-feminina/', 'Breath', 'Sacra Feminina', 'Sacred feminine imagery',
    'Ante Lucem: the Spirit over the waters, in five ancient witnesses to sacred feminine imagery.',
    'a gold circle above dark water, with the Hebrew word for hovering from Genesis 1:2'),
@@ -102,6 +105,9 @@ def art(k):
             y = 70 + i * 70; c = A if l in ('he', 'syr') else M
             x += f'<path d="M58 315C150 315 130 {y} 232 {y}" fill="none" stroke="{c}" stroke-width="2.2"/><circle cx="236" cy="{y}" r="5" fill="{c}"/><text x="258" y="{y+10}" font-size="31" fill="{C}">{w}</text>'
         return svg(x + f'<circle cx="58" cy="315" r="11" fill="{C}"/>')
+    if k == 'nephilim':
+        t = ''.join(f'<path d="M{x} 0V{y-104}" stroke="{M}" stroke-opacity=".55" stroke-width="2"/><text x="{x}" y="{y}" text-anchor="middle" font-size="138" fill="{c}">{l}</text>' for l, x, y, c in (('נ', 342, 238, C), ('פ', 220, 372, C), ('ל', 98, 506, A)))
+        return svg(t + f'<path d="M0 548H440" stroke="{M}" stroke-width="2"/>')
     if k == 'sacra-feminina':
         w = ''.join(f'<path d="M-20 {y} Q 60 {y-a} 140 {y} T 300 {y} T 460 {y}" fill="none" stroke="{M}" stroke-opacity="{o:.2f}" stroke-width="2"/>' for y, a, o in [(372+i*27, 10+i*1.6, .95-i*.085) for i in range(10)])
         return svg(f'<circle cx="220" cy="196" r="88" fill="none" stroke="{A}" stroke-width="3"/><text x="220" y="212" text-anchor="middle" font-size="46" fill="{C}" direction="rtl">מְרַחֶפֶת</text>{w}')

@@ -35,7 +35,8 @@
       ['patrimonium.html', 'Patrimonium', 'Property and institutional continuity: land, law and the transmission of authority.'],
       ['domus-david.html', 'Domus David', 'The transmission of sacred kingship, from Shinar to the Carolingians.'],
       ['domus-david-babylon.html', 'Domus David in Babylon', 'The Babylonian evidence.'],
-      ['linguae/', 'Linguae Kiliani', 'Comparative philology: one word for spirit and breath, in eight languages.']]],
+      ['linguae/', 'Linguae Kiliani', 'Comparative philology: one word for spirit and breath, in eight languages.'],
+      ['nephilim/', 'Nephilim', 'One word through the ages: a Hebrew word that sounds like falling, from Genesis to the books of Kilian’s world.']]],
     ['Breath', [
       ['quantum-theology.html', 'Quantum Theology', 'Joy-bearing sorrow, Pentecost and relational coherence.'],
       ['sacra-feminina/', 'Sacra Feminina', 'Sacred feminine imagery: the Spirit over the waters, in five witnesses.'],

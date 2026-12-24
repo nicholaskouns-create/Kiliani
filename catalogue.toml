@@ -1847,3 +1847,27 @@ class = "tool"
 status = "Tests the spelling of Würzburg as a locator of the manuscript and records its predictions; writes docs/data/name-locator.json, the map records and the section in Geographia Sacra."
 hands = "Claude (Anthropic) for N. S. Kouns"
 added = "2026-12-22"
+
+[[file]]
+path = "tools/verbum.py"
+section = "Tools"
+class = "tool"
+status = "Follows one word through languages, places and witnesses: the Nephilim, and three words taken from the archive’s own files; writes docs/data/verbum.json, the Nephilim page, the map records and the sections in Geographia Sacra and Linguae Kiliani."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/nephilim/index.html"
+section = "Site"
+class = "site"
+status = "Nephilim: one word through the ages. Written by tools/verbum.py."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/assets/verbum.css"
+section = "Site"
+class = "site"
+status = "Styles of the word threads."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
