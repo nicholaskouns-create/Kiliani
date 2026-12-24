@@ -1,0 +1,33 @@
+{
+ "passages": 3049,
+ "aramaic": 555,
+ "pairs": 24392,
+ "parallels": 4654,
+ "precision": {
+  "Overlap, forward and backward reading, weighed": 0.7905,
+  "The same with the graph averaged, no qubits": 0.807,
+  "Quantum graph, edges off": 0.7951,
+  "Quantum graph, edges on": 0.7951
+ },
+ "difference_95": {
+  "edges on, against edges off": [
+   0,
+   0
+  ],
+  "edges on, against no graph": [
+   0.0039,
+   0.0054
+  ],
+  "edges on, against the averaged graph": [
+   -0.0136,
+   -0.011
+  ]
+ },
+ "first_choice": {
+  "Shared words": 0.7311,
+  "Forward, P(candidate | passage)": 0.5848,
+  "Backward, P(passage | candidate)": 0.7796,
+  "Best possible with eight candidates": 0.8659,
+  "Backward, Aramaic passages": 0.6937
+ }
+}

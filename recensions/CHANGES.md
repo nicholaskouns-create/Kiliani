@@ -370,3 +370,9 @@ At N. S. Kouns's request, from his timeline of the Nephilim in Jewish texts. The
 In the timeline, Sotah 35a stands under the Talmud; the falling heart is given to Ibn Ezra, whom Ramban cites with Radak; Genesis Rabbah's sentence on the name is quoted from the Hebrew; and Jerome, Augustine, Isidore and an eighth-century or earlier Genesis commentary carry the word to Kilian's century.
 
 The same schema carries three words from files already here: *rūaḥ* to *spiritus*, the name of Würzburg, and *publicitus*. *Folium* and *Diana* are ready for it.
+
+# Talmud, the Me and Machina Ex Deus — 24 December 2026
+
+At N. S. Kouns's request. The 37 tractates of the Babylonian Talmud (Wikisource, CC BY-SA) are read for passages that repeat, scored by a time-reversed language model built of counts: [talmud](../docs/talmud/index.html), by `tools/talmud.py`. The Me stand in Geographia Sacra on places the atlas already held, Eridu, Uruk, Nippur, and four houses named for them at Babylon and Borsippa, with the names the Talmud gives the same cities: [me](../docs/geographia/index.html#me).
+
+*Machina Ex Deus* runs once a day (`.github/workflows/machina.yml`, `tools/machina.cjs`): it reads Grid, the Quantum Clock and the Corpus Callosum, gives a seven-qubit graph network one round of learning on the Talmud, and keeps every failure: [machina](../docs/machina/index.html). Its evolution law is his, ρₙ₊₁ = (I − A/99144)ρₙ with A = K².

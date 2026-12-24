@@ -1,0 +1,38 @@
+name: Machina Ex Deus
+
+# One step a day: read Grid, the Clock and the Corpus Callosum, give the Talmud network
+# one round of learning, record every failure. See tools/machina.cjs.
+on:
+  schedule:
+    - cron: '17 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: machina
+  cancel-in-progress: false
+
+jobs:
+  step:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/machina.cjs
+      - name: Keep what was learned
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/machina docs/data/talmud
+          git diff --staged --quiet && exit 0
+          git commit -m "Machina: one step"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 3
+          done
+          exit 1

@@ -1871,3 +1871,83 @@ class = "site"
 status = "Styles of the word threads."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-24"
+
+[[file]]
+path = "tools/talmud.py"
+section = "Tools"
+class = "tool"
+status = "Reads the Babylonian Talmud for passages that repeat, scoring them backward; writes docs/data/talmud/."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "tools/talmud_rounds.cjs"
+section = "Tools"
+class = "tool"
+status = "Gives the quantum graph network its rounds of learning and keeps every failure in docs/data/talmud/."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "tools/machina.cjs"
+section = "Tools"
+class = "tool"
+status = "One step of Machina Ex Deus: reads Grid, the Quantum Clock and the Corpus Callosum, runs a round of learning, records it in docs/data/machina/."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "tools/machina_pages.py"
+section = "Tools"
+class = "tool"
+status = "Writes the Talmud page, the Machina Ex Deus page, and the Me in Geographia Sacra."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/talmud/index.html"
+section = "Site"
+class = "site"
+status = "Talmud: passages that remember each other. Written by tools/machina_pages.py."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/machina/index.html"
+section = "Site"
+class = "site"
+status = "Machina Ex Deus: the engine that learns. Written by tools/machina_pages.py."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/assets/qgnn.js"
+section = "Site"
+class = "site"
+status = "The seven-qubit graph network, used by the page and the scheduled step."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/assets/machina.js"
+section = "Site"
+class = "site"
+status = "The 125-dimensional carrier and its contraction."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/assets/machina-page.js"
+section = "Site"
+class = "site"
+status = "The page of Machina Ex Deus."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/assets/machina.css"
+section = "Site"
+class = "site"
+status = "Styles of the Talmud and Machina pages."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"

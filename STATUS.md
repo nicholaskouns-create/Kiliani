@@ -266,8 +266,14 @@ where no author was recorded, it says that too.
 | `docs/passio-maior.html` | site | The close of the *Passio maior*, word by word, with the readings to examine in Rome. Generated between markers by tools/build_maior.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-22 |
 | `docs/nephilim/index.html` | site | Nephilim: one word through the ages. Written by tools/verbum.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/assets/verbum.css` | site | Styles of the word threads. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/talmud/index.html` | site | Talmud: passages that remember each other. Written by tools/machina_pages.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/machina/index.html` | site | Machina Ex Deus: the engine that learns. Written by tools/machina_pages.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/assets/qgnn.js` | site | The seven-qubit graph network, used by the page and the scheduled step. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/assets/machina.js` | site | The 125-dimensional carrier and its contraction. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/assets/machina-page.js` | site | The page of Machina Ex Deus. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/assets/machina.css` | site | Styles of the Talmud and Machina pages. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/data/*` (27 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
-| `docs/assets/**` (441 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (443 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 | `docs/monas/**` (3 files) | site | Published MONAS interface and local share artwork. | | |
@@ -324,7 +330,7 @@ where no author was recorded, it says that too.
 | `tools/living-edition.template.html` | tool | Page template for the Living Edition: map, text, lens, keepsake print layout and the E₄₇ room. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1103 files; every one is listed above, individually or under a pattern.*
+*1123 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

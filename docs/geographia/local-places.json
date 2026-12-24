@@ -683,6 +683,150 @@
         ]
       },
       "verbum_only": true
+    },
+    {
+      "id": "912910",
+      "label": "Nippur · Me",
+      "description": "Enki says he brought the crafts from the E-kur, Enlil's house, to Eridu. In the Talmud: Calneh of Genesis 10:10 is Nofar Ninfi. (Yoma 10a)",
+      "latitude": 32.126762633333335,
+      "longitude": 45.23056353333333,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/912910",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -2500,
+        -1600
+      ],
+      "me": true
+    },
+    {
+      "id": "912845",
+      "label": "Eridu · Me",
+      "description": "Here Enki kept the Me, in the abzu, and here he gave them to Inana.",
+      "latitude": 30.819990551261686,
+      "longitude": 45.995643011905315,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/912845",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -2500,
+        -1600
+      ],
+      "me": true
+    },
+    {
+      "id": "912986",
+      "label": "Uruk · Me",
+      "description": "Inana's city. The Boat of Heaven brought the Me here past seven stops. In the Talmud: Erech of Genesis 10:10 is Orikhot. (Yoma 10a)",
+      "latitude": 31.32337501090747,
+      "longitude": 45.6390521574333,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/912986",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -2500,
+        -1600
+      ],
+      "me": true
+    },
+    {
+      "id": "996877399",
+      "label": "Eanna · Me",
+      "description": "The House of Heaven at Uruk. In the poem Inana's minister is minister of the E-ana.",
+      "latitude": 31.3243321,
+      "longitude": 45.6402127,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/996877399",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -2500,
+        -100
+      ],
+      "me": true
+    },
+    {
+      "id": "454450225",
+      "label": "Emekiliburur · Me",
+      "description": "A temple in Babylon: House which Gathers All the Me's.",
+      "latitude": 32.54371,
+      "longitude": 44.43119,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/454450225",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -1800,
+        -100
+      ],
+      "me": true
+    },
+    {
+      "id": "189727829",
+      "label": "Emeurur · Me",
+      "description": "A temple in Babylon: House which Gathers the Me's.",
+      "latitude": 32.534242,
+      "longitude": 44.434117,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/189727829",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -1800,
+        -100
+      ],
+      "me": true
+    },
+    {
+      "id": "607767545",
+      "label": "Emesikila · Me",
+      "description": "A temple in Babylon: House of Pure Me's.",
+      "latitude": 32.532802,
+      "longitude": 44.415448,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/607767545",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -1800,
+        -100
+      ],
+      "me": true
+    },
+    {
+      "id": "777728190",
+      "label": "Eurmeiminanki · Me",
+      "description": "The ziggurat of Nabû at Borsippa: House which Gathers the Seven Me's of Heaven and Underworld. In the Talmud: “Babel and Borsif are an evil sign for Torah,” says Rav Yosef, on the page that tells what became of the Tower. (Sanhedrin 109a)",
+      "latitude": 32.39177257023264,
+      "longitude": 44.341734384475714,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/777728190",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -1800,
+        -100
+      ],
+      "me": true
+    },
+    {
+      "id": "893951",
+      "label": "Babylon · Me",
+      "description": "The city of the three temples above. In the Talmud: “The house of Bel in Babylon, the house of Nebo”: first in a list of fixed houses of worship of the nations. (Avodah Zarah 11b)",
+      "latitude": 32.53729695,
+      "longitude": 44.42497815,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#me",
+      "coordinateSource": "https://pleiades.stoa.org/places/893951",
+      "source": "Kiliani, the Me · Pleiades CC BY 3.0",
+      "precision": "city-level reference; not exact building or residence",
+      "when": [
+        -1800,
+        500
+      ],
+      "me": true
     }
   ]
 }

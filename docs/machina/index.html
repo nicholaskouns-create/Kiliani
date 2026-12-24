@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Machina Ex Deus — The engine that learns</title>
+<meta name="description" content="Once a day it reads Grid, the Quantum Clock and the Corpus Callosum, learns another round of the Talmud, and writes down everything it got wrong.">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/machina/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kiliani">
+<meta property="og:title" content="Machina Ex Deus: The engine that learns, and keeps its failures">
+<meta property="og:description" content="Once a day it reads Grid, the Quantum Clock and the Corpus Callosum, learns another round of the Talmud, and writes down everything it got wrong.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/Kiliani/machina/">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/surface-machina.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Machina Ex Deus: The engine that learns, and keeps its failures. The picture shows a cube of five by five by five points, forty-seven of them lit.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Machina Ex Deus: The engine that learns, and keeps its failures">
+<meta name="twitter:description" content="Once a day it reads Grid, the Quantum Clock and the Corpus Callosum, learns another round of the Talmud, and writes down everything it got wrong.">
+<meta name="twitter:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/surface-machina.png">
+<meta name="twitter:image:alt" content="Machina Ex Deus: The engine that learns, and keeps its failures. The picture shows a cube of five by five by five points, forty-seven of them lit.">
+<!-- /tags --><meta name="author" content="Nicholas Shane Kouns"><meta name="theme-color" content="#f6f4ed"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata&family=Noto+Serif+Hebrew&display=swap"><link rel="stylesheet" href="../assets/kiliani.css"><link rel="stylesheet" href="../spectral-folio.css"><link rel="icon" href="../assets/vatican/favicon.svg"><link rel="stylesheet" href="../assets/surface.css"><link rel="stylesheet" href="../assets/verbum.css"><link rel="stylesheet" href="../assets/machina.css"><script defer src="../assets/surface.js"></script></head>
+<body class="vb mx"><div class="sf-imprint"><span>Nicholas Kouns</span><a href="../bibliotheca.html">Bibliotheca</a></div><div class="wrap"><nav class="site"><a class="brand" href="../">Kiliani</a><a href="../talmud/">Talmud</a><a href="../geographia/#me">The Me</a><a href="../nephilim/">Nephilim</a></nav>
+
+<header class="mx-top"><h1>Machina Ex Deus</h1><p class="vb-sub">The engine that learns, and keeps its failures</p><p>Once a day it wakes. It reads what Nicholas Kouns's other instruments have measured, gives the reader of the <a href="../talmud/">Talmud</a> one more round of learning, and writes down everything it got wrong.</p></header>
+
+<section id="cube"><h2>The state on the cube</h2><div class="mx-cube"><canvas id="cv" width="720" height="640" role="img" aria-label="A cube of five by five by five cells. Each cell is one coordinate of the state; blue is positive, red is negative."></canvas><div><p>Five readings, over the last five days, each passed through five functions: 5 × 5 × 5 = 125 numbers, one for every cell.</p><p class="mx-big" id="occ"></p><p id="occl"></p><p class="mx-row"><button type="button" class="chip" id="one">One step</button><button type="button" class="chip" id="ten">Ten steps</button><button type="button" class="chip" id="back">Today's state</button></p><p id="left" role="status"></p></div></div></section>
+
+<section id="law"><h2>The law</h2><div class="mx-law"><p>ℋ = V₂ ⊗ V₂ ⊗ V₂, dim ℋ = 125</p><p>K = (C − 6)(C − 30), A = K²</p><p>ρₙ₊₁ = (I − A/99144) ρₙ</p><p>ℰ = ½⟨ρ, Aρ⟩, dℰ/dt = −‖Aρ‖² ≤ 0</p><p>ρₙ → Pρ₀, ‖Γⁿ − P‖ = (15/17)ⁿ</p><p>125 → 47 → 5</p></div><p>Nicholas Kouns's evolution law, with A as its generator. A = K² is never negative, so its energy can only fall, and every state settles into the same 47 dimensions. K alone reaches −140 and would drive 55 dimensions apart. The step above runs this law in your browser, on the real 125 by 125 operator. On the cube the coordinates are π(x, y, z) = 25x + 5y + z. <a href="https://nicholaskouns-create.github.io/Identity/leri/apotheosis/">The theorem and its certificate</a></p></section>
+
+<section id="senses"><h2>What it reads</h2><ul class="mx-senses" id="src"></ul></section>
+
+<section id="learning"><h2>What it has learned</h2><figure><svg id="ch" class="vb-map" viewBox="0 0 390 200" role="img" aria-label="Held-out precision after each round of learning"></svg><figcaption>Average precision on five tractates the network never learns from, after each round. An open circle is a round whose update was set aside because it made the network worse on passages held for checking.</figcaption></figure><p id="sum"></p>
+<p class="mx-row"><button type="button" class="chip" id="run">Run the next round here</button></p><p id="out" role="status"></p></section>
+
+<section id="failures"><h2>What it got wrong</h2><p>Every wrong judgement is kept, with the round, the pair and how sure the network was. They come back in later rounds, weighed by how common failures really are. Returned alone, they made it worse: it came to expect a trap everywhere.</p><ol id="fl" class="mx-list"></ol><p id="fn"></p></section>
+<footer><p>Each step is chained to the one before by SHA-256. The engine writes only its own two data folders. <a href="../data/machina/state.json">Its steps</a> · <a href="../data/talmud/rounds.json">Its rounds</a> · <a href="../data/talmud/failures.jsonl">Its failures</a> · <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/tools/machina.cjs">The step</a> · <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/machina.js">The carrier</a></p></footer></div><script src="../assets/machina.js"></script><script src="../assets/machina-page.js"></script></body></html>

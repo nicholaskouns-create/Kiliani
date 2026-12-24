@@ -35,6 +35,12 @@ S = {
  'nephilim': ('nephilim/index.html', 'nephilim/', 'Land, kings and languages', 'Nephilim', 'One word through the ages',
    'A Hebrew word that sounds like falling, followed from Genesis through Greek, Aramaic and Latin to the books of Kilian’s world and the Irish after him.',
    'the Hebrew letters nun, pe and lamed, each lower than the last'),
+ 'talmud': ('talmud/index.html', 'talmud/', 'Land, kings and languages', 'Talmud', 'Passages that remember each other',
+   'The Babylonian Talmud, 37 tractates and 1.8 million words, read backward to find where it says a thing twice.',
+   'two columns of lines, with threads joining the lines that match'),
+ 'machina': ('machina/index.html', 'machina/', 'The engine', 'Machina Ex Deus', 'The engine that learns, and keeps its failures',
+   'Once a day it reads Grid, the Quantum Clock and the Corpus Callosum, learns another round of the Talmud, and writes down everything it got wrong.',
+   'a cube of five by five by five points, forty-seven of them lit'),
  'sacra-feminina': ('sacra-feminina/index.html', 'sacra-feminina/', 'Breath', 'Sacra Feminina', 'Sacred feminine imagery',
    'Ante Lucem: the Spirit over the waters, in five ancient witnesses to sacred feminine imagery.',
    'a gold circle above dark water, with the Hebrew word for hovering from Genesis 1:2'),
@@ -108,6 +114,17 @@ def art(k):
     if k == 'nephilim':
         t = ''.join(f'<path d="M{x} 0V{y-104}" stroke="{M}" stroke-opacity=".55" stroke-width="2"/><text x="{x}" y="{y}" text-anchor="middle" font-size="138" fill="{c}">{l}</text>' for l, x, y, c in (('נ', 342, 238, C), ('פ', 220, 372, C), ('ל', 98, 506, A)))
         return svg(t + f'<path d="M0 548H440" stroke="{M}" stroke-width="2"/>')
+    if k == 'talmud':
+        hit = {1: 3, 4: 5, 6: 2, 8: 9, 11: 10}; y = lambda i: 76 + i * 40; w = lambda i, s: 92 + (i * 37 + s * 23) % 40
+        x = ''.join(f'<path d="M{48} {y(i)}h{w(i, 0)}" stroke="{A if i in hit else M}" stroke-opacity="{1 if i in hit else .45}" stroke-width="7"/><path d="M{392} {y(i)}h-{w(i, 1)}" stroke="{A if i in hit.values() else M}" stroke-opacity="{1 if i in hit.values() else .45}" stroke-width="7"/>' for i in range(13))
+        return svg(x + ''.join(f'<path d="M{54+w(a, 0)} {y(a)}C220 {y(a)} 220 {y(b)} {386-w(b, 1)} {y(b)}" fill="none" stroke="{A}" stroke-width="2.4"/>' for a, b in hit.items()))
+    if k == 'machina':
+        import random; lit = set(random.Random(47).sample(range(125), 47)); x = ''
+        for a in range(4, -1, -1):
+            for c in range(5):
+                for b in range(5):
+                    on = 25*a+5*b+c in lit; x += f'<circle cx="{220+(b-a)*42}" cy="{478-c*56-(a+b)*20:.0f}" r="{9 if on else 4.5}" fill="{A if on else M}" opacity="{1-a*.11 if on else .4}"/>'
+        return svg(x)
     if k == 'sacra-feminina':
         w = ''.join(f'<path d="M-20 {y} Q 60 {y-a} 140 {y} T 300 {y} T 460 {y}" fill="none" stroke="{M}" stroke-opacity="{o:.2f}" stroke-width="2"/>' for y, a, o in [(372+i*27, 10+i*1.6, .95-i*.085) for i in range(10)])
         return svg(f'<circle cx="220" cy="196" r="88" fill="none" stroke="{A}" stroke-width="3"/><text x="220" y="212" text-anchor="middle" font-size="46" fill="{C}" direction="rtl">מְרַחֶפֶת</text>{w}')
