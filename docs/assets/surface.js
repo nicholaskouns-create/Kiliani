@@ -38,6 +38,7 @@
       ['linguae/', 'Linguae Kiliani', 'Comparative philology: one word for spirit and breath, in eight languages.'],
       ['nephilim/', 'Nephilim', 'One word through the ages: a Hebrew word that sounds like falling, from Genesis to the books of Kilian’s world.'],
       ['talmud/', 'Talmud', 'Passages that remember each other: the Babylonian Talmud, read backward.'],
+      ['targem/', 'Targem', 'Aramaic into English, word by word.'],
       ['machina/', 'Machina Ex Deus', 'The engine that learns, and keeps its failures.']]],
     ['Breath', [
       ['quantum-theology.html', 'Quantum Theology', 'Joy-bearing sorrow, Pentecost and relational coherence.'],

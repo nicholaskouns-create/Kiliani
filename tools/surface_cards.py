@@ -38,6 +38,9 @@ S = {
  'talmud': ('talmud/index.html', 'talmud/', 'Land, kings and languages', 'Talmud', 'Passages that remember each other',
    'The Babylonian Talmud, 37 tractates and 1.8 million words, read backward to find where it says a thing twice.',
    'two columns of lines, with threads joining the lines that match'),
+ 'targem': ('targem/index.html', 'targem/', 'Land, kings and languages', 'Targem', 'Aramaic into English, word by word',
+   'Write Aramaic and touch any word for its senses, or name a page of the Talmud and read it beside the published translation.',
+   'the Aramaic word for translate, with a thread from each letter to a line of English'),
  'machina': ('machina/index.html', 'machina/', 'The engine', 'Machina Ex Deus', 'The engine that learns, and keeps its failures',
    'Once a day it reads Grid, the Quantum Clock and the Corpus Callosum, learns another round of the Talmud, and writes down everything it got wrong.',
    'a cube of five by five by five points, forty-seven of them lit'),
@@ -118,6 +121,9 @@ def art(k):
         hit = {1: 3, 4: 5, 6: 2, 8: 9, 11: 10}; y = lambda i: 76 + i * 40; w = lambda i, s: 92 + (i * 37 + s * 23) % 40
         x = ''.join(f'<path d="M{48} {y(i)}h{w(i, 0)}" stroke="{A if i in hit else M}" stroke-opacity="{1 if i in hit else .45}" stroke-width="7"/><path d="M{392} {y(i)}h-{w(i, 1)}" stroke="{A if i in hit.values() else M}" stroke-opacity="{1 if i in hit.values() else .45}" stroke-width="7"/>' for i in range(13))
         return svg(x + ''.join(f'<path d="M{54+w(a, 0)} {y(a)}C220 {y(a)} 220 {y(b)} {386-w(b, 1)} {y(b)}" fill="none" stroke="{A}" stroke-width="2.4"/>' for a, b in hit.items()))
+    if k == 'targem':
+        t = ''.join(f'<text x="{x}" y="230" text-anchor="middle" font-size="128" fill="{A if i == 0 else C}">{l}</text><path d="M{x} 268C{x} 350 {70+i*100} 350 {70+i*100} 430" fill="none" stroke="{A if i == 0 else M}" stroke-width="2.4"/><path d="M{36+i*100} 446h68M{36+i*100} 470h{44+i*6}" stroke="{A if i == 0 else M}" stroke-width="7"/>' for i, (l, x) in enumerate((('ם', 72), ('ג', 164), ('ר', 256), ('ת', 358))))
+        return svg(t)
     if k == 'machina':
         import random; lit = set(random.Random(47).sample(range(125), 47)); x = ''
         for a in range(4, -1, -1):

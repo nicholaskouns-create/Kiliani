@@ -1951,3 +1951,35 @@ class = "site"
 status = "Styles of the Talmud and Machina pages."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-24"
+
+[[file]]
+path = "tools/targem.py"
+section = "Tools"
+class = "tool"
+status = "Teaches the Aramaic translator from the Talmud and its literal English; writes docs/data/talmud/targem.json.gz."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/targem/index.html"
+section = "Site"
+class = "site"
+status = "Targem: Aramaic into English. Written by tools/machina_pages.py."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/assets/targem.js"
+section = "Site"
+class = "site"
+status = "The Aramaic translator."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"
+
+[[file]]
+path = "docs/assets/targem-page.js"
+section = "Site"
+class = "site"
+status = "The page of Targem."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-24"

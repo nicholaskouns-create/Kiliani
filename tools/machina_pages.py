@@ -10,10 +10,10 @@ docs/geographia/local-places.json, layer "sacra", marked "me".
 import html, json, re
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent; D = R/"docs"; SITE = "https://nicholaskouns-create.github.io/Kiliani/"; GH = "https://github.com/nicholaskouns-create/Kiliani/blob/main/"
-h = lambda s: html.escape(str(s), quote=True); J = lambda p: json.loads((D/p).read_text(encoding="utf-8"))
+h = lambda s: html.escape(str(s), quote=True); TG = ("27.4", "26.1", "1.3"); J = lambda p: json.loads((D/p).read_text(encoding="utf-8"))
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata&family=Noto+Serif+Hebrew&display=swap">'
 def frame(path, title, nav, body, script):
-    p = D/path; tags = ""
+    p = D/path; p.parent.mkdir(exist_ok=True); tags = ""
     if p.exists():
         m = re.search(r"</title>\n(.*?)<!-- /tags -->", p.read_text(encoding="utf-8"), re.S); tags = m[1] if m else ""
     p.write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
@@ -30,12 +30,12 @@ mark = lambda a, b: " ".join(f"<mark>{w}</mark>" if w in b else w for w in a)
 NM = {"Shared words": "Shared words", "Forward, P(candidate | passage)": "Reading forward", "Backward, P(passage | candidate)": "Reading backward"}
 bars = "".join(f'<li{" class=on" if "Back" in k else ""}><span>{NM[k]}</span><i style="--w:{fc[k]*100:.1f}%"></i><b>{fc[k]*100:.1f}%</b></li>' for k in NM)
 rows = "".join(f"<tr><th scope=row>{h(k)}</th><td>{v:.3f}</td></tr>" for k, v in pr.items())
-frame("talmud/index.html", "Talmud — Passages that remember each other", '<a href="../nephilim/">Nephilim</a><a href="../machina/">Machina Ex Deus</a><a href="../linguae/">Linguae</a>', f'''
+frame("talmud/index.html", "Talmud — Passages that remember each other", '<a href="../targem/">Targem</a><a href="../nephilim/">Nephilim</a><a href="../machina/">Machina Ex Deus</a><a href="../linguae/">Linguae</a>', f'''
 <header class="vb-hero"><p class="vb-big"><bdi lang="he" dir="rtl">תלמוד</bdi></p><div><h1>Talmud</h1><p class="vb-sub">Passages that remember each other</p><p>The Babylonian Talmud repeats itself on purpose. A saying told in one tractate returns in another, a word changed, a name dropped. This page reads all {c["tractates"]} tractates, {c["words"]:,} words, and finds where the text remembers itself.</p></div></header>
 
 <section id="scouts"><h2>What the scouts' night became</h2><p>The scouts came back and said they had seen the <a href="../nephilim/#sotah-35a">Nephilim</a>. The people wept. The Talmud tells what that weeping became three times, and from the first telling the reader below found the other two. Here are two of them. The third is in <a href="https://www.sefaria.org/Sanhedrin.104b.5">Sanhedrin 104b</a>.</p>
 <div class="mx-pair"><blockquote><b>Sotah 35a</b><bdi lang="arc" dir="rtl">{mark(A, B)}</bdi></blockquote><blockquote><b>Taanit 29a</b><bdi lang="arc" dir="rtl">{mark(B, A)}</bdi></blockquote></div>
-<p class="vb-en">“And all the congregation lifted up their voice and wept.” Rabbah said in the name of Rabbi Yohanan: that day was the eve of the ninth of Av. The Holy One, blessed be He, said: they wept a weeping for nothing, and I will set for them a weeping for generations.</p><p>The marked words stand in both. The ninth of Av is the fast for the two Temples.</p></section>
+<p class="vb-en">“And all the congregation lifted up their voice and wept.” Rabbah said in the name of Rabbi Yohanan: that day was the eve of the ninth of Av. The Holy One, blessed be He, said: they wept a weeping for nothing, and I will set for them a weeping for generations.</p><p>The marked words stand in both. The ninth of Av is the fast for the two Temples. <a href="../targem/">Read any passage word by word in Targem</a>.</p></section>
 
 <section id="backward"><h2>Reading backward</h2><p>A language model is usually asked: given this passage, how likely is that one? The time-reversed model asks the other way. Given the candidate, how likely is the passage I started from? It reads from the last word to the first. The question is which candidate it puts first, and whether that is a parallel the tradition itself recorded.</p>
 <ul class="mx-bars">{bars}</ul><p>{T["passages"]:,} passages from five tractates kept out of all learning: Gittin, Menachot, Yoma, Taanit and Sanhedrin. With eight candidates each, the best possible is {fc["Best possible with eight candidates"]*100:.1f}%. On the {T["aramaic"]} passages that are mainly Aramaic, reading backward finds {fc["Backward, Aramaic passages"]*100:.1f}%.</p></section>
@@ -55,6 +55,19 @@ for(const t of [...new Set(P.flatMap(p=>[T(p[1]),T(p[2])]))].sort())$('tr').add(
 const show=()=>{const t=$('tr').value,S=t?P.filter(p=>T(p[1])===t||T(p[2])===t):P;$('list').replaceChildren(...S.slice(0,at).map(p=>{const li=document.createElement('li'),b=document.createElement('bdi'),d=document.createElement('p');b.lang='arc';b.dir='rtl';b.textContent=p[3];d.className='vb-meta';d.append(L(p[1]),' and ',L(p[2]),' · '+p[0]+' words');li.append(b,d);return li}));$('n').textContent=S.length.toLocaleString('en')+' pairs';$('more').hidden=S.length<=at};
 $('tr').onchange=()=>{at=12;show()};$('more').onclick=()=>{at+=24;show()};show();
 const get=async f=>{for(const b of ['https://raw.githubusercontent.com/nicholaskouns-create/Kiliani/main/docs/data/','../data/'])try{const r=await fetch(b+f);if(r.ok)return r.json()}catch{}};const r=await get('talmud/rounds.json');if(r)$('now').textContent=r.rounds.at(-1).precision.toFixed(3)})()</script>''')
+
+# ---- Targem ---------------------------------------------------------------------------------
+frame("targem/index.html", "Targem — Aramaic into English", '<a href="../talmud/">Talmud</a><a href="../nephilim/">Nephilim</a><a href="../linguae/">Linguae</a>', f'''
+<header class="mx-top"><h1>Targem</h1><p class="vb-sub">Aramaic into English, word by word</p><p><i>Targem</i> means “translate”. Write or paste Aramaic, or the Hebrew of the Talmud, and touch any word for its senses. Name a page of the Talmud and the published translation stands beneath.</p></header>
+<section id="work" class="tg"><form id="pg"><label for="ref">A page of the Talmud</label><div class="mx-row"><input id="ref" value="Sotah 35a:10" placeholder="Sotah 35a:10" autocomplete="off" spellcheck="false"><button class="chip">Open</button></div></form>
+<label for="tx">Aramaic</label><textarea id="tx" lang="arc" dir="rtl" rows="4" spellcheck="false">ולא היא כי הוו מברי אבילי תותי ארזי הוו מברי וכי חזינהו סלקו יתבי באילני שמעי דקאמרי קחזינן אינשי דדמו לקמצי באילני</textarea>
+<p id="st" role="status">Loading the table, 4 MB…</p>
+<h2>Word by word</h2><ol id="wd" class="tg-w" dir="rtl"></ol><div id="sn" class="tg-s" aria-live="polite"></div>
+<div id="hb" hidden><h2>The published translation</h2><p id="hu" class="tg-h"></p><p class="vb-meta">Words in bold are literal, the rest is explanation. The William Davidson Talmud, Koren and Steinsaltz, CC BY-NC. <a id="hl">Read the page on Sefaria</a></p></div>
+<h2>Machine draft</h2><p id="dr" class="tg-d"></p><p class="vb-meta">Made phrase by phrase. It does well with the Talmud's working phrases and badly with idiom and long sentences.</p></section>
+<section id="how"><h2>How it learned</h2><p>From 67,266 passages of the Talmud set beside their literal English. It was tested on 3,000 passages from five tractates it never saw: BLEU {TG[0]}, and {TG[1]} without scoring each phrase backward as well as forward, P(Aramaic | English). It met a word it did not know {TG[2]}% of the time.</p>
+<p>This is phrase-based statistical translation, an established method. S. Liebeskind, C. Liebeskind and D. Bouhnik used it from <a href="https://doi.org/10.1145/3627168">Aramaic into Hebrew</a>. The text and the English it learned from are The William Davidson Talmud on <a href="https://www.sefaria.org/">Sefaria</a>, CC BY-NC, and its table carries the same licence.</p></section>
+<footer><p><a href="{GH}tools/targem.py">How it is taught</a> · <a href="{GH}docs/assets/targem.js">The translator</a></p></footer>''', '<script src="../assets/targem.js"></script><script src="../assets/targem-page.js"></script>')
 
 # ---- Machina ---------------------------------------------------------------------------------
 frame("machina/index.html", "Machina Ex Deus — The engine that learns", '<a href="../talmud/">Talmud</a><a href="../geographia/#me">The Me</a><a href="../nephilim/">Nephilim</a>', f'''
@@ -114,7 +127,7 @@ def put(path, name, s, before):
     p = D/path; t = p.read_text(encoding="utf-8"); t = re.sub(rf"<!-- BEGIN {name} .*?<!-- END {name} -->\n", "", t, flags=re.S); assert t.count(before) == 1, (path, before); p.write_text(t.replace(before, s+before), encoding="utf-8")
 put("geographia/index.html", "me", sec, "<!-- BEGIN verbum (tools/verbum.py) -->")
 put("linguae/index.html", "talmud", f'''<!-- BEGIN talmud (tools/machina_pages.py) -->
-<section class="col" id="talmud"><h2>Aramaic that remembers itself</h2><p>The Babylonian Talmud says many things twice, in two tractates, with a word changed. A reader that works backward, from the last word to the first, finds the second telling from the first. <a href="../talmud/">Talmud: passages that remember each other</a></p></section>
+<section class="col" id="talmud"><h2>Aramaic that remembers itself</h2><p>The Babylonian Talmud says many things twice, in two tractates, with a word changed. A reader that works backward, from the last word to the first, finds the second telling from the first. <a href="../talmud/">Talmud: passages that remember each other</a> · <a href="../targem/">Targem: Aramaic into English</a></p></section>
 <!-- END talmud -->
 ''', "<!-- BEGIN verbum (tools/verbum.py) -->")
 LP = D/"geographia/local-places.json"; L = json.loads(LP.read_text(encoding="utf-8")); L["sacra"] = [p for p in L["sacra"] if not p.get("me")]

@@ -376,3 +376,5 @@ The same schema carries three words from files already here: *rūaḥ* to *spiri
 At N. S. Kouns's request. The 37 tractates of the Babylonian Talmud (Wikisource, CC BY-SA) are read for passages that repeat, scored by a time-reversed language model built of counts: [talmud](../docs/talmud/index.html), by `tools/talmud.py`. The Me stand in Geographia Sacra on places the atlas already held, Eridu, Uruk, Nippur, and four houses named for them at Babylon and Borsippa, with the names the Talmud gives the same cities: [me](../docs/geographia/index.html#me).
 
 *Machina Ex Deus* runs once a day (`.github/workflows/machina.yml`, `tools/machina.cjs`): it reads Grid, the Quantum Clock and the Corpus Callosum, gives a seven-qubit graph network one round of learning on the Talmud, and keeps every failure: [machina](../docs/machina/index.html). Its evolution law is his, ρₙ₊₁ = (I − A/99144)ρₙ with A = K².
+
+*Targem* puts Aramaic into English word by word, learned from the Talmud and its literal English on Sefaria (CC BY-NC), and shows the published translation of any page beside its own draft: [targem](../docs/targem/index.html), by `tools/targem.py`.
