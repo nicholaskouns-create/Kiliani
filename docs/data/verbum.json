@@ -491,13 +491,13 @@
       600
      ],
      "language": "arc",
-     "form": "כַּחֲגָבִים",
-     "transliteration": "ka-chagavim",
+     "form": "לְקַמְצֵי",
+     "transliteration": "le-kamtzei, “like grasshoppers”",
      "citation": "Sotah 35a",
-     "quotation": "וְכֵן הָיִינוּ בְּעֵינֵיהֶם",
-     "translation": "“And so we were in their eyes.”",
+     "quotation": "מְנָא הֲווֹ יָדְעִי?",
+     "translation": "How did they know?",
      "reading": "witness",
-     "note": "Rav Mesharshiya asks the scouts a fair question. How they looked in their own eyes they could say; how did they know what they were in the eyes of others? The Talmud answers with a story: they had climbed into cedars, and heard people below say that men like grasshoppers were in the trees.",
+     "note": "The verse is quoted in Hebrew and argued over in Aramaic. Rav Mesharshiya calls the scouts liars: they could speak for their own eyes, but who told them what the others saw? The Talmud answers him with a scene. The people of the land were giving mourners their meal under the cedars. The scouts saw them, climbed the trees and sat there, and heard it said below that people like grasshoppers were in the trees.",
      "place": null,
      "relations": [
       {
@@ -506,7 +506,91 @@
       }
      ],
      "source": "https://www.sefaria.org/Sotah.35a",
-     "checked": "original"
+     "checked": "original",
+     "aramaic": {
+      "text": "The William Davidson Talmud (Koren), vocalized by Dicta, on Sefaria, CC BY-NC",
+      "lines": [
+       {
+        "form": "מְרַגְּלִים שַׁקָּרֵי הֲווֹ",
+        "transliteration": "meraggelim shakkarei havo",
+        "translation": "The scouts were liars.",
+        "note": "Rav Mesharshiya begins with the verdict. The word for scouts is Hebrew; the charge, shakkarei, is Aramaic."
+       },
+       {
+        "form": "בִּשְׁלָמָא ״וַנְּהִי בְּעֵינֵינוּ כַּחֲגָבִים״ — לְחַיֵּי, אֶלָּא ״וְכֵן הָיִינוּ בְּעֵינֵיהֶם״, מְנָא הֲווֹ יָדְעִי?",
+        "transliteration": "bishlama … le-chayyei, ella … mena havo yad'ei?",
+        "translation": "Granted, “we were like grasshoppers in our own eyes”: very well. But “so we were in their eyes”: how did they know?",
+        "note": "Bishlama, “granted”, and ella, “but”, are the Talmud's working words: one half of a claim is let through so that the other can be stopped. A man is a witness to his own fear. He is not a witness to what a stranger sees."
+       },
+       {
+        "form": "וְלָא הִיא, כִּי הֲווֹ מַבְרִי אֲבֵילֵי — תּוּתֵי אַרְזֵי הֲווֹ מַבְרִי",
+        "transliteration": "ve-la hi, ki havo mavrei avelei, tutei arzei havo mavrei",
+        "translation": "But it is not so. When they gave mourners their meal, they gave it under the cedars.",
+        "note": "Ve-la hi, three short syllables, overturns the charge. The verb means giving a mourner the meal of comfort. Rashi explains that the Amorites did this for their mourners on the way back from the grave."
+       },
+       {
+        "form": "וְכִי חֲזִינְהוּ, סְלִקוּ יָתְבִי בְּאִילָנֵי",
+        "transliteration": "ve-khi chazinhu, seliku yatvei be-ilanei",
+        "translation": "And when they saw them, they went up and sat in the trees.",
+        "note": "The subject changes without a word. Rashi supplies it: the scouts were afraid to stand before them."
+       },
+       {
+        "form": "שָׁמְעִי דְּקָאָמְרִי: קָחָזֵינַן אִינָשֵׁי דְּדָמוּ לְקַמְצֵי בְּאִילָנֵי",
+        "transliteration": "sham'ei de-ka'amrei: ka-chazeinan inashei de-damu le-kamtzei be-ilanei",
+        "translation": "They heard them saying: We see people who look like grasshoppers in the trees.",
+        "note": "So they knew, because they heard it. The people of the land are given a voice here, and it is Aramaic. They say “look like”, where the Hebrew verse says “were”."
+       },
+       {
+        "form": "דְּכׇל הֵיכָא דִּמְטוֹ, מִת חֲשִׁיבָא דִּידְהוּ, כִּי הֵיכִי דְּנִיטַּרְדוּ וְלָא לְשַׁאֲלוּ אַבָּתְרַיְיהוּ",
+        "transliteration": "de-khol heikha dimto, mit chashiva didhu, ki heikhi de-nittardu ve-la lish'alu abbatraihu",
+        "translation": "Wherever they came, a notable of that place died, so that the people would be busy and not ask about them.",
+        "note": "This stands a few lines earlier, where Rava speaks for God: “I meant it for good, and they took it for evil.” It is why there were mourners under the cedars. The deaths the scouts reported as “a land that eats its inhabitants” had been their cover. Others there say that Job had died, and everyone was busy mourning him."
+       }
+      ],
+      "words": [
+       {
+        "form": "כַּחֲגָבִים",
+        "language": "he",
+        "name": "ka-chagavim",
+        "where": "Numbers 13:33",
+        "sense": "like grasshoppers",
+        "source": "https://www.sefaria.org/Numbers.13.33"
+       },
+       {
+        "form": "כְּקַמְצִין",
+        "language": "arc",
+        "name": "ke-kamtzin",
+        "where": "Targum Onkelos",
+        "sense": "like grasshoppers",
+        "source": "https://www.sefaria.org/Onkelos_Numbers.13.33"
+       },
+       {
+        "form": "כְקַמְצָן",
+        "language": "arc",
+        "name": "khe-kamtzan",
+        "where": "Targum Pseudo-Jonathan",
+        "sense": "we looked like grasshoppers",
+        "source": "https://www.sefaria.org/Targum_Jonathan_on_Numbers.13.33"
+       },
+       {
+        "form": "לְקַמְצֵי",
+        "language": "arc",
+        "name": "le-kamtzei",
+        "where": "Sotah 35a",
+        "sense": "people who look like grasshoppers",
+        "source": "https://www.sefaria.org/Sotah.35a"
+       },
+       {
+        "form": "נְמָלִים",
+        "language": "he",
+        "name": "nemalim",
+        "where": "Rashi on the verse",
+        "sense": "ants",
+        "source": "https://www.sefaria.org/Rashi_on_Numbers.13.33"
+       }
+      ],
+      "words_note": "Aramaic has its own grasshopper, and all three Aramaic witnesses share it. Onkelos keeps the plain “we were”. Pseudo-Jonathan already has “we looked like”, with the verb the Talmud gives to the people of the land, d-m-y, to resemble. Onkelos also calls the Nephilim of this verse the mighty ones, as he does in Genesis, so in his Aramaic, too, the scouts' report loses its sound of falling. Rashi, retelling the Talmud in Hebrew, makes the scouts smaller still."
+     }
     },
     {
      "id": "isidore",
@@ -704,7 +788,7 @@
      "quotation": "מִבְּנֵי שַׁמְחָזַאי וַעֲזָאֵל שֶׁנָּפְלוּ מִן הַשָּׁמַיִם",
      "translation": "Of the children of Shamhazai and Azael, who fell from heaven.",
      "reading": "angels",
-     "note": "On the scouts' verse Rashi turns to the older story and names the ancestors.",
+     "note": "On the scouts' verse Rashi turns to the older story and names the ancestors. On its last words he retells the Talmud's answer with a smaller creature: “We heard them say to one another, there are ants in the vineyards that look like people.”",
      "place": "troyes",
      "relations": [
       {

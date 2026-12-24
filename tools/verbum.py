@@ -82,9 +82,9 @@ N = [
  E("genesis-rabbah", "Genesis Rabbah", "About the 5th century", [400, 500], "he", "נְפִלִים", "nefilim", "26:7", "falling",
    "The midrash gives the giants seven names and finds a meaning in each. For Nephilim it hears the root three ways: they made the world fall, they fell from the world, and through their unchastity they filled the world with nefalim, the stillborn, written with the same letters.",
    SEF+"Bereshit_Rabbah.26.7", "original", "נְפִלִים, שֶׁהִפִּילוּ אֶת הָעוֹלָם, וְשֶׁנָּפְלוּ מִן הָעוֹלָם", "Nephilim: because they made the world fall, and because they fell from the world.", "tiberias", [("explains", "gen-6-4")]),
- E("sotah-35a", "Babylonian Talmud", "About the 6th century", [500, 600], "arc", "כַּחֲגָבִים", "ka-chagavim", "Sotah 35a", "witness",
-   "Rav Mesharshiya asks the scouts a fair question. How they looked in their own eyes they could say; how did they know what they were in the eyes of others? The Talmud answers with a story: they had climbed into cedars, and heard people below say that men like grasshoppers were in the trees.",
-   SEF+"Sotah.35a", "original", "וְכֵן הָיִינוּ בְּעֵינֵיהֶם", "“And so we were in their eyes.”", rel=[("questions", "num-13-33")]),
+ E("sotah-35a", "Babylonian Talmud", "About the 6th century", [500, 600], "arc", "לְקַמְצֵי", "le-kamtzei, “like grasshoppers”", "Sotah 35a", "witness",
+   "The verse is quoted in Hebrew and argued over in Aramaic. Rav Mesharshiya calls the scouts liars: they could speak for their own eyes, but who told them what the others saw? The Talmud answers him with a scene. The people of the land were giving mourners their meal under the cedars. The scouts saw them, climbed the trees and sat there, and heard it said below that people like grasshoppers were in the trees.",
+   SEF+"Sotah.35a", "original", "מְנָא הֲווֹ יָדְעִי?", "How did they know?", rel=[("questions", "num-13-33")]),
  E("isidore", "Isidore of Seville, Etymologies", "Before 636", [615, 636], "la", "Gigantes", "", "11.3.13–14", "giants",
    "Isidore explains the word from Greek, as “earth-born”. He then rejects the story that angels fathered the giants, as the opinion of people unskilled in the Scriptures.",
    "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/11*.html", "original", "Gigantes dictos iuxta Graeci sermonis etymologiam", "Giants are so called after the etymology of the Greek word.", "seville", [("explains the word of", "vulgate-gen")]),
@@ -107,7 +107,7 @@ N = [
    "Rashi gives the midrash in a few words and changes its order: first they fell, then they brought the world down. He adds that in Hebrew the word means giants.",
    SEF+"Rashi_on_Genesis.6.4", "original", "עַל שֵׁם שֶׁנָּפְלוּ וְהִפִּילוּ אֶת הָעוֹלָם", "Because they fell, and made the world fall.", "troyes", [("follows", "genesis-rabbah")]),
  E("rashi-num", "Rashi", "Died 1105", [1070, 1105], "he", "הַנְּפִילִים", "ha-nefilim", "On Numbers 13:33", "angels",
-   "On the scouts' verse Rashi turns to the older story and names the ancestors.",
+   "On the scouts' verse Rashi turns to the older story and names the ancestors. On its last words he retells the Talmud's answer with a smaller creature: “We heard them say to one another, there are ants in the vineyards that look like people.”",
    SEF+"Rashi_on_Numbers.13.33", "original", "מִבְּנֵי שַׁמְחָזַאי וַעֲזָאֵל שֶׁנָּפְלוּ מִן הַשָּׁמַיִם", "Of the children of Shamhazai and Azael, who fell from heaven.", "troyes", [("explains", "num-13-33")]),
  E("ibn-ezra", "Abraham ibn Ezra", "12th century, died about 1167", [1140, 1167], "he", "שיפול לב", "she-yippol lev", "On Genesis 6:4", "hearts",
    "Here the fall moves to the onlooker. Ibn Ezra is the earliest of the three commentators on this page who read it so.",
@@ -122,6 +122,28 @@ N = [
    "Rabbi Yitzchak tells of Aza and Azael, who fell from the place of their holiness, saw the daughters of men, and fathered the Nephilim. Another voice in the same passage calls the Nephilim the children of Aza, Azael and Naamah.",
    "https://www.zohar.com/zohar/Bereshit%20A/verses/464-469", "translation", rel=[("retells", "pre-22"), ("explains", "gen-6-4")]),
 ]
+# Sotah 35a in its own Aramaic, a line at a time, and the verse's grasshopper from tongue to tongue
+SOTAH = dict(text="The William Davidson Talmud (Koren), vocalized by Dicta, on Sefaria, CC BY-NC", lines=[
+ dict(form="מְרַגְּלִים שַׁקָּרֵי הֲווֹ", transliteration="meraggelim shakkarei havo", translation="The scouts were liars.",
+   note="Rav Mesharshiya begins with the verdict. The word for scouts is Hebrew; the charge, shakkarei, is Aramaic."),
+ dict(form="בִּשְׁלָמָא ״וַנְּהִי בְּעֵינֵינוּ כַּחֲגָבִים״ — לְחַיֵּי, אֶלָּא ״וְכֵן הָיִינוּ בְּעֵינֵיהֶם״, מְנָא הֲווֹ יָדְעִי?", transliteration="bishlama … le-chayyei, ella … mena havo yad'ei?", translation="Granted, “we were like grasshoppers in our own eyes”: very well. But “so we were in their eyes”: how did they know?",
+   note="Bishlama, “granted”, and ella, “but”, are the Talmud's working words: one half of a claim is let through so that the other can be stopped. A man is a witness to his own fear. He is not a witness to what a stranger sees."),
+ dict(form="וְלָא הִיא, כִּי הֲווֹ מַבְרִי אֲבֵילֵי — תּוּתֵי אַרְזֵי הֲווֹ מַבְרִי", transliteration="ve-la hi, ki havo mavrei avelei, tutei arzei havo mavrei", translation="But it is not so. When they gave mourners their meal, they gave it under the cedars.",
+   note="Ve-la hi, three short syllables, overturns the charge. The verb means giving a mourner the meal of comfort. Rashi explains that the Amorites did this for their mourners on the way back from the grave."),
+ dict(form="וְכִי חֲזִינְהוּ, סְלִקוּ יָתְבִי בְּאִילָנֵי", transliteration="ve-khi chazinhu, seliku yatvei be-ilanei", translation="And when they saw them, they went up and sat in the trees.",
+   note="The subject changes without a word. Rashi supplies it: the scouts were afraid to stand before them."),
+ dict(form="שָׁמְעִי דְּקָאָמְרִי: קָחָזֵינַן אִינָשֵׁי דְּדָמוּ לְקַמְצֵי בְּאִילָנֵי", transliteration="sham'ei de-ka'amrei: ka-chazeinan inashei de-damu le-kamtzei be-ilanei", translation="They heard them saying: We see people who look like grasshoppers in the trees.",
+   note="So they knew, because they heard it. The people of the land are given a voice here, and it is Aramaic. They say “look like”, where the Hebrew verse says “were”."),
+ dict(form="דְּכׇל הֵיכָא דִּמְטוֹ, מִת חֲשִׁיבָא דִּידְהוּ, כִּי הֵיכִי דְּנִיטַּרְדוּ וְלָא לְשַׁאֲלוּ אַבָּתְרַיְיהוּ", transliteration="de-khol heikha dimto, mit chashiva didhu, ki heikhi de-nittardu ve-la lish'alu abbatraihu", translation="Wherever they came, a notable of that place died, so that the people would be busy and not ask about them.",
+   note="This stands a few lines earlier, where Rava speaks for God: “I meant it for good, and they took it for evil.” It is why there were mourners under the cedars. The deaths the scouts reported as “a land that eats its inhabitants” had been their cover. Others there say that Job had died, and everyone was busy mourning him.")],
+ words=[
+ dict(form="כַּחֲגָבִים", language="he", name="ka-chagavim", where="Numbers 13:33", sense="like grasshoppers", source=SEF+"Numbers.13.33"),
+ dict(form="כְּקַמְצִין", language="arc", name="ke-kamtzin", where="Targum Onkelos", sense="like grasshoppers", source=SEF+"Onkelos_Numbers.13.33"),
+ dict(form="כְקַמְצָן", language="arc", name="khe-kamtzan", where="Targum Pseudo-Jonathan", sense="we looked like grasshoppers", source=SEF+"Targum_Jonathan_on_Numbers.13.33"),
+ dict(form="לְקַמְצֵי", language="arc", name="le-kamtzei", where="Sotah 35a", sense="people who look like grasshoppers", source=SEF+"Sotah.35a"),
+ dict(form="נְמָלִים", language="he", name="nemalim", where="Rashi on the verse", sense="ants", source=SEF+"Rashi_on_Numbers.13.33")],
+ words_note="Aramaic has its own grasshopper, and all three Aramaic witnesses share it. Onkelos keeps the plain “we were”. Pseudo-Jonathan already has “we looked like”, with the verb the Talmud gives to the people of the land, d-m-y, to resemble. Onkelos also calls the Nephilim of this verse the mighty ones, as he does in Genesis, so in his Aramaic, too, the scouts' report loses its sound of falling. Rashi, retelling the Talmud in Hebrew, makes the scouts smaller still.")
+next(e for e in N if e["id"] == "sotah-35a")["aramaic"] = SOTAH
 NAMES = [("אֵימִים", "Eimim", "Terror", "Whoever saw them, terror fell on him."), ("רְפָאִים", "Refa'im", "Weakness", "Whoever saw them, his heart went weak as wax."),
  ("גִּבּוֹרִים", "Gibborim", "Strength", "Rabbi Abba bar Kahana, in Rabbi Yohanan's name: the skull of one of them measured eighteen cubits."),
  ("זַמְזֻמִּים", "Zamzummim", "War", "Rabbi Yose bar Hanina: they were masters of war."), ("עֲנָקִים", "Anakim", "Necklaces", "They wore necklace upon necklace. Rabbi Aha: they caught the sun's orb at their necks and called for rain."),
@@ -226,6 +248,10 @@ def strip():
 KEY = '<ul class="vb-key">'+"".join(f'<li><i style="background:{c}"></i>{t}</li>' for k, (t, c) in READ.items())+"</ul>"
 title = {e["id"]: (e["work"].split(",")[0]+", "+e["citation"] if e["work"] in ("Torah", "Septuagint") else e["work"]) for e in N}
 for k in ("gen-6-4", "num-13-33", "ezek-32-27"): title[k] = next(e["citation"] for e in N if e["id"] == k)
+def beside(a):
+    li = "".join(f'<li><div>{span(x["form"], "arc")}<i class="vb-tr">{h(x["transliteration"])}</i></div><div><p class="vb-en">{h(x["translation"])}</p><p>{h(x["note"])}</p></div></li>' for x in a["lines"])
+    w = "".join(f'<li><a href="{h(x["source"])}">{span(x["form"], x["language"])}<i>{h(x["name"])}</i><b>{h(x["where"])}</b><span>{h(x["sense"])}</span></a></li>' for x in a["words"])
+    return f'<div class="vb-arc"><h4>The Aramaic, line by line</h4><ol class="vb-lines">{li}</ol><h4>From grasshopper to ant</h4><ul class="vb-forms">{w}</ul><p>{h(a["words_note"])}</p><p class="vb-meta">Aramaic text: {h(a["text"])}</p></div>'
 def entry(e):
     trad = {"he": "jewish", "arc": "jewish", "grc": "greek", "la": "latin", "mga": "irish"}[e["language"]]; rd = READ[e["reading"]]
     q = f'<blockquote class="vb-q">{span(e["quotation"], e["language"])}</blockquote>' if e["quotation"] else ""
@@ -235,7 +261,7 @@ def entry(e):
     pl = f' · <a href="{SITE}geographia/?place={place[e["place"]]["label"].replace(" ", "%20")}">{place[e["place"]]["label"]}</a>' if e["place"] else ""
     pl = pl.replace(SITE, "../")
     return (f'<li id="{e["id"]}" data-t="{trad}" style="--c:{rd[1]}"><p class="vb-date">{h(e["date"])} · {LANG[e["language"]]}{pl}</p><h3>{h(e["work"])} <span>{h(e["citation"])}</span></h3>'
-            + (f'<p class="vb-word">{f}</p>' if f else "") + f'{q}{en}<p>{h(e["note"])}</p><p class="vb-meta"><b>{rd[0]}</b>' + (f' · {rel[0].upper()+rel[1:]}' if rel else "") + f' · {CHECK[e["checked"]]}: <a href="{h(e["source"])}">source</a></p></li>')
+            + (f'<p class="vb-word">{f}</p>' if f else "") + f'{q}{en}<p>{h(e["note"])}</p>' + (beside(e["aramaic"]) if "aramaic" in e else "") + f'<p class="vb-meta"><b>{rd[0]}</b>' + (f' · {rel[0].upper()+rel[1:]}' if rel else "") + f' · {CHECK[e["checked"]]}: <a href="{h(e["source"])}">source</a></p></li>')
 FORM = lambda r: span(r["form"], r["language"])
 def thread(t, pre="../", tag="details"):
     li = "".join(f'<li><a href="{pre}{r["href"]}">{FORM(r)}</a><span><b>{h(r["citation"])}</b> {h(r["note"])}</span></li>' for r in t["entries"])
@@ -264,7 +290,7 @@ page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <section id="seven-names"><h2>Seven names</h2><p>Genesis Rabbah 26:7 says that seven names were given to them, and explains each by its sound. As Nicholas Kouns reads it, language itself becomes the data: every name holds a different quality of terror or power.</p>{seven()}</section>
 
 <section id="scouts"><h2>The scouts and the word they chose</h2><blockquote class="vb-pass"><bdi lang="he" dir="rtl">וְשָׁם רָאִינוּ אֶת־<mark>הַנְּפִילִים</mark> בְּנֵי עֲנָק מִן־<mark>הַנְּפִלִים</mark> וַנְּהִי בְעֵינֵינוּ כַּחֲגָבִים וְכֵן הָיִינוּ בְּעֵינֵיהֶם</bdi></blockquote><p class="vb-en">And there we saw the Nephilim, sons of Anak, of the Nephilim; and we were like grasshoppers in our own eyes, and so we were in theirs. <span>Numbers 13:33</span></p>
-<div class="vb-two"><div><h3>The Talmud's question</h3><p>Sotah 35a stops at the last words. That they were grasshoppers in their own eyes, they could know. But in the eyes of others? Rav Mesharshiya calls the scouts liars for it. Then the Talmud finds them a way to have known: sitting up in the cedars, they overheard it.</p></div>
+<div class="vb-two"><div><h3>The Talmud's question</h3><p>Sotah 35a stops at the last words. That they were grasshoppers in their own eyes, they could know. But in the eyes of others? Rav Mesharshiya calls the scouts liars for it, and asks what is asked of any report: <i>mena havo yad'ei</i>, how did they know? Then the Talmud finds them a way to have known. They had climbed the trees above a mourners' meal, and overheard it. <a href="#sotah-35a">The Aramaic, line by line</a></p></div>
 <div class="vb-his"><h3>Nicholas Kouns's reading</h3><p>Numbers 13:33 is the original “intelligence report”. The scouts' words work as “a strategic narrative, not a factual brief”. They take the overwhelming figure of Genesis and set it in front of a frightened people, and its effect is paralysis. He compares the way modern psychological operations use a mythic image to cut off sober judgement. In his words, Nephilim here is “the spies' chosen frame, not a neutral description”.</p></div></div></section>
 
 <section id="kilian"><h2>What Kilian's world could hear</h2><p>An Irish pilgrim of the seventh or eighth century who opened Genesis in Latin met one word: <i lang="la">gigantes</i>. Jerome's new translation has it, and so does the older Latin that Augustine quotes. At Numbers 13 the Vulgate has something stranger, <i lang="la">monstra quaedam</i>, “certain monstrous beings”, and then “the race of giants”. The giants still tie the two verses together, but the scouts' first Nephilim have become something else, and the fall is gone.</p>
