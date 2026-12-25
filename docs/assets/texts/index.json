@@ -1,0 +1,27 @@
+{
+ "talmud": {
+  "shards": 6,
+  "rows": 12246,
+  "bytes": 5058391
+ },
+ "syriac": {
+  "shards": 7,
+  "rows": 14324,
+  "bytes": 6756491
+ },
+ "oracc": {
+  "shards": 4,
+  "rows": 8509,
+  "bytes": 2514822
+ },
+ "bdb": {
+  "shards": 1,
+  "rows": 11845,
+  "bytes": 464496
+ },
+ "step": {
+  "shards": 6,
+  "rows": 33751,
+  "bytes": 4907332
+ }
+}

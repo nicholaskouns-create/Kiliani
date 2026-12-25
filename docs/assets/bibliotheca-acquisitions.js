@@ -32,11 +32,54 @@
      card.append(h,p,nav);out.append(card);
    }
  }
+ /* The ancient texts: original, English where there is one, and Targem. */
+ const TEXTS={talmud:['Jerusalem Talmud','he','rtl','Guggenheimer · CC BY'],syriac:['Digital Syriac Corpus','syc','rtl','CC BY 4.0'],oracc:['Oracc','akk-Latn','ltr','CC0'],bdb:['Brown, Driver and Briggs','en','auto','CC BY 4.0'],step:['STEP Bible lexicon','en','auto','CC BY 4.0']};
+ let scribe;
+ const fold=s=>s.normalize('NFKD').replace(/[\p{M}ʾʿ׳״'"’]/gu,'').toLowerCase();
+ function clip(text,terms,n){
+   const w=text.split(' ');if(w.length<=n)return text;
+   let at=terms.length?w.findIndex(x=>terms.some(t=>fold(x).replace(/[-{}[\]#?!*]/g,'').includes(t)||fold(x).includes(t))):0;
+   at=Math.max(0,Math.min(at-8,w.length-n));
+   return (at?'… ':'')+w.slice(at,at+n).join(' ')+(at+n<w.length?' …':'');
+ }
+ function texts(d){
+   show([],d.count,d.failed);
+   for(const [set,[ref,title,original,english,url,note]] of d.rows){
+     const [name,lang,dir,credit]=TEXTS[set],lex=set==='bdb'||set==='step';
+     const card=document.createElement('article');card.className='bib-record bib-text';
+     const add=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;card.append(e);return e};
+     const h=add('h3',title);h.dir='auto';
+     add('p',[ref===title.split(', ')[1]?'':ref,note].filter(Boolean).join(' · '),'bib-meta');
+     if(lex&&english)add('p',english,'bib-gloss');
+     const o=add('p',clip(original,d.terms,lex?60:45),'bib-original-text');o.lang=lang;o.dir=dir;
+     if(!lex&&english)add('p',clip(english,d.terms,60),'bib-english');
+     if(original.split(' ').length>(lex?60:45)||(!lex&&english.split(' ').length>60)){
+       const more=document.createElement('button');more.type='button';more.textContent='Read all of it';
+       more.onclick=()=>{o.textContent=original;const e=card.querySelector('.bib-english');if(e)e.textContent=english;more.remove()};card.append(more);
+     }
+     const nav=document.createElement('div');nav.className='bib-actions';
+     const link=(label,to)=>{const a=document.createElement('a');a.href=to;a.textContent=label;nav.append(a)};
+     if(set==='talmud')link('Word by word in Targem','targem/#text='+encodeURIComponent(original.split(' ').slice(0,200).join(' ')));
+     if(url)link({talmud:'Sefaria',syriac:'Digital Syriac Corpus',oracc:'Oracc',step:'Verses in STEP Bible'}[set],url);
+     card.append(nav);add('p',name+' · '+credit,'bib-meta');out.append(card);
+   }
+ }
  function search(){
    id++;const query=form.value.trim(),group=filter.value;
    const u=new URL(location.href);
    for(const [k,v] of [['q',query],['archive',group]])v?u.searchParams.set(k,v):u.searchParams.delete(k);
    history.replaceState(null,'',u);
+   if(group==='texts'||TEXTS[group]){
+     scribe??=new Worker('assets/texts-search.js');
+     status.textContent='Opening the texts…';
+     scribe.onerror=()=>status.textContent='The texts could not be opened. Reload the page to try again.';
+     scribe.onmessage=({data:d})=>{
+       if(d.id!==id)return;
+       if(!d.done){status.textContent='Reading · '+d.part+' / '+d.of;return}
+       texts(d);
+     };
+     scribe.postMessage({id,query,page,sets:group==='texts'?Object.keys(TEXTS):[group]});return;
+   }
    if(group==='full'){
      worker??=new Worker('assets/met-search.js');
      status.textContent='Searching Met catalogue…';

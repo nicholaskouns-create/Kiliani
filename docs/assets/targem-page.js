@@ -18,5 +18,5 @@ async function page(fill) { const r = $("ref").value.trim().replace(/\s+/g, " ")
     if (fill) { $("tx").value = X.words(he.text).join(" "); go(); } if (en && typeof en.text === "string") { put($("hu"), en.text); $("hl").href = "https://www.sefaria.org/" + slug; $("hb").hidden = false; } }
   catch { if (fill) $("st").textContent = "That page could not be opened. Check the tractate's name and the number after the colon."; } }
 $("pg").onsubmit = e => { e.preventDefault(); page(true); };
-try { const r = await fetch("../data/talmud/targem.json.gz"); T = await new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json(); go(); page(false); } catch { $("st").textContent = "The table could not be loaded. Reload the page to try again."; }
+try { const r = await fetch("../data/talmud/targem.json.gz"); T = await new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json(); const sent = new URLSearchParams(location.hash.slice(1)).get("text"); if (sent) { $("tx").value = sent; $("ref").value = ""; } go(); if (!sent) page(false); } catch { $("st").textContent = "The table could not be loaded. Reload the page to try again."; }
 })();
