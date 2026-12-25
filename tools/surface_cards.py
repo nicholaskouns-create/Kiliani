@@ -20,6 +20,9 @@ S = {
  'iron-and-gold': ('family.html', 'family.html', 'The family', 'Iron and Gold', 'Family documentary history',
    'The Killion and Kouns lines, and the records that carry them: family trees, migration records, photographs and the Augsburg engravers.',
    'an iron-grey line and a gold line that run down the panel and meet'),
+ 'many-hands': ('many-hands.html', 'many-hands.html', 'The family', 'One Line, Many Hands', 'From Augsburg to Kentucky, 1548 to 2026',
+   'A goldsmith’s family followed from Augsburg to Kentucky through everything that kept its name: copper, ink, a cross, a diary, an oath, a photograph.',
+   'four witnesses in order: an engraver of 1696, a cross between the words Michael and Killion, a diary line of 1789 and a family reunion of 1952'),
  'geographia': ('geographia/index.html', 'geographia/', 'Land, kings and languages', 'Geographia Sacra', 'Historical and manuscript geography',
    'Terra, Tempus et Memoria: an atlas of the manuscripts, the archives and the historical places around them.',
    'a map of Europe and the Mediterranean made of the atlas’s own places, with Würzburg marked'),
@@ -85,6 +88,9 @@ def art(k):
         for i in range(5):
             y = 96 + i * 72; x += f'<circle cx="{118+i*13}" cy="{y}" r="6.5" fill="{G}" stroke="#b9c6c8" stroke-width="3"/><circle cx="{322-i*13}" cy="{y}" r="6.5" fill="{G}" stroke="{A}" stroke-width="3"/>'
         return svg(f'<path d="M118 0V96L170 384C178 430 220 440 220 486" fill="none" stroke="#b9c6c8" stroke-width="4"/><path d="M322 0V96L270 384C262 430 220 440 220 486V630" fill="none" stroke="{A}" stroke-width="4"/><path d="M216 486V630" stroke="#b9c6c8" stroke-width="4"/>{x}<circle cx="219" cy="486" r="13" fill="{C}"/>')
+    if k == 'many-hands':
+        cut = lambda s, y, h, pos, fit='cover', bg='none': f'<div style="position:absolute;left:0;top:{y}px;width:440px;height:{h}px;overflow:hidden;background:{bg}"><img style="width:100%;height:100%;object-fit:{fit};object-position:{pos}" src="data:image/jpeg;base64,{b64(D / s)}"></div>'
+        return cut('assets/passage/1696-bartholomaeus.jpg', 0, 262, '50% 38%') + cut('assets/michael-killion-mark-1749.jpg', 270, 68, '50% 50%', 'contain', '#f0f0dc') + cut('assets/passage/name-1789.jpg', 346, 72, '50% 50%', 'contain', '#fffee0') + cut('assets/passage/1952-reunion.jpg', 426, 204, '60% 78%')
     if k == 'geographia':
         x = []; proj = lambda lon, lat: (220 + (lon - 11.5) * 11.2, 268 - (math.degrees(math.log(math.tan(math.pi/4 + math.radians(lat)/2))) - math.degrees(math.log(math.tan(math.pi/4 + math.radians(49)/2)))) * 11.2)
         seen = set()

@@ -1983,3 +1983,11 @@ class = "site"
 status = "The page of Targem."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-24"
+
+[[file]]
+path = "docs/many-hands.html"
+section = "Site"
+class = "site"
+status = "One Line, Many Hands: the family told in pictures through time, 1548 to 2026."
+hands = "N. S. Kouns / Claude (implementation)"
+added = "2026-12-25"

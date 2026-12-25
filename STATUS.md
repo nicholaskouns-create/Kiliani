@@ -275,8 +275,9 @@ where no author was recorded, it says that too.
 | `docs/targem/index.html` | site | Targem: Aramaic into English. Written by tools/machina_pages.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/assets/targem.js` | site | The Aramaic translator. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/assets/targem-page.js` | site | The page of Targem. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/many-hands.html` | site | One Line, Many Hands: the family told in pictures through time, 1548 to 2026. | N. S. Kouns / Claude (implementation) | 2026-12-25 |
 | `docs/data/*` (27 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
-| `docs/assets/**` (444 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (456 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 | `docs/monas/**` (3 files) | site | Published MONAS interface and local share artwork. | | |
@@ -333,7 +334,7 @@ where no author was recorded, it says that too.
 | `tools/living-edition.template.html` | tool | Page template for the Living Edition: map, text, lens, keepsake print layout and the E₄₇ room. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1129 files; every one is listed above, individually or under a pattern.*
+*1142 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
