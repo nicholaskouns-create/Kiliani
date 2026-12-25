@@ -2,12 +2,13 @@
 **Nicholas Shane Kouns, DO** | Physician and independent researcher. Proposed RIGG visitor, not an appointed fellow.
 
 ## Statement for review
-My proposed investigation builds on a revised bilingual reading edition of the Passio minor Kiliani and a structured manuscript bibliography and apparatus. I seek to advance from printed-edition-based work to direct observation and collation, with careful separation of diplomatic evidence and interpretation. My medical and software research background supports systematic documentation and reproducibility; I seek specialist input in medieval Latin and Church history, not equivalence of a professional doctorate to a PhD in those fields. The Campo Santo register offers a concrete complementary inquiry into the Roman reception of Kilian.
+My proposed investigation builds on my critical edition of the Passiones of St Kilian, with its bilingual text of the Passio minor and its structured manuscript bibliography and apparatus. I seek to advance from printed-edition-based work to direct observation and collation, with careful separation of diplomatic evidence and interpretation. My medical and software research background supports systematic documentation and reproducibility; I seek specialist input in medieval Latin and Church history, not equivalence of a professional doctorate to a PhD in those fields. The Campo Santo register offers a concrete complementary inquiry into the Roman reception of Kilian.
 
 ## Writing sample index
 | Item | Status | Link |
 |---|---|---|
-| A. Revised abridged Latin–English reading edition (2026) | Existing working text, not a critical edition; PDF supplied separately in inquiries | [Public version](https://www.aims.healthcare/journal/passio-minor-kiliani-reading-text-with-translation); [revision notes](../../texts/passio-minor/revised-reading-edition-notes-2026.md) |
+| Kiliani: the critical edition of the *Passiones* of St Kilian | Public; the *Passio maior* begun with its closing chapter | [The edition](https://nicholaskouns-create.github.io/Kiliani/) |
+| A. Revised abridged Latin–English reading edition (2026) | Reading edition that came before the critical edition; PDF supplied separately in inquiries | [Public version](https://www.aims.healthcare/journal/passio-minor-kiliani-reading-text-with-translation); [revision notes](../../texts/passio-minor/revised-reading-edition-notes-2026.md) |
 | B. Textual apparatus and correction history | Existing editorial work | [Apparatus](../../texts/passio-minor/apparatus.md); [changes](../../recensions/CHANGES.md) |
 | C. Printed apparatus data | Existing structured extraction, not independent manuscript inspection | [Collation directory](../../texts/passio-minor/collation/) |
 | D. Bibliography and research report | Existing compilation | [Report](../../scholarship/research-report.md); [bibliography](../../scholarship/bibliography.md) |

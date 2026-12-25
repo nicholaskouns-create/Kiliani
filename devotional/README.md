@@ -7,7 +7,7 @@ here is evidence for anything in [`texts/`](../texts/), [`cult/`](../cult/) or
 
 These files concern the *living* cult: how the Holy See's procedures would treat
 a modern edition or a modern miracle report. They were filed under `cult/` on
-9 December 2026 and moved here in version 1.0, because a critical dossier records
+9 December 2026 and moved here in version 1.0, because the critical edition records
 the medieval cult and its history, and these are instruments for present-day
 use.
 

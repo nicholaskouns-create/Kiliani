@@ -7,7 +7,7 @@ Nicholas Shane Kouns, DO · independent researcher
 The cult of Kilian, Colonatus and Totnan offers a focused case study of how missionary history, martyr narrative and ecclesiastical identity are transmitted and received. The project proceeds in two related but chronologically distinct inquiries. First, it collates four selected witnesses of the *Passio minor* (BHL 4660) and compares their narrative of mission, martyrdom and relic translation with the authentic *Passio maior* (BHL 4661). Second, it studies the Roman reception of the Franconian patron in the early modern Kiliansbruderschaft. It asks how Roman authority is represented in texts and material records, without assuming that retrospective narratives establish seventh-century events. A source-linked digital apparatus will document readings, uncertainties, editorial interventions and permissions.
 
 ## Significance and existing work
-The applicant has produced a revised abridged bilingual reading edition, an editorial correction record, a manuscript inventory and structured data from Emmerich's printed apparatus. The repo's 19-witness inventory provides a larger sampling frame; the initial four are a bounded corpus, not a complete census or stemmatic edition. Direct witness transcription and a corrected full chapter 15 remain the next scientific tasks. The repository's modern conflated *maior* is explicitly excluded as a medieval source. See [writing samples](05-applicant.md).
+The applicant is the editor of [the Kiliani critical edition of the *Passiones* of St Kilian](https://nicholaskouns-create.github.io/Kiliani/). The work behind it includes a revised abridged bilingual reading edition, an editorial correction record, a manuscript inventory and structured data from Emmerich's printed apparatus. The repo's 19-witness inventory provides a larger sampling frame; the initial four are a bounded corpus, not a complete census or stemmatic edition. Direct witness transcription and a corrected full chapter 15 remain the next scientific tasks. The repository's modern conflated *maior* is explicitly excluded as a medieval source. See [writing samples](05-applicant.md).
 
 ## Research questions
 1. Which passages, readings and omissions distinguish Vienna, St Gallen, Munich and Admont? What is attributable to the individual witness versus a modern editor?
@@ -31,7 +31,7 @@ The existing patrimonial companion inquiry now has independent Roman documentary
 
 ## Connected research · the *Passio maior* and the older Life of Burchard (22 December 2026)
 
-The *Passio maior* (BHL 4661) lacks a modern critical edition. Barlava's 2005 edition of the *Vita Burchardi antiquior* ([MGH SS rer. Germ. 76](https://www.dmgh.de/mgh_ss_rer_germ_76/index.htm#page/29/mode/1up)) offers a control: 15 of her 26 manuscripts carry both works (p. 29). This strand asks whether the relationships she identified for the Life also hold for the *Passio*.
+The *Passio maior* (BHL 4661) had no modern critical edition. The [Kiliani critical edition](https://nicholaskouns-create.github.io/Kiliani/passio-maior.html) has begun with its closing chapter. Barlava's 2005 edition of the *Vita Burchardi antiquior* ([MGH SS rer. Germ. 76](https://www.dmgh.de/mgh_ss_rer_germ_76/index.htm#page/29/mode/1up)) offers a control: 15 of her 26 manuscripts carry both works (p. 29). This strand asks whether the relationships she identified for the Life also hold for the *Passio*.
 
 **Hypothesis.** [Vat. lat. 8565](https://digi.vatlib.it/view/MSS_Vat.lat.8565/0382) shares distinctive *Passio* readings with Namur 53 and Cologne W 164 more often than with Dublin 19375. Equal or greater agreement with Dublin would count against it. So would different groupings for the two works.
 
@@ -41,7 +41,7 @@ The *Passio maior* (BHL 4661) lacks a modern critical edition. Barlava's 2005 ed
 
 **In Rome.** Examine Vat. lat. 8565, pp. 375–376: the junction, the rubric and the disturbed area at [p. 375b, line 17](https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b17).
 
-**Output D7.** A critical analysis of the *Passio maior*, with a pilot edition of its closing chapter.
+**Output D7.** A critical analysis of the *Passio maior*, with the critical edition of its closing chapter.
 
 ## Outputs and evaluation
 - D1: Full annotated Latin–English translation of the *minor* against Levison, with explicit unresolved readings.
@@ -50,7 +50,7 @@ The *Passio maior* (BHL 4661) lacks a modern critical edition. Barlava's 2005 ed
 - D4: Historical analysis of Roman authorization and the early modern Brotherhood, distinguishing narrative, documentary evidence and inference.
 - D5: Reproducible digital provenance archive with source IDs, citations, hashes when permitted, TEI apparatus, variant tables, rights ledger and revision history.
 - D6: Host-facing research report, proposed seminar and article manuscript, with publication venue subject to editorial acceptance.
-- D7: Critical analysis of the *Passio maior*, with a pilot edition of its closing chapter.
+- D7: Critical analysis of the *Passio maior*, with the critical edition of its closing chapter.
 Each output carries source references, version, scope, uncertainty and any access limitation. No conclusion is prespecified; the applicant will preserve negative and unresolved findings.
 
 ## Scope

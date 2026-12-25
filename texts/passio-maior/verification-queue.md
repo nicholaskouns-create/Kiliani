@@ -1,7 +1,8 @@
 # Passio maior — verification queue
 
-The *maior* has no MGH edition and no modern critical edition
-([editions.md](editions.md)); this archive's only Latin text of it is a modern
+The *maior* has no MGH edition. Its critical edition has begun here with the
+closing chapter ([collation/](collation/README.md); earlier printings in
+[editions.md](editions.md)). The only continuous Latin text of it held here is a modern
 conflation ([CONFLATION-NOTICE.md](CONFLATION-NOTICE.md)). This queue is the
 route from there to a text of the authentic work, in the order the steps depend
 on one another. Opened in version 1.0 (10 December 2026).

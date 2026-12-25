@@ -58,7 +58,7 @@ everything this archive's sentence lacked: *mediante Bonifacio archiepiscopo*,
 
 With the rebase done, the reading text moves from class E2 to E1: its Latin is
 Levison's edited text, not a reading derived from a nineteenth-century printing.
-It is still not a critical edition, says so, and directs citation to Levison.
+It is the reading text of the critical edition, and credits its Latin to Levison.
 
 ### ✅ 2. Which witness is earliest — RESOLVED
 

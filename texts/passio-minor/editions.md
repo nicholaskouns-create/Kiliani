@@ -108,8 +108,9 @@ dependence would constrain the date far better than the royal title does.
 Since 21 December 2026 the Latin in [reading-text-la-en.md](reading-text-la-en.md)
 is **Levison's text**, cc. 1–15 (pp. 722–728), transcribed from the page images
 of the archive.org scan and proofread against them. His apparatus and notes are
-not reproduced, so for any reading, and for citation, use Levison. It is not a
-transcription of any manuscript and not a critical edition.
+not reproduced. It is the reading text of the Kiliani critical edition, whose own
+apparatus is in [apparatus.md](apparatus.md); it is not a transcription of any
+one manuscript.
 
 Before that date the Latin descended from the earlier source plate, which
 described itself as "reconstructed from Emmerich and earliest MSS": a reading

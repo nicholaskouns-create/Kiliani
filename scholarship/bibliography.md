@@ -25,7 +25,7 @@ introduction; **722–728** for the edited text. See
 
 ## Editions of the Passio maior (BHL 4661)
 
-**No modern critical edition exists.**
+**The Kiliani critical edition has begun with the closing chapter: [collation](../texts/passio-maior/collation/README.md).** The printings before it:
 
 - Laurentius Surius (1573) — incomplete.
 - Serarius (1598) — republication.

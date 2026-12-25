@@ -77,9 +77,9 @@ fixing.
 
 ## If a text of the medieval maior is wanted
 
-There is no universally adopted modern critical edition based on a complete
-stemmatic reassessment of all known witnesses. That is a real gap in the field,
-not a gap in this archive. The available routes:
+The Kiliani critical edition has begun with the closing chapter
+([collation/](collation/README.md)). For the rest of the work the available
+routes are:
 
 - **Canisius**, *Antiquae lectiones* (1603) — the first complete printing
 - ***Acta Sanctorum***, Iulii II (1721)

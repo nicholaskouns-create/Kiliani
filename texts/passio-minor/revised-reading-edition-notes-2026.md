@@ -1,7 +1,7 @@
 # Revised reading-edition notes (2026)
 
 **Class:** E4 — Apparatus.  
-**Status:** Editorial notes on the abridged reading text. Not a collation against Levison. Not a critical edition.  
+**Status:** Editorial notes on the abridged reading text. Not a collation against Levison. Superseded by the reading text of the critical edition.  
 **Source of corrections:** The supplied abridged Latin-English reading edition (Nicholas Kouns, trans., rev. 2026), which itself states it is not a critical edition and directs citation to Levison 1910.
 
 > **21 December 2026.** The reading text these notes describe has been rebased on
