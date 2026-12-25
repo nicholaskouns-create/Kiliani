@@ -1,0 +1,31 @@
+name: Sumerian literature from Oxford
+
+# Fetches ETCSL when started by hand or when tools/etcsl.py changes. Writes docs/data/babylonica only.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/etcsl.py']
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/etcsl.py
+      - name: Keep the corpus
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/babylonica
+          git diff --staged --quiet && exit 0
+          git commit -m "Sumerian literature: fetched from the Oxford archive"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 3
+          done
+          exit 1
