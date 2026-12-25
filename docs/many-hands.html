@@ -45,10 +45,10 @@ body{padding:0!important;overflow-x:clip}.pg{--g:#103b3c;--m:#99f4cc;--a:#ffad68
 .end p{font-size:1.1rem;line-height:1.6;margin:0 0 1.2rem}.end a{color:var(--m)}.nm{list-style:none;padding:0;margin:2rem 0 2.4rem;display:grid;gap:1.1rem}
 .nm span{display:block;color:var(--m);font-size:.95rem;margin-bottom:.35rem}.nm img{display:block;width:100%;height:auto;max-height:7rem;object-fit:contain;object-position:50% 50%;background:#efe9d8;border-radius:3px}
 .q{font-size:1.5rem!important;line-height:1.35!important}.mem{border-top:1px solid #ffffff44;padding-top:2rem;margin-top:2.6rem}
-dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0b2223;color:var(--c,#f6f4ed);overflow:hidden}dialog::backdrop{background:#0b2223}
+dialog{border:0;padding:0;margin:0;width:100%;height:100dvh;max-width:none;max-height:none;background:#0b2223;color:var(--c,#f6f4ed);overflow:hidden}dialog::backdrop{background:#0b2223}
 .pl{position:absolute;inset:0;display:grid;grid-template-rows:minmax(0,1fr) auto}.pl .scr{position:relative;overflow:hidden}
 .pl .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.3s}.pl .scr img.on{opacity:1}
-@media(prefers-reduced-motion:no-preference){.pl .scr img.on{animation:pan 9s linear both}@keyframes pan{from{transform:scale(1)}to{transform:scale(1.07)}}}
+@media(prefers-reduced-motion:no-preference){.pl .scr img.on{animation:pan 9s linear both}@keyframes pan{from{transform:scale(.94)}to{transform:scale(1)}}}
 .pl .cap{padding:1rem 1.25rem max(1.2rem,env(safe-area-inset-bottom));min-height:15.5rem;max-width:44rem;margin:auto;width:100%;box-sizing:border-box}
 .pl .cap b{font:400 3.2rem/1 Georgia,serif;color:#ffad68;font-variant-numeric:lining-nums}.pl .cap p{margin:.5rem 0 0;font-size:1.02rem;line-height:1.5}
 .pl .ctl{position:absolute;top:max(.8rem,env(safe-area-inset-top));right:.8rem;display:flex;gap:.5rem;z-index:2}.pl button{font:inherit;color:#152727;background:#f6f4ed;border:0;border-radius:99px;min-height:44px;padding:.4rem 1.05rem;cursor:pointer}
@@ -94,8 +94,8 @@ yr.textContent=st[k].dataset.l&&!g?st[k].dataset.l:Math.round(a+(b-a)*g);md.text
 addEventListener('scroll',()=>{q||=requestAnimationFrame(tick)},{passive:true});tick();
 const P=st.flatMap(s=>[...s.querySelectorAll('img')].map(m=>({y:s.dataset.l||s.dataset.y,t:s.querySelector('.tx').textContent,n:s.querySelector('h2').textContent,src:m.src,alt:m.alt})));
 let i=0,t=0,run=true;const d=$('dlg'),scr=$('scr');
-const show=j=>{clearTimeout(t);if(j>=P.length){d.close();return}i=j;const p=P[i],m=new Image();m.alt=p.alt;let dn=false;const on=()=>{if(dn||i!==j||!d.open)return;dn=true;scr.append(m);requestAnimationFrame(()=>requestAnimationFrame(()=>{[...scr.children].forEach(c=>c.classList.toggle('on',c===m))}));setTimeout(()=>[...scr.children].forEach(c=>c!==m&&!c.classList.contains('on')&&c.remove()),1500);
-$('py').textContent=p.y;$('pt').textContent=p.n+'. '+p.t;if(P[i+1])new Image().src=P[i+1].src;if(run)t=setTimeout(()=>show(i+1),Math.max(5500,p.t.length*48))};m.onload=on;m.onerror=()=>i===j&&d.open&&show(j+1);m.src=p.src};
+const show=j=>{clearTimeout(t);if(j>=P.length){d.close();return}i=j;const p=P[i],m=new Image();m.alt=p.alt;let dn=false;const on=()=>{if(dn||i!==j||!d.open)return;dn=true;scr.append(m);requestAnimationFrame(()=>requestAnimationFrame(()=>{[...scr.children].forEach(c=>c.classList.toggle('on',c===m))}));setTimeout(()=>i===j&&[...scr.children].forEach(c=>c!==m&&!c.classList.contains('on')&&c.remove()),1500);
+$('py').textContent=p.y;$('pt').textContent=p.n+'. '+p.t;if(P[i+1])new Image().src=P[i+1].src;if(run)t=setTimeout(()=>show(i+1),Math.max(5500,p.t.length*48))};m.onload=on;let e=0;m.onerror=()=>{if(i!==j||!d.open)return;if(e++<4)setTimeout(()=>{if(i===j&&d.open){m.src='data:,';m.src=p.src}},900*e);else show(j+1)};m.src=p.src};
 $('play').onclick=()=>{run=true;$('hold').textContent='Pause';d.showModal();show(0)};$('next').onclick=()=>show(i+1);$('shut').onclick=()=>d.close();
 $('hold').onclick=()=>{run=!run;$('hold').textContent=run?'Pause':'Play';clearTimeout(t);if(run)t=setTimeout(()=>show(i+1),2500)};
 d.addEventListener('close',()=>{clearTimeout(t);scr.replaceChildren()});d.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(Math.max(0,i-1))})})();
