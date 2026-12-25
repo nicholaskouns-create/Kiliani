@@ -59,7 +59,7 @@
      }
      const nav=document.createElement('div');nav.className='bib-actions';
      const link=(label,to)=>{const a=document.createElement('a');a.href=to;a.textContent=label;nav.append(a)};
-     if(set==='talmud')link('Word by word in Targem','targem/#text='+encodeURIComponent(original.split(' ').slice(0,200).join(' ')));
+     const tg={talmud:'arc',syriac:'syc',oracc:/Akkadian/.test(note)&&'akk'}[set];if(tg)link('Word by word in Targem','targem/#lang='+tg+'&text='+encodeURIComponent(original.split(' ').slice(0,200).join(' ')));
      if(url)link({talmud:'Sefaria',syriac:'Digital Syriac Corpus',oracc:'Oracc',step:'Verses in STEP Bible'}[set],url);
      card.append(nav);add('p',name+' · '+credit,'bib-meta');out.append(card);
    }

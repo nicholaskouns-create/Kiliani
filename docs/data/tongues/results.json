@@ -1,0 +1,244 @@
+{
+ "sux": {
+  "train": 100045,
+  "checked": 2573,
+  "tested": 3949,
+  "bleu": 12.0,
+  "chrf": 30.4,
+  "dev_bleu": 9.2,
+  "unknown": 7.3,
+  "phrases": 82246,
+  "groups": {
+   "literature": {
+    "passages": 1409,
+    "bleu": 4.1,
+    "chrf": 23.5
+   },
+   "tablets": {
+    "passages": 2540,
+    "bleu": 18.1,
+    "chrf": 36.1
+   }
+  },
+  "weights": {
+   "lm": 0.4,
+   "word": 2.1,
+   "back": 0.25,
+   "phrase": -1
+  },
+  "samples": [
+   {
+    "source": "nin agrig zi {d}en-lil2-la2-ka za-ra mu-ra-an-szum2",
+    "draft": "the lady steward , true of enlil , for you give",
+    "published": "the lady , the true steward of enlil , gave to you"
+   },
+   {
+    "source": "a-ga-de3{ki}-a ga-nu2 bi2-in-du11-ga ki-nu2 na-an-ni-du10-ge",
+    "draft": "of agade lie down declared , sleeping quarter nanni",
+    "published": "if someone decides , i will rest in agade ! , may he not enjoy the pleasures of a resting place !"
+   },
+   {
+    "source": "szilam tur3#-bi-ta ba-ra-ra#-asz# unu3-bi bi2-in-us2-u2-us2",
+    "draft": "cow animal stall beat cowherds adjacent",
+    "published": "towards the cow s driven from the cattle pen , he made its herder follow"
+   },
+   {
+    "source": "u3-mun-bi a? bala-bala-e-da usz2-ni im-bala",
+    "draft": "blood water gore gore clay",
+    "published": "along with the fluids spilled from his guts , his blood spilled forth ."
+   },
+   {
+    "source": "1(disz) lu2-{d}szara2 dumu lugal-iti-da dumu i3-x-sza-ri2",
+    "draft": "1 lu-sara , son of lugal-itida , the son of smell it",
+    "published": "1 full-time worker lu-sara , son of lugal-itida , son of ni-x-sari ,"
+   },
+   {
+    "source": "x ka#-giri3-a? giri3-us2-sa-gin7 du-lumx(MURGU2) ba-an-DU?-DU#?",
+    "draft": "... path track , du",
+    "published": "the ... of the path ? , like the track , brings ? toil"
+   },
+   {
+    "source": "lu2 x x a-na-sze-am3 ge26-da nu-me-a inim ib2-ba-e-sze in-tud2-de3-en",
+    "draft": "another man why i not yet exist ; words angry in-tud2-de3-en",
+    "published": "the man of ... : why , in my absence , do you talk ? asking , beats me ."
+   },
+   {
+    "source": "u4 nu-du11-ga-ba mu-un-gul-gul-lu-usz x x mu-un-kur2-kur2-ru-usz",
+    "draft": "when that was not appointed ? , they ... , different",
+    "published": "prematurely they destroyed it utterly . they completely altered ..."
+   }
+  ],
+  "bytes": 1641596,
+  "after_rounds": {
+   "rounds": 120,
+   "kept": 16,
+   "bleu": 12.0,
+   "chrf": 30.4,
+   "used": true
+  },
+  "before": {
+   "bleu": 11.9,
+   "chrf": 30.2
+  }
+ },
+ "akk": {
+  "train": 49986,
+  "checked": 2374,
+  "tested": 2405,
+  "bleu": 34.3,
+  "chrf": 52.0,
+  "dev_bleu": 34.7,
+  "unknown": 8.1,
+  "phrases": 199264,
+  "groups": {
+   "Oracc": {
+    "passages": 2405,
+    "bleu": 34.3,
+    "chrf": 52.0
+   }
+  },
+  "weights": {
+   "lm": 0.25,
+   "word": 2.1,
+   "back": 0.25,
+   "phrase": -0.3
+  },
+  "samples": [
+   {
+    "source": "UN-MEŠ-šu₂ ša₂ LUGAL {KUR}-man-na-a.a i-nak-kir-u₂-šu₂-ma a-na ARAD-ME",
+    "draft": "his people of the king , the manneans i-nak-kir-u₂-šu₂-ma to the servants",
+    "published": "the people of the mannean king will turn against him and become the king's servants ."
+   },
+   {
+    "source": "ki-i LUGAL be-li₂ a-na E₂ {LU₂~v}-600—E₂.GAL {LU₂~v}-600—E₂.GAL iš-pu-ra-ni-ni LUGAL be-li₂ iq-ṭi₂-bi-a",
+    "draft": "when the king , my lord , to the house of the palace herald sent me , the king , my lord , told me",
+    "published": "when the king , my lord , sent me to the house of the palace herald , the king , my lord , said to me :"
+   },
+   {
+    "source": "01 KUR SA₅ 03 KUR ir-gi-nu 14 MI₂.HUB₂-nat PAB 18 KUR-MEŠ",
+    "draft": "1 red horse 3 spans height of the land irginu-coloured horse , 14 in number . the mares in all 18 horses",
+    "published": "1 red horse , 3 irginu-coloured horses , 14 mares : in all 18 horses ,"
+   },
+   {
+    "source": "{d}-šar-rat—a-am-qar₂-ru-u-na TA ŠA₃-ku-nu li-ša₂-hi-ha tul-tu",
+    "draft": "{d}-šar-rat—a-am-qar₂-ru-u-na from the hearts li-ša₂-hi-ha tul-tu",
+    "published": "may sarrat-ekron make a worm fall from your insides ."
+   },
+   {
+    "source": "n 05 qa UD 10-KAM₂",
+    "draft": "5 seahs 5 litres of on the 10 th day",
+    "published": "4 seahs 5 litres , the 10 th day ;"
+   },
+   {
+    "source": "... ina IGI {LU₂~v}-GAL—kal-la-bi {LU₂~v}-GAL—kal-la-bi ša a-na LUGAL be-li₂-ia aš₂-pur-an-ni ... ri a-šap-par-šu",
+    "draft": "... in the presence commander of commander of about whom i wrote to the king , my lord , i wrote ... ri , i shall send",
+    "published": "... is in the custody of the commander of outriders whom i sent to the king , my lord . i shall send him ..."
+   },
+   {
+    "source": "... ti ša LUGAL be-li₂ iš-pur-an-ni it-ta-lak ṭe₃-en-šu₂ ... la iš-pu-ra",
+    "draft": "the ... s of the king , my lord , wrote to me has gone and his news , ... who does not wrote to me",
+    "published": "concerning the ... about which the king , my lord , wrote to me , ... went but has not sent his report ..."
+   },
+   {
+    "source": "... 02 GAL—50-MEŠ GAL—50-MEŠ 03-šu₂-MEŠ ...",
+    "draft": "x 2 , commanders-of 50 the third men ...",
+    "published": "x , 2 , the commanders-of 50 , the third men ... ;"
+   }
+  ],
+  "bytes": 4095294,
+  "after_rounds": {
+   "rounds": 120,
+   "kept": 8,
+   "bleu": 34.3,
+   "chrf": 52.0,
+   "used": true
+  },
+  "before": {
+   "bleu": 34.2,
+   "chrf": 51.7
+  }
+ },
+ "syc": {
+  "train": 56346,
+  "checked": 1509,
+  "tested": 1072,
+  "bleu": 20.0,
+  "chrf": 43.4,
+  "dev_bleu": 23.5,
+  "unknown": 3.7,
+  "phrases": 238005,
+  "groups": {
+   "Amos": {
+    "passages": 146,
+    "bleu": 24.0,
+    "chrf": 44.9
+   },
+   "John": {
+    "passages": 879,
+    "bleu": 19.1,
+    "chrf": 43.4
+   },
+   "Jonah": {
+    "passages": 47,
+    "bleu": 19.2,
+    "chrf": 39.7
+   }
+  },
+  "weights": {
+   "lm": 0.4,
+   "word": 2.1,
+   "back": 0.25,
+   "phrase": -0.3
+  },
+  "samples": [
+   {
+    "source": "ܐܝܬܝܗ ܗܘܬ ܕܝܢ ܒܝܬ-ܥܢܝܐ ܥܠ ܓܢܒ ܐܘܪܫܠܡ ܟܕ ܦܪܝܩܐ ܡܢܗ ܐܝܟ ܐܣܛܕܘܬܐ ܚܡܫܬܥܣܪ",
+    "draft": "is hath been , the bethany , upon them near jerusalem , the redeemed from him , according to furlongs fifteen",
+    "published": "and bethany was nigh to jerusalem , about fifteen furlongs off ,"
+   },
+   {
+    "source": "ܗܘ ܫܪܓܐ ܗܘܐ ܕܕܠܩ ܘܡܢܗܪ ܘܐܢܬܘܢ ܨܒܝܬܘܢ ܕܬܫܬܒܗܪܘܢ ܕܫܥܬܐ ܒܢܘܗܪܗ",
+    "draft": ", a lamp , and was ܕܕܠܩ shineth , and ye are ye would ܕܬܫܬܒܗܪܘܢ season light",
+    "published": "he was the burning and shining lamp , and ye did will to be glad , for an hour , in his light ."
+   },
+   {
+    "source": "ܕܬܫܠܡ ܡܠܬܐ ܕܐܡܪ ܝܫܘܥ ܟܕ ܡܘܕܥ ܒܐܝܢܐ ܡܘܬܐ ܥܬܝܕ ܕܢܡܘܬ",
+    "draft": "to fulfil the word that he spake jesus , make known by what death , about to death of",
+    "published": "that the word of jesus might be fulfilled which he said , signifying by what death he was about to die ."
+   },
+   {
+    "source": "ܕܥܘܪܘ ܥܝܢܝܗܘܢ ܘܐܚܫܟܘ ܠܒܗܘܢ ܕܠܐ ܢܚܙܘܢ ܒܥܝܢܝܗܘܢ ܘܢܣܬܟܠܘܢ ܒܠܒܗܘܢ ܘܢܬܦܢܘܢ ܘܐܣܐ ܐܢܘܢ",
+    "draft": "ܕܥܘܪܘ their eyes ܘܐܚܫܟܘ their heart not they may see with the eyes understand with their heart turn again , and i should heal them",
+    "published": "he hath blinded their eyes , and hardened their heart , that they might not see with the eyes , and understand with the heart , and turn back , and i might heal them ;"
+   },
+   {
+    "source": "ܐܡܪܝܢ ܠܗ ܝܗܘܕܝܐ ܠܢ ܢܡܘܣܐ ܐܝܬ ܠܢ ܘܐܝܟ ܕܒܢܡܘܣܢ ܚܝܒ ܗܘ ܡܘܬܐ ܕܥܒܕ ܢܦܫܗ ܒܪܗ ܕܐܠܗܐ",
+    "draft": "they say unto him the jews to us the law we have , and as to judge , is worthy of death . that he hath done his soul the son of god",
+    "published": "the jews answered him , we have a law , and according to our law he ought to die , for he made himself son of god ."
+   },
+   {
+    "source": "ܘܐܡܪ ܝܫܘܥ ܩܠܝܠ ܬܘܒ ܙܒܢܐ ܥܡܟܘܢ ܐܢܐ ܘܐܙܠ ܐܢܐ ܠܘܬ ܡܢ ܕܫܕܪܢܝ",
+    "draft": "and jesus said , a little any more a time with you , i am and i go to to him sent me",
+    "published": "jesus , therefore , said to them , yet a little time i am with you , and i go away unto him who sent me ;"
+   },
+   {
+    "source": "ܘܐܡܪܘ ܠܗ ܘܡܢܘ ܐܢܬ ܕܢܬܠ ܦܬܓܡܐ ܠܐܝܠܝܢ ܕܫܕܪܘܢ ܡܢܐ ܐܡܪ ܐܢܬ ܥܠ ܢܦܫܟ",
+    "draft": "and they say unto him who is thou art to give the words to them that ܕܫܕܪܘܢ what thou sayest on thy soul liveth ,",
+    "published": "they said then to him , who art thou , that we may give an answer to those sending us ? what dost thou say concerning thyself ?"
+   },
+   {
+    "source": "ܘܠܐ ܝܕܥܘ ܕܥܠ ܐܒܐ ܐܡܪ ܠܗܘܢ",
+    "draft": "they have not known that are on the father , he said unto them",
+    "published": "they knew not that of the father he spake to them ;"
+   }
+  ],
+  "bytes": 5495192,
+  "after_rounds": {
+   "rounds": 120,
+   "kept": 14,
+   "bleu": 19.8,
+   "chrf": 43.5,
+   "used": false
+  }
+ }
+}
