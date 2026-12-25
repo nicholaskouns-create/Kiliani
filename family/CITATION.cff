@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 title: "Iron and Gold: the Killion-Kouns family archive"
 message: >-
-  Companion volume to Kiliani, not part of the critical dossier. Cite it for its
+  Companion volume to Kiliani, not part of the critical edition. Cite it for its
   graded genealogical analysis.
 type: dataset
 version: 1.0.0
@@ -20,7 +20,7 @@ keywords:
   - genealogy
 references:
   - type: data
-    title: "Kiliani: a critical dossier of the Passiones of St Kilian and the Würzburg cult, with the Killion-Kouns family archive as a companion volume"
+    title: "Kiliani: the critical edition of the Passiones of St Kilian and the Würzburg cult, with the Killion-Kouns family archive as a companion volume"
     authors:
       - family-names: Kouns
         given-names: Nicholas Shane

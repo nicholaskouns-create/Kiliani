@@ -1,17 +1,17 @@
 cff-version: 1.2.0
-title: "Kiliani: a critical dossier of the Passiones of St Kilian and the Würzburg cult, with the Killion-Kouns family archive as a companion volume"
+title: "Kiliani: the critical edition of the Passiones of St Kilian and the Würzburg cult, with the Killion-Kouns family archive as a companion volume"
 message: >-
   Cite this archive for its editorial apparatus, its recension history and its
   analyses. The Latin of the Passio minor is Levison's, MGH Scriptores rerum
-  Merovingicarum 5 (Hannover, 1910). For the Passio maior no modern critical
-  edition exists; see
-  texts/passio-maior/editions.md. The companion family volume has its own
+  Merovingicarum 5 (Hannover, 1910). The critical edition of the Passio
+  maior begins here with its closing chapter; see
+  texts/passio-maior/collation/README.md. The companion family volume has its own
   citation in family/CITATION.cff.
 type: dataset
 version: 1.0.0
 date-released: 2026-12-10
 abstract: >-
-  A critical dossier of the two medieval Passiones of St Kilian of Würzburg
+  The critical edition of the two medieval Passiones of St Kilian of Würzburg
   (BHL 4660, 4661): reading texts with facing translations, apparatus, a
   concordance of the nineteen witnesses of the Passio minor, Emmerich's 1896
   apparatus as data, the recension history of the archive's own texts, the
@@ -32,7 +32,7 @@ keywords:
   - Kilian of Würzburg
   - hagiography
   - manuscript transmission
-  - critical dossier
+  - critical edition
 references:
   - type: book
     title: "Passio Kiliani martyris Wirziburgensis"
@@ -46,7 +46,7 @@ references:
     year: 1910
     publisher:
       name: Hannover
-    notes: "The standard critical edition of the Passio minor. Cite this, not the reading text in this repository."
+    notes: "The standard critical edition of the Passio minor. Its Latin is the base text of this edition."
   - type: book
     title: "Der heilige Kilian, Regionarbischof und Martyrer, historisch-kritisch dargestellt"
     authors:

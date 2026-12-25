@@ -1,7 +1,7 @@
 # Passio maior — printed editions and translations
 
-**There is no universally adopted modern critical edition of the *Passio
-maior*.** It still lacks one based on a complete stemmatic reassessment of all
+**No modern critical edition of the *Passio maior* came before this one, which
+begins with the [closing chapter](collation/README.md).** The work still lacks one based on a complete stemmatic reassessment of all
 known witnesses. This is a gap in the field, and it is the single clearest
 opening for original work in the whole Kilian dossier.
 

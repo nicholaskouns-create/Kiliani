@@ -14,6 +14,9 @@ G, M, A, C = '#103b3c', '#99f4cc', '#ffad68', '#f6f4ed'
 
 # key: page, address, part of the site, name, subject, description, what the picture shows
 S = {
+ 'critical-edition': ('index.html', '', 'Passio minor, Passio maior', 'The Critical Edition', 'The Passiones of St Kilian',
+   'The critical edition of the two medieval Passions of Saint Kilian of Würzburg: text and translation, apparatus, manuscripts, the Vatican page, the Passio maior and its verification.',
+   'the closing lines of the longer Passion in two twelfth-century manuscripts, from Windberg and Liège'),
  'engravers': ('engravers.html', 'engravers.html', 'The workshop in Augsburg', 'Kilian Workshop', 'Eight chapters, 19 annotated works',
    'The Kilian family of Augsburg, goldsmiths and engravers: eight chapters and 19 annotated works on portraiture, anatomy, maps and artistic memory.',
    'Georg Kilian at his table in an engraving of 1770, pen in hand, drawing the family arms'),
@@ -91,6 +94,9 @@ def art(k):
     if k == 'many-hands':
         cut = lambda s, y, h, pos, fit='cover', bg='none': f'<div style="position:absolute;left:0;top:{y}px;width:440px;height:{h}px;overflow:hidden;background:{bg}"><img style="width:100%;height:100%;object-fit:{fit};object-position:{pos}" src="data:image/jpeg;base64,{b64(D / s)}"></div>'
         return cut('assets/passage/1696-bartholomaeus.jpg', 0, 196, '50% 34%') + cut('assets/michael-killion-mark-1749.jpg', 204, 68, '50% 50%', 'contain', '#f0f0dc') + cut('assets/passage/anna-rose-signed.jpg', 280, 206, '50% 22%') + cut('assets/genetic-recursion-city.webp', 494, 136, '50% 42%')
+    if k == 'critical-edition':
+        cut = lambda s, y, pos: f'<div style="position:absolute;left:0;top:{y}px;width:440px;height:311px;overflow:hidden"><img style="width:100%;height:100%;object-fit:cover;object-position:{pos}" src="data:image/jpeg;base64,{b64(D / s)}"></div>'
+        return cut('assets/maior/windberg-f29r-publicitus.jpg', 0, '50% 50%') + cut('assets/maior/brussels-f138v-promise.jpg', 319, '50% 50%')
     if k == 'geographia':
         x = []; proj = lambda lon, lat: (220 + (lon - 11.5) * 11.2, 268 - (math.degrees(math.log(math.tan(math.pi/4 + math.radians(lat)/2))) - math.degrees(math.log(math.tan(math.pi/4 + math.radians(49)/2)))) * 11.2)
         seen = set()

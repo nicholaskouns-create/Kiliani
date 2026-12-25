@@ -4,7 +4,7 @@ The earlier continuous narrative. Latin and English in parallel, with apparatus,
 
 | File | Class | Notes |
 |---|---|---|
-| [reading-text-la-en.md](reading-text-la-en.md) | E1 | Levison's text, cc. 1–15, with a facing translation. Not a critical edition; cite Levison. |
+| [reading-text-la-en.md](reading-text-la-en.md) | E1 | Levison's text, cc. 1–15, with a facing translation. The reading text of the critical edition. |
 | [revised-reading-edition-notes-2026.md](revised-reading-edition-notes-2026.md) | E4 | Notes on the 2026 revised reading edition (dating, translation corrections, marked defects). |
 | [apparatus.md](apparatus.md) | E4 | Eleven notes; the four defects of the abridged Latin closed. |
 | [witnesses.md](witnesses.md) | E4 | Nineteen witnesses from the repertory, with foliation. |

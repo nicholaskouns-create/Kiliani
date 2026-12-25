@@ -52,6 +52,10 @@
       ['not-one-leaf.html', 'Not one leaf', 'The whole story in one scroll: what was buried, who saw it, and who kept the pages.'],
       ['best-of-friends.html', 'Best of friends', 'A newspaper clipping his mother kept. To be read last.']]]
   ];
+  // Two wings: the Critical Edition, with one path through it, and the broader studies.
+  var EDITION = ['The shorter Passion', 'The longer Passion', 'Rome'], WING = 'Critical Edition', PATH = [
+    ['edition/', 'Text'], ['collation.html', 'Apparatus'], ['witnesses.html', 'Witnesses'],
+    ['regions.html', 'Vatican page'], ['passio-maior.html', 'Passio maior'], ['verification.html', 'Verification']];
   var list = [];
   PARTS.forEach(function (p) { p[1].forEach(function (x) { list.push({ part: p[0], href: x[0], title: x[1], line: x[2], apart: x[3] }); }); });
   function clean(u) { return u.split(/[?#]/)[0].replace(/index\.html$/, ''); }
@@ -75,12 +79,19 @@
     var open = el('button', '', 'Contents'); open.type = 'button'; open.setAttribute('aria-haspopup', 'dialog');
     bar.append(link('./', 'kn-home', 'Kiliani'), el('span', 'kn-here', home ? 'Nicholas Shane Kouns' : at >= 0 ? list[at].part : ''), open);
     document.body.prepend(bar);
+    if (at >= 0 && EDITION.indexOf(list[at].part) >= 0) {
+      var way = el('div', 'kn-way'); way.setAttribute('role', 'navigation'); way.setAttribute('aria-label', WING);
+      way.append(link('./#critical-edition', 'kn-wing', WING));
+      PATH.forEach(function (x) { var a = link(x[0], '', x[1]); if (list[at].href === x[0]) a.setAttribute('aria-current', 'page'); way.append(a); });
+      bar.after(way);
+    }
     if (parseFloat(getComputedStyle(document.body).paddingLeft) < 8 && document.body.clientWidth > innerWidth - 24) root.classList.add('kn-gut');
 
     var toc = el('dialog', 'kn-toc'), head = el('header'), shut = el('button', '', '×'), parts = el('div', 'kn-parts');
     toc.setAttribute('aria-label', 'Contents'); shut.type = 'button'; shut.setAttribute('aria-label', 'Close');
     head.append(el('b', '', 'Kiliani'), shut);
-    PARTS.forEach(function (p) {
+    PARTS.forEach(function (p, i) {
+      if (i === 0) parts.append(el('p', 'kn-group', WING)); else if (i === EDITION.length) parts.append(el('p', 'kn-group', 'Broader studies'));
       var s = el('section'); s.style.cssText = 'display:block;margin:0;padding:0;border:0;background:none'; s.append(el('h2', '', p[0]));
       p[1].forEach(function (x) { var a = link(x[0], '', x[1]); if (at >= 0 && list[at].href === x[0]) a.setAttribute('aria-current', 'page'); s.append(a); });
       parts.append(s);

@@ -29,6 +29,15 @@ dialog.kn-toc::backdrop{background:#152727a6}
 .kn-gut .kn-bar,.kn-gut .kn-next{width:min(1180px,calc(100% - 32px))}
 .kn-next small{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-weight:400!important}
 @media(max-width:560px){.kn-bar{gap:.4rem .8rem;margin-bottom:1rem}.kn-next{margin-top:2.5rem}}
-@media print{.kn-bar,.kn-next,.kn-toc{display:none}}
+.kn-way{box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:0 1.15rem;width:min(1180px,100%);margin:-1.6rem auto 1.6rem;border-bottom:1px solid #b5c0b7;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.kn-gut .kn-way{width:min(1180px,calc(100% - 32px))}
+.kn-way a{display:inline-flex;align-items:center;min-height:44px;color:#152727;text-decoration:none;font-size:14px;line-height:1.3}
+.kn-way a:hover{text-decoration:underline}.kn-way a:focus-visible{outline:2px solid #103b3c;outline-offset:2px}
+.kn-way a[aria-current]{font-weight:650;color:#8b3f26;box-shadow:inset 0 -3px 0 #ffad68}
+.kn-way .kn-wing{font:italic 1.12rem/1.3 Georgia,"Times New Roman",serif;color:#103b3c}
+.kn-toc .kn-group{grid-column:1/-1;margin:.2rem 0 -.5rem;font:italic 1.5rem/1.2 Georgia,"Times New Roman",serif;color:#103b3c;max-width:none}
+.kn-toc .kn-group:not(:first-child){margin-top:.8rem;padding-top:1.1rem;border-top:3px solid #103b3c}
+@media(max-width:560px){.kn-way{margin-top:-1rem;margin-bottom:1rem;gap:0 1rem}.kn-way .kn-wing{flex-basis:100%;min-height:36px}}
+@media print{.kn-bar,.kn-way,.kn-next,.kn-toc{display:none}}
 
 aside.note .refs{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}

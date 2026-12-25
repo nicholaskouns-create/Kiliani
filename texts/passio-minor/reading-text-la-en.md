@@ -2,14 +2,14 @@
 
 **BHL 4660** · anonymous · Latin with English translation
 
-> **Status.** This is a *reading text* with a facing translation.
-> It is **not a critical edition**. The Latin is Levison's text of the *Passio
+> **Status.** This is the *reading text* of the Kiliani critical edition, with a
+> facing translation. The Latin is Levison's text of the *Passio
 > minor*: *MGH Scriptores rerum Merovingicarum* 5 (Hannover, 1910), pp. 722–728,
 > chapters 1–15, transcribed from the page images of the
 > [archive.org scan](https://archive.org/details/passionesvitaequesanctorum3/page/722/mode/1up)
 > and proofread against them on 21 December 2026, with his spelling, punctuation
-> and chapter numbers. His apparatus and notes are not reproduced. For any reading,
-> and for citation, use Levison. Until 21 December 2026 this file carried an
+> and chapter numbers. His apparatus and notes are not reproduced; the edition’s own
+> apparatus is in [apparatus.md](apparatus.md) and `docs/data/variants.json`. Until 21 December 2026 this file carried an
 > abridged Latin that descended from the archive's earlier source plate; what
 > changed, and why, is in [recensions/CHANGES.md](../../recensions/CHANGES.md).
 

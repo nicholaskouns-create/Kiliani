@@ -57,7 +57,7 @@ where no author was recorded, it says that too.
 |---|---|---|---|---|
 | `texts/README.md` | E4 | The two works, their dates, and the incipit test that separates a medieval witness from a modern assembly. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/README.md` | E4 | Index of the Passio minor files. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-minor/reading-text-la-en.md` | **E1** | Levison's text of the *Passio minor*, cc. 1–15 (MGH SS rer. Merov. 5, pp. 722–728), transcribed from the page images and proofread against them, 21 December 2026, with a facing translation; his apparatus not reproduced. Not a critical edition: cite Levison. Rebased from the earlier abridged text (queue item 1). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-minor/reading-text-la-en.md` | **E1** | Levison's text of the *Passio minor*, cc. 1–15 (MGH SS rer. Merov. 5, pp. 722–728), transcribed from the page images and proofread against them, 21 December 2026, with a facing translation; his apparatus not reproduced. The reading text of the critical edition. Rebased from the earlier abridged text (queue item 1). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/revised-reading-edition-notes-2026.md` | E4 | Notes on the 2026 revised reading edition (dating range, translation corrections, marked defects). | N. S. Kouns | 2026-12-09 |
 | `texts/passio-minor/apparatus.md` | E4 | Eleven notes. nn. 4, 6, 7, 8 recorded defects of the abridged Latin, all closed by the rebase on Levison (21 December 2026); nn. 9–11 on Levison's text. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-minor/witnesses.md` | E4 | Nineteen witnesses from the repertory with foliation; the earliest-witness question settled (Vienna 552, its date confirmed in the ÖNB catalogue). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
@@ -77,7 +77,7 @@ where no author was recorded, it says that too.
 | `texts/passio-maior/modern-conflated-recension-la-en.md` | **E3** | ⚠ **Modern conflation.** Not the medieval *maior*. Not citable as a tenth-century source. | N. S. Kouns, Claude (Anthropic). *Content:* The compiler's bilingual maior PDF, kept with its label (see references.bib: kouns-maior-bilingual). | 2026-10-26 |
 | `texts/passio-maior/CONFLATION-NOTICE.md` | E4 | The diagnostic and the correct label. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-maior/witnesses.md` | E4 | Authentic witnesses, none inspected. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
-| `texts/passio-maior/editions.md` | E4 | No modern critical edition exists. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `texts/passio-maior/editions.md` | E4 | The printings before this edition. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `texts/passio-maior/verification-queue.md` | E4 | The route to a text of the authentic maior: Emmerich pp. 11–25 first, then Dublin NLI 19375. | Claude (Anthropic) for N. S. Kouns | 2026-12-10 |
 | `texts/passio-minor/collation/ALIGNMENT_SEQUENCE_STATUS.md` | notes | Status of the TEI and Comparatio alignment sequence. |  |  |
 | `texts/passio-minor/collation/corpora/manifest.json` | E4 | Corpus provenance manifest for the Latin corpus alignment, with explicit acquisition gaps; Levison's chapter 4 filled 21 December 2026. | N. S. Kouns | 2026-12-20 |
@@ -277,7 +277,7 @@ where no author was recorded, it says that too.
 | `docs/assets/targem-page.js` | site | The page of Targem. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/many-hands.html` | site | One Line, Many Hands: the family told in pictures through time, 1548 to 2026. | N. S. Kouns / Claude (implementation) | 2026-12-25 |
 | `docs/data/*` (27 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
-| `docs/assets/**` (463 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (464 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 | `docs/monas/**` (3 files) | site | Published MONAS interface and local share artwork. | | |
@@ -334,7 +334,7 @@ where no author was recorded, it says that too.
 | `tools/living-edition.template.html` | tool | Page template for the Living Edition: map, text, lens, keepsake print layout and the E₄₇ room. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1149 files; every one is listed above, individually or under a pattern.*
+*1150 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

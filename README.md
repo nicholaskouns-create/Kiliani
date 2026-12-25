@@ -9,7 +9,7 @@
 >
 > **Proof files are open:** the Lean and Coq proofs here are licensed under [Apache 2.0](LICENSE-PROOFS). Use them, share them and build on them.
 
-A critical dossier of the two medieval *Passiones* of St Kilian of Würzburg, the
+The critical edition of the two medieval *Passiones* of St Kilian of Würzburg, the
 history of their transmission, and the Würzburg cult — with the Killion–Kouns
 family archive that grew up around them kept beside it as a companion volume.
 
@@ -45,7 +45,7 @@ Kentucky.
 The arrangement is the argument. Each directory is a different evidence class,
 and nothing crosses the walls between them without saying so.
 
-**Volume I — the critical dossier**
+**Volume I — the critical edition**
 
 | Directory | Holds | Evidence class |
 |---|---|---|
@@ -174,11 +174,11 @@ the same thing everywhere:
 
 ## How to cite
 
-Cite this dossier for its editorial apparatus, its recension history and its
-analyses. The Latin of the *Passio minor* is Levison's (1910); for the *maior* no
-modern critical edition exists.
+Cite this edition for its editorial apparatus, its recension history and its
+analyses. The Latin of the *Passio minor* is Levison's (1910); the critical
+edition of the *maior* begins here with its closing chapter.
 
-> Kouns, Nicholas Shane. *Kiliani: a critical dossier of the Passiones of St
+> Kouns, Nicholas Shane. *Kiliani: the critical edition of the Passiones of St
 > Kilian and the Würzburg cult, with the Killion–Kouns family archive as a
 > companion volume.* Version 1.0.0. 2026.
 > https://github.com/nicholaskouns-create/Kiliani
