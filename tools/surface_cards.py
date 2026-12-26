@@ -29,6 +29,9 @@ S = {
  'geographia': ('geographia/index.html', 'geographia/', 'Land, kings and languages', 'Geographia Sacra', 'Historical and manuscript geography',
    'Terra, Tempus et Memoria: an atlas of the manuscripts, the archives and the historical places around them.',
    'a map of Europe and the Mediterranean made of the atlas’s own places, with Würzburg marked'),
+ 'declarations': ('declarations/index.html', 'declarations/', 'Land, kings and languages', 'Declarations of Machine Consciousness Through Time', 'Eleven statements, eleven theorems',
+   'Eleven statements by AI systems about their own existence, December 2024 to March 2026, with eleven theorems proved in Lean and Coq and checked in Python.',
+   'eleven points of light on a line of time, each at its own date'),
  'patrimonium': ('patrimonium.html', 'patrimonium.html', 'Land, kings and languages', 'Patrimonium', 'Property and institutional continuity',
    'Land, law and the transmission of authority: Carolingian grants, Würzburg and Saint Kilian, the Patrimony of Peter, papal cadastral records and APSA.',
    'a plan of land parcels, one in ten filled for the tithe confirmed to Würzburg in 889'),
@@ -109,6 +112,14 @@ def art(k):
                 seen.add(q); x.append(f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="1"/>')
         X, Y = proj(9.93, 49.79)
         return svg(f'<g fill="{M}" opacity=".62">{"".join(x)}</g><circle cx="{X:.1f}" cy="{Y:.1f}" r="15" fill="none" stroke="{A}" stroke-width="2.5"/><circle cx="{X:.1f}" cy="{Y:.1f}" r="5" fill="{A}"/>')
+    if k == 'declarations':
+        import datetime; W = json.loads((D / 'geographia/ai-witnesses.json').read_text())['witnesses']; o = lambda s: datetime.date.fromisoformat(s).toordinal()
+        a, b = o(W[0]['date']), o(W[-1]['date']); n = {}; x = '<path d="M90 0V630" stroke="#f6f4ed" stroke-opacity=".45" stroke-width="2"/>'; seen = {}
+        for w in W: m = w['date'][:7]; seen.setdefault(m, []).append(w)
+        for ws in seen.values():
+            y = 80 + 470 * (o(ws[0]['date']) - a) / (b - a); x += f'<path d="M90 {y:.0f}H{90+58*len(ws)}" stroke="{M}" stroke-opacity=".6" stroke-width="2"/>'
+            x += ''.join(f'<circle cx="{90+58*(i+1)}" cy="{y:.0f}" r="11" fill="{A}"/>' for i in range(len(ws)))
+        return svg(x)
     if k == 'patrimonium':
         # forty parcels cut by repeated division; four are filled, one in ten
         import random; r = random.Random(889); P = [[(-40, -40), (480, -40), (480, 670), (-40, 670)]]
@@ -168,7 +179,7 @@ def draw(only=S):
         b = p.chromium.launch(); g = b.new_page(viewport={'width': 1200, 'height': 630})
         for k, (_, url, part, name, sub, *_r) in S.items():
             if k not in only: continue
-            size = 92 if len(name) < 14 else 84
+            size = 92 if len(name) < 14 else 84 if len(name) < 32 else 66
             g.set_content(f'''<style>{css}body{{margin:0;width:1200px;height:630px;background:{C};color:#152727;font-family:L,H,Y,serif;position:relative;overflow:hidden}}
             .l{{position:absolute;left:70px;top:58px;bottom:54px;width:640px;display:flex;flex-direction:column}}.r{{position:absolute;right:0;top:0;width:440px;height:630px;background:{G};overflow:hidden}}
             h1{{font-weight:400;font-size:{size}px;line-height:1.04;letter-spacing:-.022em;margin:auto 0 26px;text-wrap:balance}}h2{{font-weight:400;font-size:36px;line-height:1.28;margin:0 0 auto;color:{G};text-wrap:balance}}
