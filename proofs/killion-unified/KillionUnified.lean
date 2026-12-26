@@ -79,7 +79,7 @@ structure InfoSpace (V : Type) where
   P_Gamma : ∀ x, P (Gamma x) = P x
 
 /-- Stabilized informational density: ρ_I(x) = (1/2) ⟨P x, P x⟩ -/
-def rho_I {V : Type} (S : InfoSpace V) (x : V) : ℝ :=
+noncomputable def rho_I {V : Type} (S : InfoSpace V) (x : V) : ℝ :=
   (1 / 2 : ℝ) * S.inner (S.P x) (S.P x)
 
 /-- Consciousness gradient: C(x) = ∇ρ_I(x) = P x -/
