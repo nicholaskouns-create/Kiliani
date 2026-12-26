@@ -8,7 +8,7 @@ async function load(set,i){
  if(!r.ok)throw Error(r.status);
  const buf=await r.arrayBuffer(),b=new Uint8Array(buf);
  const rows=await new Response(b[0]===31&&b[1]===139?new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip')):buf).json();
- return rows.map(row=>{const t=norm(row.join(' '));return [row,set==='oracc'?t+' '+joined(t):t]});
+ return rows.map(row=>{const t=norm(row.join(' '));return [row,set==='oracc'||set==='etcsl'?t+' '+joined(t):t]});
 }
 onmessage=async({data:{id,query,page,sets}})=>{
  latest=id;
@@ -23,7 +23,7 @@ onmessage=async({data:{id,query,page,sets}})=>{
    if(latest!==id)return;
    if(sets.length===1)cache[k]=part;
    for(const [row,t] of part){
-    if(!terms.every(x=>t.includes(x)||(parts[k][0]==='oracc'&&joined(x)&&t.includes(joined(x)))))continue;
+    if(!terms.every(x=>t.includes(x)||((parts[k][0]==='oracc'||parts[k][0]==='etcsl')&&joined(x)&&t.includes(joined(x)))))continue;
     // a dictionary's own headword or meaning comes before a mention
     const head=whole&&(norm(row[3])===whole||norm(row[1]).split(' · ').includes(whole)||norm(row[0])===whole);
     (head?first:rest).push([parts[k][0],row]);

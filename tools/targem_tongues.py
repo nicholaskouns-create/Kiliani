@@ -4,7 +4,8 @@
     python3 tools/targem_tongues.py {sux,akk,syc} DIR [DIR ...]
 
 sux  DIR = cdli-gh/Semi-Supervised-NMT-for-Sumerian-English, and
-     DIR = ETCSL transliterations (niekveldhuis/compass), whose words carry an English gloss
+     DIR = cdli-gh/ETCSL2conll: the Oxford corpus of Sumerian literature as deposited, its
+     translations set sentence by sentence against the lines, and a gloss for every word
 akk  DIR = gaigutherz/Akkademia: Oracc sentences beside their English, with its own division
      into training, checking and test sentences (G. Gutherz et al., PNAS Nexus 2023)
 syc  DIR = ETCBC/syrnt, DIR = ETCBC/peshitta, DIR = scrollmapper/bible_databases
@@ -46,8 +47,32 @@ def sux(dirs):
     lit = [i for i in ids if i[0] == "Q"]; adm = [i for i in ids if i[0] == "P"]
     test = set(lit[:len(lit)//12] + adm[:len(adm)//12]); dev = set(lit[len(lit)//12:len(lit)//8] + adm[len(adm)//12:len(adm)//8])
     rows = [("test" if i in test else "dev" if i in dev else "train", s, e, "literature" if i[0] == "Q" else "tablets") for (s, e), i in P.items()]
+    # ETCSL: a composition held back in one source is held back in the other
+    e2 = dirs[1]; Q = {}
+    for x in csv.DictReader(open(e2 / "out/crosswalk.csv")):
+        for q in re.findall(r"Q\d+", x["composite_nos"] or ""): Q.setdefault(x["etcsl_key"], q)
+    files = {re.sub(r"^c\.|\.atf$", "", f.name): f for f in sorted((e2 / "out_notebook/atf_etcsl").glob("*.atf"))}
+    side = {k: "test" if Q.get(k) in test else "dev" if Q.get(k) in dev else "train" for k in files}
+    free = [k for k in files if Q.get(k) not in set(ids)]; random.Random(47).shuffle(free)
+    for i, k in enumerate(free): side[k] = "test" if i % 12 == 0 else "dev" if i % 24 == 1 else "train"
+    if "--no-etcsl-english" not in sys.argv:
+        for k, f in files.items():
+            here = []
+            for l in f.read_text().splitlines():
+                if m := re.match(r"[\w'.]+\.\s+(.*)", l): here.append(m[1])
+                elif (m := re.match(r"#tr\.en:\s*(.+)", l)) and here:
+                    rows.append((side[k], " ".join(here), m[1].replace("……", " ... "), "Oxford literature")); here = []
+    elif "--no-etcsl-english" in sys.argv:
+        for k, f in files.items():
+            if side[k] != "test": continue
+            here = []
+            for l in f.read_text().splitlines():
+                if m := re.match(r"[\w'.]+\.\s+(.*)", l): here.append(m[1])
+                elif (m := re.match(r"#tr\.en:\s*(.+)", l)) and here: rows.append(("test", " ".join(here), m[1].replace("……", " ... "), "Oxford literature")); here = []
+    print("ETCSL compositions", collections.Counter(side.values()))
     gl = collections.Counter()
-    for f in (dirs[1] / "2_2_Data_Acquisition_ETCSL/etcsl/transliterations").glob("*.xml"):
+    for f in sorted((e2 / "data/ota/extracted/etcsl/transliterations").glob("*.xml")):
+        if side.get(f.name[2:-4], "train") != "train": continue
         for w in re.findall(r"<w ([^>]*)>", f.read_text(errors="replace")):
             a = dict(re.findall(r'(\w+)="([^"]*)"', w)); g = re.sub(r"^to (be )?", "", a.get("label", ""))
             if a.get("form") and g and "X" not in a["form"]:
@@ -143,7 +168,7 @@ def score(H, refs):
 
 
 def main():
-    lang = sys.argv[1]; rows = {"sux": sux, "akk": akk, "syc": syc}[lang]([Path(x) for x in sys.argv[2:]])
+    lang = sys.argv[1]; args = [Path(x) for x in sys.argv[2:] if x[0] != "-"]; rows = {"sux": sux, "akk": akk, "syc": syc}[lang](args)
     src = node(lang, [r[1] for r in rows]); D = collections.defaultdict(list)
     for (k, s, e, g), w in zip(rows, src):
         t = [english(x) for x in e.split("\t")]

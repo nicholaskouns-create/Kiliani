@@ -1,56 +1,61 @@
 {
  "sux": {
-  "train": 100045,
-  "checked": 2573,
-  "tested": 3949,
-  "bleu": 12.0,
-  "chrf": 30.4,
-  "dev_bleu": 9.2,
-  "unknown": 7.3,
-  "phrases": 82246,
+  "train": 103984,
+  "checked": 3241,
+  "tested": 4730,
+  "bleu": 9.3,
+  "chrf": 27.3,
+  "dev_bleu": 7.6,
+  "unknown": 7.0,
+  "phrases": 99923,
   "groups": {
+   "Oxford literature": {
+    "passages": 781,
+    "bleu": 2.4,
+    "chrf": 19.4
+   },
    "literature": {
     "passages": 1409,
-    "bleu": 4.1,
-    "chrf": 23.5
+    "bleu": 4.8,
+    "chrf": 24.3
    },
    "tablets": {
     "passages": 2540,
-    "bleu": 18.1,
-    "chrf": 36.1
+    "bleu": 17.7,
+    "chrf": 36.3
    }
   },
   "weights": {
    "lm": 0.4,
    "word": 2.1,
-   "back": 0.25,
-   "phrase": -1
+   "back": 0.5,
+   "phrase": -0.3
   },
   "samples": [
    {
     "source": "nin agrig zi {d}en-lil2-la2-ka za-ra mu-ra-an-szum2",
-    "draft": "the lady steward , true of enlil , for you give",
+    "draft": "lady of the true steward of enlil , for you give",
     "published": "the lady , the true steward of enlil , gave to you"
    },
    {
+    "source": "an gal-e sza3 ki ag2-ga2-ni dalla hu-mu-ra-ni-in-e3",
+    "draft": "great an his loving heart ? , hu-mu-ra-ni-in-e3",
+    "published": "may great an manifest brilliantly his heart's love for you ; may he bless you for your justice ."
+   },
+   {
     "source": "a-ga-de3{ki}-a ga-nu2 bi2-in-du11-ga ki-nu2 na-an-ni-du10-ge",
-    "draft": "of agade lie down declared , sleeping quarter nanni",
+    "draft": "in agade , suckling , decreed sleeping quarter nanni",
     "published": "if someone decides , i will rest in agade ! , may he not enjoy the pleasures of a resting place !"
    },
    {
     "source": "szilam tur3#-bi-ta ba-ra-ra#-asz# unu3-bi bi2-in-us2-u2-us2",
-    "draft": "cow animal stall beat cowherds adjacent",
+    "draft": "cow along with its beat their cowherds .",
     "published": "towards the cow s driven from the cattle pen , he made its herder follow"
    },
    {
     "source": "u3-mun-bi a? bala-bala-e-da usz2-ni im-bala",
-    "draft": "blood water gore gore clay",
+    "draft": "blood alas , gore dead : clay",
     "published": "along with the fluids spilled from his guts , his blood spilled forth ."
-   },
-   {
-    "source": "1(disz) lu2-{d}szara2 dumu lugal-iti-da dumu i3-x-sza-ri2",
-    "draft": "1 lu-sara , son of lugal-itida , the son of smell it",
-    "published": "1 full-time worker lu-sara , son of lugal-itida , son of ni-x-sari ,"
    },
    {
     "source": "x ka#-giri3-a? giri3-us2-sa-gin7 du-lumx(MURGU2) ba-an-DU?-DU#?",
@@ -59,26 +64,26 @@
    },
    {
     "source": "lu2 x x a-na-sze-am3 ge26-da nu-me-a inim ib2-ba-e-sze in-tud2-de3-en",
-    "draft": "another man why i not yet exist ; words angry in-tud2-de3-en",
+    "draft": "the man ... . why do i not yet exist ; word angry in-tud2-de3-en",
     "published": "the man of ... : why , in my absence , do you talk ? asking , beats me ."
    },
    {
-    "source": "u4 nu-du11-ga-ba mu-un-gul-gul-lu-usz x x mu-un-kur2-kur2-ru-usz",
-    "draft": "when that was not appointed ? , they ... , different",
-    "published": "prematurely they destroyed it utterly . they completely altered ..."
+    "source": "{d}i-bi2-{d}suen-gu10 x hu-mu-na-ni-x du11-ga-ni u18-ru gal sag2 nu-di-dam {d}i-bi2-{d}suen szu mah-a-ni im-dab",
+    "draft": "ibbi-suen ! ... hu-mu-na-ni-x is powerful great cannot be endures . ibbi-suen is hands of clay",
+    "published": "nanna's command is a great ... which cannot be dispersed ."
    }
   ],
-  "bytes": 1641596,
+  "bytes": 2063457,
   "after_rounds": {
    "rounds": 120,
-   "kept": 16,
-   "bleu": 12.0,
-   "chrf": 30.4,
+   "kept": 4,
+   "bleu": 9.3,
+   "chrf": 27.3,
    "used": true
   },
   "before": {
-   "bleu": 11.9,
-   "chrf": 30.2
+   "bleu": 9.2,
+   "chrf": 27.3
   }
  },
  "akk": {
@@ -86,7 +91,7 @@
   "checked": 2374,
   "tested": 2405,
   "bleu": 34.3,
-  "chrf": 52.0,
+  "chrf": 51.9,
   "dev_bleu": 34.7,
   "unknown": 8.1,
   "phrases": 199264,
@@ -94,7 +99,7 @@
    "Oracc": {
     "passages": 2405,
     "bleu": 34.3,
-    "chrf": 52.0
+    "chrf": 51.9
    }
   },
   "weights": {
@@ -148,9 +153,9 @@
   "bytes": 4095294,
   "after_rounds": {
    "rounds": 120,
-   "kept": 8,
+   "kept": 5,
    "bleu": 34.3,
-   "chrf": 52.0,
+   "chrf": 51.9,
    "used": true
   },
   "before": {
@@ -235,9 +240,9 @@
   "bytes": 5495192,
   "after_rounds": {
    "rounds": 120,
-   "kept": 14,
-   "bleu": 19.8,
-   "chrf": 43.5,
+   "kept": 4,
+   "bleu": 19.7,
+   "chrf": 43.3,
    "used": false
   }
  }

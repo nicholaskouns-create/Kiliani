@@ -33,7 +33,7 @@
    }
  }
  /* The ancient texts: original, English where there is one, and Targem. */
- const TEXTS={talmud:['Jerusalem Talmud','he','rtl','Guggenheimer · CC BY'],syriac:['Digital Syriac Corpus','syc','rtl','CC BY 4.0'],oracc:['Oracc','akk-Latn','ltr','CC0'],bdb:['Brown, Driver and Briggs','en','auto','CC BY 4.0'],step:['STEP Bible lexicon','en','auto','CC BY 4.0']};
+ const TEXTS={talmud:['Jerusalem Talmud','he','rtl','Guggenheimer · CC BY'],syriac:['Digital Syriac Corpus','syc','rtl','CC BY 4.0'],oracc:['Oracc','akk-Latn','ltr','CC0'],etcsl:['ETCSL, Oxford','sux-Latn','ltr','CC BY-NC-SA 3.0'],bdb:['Brown, Driver and Briggs','en','auto','CC BY 4.0'],step:['STEP Bible lexicon','en','auto','CC BY 4.0']};
  let scribe;
  const fold=s=>s.normalize('NFKD').replace(/[\p{M}ʾʿ׳״'"’]/gu,'').toLowerCase();
  function clip(text,terms,n){
@@ -59,8 +59,8 @@
      }
      const nav=document.createElement('div');nav.className='bib-actions';
      const link=(label,to)=>{const a=document.createElement('a');a.href=to;a.textContent=label;nav.append(a)};
-     const tg={talmud:'arc',syriac:'syc',oracc:/Akkadian/.test(note)&&'akk'}[set];if(tg)link('Word by word in Targem','targem/#lang='+tg+'&text='+encodeURIComponent(original.split(' ').slice(0,200).join(' ')));
-     if(url)link({talmud:'Sefaria',syriac:'Digital Syriac Corpus',oracc:'Oracc',step:'Verses in STEP Bible'}[set],url);
+     const tg={talmud:'arc',syriac:'syc',oracc:/Akkadian/.test(note)&&'akk',etcsl:original&&'sux'}[set];if(tg)link('Word by word in Targem','targem/#lang='+tg+'&text='+encodeURIComponent(original.split(' ').slice(0,200).join(' ')));
+     if(url)link({talmud:'Sefaria',syriac:'Digital Syriac Corpus',oracc:'Oracc',etcsl:'ETCSL, Oxford',step:'Verses in STEP Bible'}[set],url);
      card.append(nav);add('p',name+' · '+credit,'bib-meta');out.append(card);
    }
  }

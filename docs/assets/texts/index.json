@@ -23,5 +23,10 @@
   "shards": 6,
   "rows": 33751,
   "bytes": 4907332
+ },
+ "etcsl": {
+  "shards": 2,
+  "rows": 6891,
+  "bytes": 1131591
  }
 }

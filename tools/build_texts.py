@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Build the searchable ancient-text collections of the Bibliotheca.
 
-    python3 -I tools/build_texts.py --step DIR --bdb DIR --oracc DIR --syriac DIR --talmud DIR
+    python3 -I tools/build_texts.py --step DIR --bdb DIR --oracc DIR --syriac DIR --talmud DIR --etcsl DIR
 
 STEPBible-Data (CC BY 4.0), openscriptures/HebrewLexicon (CC BY 4.0),
 oracc/catf (CC0), srophe/syriac-corpus (CC BY 4.0), Sefaria-Export json
-(the Jerusalem Talmud, ed. and tr. H. W. Guggenheimer, CC BY).
+(the Jerusalem Talmud, ed. and tr. H. W. Guggenheimer, CC BY), cdli-gh/ETCSL2conll
+(the Oxford deposit of ETCSL, CC BY-NC-SA 3.0).
 
 Each row is [reference, title, original, english, link, note].
 """
@@ -120,6 +121,33 @@ def oracc(d):
             yield [m[1], letters(m[2]), text, "", url, " · ".join(filter(None, [SAA.get(proj, proj), {"akk": "Akkadian", "peo": "Old Persian", "sux": "Sumerian"}.get(lang and lang[1], lang and lang[1])]))]
 
 
+def etcsl(d):
+    """The Oxford corpus as deposited: each paragraph of English with the lines it translates."""
+    b = d / "data/ota/extracted/etcsl"
+    ent = {"c": "š", "C": "Š", "g": "ĝ", "G": "Ĝ", "s": "ṣ", "t": "ṭ", "h": "ḫ", "H": "Ḫ", "aleph": "ʾ", "X": "…", "S": "Ṣ", "T": "Ṭ", **{f"s{i}": "₀₁₂₃₄₅₆₇₈₉"[i] for i in range(10)}}
+    sign = {"d", "ki", "jic", "mucen", "kuc", "m", "f", "urud", "sar", "gi", "dug", "kac", "sa", "im", "iku", "ance", "uzu", "ninda", "udu", "id2", "e2", "gud", "itid", "ku6", "kur", "lu2", "munus", "na4", "tug2", "u2", "iri", "zabar", "cah2", "gada", "siki", "cim", "tu9", "ku3", "ba", "nindan", "car2", "mul", "tum9"}
+    old = str.maketrans("cCjJ", "šŠĝĜ")
+    def read(f):
+        t = f.read_text(errors="replace")
+        t = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)([\w.]+);", lambda m: ent.get(m[1]) or ("{%s}" % m[1] if m[1] in sign else html.unescape(m[0]) if html.unescape(m[0]) != m[0] else ""), t)
+        return ET.fromstring(re.sub(r"<!DOCTYPE.*?\]>|<!DOCTYPE[^>]*>", "", t, flags=re.S))
+    key = lambda f: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", f.name)]
+    for f in sorted((b / "transliterations").glob("*.xml"), key=key):
+        n = f.name[2:-4]; r = read(f); g = b / "translations" / f"t.{n}.xml"
+        title = re.sub(r"\s*-- a composite trans\w+", "", next(words(x) for x in r.iter() if local(x) == "title"))
+        url = f"https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.{n}"
+        P, order = {}, []
+        for l in [x for x in r.iter() if local(x) == "l"]:
+            k = l.get("corresp") or f"none{len(order)//12}"
+            if k not in P: P[k] = [l.get("n") or "", "", []]; order.append(k)
+            P[k][1] = l.get("n") or ""; P[k][2].append(re.sub(r"(?<=[^\W\d_])\d+", lambda m: m[0].translate(str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")), words(l).translate(old)))
+        E = {x.get("id"): words(x) for x in read(g).iter() if local(x) == "p"} if g.exists() else {}
+        for k in order:
+            a, z, L = P[k]; yield [f"{n} · {a}" + (f"–{z}" if z != a else ""), title, " / ".join(filter(None, L)), E.get(k, ""), url, "Sumerian literature"]
+        for k, v in E.items():
+            if k not in P and v: yield [n, title, "", v, url, "Sumerian literature"]
+
+
 def bdb(d):
     r = ET.parse(d / "BrownDriverBriggs.xml").getroot(); part = ""
     for p in r:
@@ -147,7 +175,7 @@ def step(d):
 
 
 def main():
-    a = argparse.ArgumentParser(); jobs = {"talmud": talmud, "syriac": syriac, "oracc": oracc, "bdb": bdb, "step": step}
+    a = argparse.ArgumentParser(); jobs = {"talmud": talmud, "syriac": syriac, "oracc": oracc, "etcsl": etcsl, "bdb": bdb, "step": step}
     for j in jobs: a.add_argument("--" + j, type=pathlib.Path)
     a = a.parse_args(); OUT.mkdir(parents=True, exist_ok=True)
     idx = OUT / "index.json"; index = json.loads(idx.read_text()) if idx.exists() else {}

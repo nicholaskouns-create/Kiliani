@@ -10,9 +10,12 @@ const words = s => s.replace(/<[^>]*>/g, " ").replace(/\u05be/g, " ").replace(/[
 const PRE = { "ו": "and", "ד": "that", "ש": "that", "ב": "in", "ל": "to", "כ": "like", "מ": "from", "ה": "the", "א": "on" };
 /* The other languages. A table names its own in T.lang; without one it is the Talmud's. */
 const sign = w => w.normalize("NFC").toLowerCase().replace(/[₀-₉]/g, c => "0123456789"["₀₁₂₃₄₅₆₇₈₉".indexOf(c)]).replace(/sz/g, "š").replace(/s,/g, "ṣ").replace(/t,/g, "ṭ").replace(/[ŋĝ]/g, "g").replace(/ḫ/g, "h").replace(/[ʾ’'ˀ]/g, "").replace(/[{}]/g, "-").replace(/@[a-z0-9]+/g, "").replace(/[[\]<>⸢⸣⌈⌉#?!*]/g, "").replace(/-+/g, "-").replace(/^-|-$/g, "");
-const cunei = { words: s => s.replace(/\.\.\.|…/g, " … ").split(/\s+/).filter(w => sign(w) && !/^[.,;:]+$/.test(w)), skel: sign, pre: {}, stem: true };
+const cunei = { words: s => s.replace(/\.\.\.|…/g, " … ").split(/\s+/).filter(w => sign(w) && !/^[.,;:\/]+$/.test(w)), skel: sign, pre: {}, stem: true };
+/* Oxford writes some signs otherwise than CDLI. The equivalents are CDLI's own (ETCSL2conll). */
+const SAME = {"ud": "u4", "šag4": "ša3", "dug4": "du11", "kug": "ku3", "giš": "geš", "digir": "dingir", "dug3": "du10", "sag9": "sa6", "bal": "bala", "pad3": "pa3", "zag": "za3", "til3": "ti", "zig3": "zi", "sipad": "sipa", "gud": "gu4", "tud": "tu", "gi6": "ge6", "kalag": "kal", "id2": "i7", "kur9": "ku4", "barag": "bara2", "ed3": "e11", "geštug2": "geštu2", "sig9": "si", "gig2": "ge6", "dub3": "du10", "tur5": "tu", "taka4": "tak4", "eger": "egir", "itid": "iti", "giš3": "geš3", "teg3": "te", "gig4": "gin2", "nisig": "nisi", "arad2": "ARAD2"};
+const sumer = { ...cunei, skel: w => sign(w).split("-").map(c => SAME[c] || c).join("-") };
 const syr = { words: s => s.normalize("NFD").match(/[\u0710-\u074f][\u0300-\u036f\u0710-\u074f]*/g) || [], skel: w => w.normalize("NFD").replace(/[^\u0710-\u072f]|\u0711/g, ""), pre: { "ܘ": "and", "ܕ": "that", "ܒ": "in", "ܠ": "to" } };
-const TONGUE = { arc: { words, skel, pre: PRE }, sux: cunei, akk: cunei, syc: syr }, tongue = T => TONGUE[T.lang] || TONGUE.arc;
+const TONGUE = { arc: { words, skel, pre: PRE }, sux: sumer, akk: cunei, syc: syr }, tongue = T => TONGUE[T.lang] || TONGUE.arc;
 const W = { fwd: 1, back: 1, lm: .4, phrase: -1, word: 1.1, unk: -9 };
 function look(T, f) { const L = tongue(T), PRE = L.pre; if (T.phrases[f]) return { o: T.phrases[f], how: "table" };
   if (!f.includes(" ")) for (const n of [1, 2]) if (f.length > n + 1) { const p = [...f.slice(0, n)], r = f.slice(n); if (p.every(c => PRE[c]) && T.phrases[r]) return { o: T.phrases[r].map(([e, a, b, r]) => [p.map(c => PRE[c]).join(" ") + " " + e, a - 1, b - 1, r]), how: "prefix" }; }

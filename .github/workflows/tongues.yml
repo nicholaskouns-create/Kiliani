@@ -1,0 +1,38 @@
+name: Targem learns
+
+# One round of learning a day for Sumerian, Akkadian and Syriac. See tools/tongue_rounds.cjs.
+# Writes docs/data/tongues only.
+on:
+  schedule:
+    - cron: '43 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tongues
+  cancel-in-progress: false
+
+jobs:
+  round:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/tongue_rounds.cjs 1
+      - name: Keep what was learned
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/tongues
+          git diff --staged --quiet && exit 0
+          git commit -m "Targem: one round"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 3
+          done
+          exit 1
