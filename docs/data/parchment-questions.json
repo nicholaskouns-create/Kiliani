@@ -1,0 +1,285 @@
+{
+ "@context": [
+  "http://www.w3.org/ns/anno.jsonld",
+  {
+   "answer": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#answer",
+   "prediction": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#prediction"
+  }
+ ],
+ "id": "https://nicholaskouns-create.github.io/Kiliani/data/parchment-questions.json",
+ "type": "AnnotationPage",
+ "label": "Questions for the parchment · Vat. lat. 8565, p. 375",
+ "items": [
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#b17",
+   "type": "Annotation",
+   "motivation": "questioning",
+   "created": "2026-12-26",
+   "creator": {
+    "type": "Person",
+    "name": "Nicholas Shane Kouns"
+   },
+   "body": [
+    {
+     "type": "TextualBody",
+     "purpose": "questioning",
+     "language": "en",
+     "value": "What was the rubbed word?"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "describing",
+     "language": "en",
+     "value": "A space of 211 pixels after pontifex. Windberg has publicitus here. Linz has pollicitus. Flecks of colour remain."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "commenting",
+     "language": "en",
+     "value": "Look for: The second letter, u or o. The third, b or l. Ultraviolet light, light from the side, and the back of the leaf, p. 376."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "assessing",
+     "language": "en",
+     "value": "What it changes: Publicitus joins the Vatican copy to Windberg. Pollicitus joins it to Linz. Anything else is a reading no one has recorded."
+    }
+   ],
+   "target": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0382#xywh=1576,1772,436,108",
+   "answer": null,
+   "prediction": {
+    "value": "publicitus",
+    "made": "2026-12-26",
+    "from": "https://nicholaskouns-create.github.io/Kiliani/data/scribe-hand.json"
+   }
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#a4",
+   "type": "Annotation",
+   "motivation": "questioning",
+   "created": "2026-12-26",
+   "creator": {
+    "type": "Person",
+    "name": "Nicholas Shane Kouns"
+   },
+   "body": [
+    {
+     "type": "TextualBody",
+     "purpose": "questioning",
+     "language": "en",
+     "value": "Did someone change this word?"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "describing",
+     "language": "en",
+     "value": "Praeconio. The i is added above the line. The o is written in darker ink over a rubbed spot."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "commenting",
+     "language": "en",
+     "value": "Look for: The letter under the o."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "assessing",
+     "language": "en",
+     "value": "What it changes: If it was an a, the scribe first wrote what is printed today, and someone changed it later."
+    }
+   ],
+   "target": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0382#xywh=526,684,811,117",
+   "answer": null
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#a3",
+   "type": "Annotation",
+   "motivation": "questioning",
+   "created": "2026-12-26",
+   "creator": {
+    "type": "Person",
+    "name": "Nicholas Shane Kouns"
+   },
+   "body": [
+    {
+     "type": "TextualBody",
+     "purpose": "questioning",
+     "language": "en",
+     "value": "Was this word written twice?"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "describing",
+     "language": "en",
+     "value": "Suam is darker than the rest of its line. It sits beside the same rubbed patch as the line below."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "commenting",
+     "language": "en",
+     "value": "Look for: Older ink underneath. Whether both lines were repaired together."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "assessing",
+     "language": "en",
+     "value": "What it changes: If they were, two lines of this page are a later repair."
+    }
+   ],
+   "target": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0382#xywh=526,601,811,117",
+   "answer": null
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#a8",
+   "type": "Annotation",
+   "motivation": "questioning",
+   "created": "2026-12-26",
+   "creator": {
+    "type": "Person",
+    "name": "Nicholas Shane Kouns"
+   },
+   "body": [
+    {
+     "type": "TextualBody",
+     "purpose": "questioning",
+     "language": "en",
+     "value": "What did he write first?"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "describing",
+     "language": "en",
+     "value": "Sciscitari, “to ask.” The first letters stand above the line, over altered ones. A manuscript in Bern has suscitari, “to rouse.”"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "commenting",
+     "language": "en",
+     "value": "Look for: The letters under the correction."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "assessing",
+     "language": "en",
+     "value": "What it changes: If he first wrote suscitari, his first try matches Bern. That is a trail to follow."
+    }
+   ],
+   "target": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0382#xywh=526,1001,811,117",
+   "answer": null
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#b9",
+   "type": "Annotation",
+   "motivation": "questioning",
+   "created": "2026-12-26",
+   "creator": {
+    "type": "Person",
+    "name": "Nicholas Shane Kouns"
+   },
+   "body": [
+    {
+     "type": "TextualBody",
+     "purpose": "questioning",
+     "language": "en",
+     "value": "Did one person correct the whole page?"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "describing",
+     "language": "en",
+     "value": "A small o added over a name. Dots that cancel a letter in the next line. A darker stroke in the other column."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "commenting",
+     "language": "en",
+     "value": "Look for: The same ink and the same pen, seen under one light."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "assessing",
+     "language": "en",
+     "value": "What it changes: If it is one person, we have met a second reader of this page, and can follow what he cared about."
+    }
+   ],
+   "target": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0382#xywh=1382,1091,851,117",
+   "answer": null
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#b25",
+   "type": "Annotation",
+   "motivation": "questioning",
+   "created": "2026-12-26",
+   "creator": {
+    "type": "Person",
+    "name": "Nicholas Shane Kouns"
+   },
+   "body": [
+    {
+     "type": "TextualBody",
+     "purpose": "questioning",
+     "language": "en",
+     "value": "What is the first word in red?"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "describing",
+     "language": "en",
+     "value": "A red heading opens the Life of Burchard. Barlava printed Vita. In the photograph the first letters are nearly gone."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "commenting",
+     "language": "en",
+     "value": "Look for: The red that survives."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "assessing",
+     "language": "en",
+     "value": "What it changes: It tells us what the book itself called the story that follows."
+    }
+   ],
+   "target": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0382#xywh=1382,2421,851,117",
+   "answer": null
+  },
+  {
+   "id": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/questions.html#b27",
+   "type": "Annotation",
+   "motivation": "questioning",
+   "created": "2026-12-26",
+   "creator": {
+    "type": "Person",
+    "name": "Nicholas Shane Kouns"
+   },
+   "body": [
+    {
+     "type": "TextualBody",
+     "purpose": "questioning",
+     "language": "en",
+     "value": "Is this one book, or two?"
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "describing",
+     "language": "en",
+     "value": "The Passion of Kilian ends. The Life of Burchard begins on the same page, with a large red letter."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "commenting",
+     "language": "en",
+     "value": "Look for: The ruling, the spacing and the big initial, beside the opening on p. 366."
+    },
+    {
+     "type": "TextualBody",
+     "purpose": "assessing",
+     "language": "en",
+     "value": "What it changes: It shows whether he saw two works, or one story still going."
+    }
+   ],
+   "target": "https://digi.vatlib.it/iiif/MSS_Vat.lat.8565/canvas/p0382#xywh=1352,2472,876,296",
+   "answer": null
+  }
+ ]
+}
