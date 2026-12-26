@@ -493,6 +493,10 @@ def check_site_data() -> None:
         "verbum.json",
         # Written by tools/name_locator.py: the spelling of Würzburg.
         "name-locator.json",
+        # Written by tools/scribe_hand.py: the scribe's hand and the rubbed word.
+        "scribe-hand.json",
+        # The seven questions of vatican-study/questions.html; answers are added here.
+        "parchment-questions.json",
     }
     present = {p.name for p in dst.iterdir() if p.is_file()}
     for name in sorted(present - set(names) - site_only):
