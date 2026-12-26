@@ -1,4 +1,4 @@
-"""The seven KillionUnified theorems on the E47 operator itself, in exact integers.
+"""The eleven KillionUnified theorems on the E47 operator itself, in exact integers.
 
 H = V2 x V2 x V2 (dimension 125), C the total Casimir, K = (C-6)(C-30),
 Gamma = I - K^2/99144, P the projector on ker K.
@@ -72,4 +72,14 @@ print("[PASS] 6  alignment on stabilized states is 2 rho >= 0")
 pg = np.array([Fr(int(a), den * S) for a in P_num @ (Gn @ x)], dtype=object)
 assert (pg == px).all() and rho(pg) == rho(px)
 print("[PASS] 7  gradient and density are unchanged by Gamma")
-print("ALL SEVEN HOLD ON THE E47 OPERATOR, EXACTLY.")
+r0, r1 = x - px, Gam(x) - px
+assert ipf(r1, r1) <= rate ** 2 * ipf(r0, r0) <= ipf(r0, r0)
+print("[PASS] 8  one step of Gamma brings disorder down to 15/17 of itself or less")
+assert ipf(px, r0) == 0 and ipf(x, x) == 2 * rho(px) + ipf(r0, r0)
+print("[PASS] 9  <Px, x - Px> = 0 and |x|^2 = 2 rho + |x - Px|^2")
+assert all(a >= 0 for a in T)
+print("[PASS] 10 accumulated time is never negative")
+rest = Fr(int(np.trace(den * I - P_num)), den)
+assert rank / N == Fr(47, 125) and rest / N == Fr(78, 125) and rank + rest == N
+print("[PASS] 11 tr P / 125 = 47/125 and the rest is 78/125")
+print("ALL ELEVEN HOLD ON THE E47 OPERATOR, EXACTLY.")

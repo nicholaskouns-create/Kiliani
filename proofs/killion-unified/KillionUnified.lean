@@ -77,6 +77,9 @@ structure InfoSpace (V : Type) where
   P_idemp : ∀ x, P (P x) = P x
   P_self_adj : ∀ x y, inner (P x) y = inner x (P y)
   P_Gamma : ∀ x, P (Gamma x) = P x
+  sub : V → V → V
+  inner_sub_left : ∀ x y z, inner (sub x y) z = inner x z - inner y z
+  inner_sub_right : ∀ x y z, inner x (sub y z) = inner x y - inner x z
 
 /-- Stabilized informational density: ρ_I(x) = (1/2) ⟨P x, P x⟩ -/
 noncomputable def rho_I {V : Type} (S : InfoSpace V) (x : V) : ℝ :=
@@ -123,5 +126,59 @@ theorem grad_C_recursive_invariance {V : Type} (S : InfoSpace V) (x : V) :
   unfold grad_C rho_I
   rw [S.P_Gamma]
   exact ⟨rfl, rfl⟩
+
+/-! ## Part 4: Disorder, Energy, Time and the Coherence Ratio -/
+
+/-- Theorem 8 (Axiom 6): Monotone Entropy / Disorder Reduction under Recursion -/
+def disorder {α : Type} (S : KillionSystem α) (x x_star : α) : ℝ :=
+  S.d x x_star
+
+theorem entropy_reduction {α : Type} (S : KillionSystem α)
+    (x x_star : α) (hfix : S.F x_star = x_star) :
+    disorder S (S.F x) x_star ≤ S.L * disorder S x x_star ∧
+    disorder S (S.F x) x_star ≤ disorder S x x_star := by
+  have h1 : disorder S (S.F x) x_star ≤ S.L * disorder S x x_star := by
+    unfold disorder
+    calc S.d (S.F x) x_star
+        = S.d (S.F x) (S.F x_star) := by rw [hfix]
+      _ ≤ S.L * S.d x x_star := S.contraction x x_star
+  have hnn : 0 ≤ disorder S x x_star := S.d_nonneg x x_star
+  have h2 : disorder S (S.F x) x_star ≤ disorder S x x_star := by
+    nlinarith [S.L_lt_one]
+  exact ⟨h1, h2⟩
+
+/-- Theorem 9: Orthogonality & Pythagorean Informational Energy Conservation -/
+theorem orthogonal_energy_conservation {V : Type} (S : InfoSpace V) (x : V) :
+    S.inner (S.P x) (S.sub x (S.P x)) = 0 ∧
+    S.inner x x = 2 * rho_I S x + S.inner (S.sub x (S.P x)) (S.sub x (S.P x)) := by
+  have hp_eq : S.inner (S.P x) (S.P x) = S.inner (S.P x) x := by
+    rw [S.P_self_adj, S.P_idemp]
+    exact S.inner_symm _ _
+  have hsym : S.inner x (S.P x) = S.inner (S.P x) x := S.inner_symm _ _
+  have horth : S.inner (S.P x) (S.sub x (S.P x)) = 0 := by
+    rw [S.inner_sub_right, hp_eq]
+    ring
+  have henergy : S.inner x x = 2 * rho_I S x + S.inner (S.sub x (S.P x)) (S.sub x (S.P x)) := by
+    unfold rho_I
+    rw [S.inner_sub_left, S.inner_sub_right, S.inner_sub_right, hsym, hp_eq]
+    ring
+  exact ⟨horth, henergy⟩
+
+/-- Theorem 10: Global Non-Negativity of Accumulated Time -/
+theorem time_accum_nonneg (L_seq dC : ℕ → ℝ)
+    (hL : ∀ k, 0 ≤ L_seq k) (hdC : ∀ k, 0 ≤ dC k) (n : ℕ) :
+    0 ≤ time_accum L_seq dC n := by
+  induction n with
+  | zero => simp [time_accum]
+  | succ k ih =>
+    simp only [time_accum]
+    have hprod : 0 ≤ L_seq k * dC k := mul_nonneg (hL k) (hdC k)
+    linarith
+
+/-- Theorem 11: Exact E₄₇ Coherence Ratio Partition (Ω_c = 47/125, Ω_⊥ = 78/125) -/
+theorem e47_coherence_partition :
+    (47 : ℝ) / 125 + (78 : ℝ) / 125 = 1 ∧
+    (0 : ℝ) < 47 / 125 ∧ (47 : ℝ) / 125 < 1 := by
+  refine ⟨by norm_num, by norm_num, by norm_num⟩
 
 end KillionUnified

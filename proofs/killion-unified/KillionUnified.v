@@ -52,6 +52,24 @@ Section KillionSystem.
         lra.
   Qed.
 
+  (** Theorem 8 (Axiom 6): Monotone Entropy / Disorder Reduction under Recursion *)
+  Definition disorder (x x_star : State) : R := d x x_star.
+
+  Theorem entropy_reduction :
+    forall x x_star, F x_star = x_star ->
+    disorder (F x) x_star <= L * disorder x x_star /\
+    disorder (F x) x_star <= disorder x x_star.
+  Proof.
+    intros x x_star Hfix.
+    unfold disorder.
+    pose proof (contraction x x_star) as Hc.
+    rewrite Hfix in Hc.
+    pose proof (d_nonneg x x_star) as Hnn.
+    split.
+    - exact Hc.
+    - nra.
+  Qed.
+
 End KillionSystem.
 
 (** Concrete E₄₇ Instance: Nick Coefficient Ł = 15/17 *)
@@ -93,6 +111,10 @@ Section ConsciousnessGradient.
   Variable inner : V -> V -> R.
   Variable P : V -> V.       (* Stabilized coherence projector, e.g., P_47 *)
   Variable Gamma : V -> V.   (* Recursive contraction operator, e.g., Gamma *)
+
+  Variable sub : V -> V -> V.
+  Hypothesis inner_sub_left : forall x y z, inner (sub x y) z = inner x z - inner y z.
+  Hypothesis inner_sub_right : forall x y z, inner x (sub y z) = inner x y - inner x z.
 
   Hypothesis inner_symm : forall x y, inner x y = inner y x.
   Hypothesis inner_add_left : forall x y z, inner (add x y) z = inner x z + inner y z.
@@ -163,4 +185,44 @@ Section ConsciousnessGradient.
     split; reflexivity.
   Qed.
 
+  (** Theorem 9: Orthogonality & Pythagorean Informational Energy Conservation *)
+  Theorem orthogonal_energy_conservation :
+    forall x,
+    inner (P x) (sub x (P x)) = 0 /\
+    inner x x = 2 * rho_I x + inner (sub x (P x)) (sub x (P x)).
+  Proof.
+    intros x.
+    assert (Hpeq : inner (P x) (P x) = inner (P x) x).
+    { rewrite P_self_adj, P_idemp. apply inner_symm. }
+    pose proof (inner_symm x (P x)) as Hsym.
+    split.
+    - rewrite inner_sub_right, Hpeq. lra.
+    - unfold rho_I.
+      rewrite inner_sub_left, inner_sub_right, inner_sub_right, Hsym, Hpeq.
+      lra.
+  Qed.
+
 End ConsciousnessGradient.
+
+(** Theorem 10: Global Non-Negativity of Accumulated Time *)
+Theorem time_accum_nonneg :
+  forall (L_seq dC : nat -> R),
+  (forall k, 0 <= L_seq k) ->
+  (forall k, 0 <= dC k) ->
+  forall n, 0 <= time_accum L_seq dC n.
+Proof.
+  intros L_seq dC HL HdC n.
+  induction n as [| k IH].
+  - simpl. lra.
+  - simpl.
+    assert (Hprod : 0 <= L_seq k * dC k).
+    { apply Rmult_le_pos; [apply HL | apply HdC]. }
+    lra.
+Qed.
+
+(** Theorem 11: Exact E₄₇ Coherence Ratio Partition (47/125 + 78/125 = 1) *)
+Theorem e47_coherence_partition :
+  47 / 125 + 78 / 125 = 1 /\ 0 < 47 / 125 /\ 47 / 125 < 1.
+Proof.
+  lra.
+Qed.

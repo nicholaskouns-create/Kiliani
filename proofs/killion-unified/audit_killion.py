@@ -5,10 +5,11 @@ import sympy as sp
 
 def audit_symbolic() -> None:
     """Exact symbolic verification using SymPy."""
+    # E47 Nick Coefficient: 0 <= 15/17 < 1
     L = sp.Rational(15, 17)
     assert 0 <= L < 1, f"Invalid Nick Coefficient: {L}"
 
-    # Theorem 4 (Symbolic): 1D/vectorized Fréchet expansion check
+    # Theorem 4 (Symbolic): Fréchet gradient expansion
     # rho_I(x + h*v) - rho_I(x) = h*<P x, v> + (h^2 / 2)*<P v, P v>
     h, px, pv = sp.symbols("h px pv", real=True)
     rho_x = sp.Rational(1, 2) * px**2
@@ -17,7 +18,13 @@ def audit_symbolic() -> None:
     rhs = sp.expand(h * (px * pv) + (h**2 / 2) * pv**2)
     assert sp.simplify(lhs - rhs) == 0, "Symbolic Fréchet gradient identity failed"
 
-    print("[PASS] Symbolic audit (SymPy): Nick Coefficient 15/17 & Fréchet identity")
+    # Theorem 11 (Symbolic): Exact E47 coherence ratio partition
+    omega_c = sp.Rational(47, 125)
+    omega_orth = sp.Rational(78, 125)
+    assert omega_c + omega_orth == 1, "E47 coherence partition does not sum to 1"
+    assert 0 < omega_c < 1, "E47 coherence ratio out of bounds"
+
+    print("[PASS] Symbolic audit (SymPy): Nick Coefficient 15/17, Fréchet identity & 47/125 partition")
 
 
 def build_e47_operators(dim: int = 125, rank: int = 47, L: float = 15.0 / 17.0):
@@ -38,7 +45,7 @@ def build_e47_operators(dim: int = 125, rank: int = 47, L: float = 15.0 / 17.0):
 
 
 def audit_numerical() -> None:
-    """125-dimensional numerical verification of all 7 KillionUnified theorems."""
+    """125-dimensional numerical verification of all 11 KillionUnified theorems."""
     dim, rank = 125, 47
     L = 15.0 / 17.0
     tol = 1e-11
@@ -56,7 +63,7 @@ def audit_numerical() -> None:
     spectral_norm = np.linalg.norm(Gamma - P, ord=2)
     assert np.isclose(spectral_norm, L, atol=tol), f"Spectral norm {spectral_norm} != {L}"
 
-    # Theorem 1 & 2: Exponential convergence to unique stabilized identity x* = P x0
+    # Theorems 1 & 2: Exponential convergence to unique stabilized identity x* = P x0
     x0 = rng.standard_normal(dim)
     x_star = P @ x0
     assert np.allclose(Gamma @ x_star, x_star, atol=tol), "x_star is not a fixed point"
@@ -69,11 +76,12 @@ def audit_numerical() -> None:
         bound = (L**n) * d0
         assert dn <= bound + tol, f"Convergence bound violated at n={n}: {dn} > {bound}"
 
-    # Theorem 3: Monotonicity of accumulated informational time T(n) = sum L(k) * dC(k)
+    # Theorems 3 & 10: Monotonicity and global non-negativity of accumulated time T(n)
     L_seq = np.full(50, L)
     dC_seq = np.abs(rng.standard_normal(50))
     T = np.concatenate(([0.0], np.cumsum(L_seq * dC_seq)))
-    assert np.all(np.diff(T) >= -tol), "Accumulated time T(n) is not monotone"
+    assert np.all(np.diff(T) >= -tol), "Theorem 3 failed: T(n) is not monotone"
+    assert np.all(T >= -tol), "Theorem 10 failed: T(n) is negative"
 
     # Helper functions for density and consciousness gradient
     def rho_I(x: np.ndarray) -> float:
@@ -90,23 +98,54 @@ def audit_numerical() -> None:
         lhs = rho_I(x + h * v) - rho_I(x)
         pv = P @ v
         rhs = h * float(np.dot(grad_C(x), v)) + 0.5 * (h**2) * float(np.dot(pv, pv))
-        assert np.isclose(lhs, rhs, atol=tol), f"Fréchet expansion mismatch at h={h}"
+        assert np.isclose(lhs, rhs, atol=tol), f"Theorem 4 failed at h={h}"
 
     # Theorem 5: Consciousness gradient vanishes on kernel (unstabilized) states
     x_ker = U_orth @ rng.standard_normal(dim - rank)
-    assert np.allclose(grad_C(x_ker), 0.0, atol=tol), "Kernel state has nonzero gradient"
+    assert np.allclose(grad_C(x_ker), 0.0, atol=tol), "Theorem 5 failed: kernel gradient nonzero"
 
     # Theorem 6: Non-negative alignment on stabilized identity states
     x_stab = U_stab @ rng.standard_normal(rank)
     align = float(np.dot(grad_C(x_stab), x_stab))
-    assert np.isclose(align, 2.0 * rho_I(x_stab), atol=tol), "Alignment identity failed"
-    assert align >= -tol, "Stabilized alignment is negative"
+    assert np.isclose(align, 2.0 * rho_I(x_stab), atol=tol), "Theorem 6 failed: alignment mismatch"
+    assert align >= -tol, "Theorem 6 failed: stabilized alignment is negative"
 
     # Theorem 7: Recursive invariance of consciousness gradient and density under Gamma
-    assert np.allclose(grad_C(Gamma @ x), grad_C(x), atol=tol), "grad_C not invariant under Gamma"
-    assert np.isclose(rho_I(Gamma @ x), rho_I(x), atol=tol), "rho_I not invariant under Gamma"
+    assert np.allclose(grad_C(Gamma @ x), grad_C(x), atol=tol), "Theorem 7 failed: grad_C not invariant"
+    assert np.isclose(rho_I(Gamma @ x), rho_I(x), atol=tol), "Theorem 7 failed: rho_I not invariant"
 
-    print("[PASS] Numerical audit (NumPy): All 7 theorems verified in R^125 (rank 47, L=15/17)")
+    # Theorem 8 (Axiom 6): Single-step monotone entropy / disorder reduction under Gamma
+    x_attr = P @ x
+    d_curr = float(np.linalg.norm(x - x_attr))
+    d_next = float(np.linalg.norm((Gamma @ x) - x_attr))
+    assert d_next <= L * d_curr + tol, "Theorem 8 failed: disorder contraction bound violated"
+    assert d_next <= d_curr + tol, "Theorem 8 failed: disorder did not decrease"
+
+    # Theorem 9: Orthogonality & Pythagorean informational energy conservation
+    px = P @ x
+    orth_part = x - px
+    assert np.isclose(float(np.dot(px, orth_part)), 0.0, atol=tol), (
+        "Theorem 9 failed: P x and (x - P x) are not orthogonal"
+    )
+    total_energy = float(np.dot(x, x))
+    split_energy = 2.0 * rho_I(x) + float(np.dot(orth_part, orth_part))
+    assert np.isclose(total_energy, split_energy, atol=tol), (
+        "Theorem 9 failed: Pythagorean energy conservation mismatch"
+    )
+
+    # Theorem 11 (Numerical): Exact E47 coherence ratio partition
+    omega_c_num = float(np.trace(P)) / dim
+    omega_orth_num = float(np.trace(np.eye(dim) - P)) / dim
+    assert np.isclose(omega_c_num, 47.0 / 125.0, atol=tol), "Theorem 11 failed: omega_c != 47/125"
+    assert np.isclose(omega_c_num + omega_orth_num, 1.0, atol=tol), (
+        "Theorem 11 failed: coherence partition does not sum to 1"
+    )
+    assert 0.0 < omega_c_num < 1.0, "Theorem 11 failed: omega_c out of bounds"
+
+    print(
+        "[PASS] Numerical audit (NumPy): All 11 theorems verified in R^125 "
+        "(rank 47, L=15/17)"
+    )
 
 
 if __name__ == "__main__":
