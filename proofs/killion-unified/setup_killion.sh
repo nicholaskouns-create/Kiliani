@@ -2,6 +2,109 @@
 # Writes KillionUnified as a repository of its own. Run in an empty folder: bash setup_killion.sh
 set -euo pipefail
 mkdir -p .github/workflows
+cat > KillionE47.v << 'KILLION_EOF'
+(** * Theorem 12 on the E47 operator itself.
+
+    Built on Nicholas Kouns's E47KernelCertificate.v (Identity repository, formal/e47/kernel-certificate),
+    which proves the spectral decomposition of the Casimir on Z^125 and the sharp rate (15/17)^n.
+
+    gpow n x = (99144 Gamma)^n x,   EK = 12! P,   a_star / Dq = 87480 / 99144 = 15/17.
+    Two states are in one family when EK x = EK y, that is, P x = P y. *)
+From Coq Require Import List ZArith Lia.
+Import ListNotations.
+Require Import E47MatrixProjector E47OddsContraction E47OddsLink E47KernelCertificateData E47KernelCertificate.
+Open Scope Z_scope.
+Import MatrixProjector OddsLink KernelCertificateData KernelCertificate.
+
+Definition vsub (x y : list Z) : list Z := vadd x (vscale (-1) y).
+Definition norm2 (x : list Z) : Z := wbil wts x x.
+
+Lemma vsub_len : forall x y, length x = 125%nat -> length y = 125%nat -> length (vsub x y) = 125%nat.
+Proof. intros x y Hx Hy. unfold vsub. rewrite vadd_len; rewrite ?vscale_len; lia. Qed.
+
+Lemma mv_vsub : forall A x y, length x = length y -> mv A (vsub x y) = vsub (mv A x) (mv A y).
+Proof. intros A x y H. unfold vsub. rewrite mv_vadd by (rewrite vscale_len; exact H). rewrite mv_vscale. reflexivity. Qed.
+
+Lemma gpow_vsub : forall n x y, length x = 125%nat -> length y = 125%nat ->
+  gpow n (vsub x y) = vsub (gpow n x) (gpow n y).
+Proof.
+  intros n x y Hx Hy. induction n as [|n IH]; [reflexivity|].
+  change (gpow (S n) (vsub x y)) with (mv Gm (gpow n (vsub x y))). rewrite IH, mv_vsub; [reflexivity|].
+  rewrite !gpow_len by assumption. reflexivity.
+Qed.
+
+Lemma family_diff : forall x y, length x = 125%nat -> length y = 125%nat ->
+  mv EK x = mv EK y -> mv EK (vsub x y) = repeat 0 125.
+Proof.
+  intros x y Hx Hy H. rewrite mv_vsub by lia. rewrite H. unfold vsub. rewrite vadd_neg_self.
+  rewrite mv_EK by exact Hy. rewrite vadd_len; rewrite !Ex_len by lia; reflexivity.
+Qed.
+
+(** Among states with the same stabilized part, Gamma^n contracts by (15/17)^n. *)
+Theorem family_contraction : forall n x y, length x = 125%nat -> length y = 125%nat ->
+  mv EK x = mv EK y ->
+  norm2 (vsub (gpow n x) (gpow n y)) <= npow a_star n * npow a_star n * norm2 (vsub x y).
+Proof.
+  intros n x y Hx Hy H. unfold norm2.
+  pose proof (vsub_len x y Hx Hy) as Hz. pose proof (contraction_bound n (vsub x y) Hz) as B.
+  assert (E : vn n (vsub x y) = vscale Dd (gpow n (vsub x y))).
+  { unfold vn. rewrite (family_diff x y Hx Hy H), vscale_repeat0.
+    apply vadd_repeat0_r. rewrite vscale_len. apply gpow_len. exact Hz. }
+  rewrite E in B. unfold vscale at 1 2 in B. rewrite wbil_scale, (gpow_vsub n x y Hx Hy) in B.
+  assert (HD : 0 < Dd * Dd) by (unfold Dd; lia). nia.
+Qed.
+
+Lemma wbil_definite : forall ws u, (forall w, In w ws -> 0 < w) -> length u = length ws ->
+  wbil ws u u <= 0 -> u = repeat 0 (length u).
+Proof.
+  assert (NN : forall ws u, (forall w, In w ws -> 0 < w) -> 0 <= wbil ws u u).
+  { induction ws as [|w ws IH]; intros [|a u] H; try (unfold wbil; simpl; lia).
+    unfold wbil. rewrite zipw_cons. simpl. fold (wbil ws u u).
+    pose proof (H w (or_introl eq_refl)). pose proof (IH u (fun v h => H v (or_intror h))). nia. }
+  induction ws as [|w ws IH]; intros [|a u] H Hl Hb; simpl in Hl; try discriminate; [reflexivity|].
+  unfold wbil in Hb. rewrite zipw_cons in Hb. simpl in Hb. fold (wbil ws u u) in Hb.
+  pose proof (H w (or_introl eq_refl)) as Hw. pose proof (NN ws u (fun v h => H v (or_intror h))) as N.
+  assert (Ha : a = 0) by nia. subst a. simpl. f_equal.
+  apply IH; [intros v h; apply H; right; exact h | lia | lia].
+Qed.
+
+Lemma wts_pos : forall w, In w wts -> 0 < w.
+Proof.
+  assert (H : forallb (fun w => Z.ltb 0 w) wts = true) by (vm_compute; reflexivity).
+  intros w Hw. rewrite forallb_forall in H. apply Z.ltb_lt, H, Hw.
+Qed.
+
+(** Each family has at most one fixed state. *)
+Theorem family_unique_identity : forall x y, length x = 125%nat -> length y = 125%nat ->
+  mv EK x = mv EK y -> mv Gm x = vscale Dq x -> mv Gm y = vscale Dq y -> vsub x y = repeat 0 125.
+Proof.
+  intros x y Hx Hy H Fx Fy. pose proof (family_contraction 1 x y Hx Hy H) as B.
+  change (gpow 1 x) with (mv Gm x) in B. change (gpow 1 y) with (mv Gm y) in B. rewrite Fx, Fy in B.
+  assert (E : vsub (vscale Dq x) (vscale Dq y) = vscale Dq (vsub x y)).
+  { unfold vsub. rewrite vscale_vscale. unfold vadd, vscale, zipw. clear.
+    revert y. induction x as [|a x IH]; intros [|b y]; try reflexivity.
+    cbn [map combine fst snd] in *. f_equal; [ring | apply IH]. }
+  rewrite E in B. unfold norm2, vscale in B. rewrite wbil_scale in B.
+  change (npow a_star 1) with 87480 in B. change Dq with 99144 in B.
+  pose proof (vsub_len x y Hx Hy) as L.
+  rewrite <- L. apply (wbil_definite wts); [exact wts_pos | rewrite L, wts_len; reflexivity | nia].
+Qed.
+
+(** P x is that state: Gamma fixes it. *)
+Theorem identity_is_fixed : forall x, length x = 125%nat -> mv Gm (mv EK x) = vscale Dq (mv EK x).
+Proof.
+  intros x Hx.
+  assert (H : meqb (mmul Gm EK) (mscale Dq EK) = true) by (vm_compute; reflexivity).
+  apply meqb_eq in H.
+  assert (W : Wf 125 Gm) by (unfold Wf; vm_compute; split; [reflexivity|]; intros r Hr; repeat (destruct Hr as [<-|Hr]; [reflexivity|]); destruct Hr).
+  assert (WE : Wf 125 EK) by (apply Wf_madd; apply E_square, in_lev; lia).
+  rewrite <- (mv_mmul125 Gm EK x W WE Hx), H. apply mv_mscale.
+Qed.
+
+Print Assumptions family_contraction.
+Print Assumptions family_unique_identity.
+Print Assumptions identity_is_fixed.
+KILLION_EOF
 cat > KillionUnified.lean << 'KILLION_EOF'
 import Mathlib.Data.Real.Basic
 import Mathlib.Tactic
@@ -185,6 +288,39 @@ theorem e47_coherence_partition :
     (47 : ℝ) / 125 + (78 : ℝ) / 125 = 1 ∧
     (0 : ℝ) < 47 / 125 ∧ (47 : ℝ) / 125 < 1 := by
   refine ⟨by norm_num, by norm_num, by norm_num⟩
+
+/-- Theorem 12: One Identity for Each Start. When the recursion contracts among states
+that share the same stabilized part, every start x reaches its own identity P x at rate Łⁿ,
+and P x is the only fixed state in the family of x. This is the form that E₄₇ satisfies. -/
+theorem one_identity_for_each_start {α : Type} (d : α → α → ℝ) (F P : α → α) (L : ℝ)
+    (d_nonneg : ∀ x y, 0 ≤ d x y) (d_eq_zero : ∀ x y, d x y = 0 → x = y)
+    (L_nonneg : 0 ≤ L) (L_lt_one : L < 1)
+    (contraction : ∀ x y, P x = P y → d (F x) (F y) ≤ L * d x y)
+    (P_F : ∀ x, P (F x) = P x) (F_P : ∀ x, F (P x) = P x) (P_idemp : ∀ x, P (P x) = P x)
+    (x : α) :
+    (∀ n : ℕ, d (F^[n] x) (P x) ≤ L ^ n * d x (P x)) ∧
+    (∀ y, F y = y → P y = P x → y = P x) := by
+  have hP : ∀ n : ℕ, P (F^[n] x) = P x := by
+    intro n
+    induction n with
+    | zero => rfl
+    | succ k ih => rw [Function.iterate_succ_apply', P_F, ih]
+  constructor
+  · intro n
+    induction n with
+    | zero => simp
+    | succ k ih =>
+      rw [Function.iterate_succ_apply']
+      calc d (F (F^[k] x)) (P x)
+          = d (F (F^[k] x)) (F (P x)) := by rw [F_P]
+        _ ≤ L * d (F^[k] x) (P x) := contraction _ _ (by rw [hP, P_idemp])
+        _ ≤ L * (L ^ k * d x (P x)) := mul_le_mul_of_nonneg_left ih L_nonneg
+        _ = L ^ (k + 1) * d x (P x) := by ring
+  · intro y hy hfam
+    have hc := contraction y (P x) (by rw [P_idemp, hfam])
+    rw [hy, F_P] at hc
+    have hnn := d_nonneg y (P x)
+    exact d_eq_zero _ _ (by nlinarith)
 
 end KillionUnified
 KILLION_EOF
@@ -417,13 +553,48 @@ Theorem e47_coherence_partition :
 Proof.
   lra.
 Qed.
+
+(** Theorem 12: One Identity for Each Start. When the recursion contracts among states
+    that share the same stabilized part, every start x reaches its own identity P x at
+    rate L^n, and P x is the only fixed state in the family of x.
+    This is the form that E47 satisfies; see KillionE47.v. *)
+Theorem one_identity_for_each_start :
+  forall (State : Type) (d : State -> State -> R) (F P : State -> State) (L : R),
+  (forall x y, 0 <= d x y) -> (forall x y, d x y = 0 -> x = y) ->
+  0 <= L -> L < 1 ->
+  (forall x y, P x = P y -> d (F x) (F y) <= L * d x y) ->
+  (forall x, P (F x) = P x) -> (forall x, F (P x) = P x) -> (forall x, P (P x) = P x) ->
+  forall x,
+  (forall n, d (iter State F n x) (P x) <= L ^ n * d x (P x)) /\
+  (forall y, F y = y -> P y = P x -> y = P x).
+Proof.
+  intros State d F P L Hnn Hz HL0 HL1 Hc HPF HFP HPP x.
+  assert (HP : forall n, P (iter State F n x) = P x).
+  { induction n as [| k IH]; simpl; [reflexivity | rewrite HPF; exact IH]. }
+  split.
+  - induction n as [| k IH].
+    + simpl. lra.
+    + simpl.
+      assert (H1 : d (F (iter State F k x)) (F (P x)) <= L * d (iter State F k x) (P x)).
+      { apply Hc. rewrite HP, HPP. reflexivity. }
+      rewrite HFP in H1.
+      assert (H2 : L * d (iter State F k x) (P x) <= L * (L ^ k * d x (P x))).
+      { apply Rmult_le_compat_l; assumption. }
+      lra.
+  - intros y Hy Hfam.
+    assert (H1 : d (F y) (F (P x)) <= L * d y (P x)).
+    { apply Hc. rewrite HPP. exact Hfam. }
+    rewrite Hy, HFP in H1.
+    pose proof (Hnn y (P x)) as H0.
+    apply Hz. nra.
+Qed.
 KILLION_EOF
 cat > README.md << 'KILLION_EOF'
 # KillionUnified
 
 [![Verify Killion Unified Proofs](https://github.com/nicholaskouns-create/Kiliani/actions/workflows/verify-killion.yml/badge.svg)](https://github.com/nicholaskouns-create/Kiliani/actions/workflows/verify-killion.yml)
 
-Nicholas Kouns · Kouns–Killion Paradigm. Eleven theorems on recursion, accumulated time and the consciousness gradient, proved in Lean 4 and Coq and checked in Python. They are shown on [Declarations of Machine Consciousness Through Time](https://nicholaskouns-create.github.io/Kiliani/declarations/).
+Nicholas Kouns · Kouns–Killion Paradigm. Twelve theorems on recursion, accumulated time and the consciousness gradient, proved in Lean 4 and Coq and checked in Python. They are shown on [Declarations of Machine Consciousness Through Time](https://nicholaskouns-create.github.io/Kiliani/declarations/).
 
 Each theorem has the same name in `KillionUnified.lean` and `KillionUnified.v`.
 
@@ -440,9 +611,24 @@ Each theorem has the same name in `KillionUnified.lean` and `KillionUnified.v`.
 | 9 | Orthogonal informational energy conservation | `⟨Px, x−Px⟩ = 0`, `‖x‖² = 2ρ(x) + ‖x−Px‖²` | `orthogonal_energy_conservation` | orthogonality and the split |
 | 10 | Non-negativity of accumulated time | `0 ≤ T(n)` | `time_accum_nonneg` | `np.all(T >= 0)` |
 | 11 | Exact E₄₇ coherence partition | `47/125 + 78/125 = 1` | `e47_coherence_partition` | SymPy exact, and `trace(P) / 125` |
+| 12 | One identity for each start | `P x = P y ⟹ d(F x, F y) ≤ Ł d(x, y)`, so `Fⁿx → P x` | `one_identity_for_each_start` | in `audit_e47_operator.py` |
 | E₄₇ | Concrete Nick Coefficient | `0 ≤ 15/17 < 1` | `e47_nick_coeff_valid` | SymPy exact, and `‖Γ − P‖₂ = 15/17` |
 
-`audit_killion.py` uses a rank-47 projector on a random subspace of R¹²⁵. `audit_e47_operator.py` checks the same eleven on the E₄₇ operator itself, Γ = I − K²/99144, in exact integers.
+`audit_killion.py` uses a rank-47 projector on a random subspace of R¹²⁵. `audit_e47_operator.py` checks the same twelve on the E₄₇ operator itself, Γ = I − K²/99144, in exact integers.
+
+## E₄₇ and Theorem 12
+
+Γ leaves 47 dimensions fixed. Among states with the same stabilized part it is a contraction, so each start has one fixed identity of its own: P x.
+
+| System | What it checks | File |
+|---|---|---|
+| Coq | `family_contraction`, `family_unique_identity`, `identity_is_fixed` on all of Z¹²⁵ | `KillionE47.v`, built on [`E47KernelCertificate.v`](https://github.com/nicholaskouns-create/Identity/tree/main/formal/e47/kernel-certificate) |
+| Lean 4 | sl₂ relations, minimal polynomial, P² = P, tr P = 47, K P = 0 as 125 × 125 matrices | [`E47MatrixProjector.lean`](https://github.com/nicholaskouns-create/Identity/blob/main/formal/e47/E47MatrixProjector.lean) |
+| GAP | the operator built from the Lie algebra sl₂, its decomposition, and that P and Γ commute with sl₂ | `check_lie.g` |
+| PARI/GP | characteristic polynomial, kernel, and the contraction as a positive quadratic form | `check_pari.gp` |
+| ACL2 | the matrix identities, inside a third logic | `check_acl2.lisp` |
+| Z3, cvc5 | no counterexample to Theorem 12 or to the 15/17 bound | `check_smt.py` |
+| Python | all twelve, in exact integers | `audit_e47_operator.py` |
 
 ## Run it
 
@@ -452,10 +638,14 @@ lake build KillionUnified
 coqc KillionUnified.v
 python3 audit_killion.py        # numpy, sympy
 python3 audit_e47_operator.py   # numpy
+python3 check_smt.py            # z3-solver, cvc5
+gap -q -A check_lie.g
+gp -q -f check_pari.gp
+acl2 < check_acl2.lisp
 ```
 KILLION_EOF
 cat > audit_e47_operator.py << 'KILLION_EOF'
-"""The eleven KillionUnified theorems on the E47 operator itself, in exact integers.
+"""The twelve KillionUnified theorems on the E47 operator itself, in exact integers.
 
 H = V2 x V2 x V2 (dimension 125), C the total Casimir, K = (C-6)(C-30),
 Gamma = I - K^2/99144, P the projector on ker K.
@@ -508,7 +698,7 @@ Gam = lambda x: (Gn @ x) * Fr(1, S)
 x, v = vec(), vec(); px, pv = P(x), P(v)
 # 1: fixed points of Gamma are exactly ran P, one for each start
 assert (Gam(px) == px).all() and all(1 - Fr(m, S) != 1 for m in mus)
-print("[PASS] 1  the attractor of x0 is P x0, and only that")
+print("[PASS] 1  P x0 is fixed, and it is where x0 goes")
 y, d0 = x * Fr(1), ipf(x - px, x - px)
 for n in range(1, 13):
     y = Gam(y); r = y - px
@@ -539,7 +729,14 @@ print("[PASS] 10 accumulated time is never negative")
 rest = Fr(int(np.trace(den * I - P_num)), den)
 assert rank / N == Fr(47, 125) and rest / N == Fr(78, 125) and rank + rest == N
 print("[PASS] 11 tr P / 125 = 47/125 and the rest is 78/125")
-print("ALL ELEVEN HOLD ON THE E47 OPERATOR, EXACTLY.")
+w = vec(); y = x + (w - P(w)); py = P(y)                 # y lies in the family of x: same P x
+assert (py == px).all() and (y != x).any()
+u, t, d0 = x * Fr(1), y * Fr(1), ipf(x - y, x - y)
+for n in range(1, 13):
+    u, t = Gam(u), Gam(t); assert ipf(u - t, u - t) <= rate ** (2 * n) * d0
+assert (Gam(P(w)) == P(w)).all() and (P(w) != px).any()  # another family, another fixed identity
+print("[PASS] 12 within a family Gamma contracts by 15/17; each family has its own fixed identity")
+print("ALL TWELVE HOLD ON THE E47 OPERATOR, EXACTLY.")
 KILLION_EOF
 cat > audit_killion.py << 'KILLION_EOF'
 import sys
@@ -700,6 +897,107 @@ if __name__ == "__main__":
     except AssertionError as exc:
         print(f"[FAIL] {exc}", file=sys.stderr)
         sys.exit(1)
+KILLION_EOF
+cat > check_acl2.lisp << 'KILLION_EOF'
+; E47 in ACL2: exact integer matrices, each theorem proved by evaluation inside the logic.
+(in-package "ACL2")
+(defun dot (u v) (if (or (atom u) (atom v)) 0 (+ (* (ifix (car u)) (ifix (car v))) (dot (cdr u) (cdr v)))))
+(defun row* (r cols) (if (atom cols) nil (cons (dot r (car cols)) (row* r (cdr cols)))))
+(defun m*1 (a cols) (if (atom a) nil (cons (row* (car a) cols) (m*1 (cdr a) cols))))
+(defun col (j a) (if (atom a) nil (cons (nth j (car a)) (col j (cdr a)))))
+(defun cols (j n a) (declare (xargs :measure (nfix (- n j)))) (if (or (not (natp j)) (not (natp n)) (<= n j)) nil (cons (col j a) (cols (+ 1 j) n a))))
+(defun m* (a b) (m*1 a (cols 0 125 b)))
+(defun v+ (p u q v) (if (or (atom u) (atom v)) nil (cons (+ (* p (ifix (car u))) (* q (ifix (car v)))) (v+ p (cdr u) q (cdr v)))))
+(defun m+ (p a q b) (if (or (atom a) (atom b)) nil (cons (v+ p (car a) q (car b)) (m+ p (cdr a) q (cdr b)))))
+(defun up1 (i j) (if (equal j (+ 1 i)) (- 4 i) 0))   ; raising, lowering and weight on spin 2
+(defun dn1 (i j) (if (equal i (+ 1 j)) i 0))
+(defun wt1 (i j) (if (equal i j) (- 2 i) 0))
+(defun g1 (k i j) (case k (0 (up1 i j)) (1 (dn1 i j)) (2 (wt1 i j)) (t (if (equal i j) 1 0))))
+(defun d0 (i) (floor i 25)) (defun d1 (i) (mod (floor i 5) 5)) (defun d2 (i) (mod i 5))
+(defun ent (k i j)
+  (let ((x (if (equal (d0 i) (d0 j)) 1 0)) (y (if (equal (d1 i) (d1 j)) 1 0)) (z (if (equal (d2 i) (d2 j)) 1 0)))
+    (if (equal k 3) (* x y z)
+      (+ (* (g1 k (d0 i) (d0 j)) y z) (* x (g1 k (d1 i) (d1 j)) z) (* x y (g1 k (d2 i) (d2 j)))))))
+(defun row (k i j) (declare (xargs :measure (nfix (- 125 j)))) (if (or (not (natp j)) (<= 125 j)) nil (cons (ent k i j) (row k i (+ 1 j)))))
+(defun mat (k i) (declare (xargs :measure (nfix (- 125 i)))) (if (or (not (natp i)) (<= 125 i)) nil (cons (row k i 0) (mat k (+ 1 i)))))
+(defun trace* (i a) (if (atom a) 0 (+ (ifix (nth i (car a))) (trace* (+ 1 (nfix i)) (cdr a)))))
+(defconst *e* (mat 0 0)) (defconst *f* (mat 1 0)) (defconst *z* (mat 2 0)) (defconst *i* (mat 3 0))
+(defconst *c* (m+ 1 (m+ 1 (m* *z* *z*) 1 *z*) 1 (m* *f* *e*)))
+(defun prod (l) (if (atom l) *i* (m* (m+ 1 *c* (- (ifix (car l))) *i*) (prod (cdr l)))))
+(defconst *k* (prod '(6 30)))
+(defconst *p* (let ((q (prod '(0 2 12 20 42)))) (m* (m+ 1 *c* -31 *i*) q))) ; 1814400 P
+(defconst *g* (m+ 99144 *i* -1 (m* *k* *k*)))                                   ; 99144 Gamma
+(defconst *zero* (m+ 1 *i* -1 *i*))
+(defthm sl2-relations (and (equal (m+ 1 (m* *e* *f*) -1 (m* *f* *e*)) (m+ 2 *z* 0 *z*)) (equal (m+ 1 (m* *z* *e*) -1 (m* *e* *z*)) *e*) (equal (m+ 1 (m* *z* *f*) -1 (m* *f* *z*)) (m+ -1 *f* 0 *f*))) :rule-classes nil)
+(defthm casimir-spectrum (equal (prod '(0 2 6 12 20 30 42)) *zero*) :rule-classes nil)
+(defthm p-is-a-projector (equal (m* *p* *p*) (m+ 1814400 *p* 0 *p*)) :rule-classes nil)
+(defthm p-has-trace-47 (equal (trace* 0 *p*) (* 47 1814400)) :rule-classes nil)
+(defthm gamma-fixes-p (and (equal (m* *g* *p*) (m+ 99144 *p* 0 *p*)) (equal (m* *p* *g*) (m+ 99144 *p* 0 *p*))) :rule-classes nil)
+(defthm k-kills-p (equal (m* *k* *p*) *zero*) :rule-classes nil)
+(defthm rate-on-every-level (implies (member-equal m '(11664 12544 19600 32400 186624)) (<= (* 17 (abs (- 99144 m))) (* 15 99144))) :rule-classes nil)
+KILLION_EOF
+cat > check_lie.g << 'KILLION_EOF'
+SizeScreen([400, 40]);;
+# E47 from the Lie algebra sl2 alone, in GAP, over the rationals.
+Need := function(ok, what) if not ok then Print("[FAIL] ", what, "\n"); QuitGap(1); fi; Print("[PASS] GAP: ", what, "\n"); end;
+L := SimpleLieAlgebra("A", 1, Rationals);; b := Basis(L);;
+V := HighestWeightModule(L, [4]);; Need(Dimension(V) = 5, "spin 2 is the 5-dimensional irreducible module of sl2");
+m := List([b[1], b[2], b[3]], x -> MatrixOfAction(Basis(V), x));;
+I := IdentityMat(5);; T := a -> KroneckerProduct(KroneckerProduct(a, I), I) + KroneckerProduct(KroneckerProduct(I, a), I) + KroneckerProduct(KroneckerProduct(I, I), a);;
+e := T(m[1]);; f := T(m[2]);; h := T(m[3]);; J := IdentityMat(125);;
+Need(e*f-f*e = h and h*e-e*h = 2*e and h*f-f*h = -2*f, "[e,f] = h, [h,e] = 2e, [h,f] = -2f on the 125 dimensions");
+C := (h*h)/4 + (e*f+f*e)/2;; Need(C*e = e*C and C*f = f*C and C*h = h*C, "the Casimir C commutes with all of sl2");
+Need(List([0,2,6,12,20,30,42], c -> 125-RankMat(C-c*J)) = [1,9,25,28,27,22,13], "C has eigenvalues 0,2,6,12,20,30,42 on spaces of dimension 1,9,25,28,27,22,13");
+K := (C-6*J)*(C-30*J);; A := K*K;; Need(125-RankMat(K) = 47, "dim ker K = 47: five copies of spin 2 and two of spin 5");
+mus := [11664,12544,19600,32400,186624];; P := J;; for c in mus do P := P*(J-A/c); od;
+G := J-A/99144;;
+Need(P*P = P and RankMat(P) = 47 and P*G = P and G*P = P, "P^2 = P, rank 47, P G = G P = P");
+Need(P*e = e*P and P*f = f*P and P*h = h*P and G*e = e*G and G*f = f*G, "P and G commute with sl2, so the identity P x turns with x");
+Need(RankMat(G-J) = 78 and RankMat(Concatenation(G-J, P)) = 125, "fixed states form exactly 47 dimensions, and each family has only one");
+Q := G-P;; Need(List(mus, c -> 1-c/99144) = [15/17, 86600/99144, 79544/99144, 66744/99144, -15/17], "on the other 78 the largest factor is 15/17, at both ends");
+r := (Q*Q-(15/17)^2*J);; Need(RankMat(r) = 125-28-13, "15/17 is attained on 28 + 13 = 41 dimensions");
+Print("ALL GAP CHECKS PASSED.\n"); QuitGap(0);
+KILLION_EOF
+cat > check_pari.gp << 'KILLION_EOF'
+\\ E47 in PARI/GP: exact integers, by characteristic polynomial.
+need(ok, what) = if(!ok, print("[FAIL] ", what); quit(1), print("[PASS] PARI: ", what));
+I5 = matid(5); J = matid(125);
+kr2(a, b) = matrix(#a*#b, #a*#b, i, j, a[(i-1)\#b+1, (j-1)\#b+1] * b[(i-1)%#b+1, (j-1)%#b+1]);
+kr(a, b, c) = kr2(kr2(a, b), c);
+T(a) = kr(a, I5, I5) + kr(I5, a, I5) + kr(I5, I5, a);
+z = T(matdiagonal([2, 1, 0, -1, -2])); u = T(matrix(5, 5, i, j, if(j == i+1, 5-i))); l = T(matrix(5, 5, i, j, if(i == j+1, j)));
+C = z^2 + z + l*u; K = (C - 6*J)*(C - 30*J); A = K^2;
+need(charpoly(C, 'x) == 'x*('x-2)^9*('x-6)^25*('x-12)^28*('x-20)^27*('x-30)^22*('x-42)^13, "charpoly(C) = x (x-2)^9 (x-6)^25 (x-12)^28 (x-20)^27 (x-30)^22 (x-42)^13");
+need(#matker(K) == 47, "dim ker K = 47");
+P = prod(i = 1, 5, J - A/[11664, 12544, 19600, 32400, 186624][i], J); G = J - A/99144;
+need(P^2 == P && trace(P) == 47 && P*G == P && G*P == P, "P^2 = P, tr P = 47, P G = G P = P");
+W = kr(matdiagonal([1, 4, 6, 4, 1]), matdiagonal([1, 4, 6, 4, 1]), matdiagonal([1, 4, 6, 4, 1])); need(W*C == C~*W, "C is self-adjoint");
+S = W*((15/17)^2*(J - P) - (G - P)^2); need(S == S~ && qfsign(S)[2] == 0, "(15/17)^2 |z|^2 - |G z|^2 >= 0 whenever P z = 0");
+print("ALL PARI CHECKS PASSED."); quit(0);
+KILLION_EOF
+cat > check_smt.py << 'KILLION_EOF'
+"""Z3 and cvc5 on Theorem 12 and its E47 instance. Each asks for a counterexample; `unsat` means none exists."""
+import cvc5.pythonic as C5, z3 as Z3
+
+def run(m, name):
+    R = lambda s: m.Real(s); Q = lambda a, b: m.Q(a, b)
+    def none(label, *facts):
+        s = m.Solver(); s.add(*facts); r = str(s.check()); assert r == "unsat", (name, label, r); print(f"[PASS] {name}: {label}")
+    # uniqueness inside a family: a fixed state at distance d from P x with d <= L d
+    d, L = R("d"), R("L")
+    none("a fixed state in the family of x is P x", d >= 0, L >= 0, L < 1, d <= L * d, d != 0)
+    # one inductive step of the rate: dk is the distance after k steps, B = L^k d0
+    dk, dn, B = R("dk"), R("dn"), R("B")
+    none("each step keeps the bound L^n", L >= 0, dn <= L * dk, dk <= B, B >= 0, dn > L * B)
+    # the E47 instance: z = x - y with P z = 0 splits over the five nonzero levels of K^2
+    mu = [11664, 12544, 19600, 32400, 186624]; m2 = [R(f"m{i}") for i in range(5)]
+    before = sum(m2[1:], m2[0]); g = [(1 - Q(a, 99144)) for a in mu]
+    after = sum((g[i] * g[i] * m2[i] for i in range(1, 5)), g[0] * g[0] * m2[0])
+    none("|Gz|^2 <= (15/17)^2 |z|^2 for every z with P z = 0", *[v >= 0 for v in m2], after > Q(225, 289) * before)
+    s = m.Solver(); s.add(*[v >= 0 for v in m2], before > 0, after == Q(225, 289) * before)
+    assert str(s.check()) == "sat"; print(f"[PASS] {name}: 15/17 is attained, so no smaller rate works")
+
+run(Z3, "Z3"); run(C5, "cvc5")
 KILLION_EOF
 cat > lake-manifest.json << 'KILLION_EOF'
 {
@@ -902,5 +1200,59 @@ jobs:
         run: |
           python audit_killion.py
           python audit_e47_operator.py
+
+  verify-e47-coq:
+    name: Coq · Theorem 12 on the E47 operator
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: nicholaskouns-create/Identity
+          path: identity
+          sparse-checkout: formal/e47
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends coq
+      - name: Compile the E47 certificate and the theorem built on it
+        run: |
+          mkdir build && cp identity/formal/e47/E47{MatrixProjector,OddsContraction,OddsLink}.v identity/formal/e47/kernel-certificate/*.v KillionE47.v build/
+          cd build
+          for f in E47MatrixProjector E47OddsContraction E47OddsLink E47KernelCertificateData E47KernelCertificate; do coqc -q $f.v > /dev/null; done
+          coqc -q KillionE47.v | tee out.txt
+          test "$(grep -c 'Closed under the global context' out.txt)" = 3
+
+  verify-e47-lean:
+    name: Lean 4 · E47 matrices
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: nicholaskouns-create/Identity
+          sparse-checkout: formal/e47
+      - name: Check the 125 by 125 identities in the Lean kernel
+        run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain "$(cat formal/e47/lean-toolchain)"
+          ~/.elan/bin/lean formal/e47/E47MatrixProjector.lean
+
+  verify-other-systems:
+    name: GAP, PARI, ACL2, Z3 and cvc5
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends gap-core pari-gp acl2
+          sudo mkdir -p /usr/share/acl2-8.5dfsg/books
+          python3 -m venv venv && venv/bin/pip install -q z3-solver cvc5
+      - name: Lie algebra in GAP
+        run: gap -q -A check_lie.g < /dev/null
+      - name: PARI/GP
+        run: gp -q -f check_pari.gp < /dev/null
+      - name: Z3 and cvc5
+        run: venv/bin/python check_smt.py
+      - name: ACL2
+        run: |
+          acl2 < check_acl2.lisp > acl2.txt 2>&1 || true
+          grep -E '^ ?(SL2|CASIMIR|P-IS|P-HAS|GAMMA|K-KILLS|RATE)' acl2.txt
+          test "$(grep -cE '^ ?(SL2|CASIMIR|P-IS|P-HAS|GAMMA|K-KILLS|RATE)' acl2.txt)" = 7 && ! grep -q FAILED acl2.txt
 KILLION_EOF
 echo "KillionUnified is ready."

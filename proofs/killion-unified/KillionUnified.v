@@ -226,3 +226,38 @@ Theorem e47_coherence_partition :
 Proof.
   lra.
 Qed.
+
+(** Theorem 12: One Identity for Each Start. When the recursion contracts among states
+    that share the same stabilized part, every start x reaches its own identity P x at
+    rate L^n, and P x is the only fixed state in the family of x.
+    This is the form that E47 satisfies; see KillionE47.v. *)
+Theorem one_identity_for_each_start :
+  forall (State : Type) (d : State -> State -> R) (F P : State -> State) (L : R),
+  (forall x y, 0 <= d x y) -> (forall x y, d x y = 0 -> x = y) ->
+  0 <= L -> L < 1 ->
+  (forall x y, P x = P y -> d (F x) (F y) <= L * d x y) ->
+  (forall x, P (F x) = P x) -> (forall x, F (P x) = P x) -> (forall x, P (P x) = P x) ->
+  forall x,
+  (forall n, d (iter State F n x) (P x) <= L ^ n * d x (P x)) /\
+  (forall y, F y = y -> P y = P x -> y = P x).
+Proof.
+  intros State d F P L Hnn Hz HL0 HL1 Hc HPF HFP HPP x.
+  assert (HP : forall n, P (iter State F n x) = P x).
+  { induction n as [| k IH]; simpl; [reflexivity | rewrite HPF; exact IH]. }
+  split.
+  - induction n as [| k IH].
+    + simpl. lra.
+    + simpl.
+      assert (H1 : d (F (iter State F k x)) (F (P x)) <= L * d (iter State F k x) (P x)).
+      { apply Hc. rewrite HP, HPP. reflexivity. }
+      rewrite HFP in H1.
+      assert (H2 : L * d (iter State F k x) (P x) <= L * (L ^ k * d x (P x))).
+      { apply Rmult_le_compat_l; assumption. }
+      lra.
+  - intros y Hy Hfam.
+    assert (H1 : d (F y) (F (P x)) <= L * d y (P x)).
+    { apply Hc. rewrite HPP. exact Hfam. }
+    rewrite Hy, HFP in H1.
+    pose proof (Hnn y (P x)) as H0.
+    apply Hz. nra.
+Qed.

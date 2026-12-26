@@ -1,4 +1,4 @@
-"""The eleven KillionUnified theorems on the E47 operator itself, in exact integers.
+"""The twelve KillionUnified theorems on the E47 operator itself, in exact integers.
 
 H = V2 x V2 x V2 (dimension 125), C the total Casimir, K = (C-6)(C-30),
 Gamma = I - K^2/99144, P the projector on ker K.
@@ -51,7 +51,7 @@ Gam = lambda x: (Gn @ x) * Fr(1, S)
 x, v = vec(), vec(); px, pv = P(x), P(v)
 # 1: fixed points of Gamma are exactly ran P, one for each start
 assert (Gam(px) == px).all() and all(1 - Fr(m, S) != 1 for m in mus)
-print("[PASS] 1  the attractor of x0 is P x0, and only that")
+print("[PASS] 1  P x0 is fixed, and it is where x0 goes")
 y, d0 = x * Fr(1), ipf(x - px, x - px)
 for n in range(1, 13):
     y = Gam(y); r = y - px
@@ -82,4 +82,11 @@ print("[PASS] 10 accumulated time is never negative")
 rest = Fr(int(np.trace(den * I - P_num)), den)
 assert rank / N == Fr(47, 125) and rest / N == Fr(78, 125) and rank + rest == N
 print("[PASS] 11 tr P / 125 = 47/125 and the rest is 78/125")
-print("ALL ELEVEN HOLD ON THE E47 OPERATOR, EXACTLY.")
+w = vec(); y = x + (w - P(w)); py = P(y)                 # y lies in the family of x: same P x
+assert (py == px).all() and (y != x).any()
+u, t, d0 = x * Fr(1), y * Fr(1), ipf(x - y, x - y)
+for n in range(1, 13):
+    u, t = Gam(u), Gam(t); assert ipf(u - t, u - t) <= rate ** (2 * n) * d0
+assert (Gam(P(w)) == P(w)).all() and (P(w) != px).any()  # another family, another fixed identity
+print("[PASS] 12 within a family Gamma contracts by 15/17; each family has its own fixed identity")
+print("ALL TWELVE HOLD ON THE E47 OPERATOR, EXACTLY.")

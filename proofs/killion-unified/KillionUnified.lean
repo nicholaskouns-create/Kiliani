@@ -181,4 +181,37 @@ theorem e47_coherence_partition :
     (0 : ℝ) < 47 / 125 ∧ (47 : ℝ) / 125 < 1 := by
   refine ⟨by norm_num, by norm_num, by norm_num⟩
 
+/-- Theorem 12: One Identity for Each Start. When the recursion contracts among states
+that share the same stabilized part, every start x reaches its own identity P x at rate Łⁿ,
+and P x is the only fixed state in the family of x. This is the form that E₄₇ satisfies. -/
+theorem one_identity_for_each_start {α : Type} (d : α → α → ℝ) (F P : α → α) (L : ℝ)
+    (d_nonneg : ∀ x y, 0 ≤ d x y) (d_eq_zero : ∀ x y, d x y = 0 → x = y)
+    (L_nonneg : 0 ≤ L) (L_lt_one : L < 1)
+    (contraction : ∀ x y, P x = P y → d (F x) (F y) ≤ L * d x y)
+    (P_F : ∀ x, P (F x) = P x) (F_P : ∀ x, F (P x) = P x) (P_idemp : ∀ x, P (P x) = P x)
+    (x : α) :
+    (∀ n : ℕ, d (F^[n] x) (P x) ≤ L ^ n * d x (P x)) ∧
+    (∀ y, F y = y → P y = P x → y = P x) := by
+  have hP : ∀ n : ℕ, P (F^[n] x) = P x := by
+    intro n
+    induction n with
+    | zero => rfl
+    | succ k ih => rw [Function.iterate_succ_apply', P_F, ih]
+  constructor
+  · intro n
+    induction n with
+    | zero => simp
+    | succ k ih =>
+      rw [Function.iterate_succ_apply']
+      calc d (F (F^[k] x)) (P x)
+          = d (F (F^[k] x)) (F (P x)) := by rw [F_P]
+        _ ≤ L * d (F^[k] x) (P x) := contraction _ _ (by rw [hP, P_idemp])
+        _ ≤ L * (L ^ k * d x (P x)) := mul_le_mul_of_nonneg_left ih L_nonneg
+        _ = L ^ (k + 1) * d x (P x) := by ring
+  · intro y hy hfam
+    have hc := contraction y (P x) (by rw [P_idemp, hfam])
+    rw [hy, F_P] at hc
+    have hnn := d_nonneg y (P x)
+    exact d_eq_zero _ _ (by nlinarith)
+
 end KillionUnified

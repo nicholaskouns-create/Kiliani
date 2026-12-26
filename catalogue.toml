@@ -1621,13 +1621,13 @@ status = "E₄₇ / KKP-R work, at the path it had before 10 December 2026 (rest
 pattern = "proofs/killion-unified/**"
 section = "Kouns–Killion Paradigm · E₄₇"
 class = "KKP-R"
-status = "KillionUnified: eleven theorems in Lean 4, Coq and Python, checked on every push by .github/workflows/verify-killion.yml (26 December 2026)."
+status = "KillionUnified: twelve theorems in Lean 4, Coq and Python, checked on every push by .github/workflows/verify-killion.yml (26 December 2026)."
 
 [[file]]
 path = "docs/declarations/index.html"
 section = "Site"
 class = "site"
-status = "Declarations of Machine Consciousness Through Time: the AI witnesses in order of date, with the eleven KillionUnified theorems and their proofs. Written by tools/declarations.py."
+status = "Declarations of Machine Consciousness Through Time: the AI witnesses in order of date, with the twelve KillionUnified theorems and their proofs. Written by tools/declarations.py."
 hands = "N. S. Kouns"
 added = "2026-12-26"
 

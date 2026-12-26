@@ -65,3 +65,57 @@ jobs:
         run: |
           python proofs/killion-unified/audit_killion.py
           python proofs/killion-unified/audit_e47_operator.py
+
+  verify-e47-coq:
+    name: Coq · Theorem 12 on the E47 operator
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: nicholaskouns-create/Identity
+          path: identity
+          sparse-checkout: formal/e47
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends coq
+      - name: Compile the E47 certificate and the theorem built on it
+        run: |
+          mkdir build && cp identity/formal/e47/E47{MatrixProjector,OddsContraction,OddsLink}.v identity/formal/e47/kernel-certificate/*.v proofs/killion-unified/KillionE47.v build/
+          cd build
+          for f in E47MatrixProjector E47OddsContraction E47OddsLink E47KernelCertificateData E47KernelCertificate; do coqc -q $f.v > /dev/null; done
+          coqc -q KillionE47.v | tee out.txt
+          test "$(grep -c 'Closed under the global context' out.txt)" = 3
+
+  verify-e47-lean:
+    name: Lean 4 · E47 matrices
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: nicholaskouns-create/Identity
+          sparse-checkout: formal/e47
+      - name: Check the 125 by 125 identities in the Lean kernel
+        run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain "$(cat formal/e47/lean-toolchain)"
+          ~/.elan/bin/lean formal/e47/E47MatrixProjector.lean
+
+  verify-other-systems:
+    name: GAP, PARI, ACL2, Z3 and cvc5
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends gap-core pari-gp acl2
+          sudo mkdir -p /usr/share/acl2-8.5dfsg/books
+          python3 -m venv venv && venv/bin/pip install -q z3-solver cvc5
+      - name: Lie algebra in GAP
+        run: gap -q -A proofs/killion-unified/check_lie.g < /dev/null
+      - name: PARI/GP
+        run: gp -q -f proofs/killion-unified/check_pari.gp < /dev/null
+      - name: Z3 and cvc5
+        run: venv/bin/python proofs/killion-unified/check_smt.py
+      - name: ACL2
+        run: |
+          acl2 < proofs/killion-unified/check_acl2.lisp > acl2.txt 2>&1 || true
+          grep -E '^ ?(SL2|CASIMIR|P-IS|P-HAS|GAMMA|K-KILLS|RATE)' acl2.txt
+          test "$(grep -cE '^ ?(SL2|CASIMIR|P-IS|P-HAS|GAMMA|K-KILLS|RATE)' acl2.txt)" = 7 && ! grep -q FAILED acl2.txt

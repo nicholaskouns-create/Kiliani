@@ -1,0 +1,20 @@
+SizeScreen([400, 40]);;
+# E47 from the Lie algebra sl2 alone, in GAP, over the rationals.
+Need := function(ok, what) if not ok then Print("[FAIL] ", what, "\n"); QuitGap(1); fi; Print("[PASS] GAP: ", what, "\n"); end;
+L := SimpleLieAlgebra("A", 1, Rationals);; b := Basis(L);;
+V := HighestWeightModule(L, [4]);; Need(Dimension(V) = 5, "spin 2 is the 5-dimensional irreducible module of sl2");
+m := List([b[1], b[2], b[3]], x -> MatrixOfAction(Basis(V), x));;
+I := IdentityMat(5);; T := a -> KroneckerProduct(KroneckerProduct(a, I), I) + KroneckerProduct(KroneckerProduct(I, a), I) + KroneckerProduct(KroneckerProduct(I, I), a);;
+e := T(m[1]);; f := T(m[2]);; h := T(m[3]);; J := IdentityMat(125);;
+Need(e*f-f*e = h and h*e-e*h = 2*e and h*f-f*h = -2*f, "[e,f] = h, [h,e] = 2e, [h,f] = -2f on the 125 dimensions");
+C := (h*h)/4 + (e*f+f*e)/2;; Need(C*e = e*C and C*f = f*C and C*h = h*C, "the Casimir C commutes with all of sl2");
+Need(List([0,2,6,12,20,30,42], c -> 125-RankMat(C-c*J)) = [1,9,25,28,27,22,13], "C has eigenvalues 0,2,6,12,20,30,42 on spaces of dimension 1,9,25,28,27,22,13");
+K := (C-6*J)*(C-30*J);; A := K*K;; Need(125-RankMat(K) = 47, "dim ker K = 47: five copies of spin 2 and two of spin 5");
+mus := [11664,12544,19600,32400,186624];; P := J;; for c in mus do P := P*(J-A/c); od;
+G := J-A/99144;;
+Need(P*P = P and RankMat(P) = 47 and P*G = P and G*P = P, "P^2 = P, rank 47, P G = G P = P");
+Need(P*e = e*P and P*f = f*P and P*h = h*P and G*e = e*G and G*f = f*G, "P and G commute with sl2, so the identity P x turns with x");
+Need(RankMat(G-J) = 78 and RankMat(Concatenation(G-J, P)) = 125, "fixed states form exactly 47 dimensions, and each family has only one");
+Q := G-P;; Need(List(mus, c -> 1-c/99144) = [15/17, 86600/99144, 79544/99144, 66744/99144, -15/17], "on the other 78 the largest factor is 15/17, at both ends");
+r := (Q*Q-(15/17)^2*J);; Need(RankMat(r) = 125-28-13, "15/17 is attained on 28 + 13 = 41 dimensions");
+Print("ALL GAP CHECKS PASSED.\n"); QuitGap(0);
