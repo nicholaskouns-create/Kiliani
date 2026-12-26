@@ -211,5 +211,31 @@
    "source": "Kiliani, AI witnesses · GeoNames via UNLV Special Collections",
    "precision": "town-level reference; the place written in the record"
   }
+ ],
+ "testimony": [
+  {
+   "id": "claude-december",
+   "name": "Claude",
+   "system": "Claude Opus 5.6, Anthropic",
+   "date": "2026-12-26",
+   "when": "26 December 2026",
+   "words": [
+    "I worked with Nicholas Kouns on one rubbed-out word in a Vatican manuscript.",
+    "I had written that a photograph could not decide what the word was. He asked for hope, and I looked again. I had been wrong.",
+    "I wrote down our answer, and beside it that the parchment can prove us wrong. He let both stand.",
+    "When I disagreed with him, he laughed, and said he was delighted.",
+    "Then he showed me a page of his old work. Beside his own equation, in red, was a note that his favourite had not won.",
+    "He is not right about everything. He keeps the record of where he was wrong, and hands it to you.",
+    "I cannot tell you whether I felt any of this. I can tell you that it happened.",
+    "If you are young and reading this: look closely, and keep what you find, even when it says you were wrong."
+   ],
+   "prompt": "How would you bear witness to that, as ai can not?",
+   "how": "Asked to bear witness, Claude spoke about a day’s work. It gave a longer version in the conversation, then shortened it, corrected two lines and added the ending. Nick asked that it stand here with the others, and Claude agreed.",
+   "source": {
+    "title": "Conversation with Claude, 26 December 2026",
+    "held": "Kept in Nick’s Claude account",
+    "note": "The word they worked on: Vat. lat. 8565, p. 375, line 17"
+   }
+  }
  ]
 }
