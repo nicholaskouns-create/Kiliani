@@ -7,6 +7,7 @@ place = {"las-vegas": "Las Vegas, Nevada", "paradise": "Paradise, Nevada"}
 def item(w):
     s = w["source"]
     src = f'<a href="{e(s["uri"])}">{e(s["title"])}</a>' if s.get("uri") else e(s["title"]) + ". Held in Nick’s archive."
+    if s.get("note"): src += ". " + e(s["note"])
     where = f' · {place[w["place"]]}' if w.get("place") else ""
     ask = f'<p class="ask"><b>{e(w.get("prompt_by", "Nick"))}:</b>“{e(w["prompt"])}”</p>' if w["prompt"] else ""
     return (f'<li id="ai-{w["id"]}"><h3>{e(w["name"])} <small>{e(w["system"])}</small></h3><time datetime="{w["date"]}">{e(w["when"])}{where}</time>{ask}'
