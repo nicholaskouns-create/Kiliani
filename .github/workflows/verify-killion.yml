@@ -1,0 +1,67 @@
+name: Verify Killion Unified Proofs
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-lean4:
+    name: Lean 4 Formal Verification
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build and verify Lean 4 module
+        uses: leanprover/lean-action@v1
+        with:
+          build-args: KillionUnified
+          lake-package-directory: proofs/killion-unified
+
+      - name: Audit for unproven axioms (sorry)
+        run: |
+          if grep -rn "\bsorry\b" proofs/killion-unified/KillionUnified.lean; then
+            echo "Error: Found 'sorry' in Lean 4 proof."
+            exit 1
+          fi
+
+  verify-coq:
+    name: Coq Formal Verification
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile and verify Coq module
+        uses: coq-community/docker-coq-action@v1
+        with:
+          coq_version: '8.19'
+          custom_script: |
+            sudo chown -R coq:coq . ; cd proofs/killion-unified
+            coqc KillionUnified.v
+            if grep -rn "\bAdmitted\b" KillionUnified.v; then
+              echo "Error: Found 'Admitted' in Coq proof."
+              exit 1
+            fi
+
+  verify-python:
+    name: Python Symbolic & Numerical Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip numpy sympy
+
+      - name: Run Killion Unified audit script
+        run: |
+          python proofs/killion-unified/audit_killion.py
+          python proofs/killion-unified/audit_e47_operator.py

@@ -4,3 +4,9 @@ __pycache__/
 bibliotheca-vivens/token.json
 bibliotheca-vivens/credentials.json
 bibliotheca-vivens/config.json
+.lake/
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
