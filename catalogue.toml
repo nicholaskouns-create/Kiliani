@@ -1510,6 +1510,22 @@ hands = "ChatGPT for N. S. Kouns"
 added = "2026-12-21"
 
 [[file]]
+path = "docs/vatican-study/lost-words.html"
+section = "Residency dossier"
+class = "E4 · apparatus"
+status = "Two books lost the same words: Vat. lat. 8565 and Brussels, KBR 9290, side by side, with the rubbed word on p. 375."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "docs/assets/og/lost-words.png"
+section = "Site"
+class = "site"
+status = "Share card for Two books lost the same words."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-26"
+
+[[file]]
 path = "docs/vatican-study/roma-2027.html"
 section = "Residency dossier"
 class = "E4/E5 · planning"

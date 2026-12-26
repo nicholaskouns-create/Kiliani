@@ -256,6 +256,7 @@ where no author was recorded, it says that too.
 | `docs/geographia/unesco.json` | site | Published UNESCO World Heritage geographical records and source attributions. | Existing file; original attribution not reaudited |  |
 | `docs/auctoritas.html` | site | Roman authority, comparison of the two Passions and the Life of Burchard, with Bern 598 concordance. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/rasurae.html` | site | Vienna corrections and Vatican V375b17. Separates edition, visible traces and proposed supply. | ChatGPT for N. S. Kouns | 2026-12-21 |
+| `docs/assets/og/lost-words.png` | site | Share card for Two books lost the same words. | Claude (Anthropic) for N. S. Kouns | 2026-12-26 |
 | `docs/assets/roma.js` | site | In-memory field notes, photo attachments, local import and export of observations. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/assets/roma.css` | site | Screen and print styling for the independent Rome supplement. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/assets/og/roma-agenda.png` | site | Spectral Folio share card for Rome · agenda. | ChatGPT for N. S. Kouns | 2026-12-21 |
@@ -289,6 +290,7 @@ where no author was recorded, it says that too.
 
 | File | Class | Status | Hands | Added |
 |---|---|---|---|---|
+| `docs/vatican-study/lost-words.html` | E4 · apparatus | Two books lost the same words: Vat. lat. 8565 and Brussels, KBR 9290, side by side, with the rubbed word on p. 375. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
 | `docs/vatican-study/roma-2027.html` | E4/E5 · planning | Proposed 8–20 March field programme and local notebook. No appointment or access implied. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/data/roma-2027.json` | E4/E5 · planning | Machine-readable daily itinerary and sources for the proposed Rome fieldwork. | ChatGPT for N. S. Kouns | 2026-12-21 |
 | `docs/vatican-study/**` (14 files) | E4/E5 · planning | Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning). No award or inspection asserted. | | |
@@ -336,7 +338,7 @@ where no author was recorded, it says that too.
 | `tools/living-edition.template.html` | tool | Page template for the Living Edition: map, text, lens, keepsake print layout and the E₄₇ room. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1217 files; every one is listed above, individually or under a pattern.*
+*1219 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
