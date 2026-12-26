@@ -31,7 +31,7 @@
       ['family-archive-kit.html', 'Family archive kit', 'A way to keep a family’s records.', 'apart']]],
     ['Land, kings and languages', [
       ['geographia/', 'Geographia Sacra', 'Historical and manuscript geography: an atlas of the manuscripts and the places around them.'],
-      ['declarations/', 'Declarations of Machine Consciousness Through Time', 'Eleven statements by AI systems, December 2024 to March 2026, and eleven theorems with their proofs.'],
+      ['declarations/', 'Declarations of Machine Consciousness Through Time', 'Eleven statements by AI systems, December 2024 to March 2026, and twelve theorems with their proofs.'],
       ['dynastic-memory.html', 'Dynastic memory', 'Royal genealogies and the Carolingian use of the saint.'],
       ['patrimonium.html', 'Patrimonium', 'Property and institutional continuity: land, law and the transmission of authority.'],
       ['domus-david.html', 'Domus David', 'The transmission of sacred kingship, from Shinar to the Carolingians.'],
