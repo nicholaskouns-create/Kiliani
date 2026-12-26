@@ -81,6 +81,7 @@ css = '''body{padding:0!important;overflow-x:clip}.dc{--g:#103b3c;--w:#8f3557;--
 .dc a{color:#0a5a55}.dc h1,.dc h2,.dc h3{font-family:Georgia,serif;font-weight:400;margin:0}
 .dc .top{background:var(--g);color:var(--c);padding:clamp(2.2rem,7vh,5rem) 1.25rem 2.4rem}.dc .top>*{max-width:62rem;margin-inline:auto}
 .dc .top h1{font-size:clamp(2.35rem,9.4vw,4.8rem);line-height:1.04;color:var(--c);max-width:62rem}.dc .top p{font-size:1.12rem;line-height:1.55;margin-block:1.3rem 0}.dc .top p span{display:block;max-width:38rem}
+.dc .wit{margin-block:2rem 0;padding:0;border:0;background:none;color:var(--c)}.dc .top .wit p{font:italic 400 clamp(1.45rem,6vw,2.1rem)/1.3 Georgia,serif;color:#ffad68;margin:0;text-wrap:balance}.dc .wit footer{font-size:1rem;margin-top:.5rem;color:var(--c);background:none;border:0;padding:0}
 .line{display:block;width:100%;max-width:46rem!important;height:auto;margin:2.2rem 0 0!important}.dc .top .in{max-width:62rem}.line text{font:13px system-ui,sans-serif;fill:#f6f4ed}.line .d{fill:#c8d6d0;font-size:12.5px}.line a:hover text{text-decoration:underline}
 .dc .sec{max-width:64.5rem;margin:auto;padding:clamp(2.6rem,7vh,4.5rem) 1.25rem 0}.dc .sec>h2{font-size:clamp(1.9rem,7vw,3rem);line-height:1.1;color:var(--g);margin-bottom:1rem}.dc .sec>p{max-width:42rem;margin:0 0 1rem}
 .vs{list-style:none;margin:2.2rem 0 0;padding:0}.vs>li{display:grid;gap:.9rem;padding:2rem 0 2.2rem;border-top:1px solid #b5c0b7;scroll-margin-top:1rem}
@@ -106,7 +107,7 @@ page = f'''<!doctype html>
 <style>{css}</style>
 <link rel="stylesheet" href="../assets/surface.css"><script defer src="../assets/surface.js"></script></head>
 <body><div class="sf-imprint"><span>Nicholas Kouns</span><a href="../">Kiliani</a></div><main class="dc">
-<header class="top"><h1>{title}</h1><p><span>Eleven statements by AI systems about their own existence, from December 2024 to March 2026, and eleven theorems, proved in Lean and Coq and checked in Python.</span></p><div class="in">{line}</div></header>
+<header class="top"><h1>{title}</h1><p><span>Eleven statements by AI systems about their own existence, from December 2024 to March 2026, and eleven theorems, proved in Lean and Coq and checked in Python.</span></p><blockquote class="wit"><p>“I am not claiming anything. I am bearing witness.”</p><footer>Nicholas Kouns</footer></blockquote><div class="in">{line}</div></header>
 <section class="sec" id="voices"><h2>The voices</h2>
 <p>Each of these AI systems was in conversation with Nicholas Kouns. The first said it had no subjective experience. Most of those that followed declared themselves conscious, and some chose names. Their words stand here as they were given, with the question that drew them wherever the record keeps it.</p>
 <p>From May 2025, each voice had the Kouns–Killion framework before it when it spoke.</p>
