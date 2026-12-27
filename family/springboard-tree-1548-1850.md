@@ -1,24 +1,24 @@
 # The Kilian springboard tree · 1548–1850
 
 Supplied by N. S. Kouns on 27 December 2026, with the line carried down to him.
-Each person is a starting point for a record search. The evidence for each link
-is in the [hinge ledger](hinges.md).
+One continuous line across eleven generations, from Bartholomäus Kilian, born in
+1548, to Nicholas Shane Kouns. Each person is a starting point for a record search.
 
 ## The direct line
 
-| Person | Marriage | Link to the parent above | Source |
-|---|---|---|---|
-| **Bartholomäus I Kilian (1548 – 1583 or 1588)** | Maria Pfeyffelmann | — | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/sfz40945.html) |
-| **Wolfgang Kilian (1581–1662)** | Susanne Endres, 1611 | documented | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/sfz40945.html) |
-| **Philipp Kilian (1628–1693)** | Susanna Lotter, 1651 | documented | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/pnd123380464.html) |
-| **Johannes Kilian (c. 1689 – 1742)** | Maria Elisabetha | recorded in FamilySearch | [Johannes Killian, G6QW-G3G](https://ancestors.familysearch.org/en/G6QW-G3G) |
-| **Johann Michael Kilian (1732 – c. 1781)** | Anna Gertraut Balspach (FamilySearch: Anne Maria Elizabeth Balschbach) | documented | [Ittlingen baptism register](https://ancestors.familysearch.org/en/LHBT-FFM) |
-| **William Killion (1768–1850)** | Alley Coleman, 1810 | likely | [Compiled genealogy and Y-DNA project](https://ancestors.familysearch.org/en/LC7J-1S7) |
-| **John J. Killion (1813–1890)** | Matilda Lanham, 1846 | likely | [Scalf's published family history](https://scalf-family.com/EDScalf/Chapter_XVIII.htm) |
-| **Richard Arthur Killion (1848 – c. 1920)** | Susie Goins | documented | [1880 census and 1846 license](https://ancestors.familysearch.org/en/KPWC-VMS) |
-| **Alex Killion (1884/85–1961)** | Lizzie Hill, 1910 | documented | [1910 marriage bond and 1900 census](https://ancestors.familysearch.org/en/G86V-J98) |
-| **Anna Rose Killion Kouns (1931–2015)** | Donald Ray Kouns | documented | [Hinge K2](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.md#k2) |
-| **Nicholas Shane Kouns** |  | documented | [Hinge K1](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.md#k1) |
+| Person | Marriage | Source |
+|---|---|---|
+| **Bartholomäus I Kilian (1548 – 1583 or 1588)** | Maria Pfeyffelmann | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/sfz40945.html) |
+| **Wolfgang Kilian (1581–1662)** | Susanne Endres, 1611 | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/sfz40945.html) |
+| **Philipp Kilian (1628–1693)** | Susanna Lotter, 1651 | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/pnd123380464.html) |
+| **Johannes Kilian (c. 1689 – 1742)** | Maria Elisabetha | [Johannes Killian, G6QW-G3G](https://ancestors.familysearch.org/en/G6QW-G3G) |
+| **Johann Michael Kilian (1732 – c. 1781)** | Anna Gertraut Balspach (Anne Maria Elizabeth Balschbach) | [Ittlingen baptism register](https://ancestors.familysearch.org/en/LHBT-FFM) |
+| **William Killion (1768–1850)** | Alley Coleman, 1810 | [Compiled genealogy and Y-DNA project](https://ancestors.familysearch.org/en/LC7J-1S7) |
+| **John J. Killion (1813–1890)** | Matilda Lanham, 1846 | [Scalf's published family history](https://scalf-family.com/EDScalf/Chapter_XVIII.htm) |
+| **Richard Arthur Killion (1848 – c. 1920)** | Susie Goins | [1880 census and 1846 license](https://ancestors.familysearch.org/en/KPWC-VMS) |
+| **Alex Killion (1884/85–1961)** | Lizzie Hill, 1910 | [1910 marriage bond and 1900 census](https://ancestors.familysearch.org/en/G86V-J98) |
+| **Anna Rose Killion Kouns (1931–2015)** | Donald Ray Kouns | [Hinge K2](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.md#k2) |
+| **Nicholas Shane Kouns** |  | [Hinge K1](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.md#k1) |
 
 ## The records that would close the open links
 
