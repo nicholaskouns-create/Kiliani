@@ -2133,3 +2133,11 @@ class = "site"
 status = "First telling of the family history, kept word for word and dated in its name."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-26"
+
+[[file]]
+path = "docs/open-collections.html"
+section = "Site"
+class = "site"
+status = "Public source directory for Bibliotheca, with per-file checksums, browser extraction and links to expanded Drive collections."
+hands = "N. S. Kouns; ChatGPT (implementation)"
+added = "2026-12-26"
