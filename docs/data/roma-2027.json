@@ -97,8 +97,106 @@
       ]
     },
     {
+      "title": "Future and Hope · first day",
+      "focus": "Ratzinger centenary congress · Pontifical Athenaeum Regina Apostolorum, Via degli Aldobrandeschi 190",
+      "first": "The congress opens at 8:30. Cardinal Kurt Koch gives the keynote address at 8:50, followed at 9:30 by José Oyarzún.",
+      "second": "Cardinal Koch presides at Mass at 12:40. The afternoon begins at 15:15 with Matthew Ramage. Bring a phone and earphones for the English translation of the first two addresses.",
+      "output": "Congress notes",
+      "sources": [
+        {
+          "label": "Congress programme",
+          "url": "https://landing.upra.org/ratzinger_2027_en/"
+        },
+        {
+          "label": "About the congress",
+          "url": "https://www.upra.org/en/comunicazione/eventi/march-11-12-future-and-hope-international-congress-on-joseph-ratzingers-theology-to-mark-the-centenary-of-his-birth/"
+        }
+      ],
       "date": "2027-03-11",
       "weekday": "Thursday",
+      "library": "Open",
+      "event": "Congress"
+    },
+    {
+      "title": "Future and Hope · second day",
+      "focus": "Ratzinger centenary congress · Pontifical Athenaeum Regina Apostolorum",
+      "first": "The day opens at 8:30 with Vincent Twomey, followed by Jacob Phillips, Aaron Pidel and Sameer Advani.",
+      "second": "Parallel sessions on judgment, justice and mercy, and salvation begin at 11:25. Mass is at 12:40.",
+      "output": "Congress notes",
+      "sources": [
+        {
+          "label": "Congress programme",
+          "url": "https://landing.upra.org/ratzinger_2027_en/"
+        },
+        {
+          "label": "About the congress",
+          "url": "https://www.upra.org/en/comunicazione/eventi/march-11-12-future-and-hope-international-congress-on-joseph-ratzingers-theology-to-mark-the-centenary-of-his-birth/"
+        }
+      ],
+      "date": "2027-03-12",
+      "weekday": "Friday",
+      "library": "Open",
+      "event": "Congress"
+    },
+    {
+      "date": "2027-03-13",
+      "weekday": "Saturday",
+      "library": "Closed",
+      "title": "Roman reception",
+      "focus": "St Peter’s Basilica · Campo Santo Teutonico, by arrangement",
+      "first": "Begin at 8:15 with the congress Mass at the Altar of the Tomb of St Peter, then visit the tomb of Benedict XVI. If access is arranged, record the custodian, shelfmark and physical description of the brotherhood register and devotional plate. Otherwise examine published descriptions.",
+      "second": "Check names, signatures and dates against Augsburg workshop evidence. Keep attributions separate from family relationships.",
+      "output": "Object register with provenance and rights",
+      "sources": [
+        {
+          "label": "Campo Santo dossier",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rome-engravers.html"
+        },
+        {
+          "label": "Study proposal",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/"
+        },
+        {
+          "label": "Congress programme",
+          "url": "https://landing.upra.org/ratzinger_2027_en/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "weekday": "Sunday",
+      "library": "Closed",
+      "title": "Two endings in prayer",
+      "focus": "Independent work",
+      "first": "Compare Hannover’s language of divine unity and equal honour with the Vatican formula. Mark shared words and words unique to each conclusion.",
+      "second": "Review the first week, back up notes and list every observation needing another look.",
+      "output": "First-week memorandum and return list",
+      "sources": [
+        {
+          "label": "Levison 728",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
+        },
+        {
+          "label": "Hannover I 189",
+          "url": "https://digitale-sammlungen.gwlb.de/resolve?id=1734041420"
+        },
+        {
+          "label": "V375b22",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b22"
+        },
+        {
+          "label": "V375b24",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b24"
+        },
+        {
+          "label": "Authority",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/auctoritas.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "weekday": "Monday",
       "library": "Open",
       "title": "From testimony to the episcopal see",
       "focus": "Vat. lat. 8565 · p. 375b, lines 1–22",
@@ -141,8 +239,8 @@
       ]
     },
     {
-      "date": "2027-03-12",
-      "weekday": "Friday",
+      "date": "2027-03-16",
+      "weekday": "Tuesday",
       "library": "Open",
       "title": "Where does the Life begin?",
       "focus": "Vat. lat. 8565 · pp. 375–380",
@@ -173,142 +271,6 @@
         {
           "label": "Levison 728",
           "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
-        }
-      ]
-    },
-    {
-      "date": "2027-03-13",
-      "weekday": "Saturday",
-      "library": "Closed",
-      "title": "Roman reception",
-      "focus": "Campo Santo Teutonico · by arrangement",
-      "first": "If access is arranged, record the custodian, shelfmark and physical description of the brotherhood register and devotional plate. Otherwise examine published descriptions.",
-      "second": "Check names, signatures and dates against Augsburg workshop evidence. Keep attributions separate from family relationships.",
-      "output": "Object register with provenance and rights",
-      "sources": [
-        {
-          "label": "Campo Santo dossier",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/rome-engravers.html"
-        },
-        {
-          "label": "Study proposal",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/vatican-study/"
-        }
-      ]
-    },
-    {
-      "date": "2027-03-14",
-      "weekday": "Sunday",
-      "library": "Closed",
-      "title": "Two endings in prayer",
-      "focus": "Independent work",
-      "first": "Compare Hannover’s language of divine unity and equal honour with the Vatican formula. Mark shared words and words unique to each conclusion.",
-      "second": "Review the first week, back up notes and list every observation needing another look.",
-      "output": "First-week memorandum and return list",
-      "sources": [
-        {
-          "label": "Levison 728",
-          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
-        },
-        {
-          "label": "Hannover I 189",
-          "url": "https://digitale-sammlungen.gwlb.de/resolve?id=1734041420"
-        },
-        {
-          "label": "V375b22",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b22"
-        },
-        {
-          "label": "V375b24",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/regions.html#region=V375b24"
-        },
-        {
-          "label": "Authority",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/auctoritas.html"
-        }
-      ]
-    },
-    {
-      "date": "2027-03-15",
-      "weekday": "Monday",
-      "library": "Open",
-      "title": "Hands and titles",
-      "focus": "Vienna · Hannover · St Gall, by reproduction",
-      "first": "Check Bonif- against the reported correction, then the superscript in quotquot. Compare the earlier corrections and fol. 1 dedication. Record any unavailable images.",
-      "second": "Read the last Hannover opening with its pictures. Test the St Gall parallel at chapter 9 independently.",
-      "output": "Correction inventory and comparison of endings",
-      "sources": [
-        {
-          "label": "Vienna 552",
-          "url": "https://viewer.onb.ac.at/117986CF"
-        },
-        {
-          "label": "Vienna catalogue",
-          "url": "https://data.onb.ac.at/rec/AC13957407"
-        },
-        {
-          "label": "Hannover I 189",
-          "url": "https://digitale-sammlungen.gwlb.de/resolve?id=1734041420"
-        },
-        {
-          "label": "St Gall 566",
-          "url": "https://www.e-codices.ch/en/thumbs/csg/0566"
-        },
-        {
-          "label": "Levison 725",
-          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/725/mode/1up"
-        },
-        {
-          "label": "Levison 728",
-          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
-        },
-        {
-          "label": "Physical evidence",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
-        },
-        {
-          "label": "Compare witnesses",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html#bib-compare"
-        }
-      ]
-    },
-    {
-      "date": "2027-03-16",
-      "weekday": "Tuesday",
-      "library": "Open",
-      "title": "Three works in Bern",
-      "focus": "Bern 598 · comparative desk study",
-      "first": "Compare ff. 41v–42r, 153r–157r and 190v–197r. Identify separate production units before inferring a common copying programme.",
-      "second": "Test the omissions in B1 and B2. Extend to Munich, Admont and St Gall where images are available.",
-      "output": "Three-work matrix with foliation and dates",
-      "sources": [
-        {
-          "label": "Bern 598",
-          "url": "https://geschichtsquellen.de/hs/71415"
-        },
-        {
-          "label": "Passio minor",
-          "url": "https://geschichtsquellen.de/werk/5445"
-        },
-        {
-          "label": "Vita Burchardi",
-          "url": "https://geschichtsquellen.de/werk/5444"
-        },
-        {
-          "label": "Passio maior",
-          "url": "https://geschichtsquellen.de/werk/5446"
-        },
-        {
-          "label": "Emmerich 11",
-          "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/11/mode/1up"
-        },
-        {
-          "label": "Emmerich 25",
-          "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up"
-        },
-        {
-          "label": "Compare witnesses",
-          "url": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html#bib-compare"
         }
       ]
     },
@@ -417,6 +379,90 @@
         {
           "label": "Findings",
           "url": "https://nicholaskouns-create.github.io/Kiliani/index.html#kiliani-findings"
+        }
+      ]
+    }
+  ],
+  "preparation": [
+    {
+      "id": "before-hands",
+      "when": "Before departure, from home",
+      "title": "Hands and titles",
+      "focus": "Vienna · Hannover · St Gall, by reproduction",
+      "first": "Check Bonif- against the reported correction, then the superscript in quotquot. Compare the earlier corrections and fol. 1 dedication. Record any unavailable images.",
+      "second": "Read the last Hannover opening with its pictures. Test the St Gall parallel at chapter 9 independently.",
+      "output": "Correction inventory and comparison of endings",
+      "sources": [
+        {
+          "label": "Vienna 552",
+          "url": "https://viewer.onb.ac.at/117986CF"
+        },
+        {
+          "label": "Vienna catalogue",
+          "url": "https://data.onb.ac.at/rec/AC13957407"
+        },
+        {
+          "label": "Hannover I 189",
+          "url": "https://digitale-sammlungen.gwlb.de/resolve?id=1734041420"
+        },
+        {
+          "label": "St Gall 566",
+          "url": "https://www.e-codices.ch/en/thumbs/csg/0566"
+        },
+        {
+          "label": "Levison 725",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/725/mode/1up"
+        },
+        {
+          "label": "Levison 728",
+          "url": "https://archive.org/details/passionesvitaequesanctorum3/page/728/mode/1up"
+        },
+        {
+          "label": "Physical evidence",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/rasurae.html"
+        },
+        {
+          "label": "Compare witnesses",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html#bib-compare"
+        }
+      ]
+    },
+    {
+      "id": "before-bern",
+      "when": "Before departure, from home",
+      "title": "Three works in Bern",
+      "focus": "Bern 598 · comparative desk study",
+      "first": "Compare ff. 41v–42r, 153r–157r and 190v–197r. Identify separate production units before inferring a common copying programme.",
+      "second": "Test the omissions in B1 and B2. Extend to Munich, Admont and St Gall where images are available.",
+      "output": "Three-work matrix with foliation and dates",
+      "sources": [
+        {
+          "label": "Bern 598",
+          "url": "https://geschichtsquellen.de/hs/71415"
+        },
+        {
+          "label": "Passio minor",
+          "url": "https://geschichtsquellen.de/werk/5445"
+        },
+        {
+          "label": "Vita Burchardi",
+          "url": "https://geschichtsquellen.de/werk/5444"
+        },
+        {
+          "label": "Passio maior",
+          "url": "https://geschichtsquellen.de/werk/5446"
+        },
+        {
+          "label": "Emmerich 11",
+          "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/11/mode/1up"
+        },
+        {
+          "label": "Emmerich 25",
+          "url": "https://archive.org/details/derheiligekilian00emmeuoft/page/25/mode/1up"
+        },
+        {
+          "label": "Compare witnesses",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html#bib-compare"
         }
       ]
     }

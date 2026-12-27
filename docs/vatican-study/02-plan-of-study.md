@@ -10,14 +10,17 @@ Research visit to Rome: 8–20 March 2027, adjusted for closures and appointment
 - Collate the closing chapter of the *Passio maior* from available images and printed sources: Vat. lat. 8565, Namur 53, Cologne W 164 and Dublin 19375, with Karlsruhe Aug. perg. 84 and Munich Clm 18955 as controls. Done on 22 December 2026 for the Vatican copy, Windberg (Clm 22242), Linz (Hs. 378) and Brussels (KBR 9290, a copy of Namur 53); the other chapters were compared in the same four copies that day. Read Barlava (2005) and Hoffmann (2006).
 
 ## In Rome · 8–20 March 2027
-Nine scheduled Library opening days. The [daily programme](roma-2027.html) gives the sources and questions for each day.
+The Library is scheduled to open on nine of these days; seven are for the Library and two for the congress. The [daily programme](roma-2027.html) gives the sources and questions for each day.
 
 | Dates | Work package | Inspectable output |
 |---|---|---|
 | 8 March | Admission and orientation at the BAV | Access log; ordered list of requests |
-| 9–12 March | Vat. lat. 8565, pp. 366–380: the book as an object; p. 375b, line 17; Boniface and the episcopal see; the junction with the Life of Burchard | Codicological map; diplomatic line and region annotation; parallel Latin and English; work boundaries |
-| 13–14 March | Brotherhood register and copperplate at Campo Santo Teutonico, by arrangement; review of the first week | Object register with provenance and rights; first-week memorandum |
-| 15–17 March | Vienna, Hannover, St Gallen and Bern by reproduction; the scope of Roman authority | Correction inventory; three-work matrix; claim-by-claim comparison |
+| Before arrival | Vienna, Hannover, St Gallen and Bern by reproduction, from home | Correction inventory; three-work matrix |
+| 9–10 March | Vat. lat. 8565, pp. 366–380: the book as an object; p. 375b, line 17 | Codicological map; diplomatic line and region annotation |
+| 11–12 March | [Ratzinger centenary congress](https://landing.upra.org/ratzinger_2027_en/), Pontifical Athenaeum Regina Apostolorum | Congress notes |
+| 13–14 March | Congress Mass at the Tomb of St Peter, 13 March; brotherhood register and copperplate at Campo Santo Teutonico, by arrangement; review of the first week | Object register with provenance and rights; first-week memorandum |
+| 15–16 March | Vat. lat. 8565: Boniface and the episcopal see; the junction with the Life of Burchard | Parallel Latin and English; work boundaries |
+| 17 March | The scope of Roman authority | Claim-by-claim comparison |
 | 18 March | Return to Vat. lat. 8565 for open readings | Final examination memorandum and annotation set |
 | 19–20 March | Independent work; preserve the research record; departure | Portable archive and publication inventory |
 
