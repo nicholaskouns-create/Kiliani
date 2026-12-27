@@ -164,6 +164,7 @@ where no author was recorded, it says that too.
 | `family/augsburg-artistic-corpus-source.txt` | **E7 / E5 mixed** | Documentary catalogue woven with interpretive framing; read with its register in mind. | N. S. Kouns, Claude (Anthropic). *Content:* Deposited monograph; author not recorded. | 2026-10-26 |
 | `family/plates/README.md` | E4 | The family's own charts and source webpages, kept as issued, with their errors listed. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `family/sources/three-uploaded-lineage-sources-2026-11-22.md` | E4 | Register of three supplied lineage documents with SHA-256 digests and claim boundaries. Moved from research/history/ in version 1.0. | N. S. Kouns, Claude (Anthropic) | 2026-11-22 |
+| `family/springboard-tree-1548-1850.md` | E6 | Supplied tree carried to N. S. Kouns, with a source for each generation and the records still to find. | N. S. Kouns; Claude (Anthropic) | 2026-12-27 |
 | `family/orthogonal-evidence.md` | E6 | Source-linked biographical and collateral evidence across eras; candidate links distinguished. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-16 |
 | `family/sources/armorial-witnesses-2026-12-18.md` | E6 | Armorial, civic and genealogical witness supplement; seven original-resolution IIIF images, source locators and SHA-256 register. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-18 |
 | `research/heckenauer-orthogonal-witnesses-2026-12-19.md` | E4 | Published witness register and archival acquisition leads. | N. S. Kouns / ChatGPT | 2026-12-19 |
@@ -361,7 +362,7 @@ where no author was recorded, it says that too.
 | `tools/e47_image_benchmark.cjs` | tool | Reruns the E₄₇ image benchmark. | N. S. Kouns, Claude (Anthropic) | 2026-12-27 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1334 files; every one is listed above, individually or under a pattern.*
+*1335 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

@@ -1,6 +1,6 @@
 {
   "schema": "kiliani-orthogonal-family-evidence-v1",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "scope": "Initial cross-era pass. Includes new findings, previously indexed anchors, and explicit candidate leads. No pedigree edges silently altered. No private living-relative details added. 18 December: seven unmodified high-resolution archive images and nine linked records; same-plate impressions, catalogue-only leads and civic testimony distinguished. 26 December: OR026, music engraved and published by Wolfgang Kilian; OR009 names the sonatas and their publisher. OR027–OR031 add the Fugger collection, two military prints and two letters from Leopold Mozart to Lotter.",
   "records": [
     {
@@ -374,6 +374,78 @@
       "detail": "Leopold discusses the time needed for musical examples. He sends oboe and bassoon parts for Peasants’ Music and asks Lotter to hold back copies until Leopold has received them.",
       "connection": "The same correspondents as OR030 discuss parts and distribution seven weeks later. Neither letter establishes a family link between the printer and Susanne Lotter.",
       "access": "English translation read"
+    },
+    {
+      "id": "OR032",
+      "date": "1732 (17/19 September)",
+      "people": "Johann Michael, Johannes and Maria Elisabetha Kilian",
+      "branch": "Ittlingen",
+      "source": "Ittlingen Lutheran baptism register, p. 100, 1732",
+      "url": "https://ancestors.familysearch.org/en/LHBT-FFM",
+      "type": "Church register",
+      "detail": "“Joh. Michael”, born 17, baptised 19 September 1732, to “Joh. Kilian, Ux. Maria Elisabetha”.",
+      "connection": "Documents Johannes as Johann Michael's father. Corrects the published 12 September. The entry gives the mother no family name and the father no trade or home town.",
+      "access": "Original record image read, 27 December 2026"
+    },
+    {
+      "id": "OR033",
+      "date": "29 May 1846",
+      "people": "John Killion; Matilda Lanham",
+      "branch": "Claiborne County, Tennessee",
+      "source": "Claiborne County, Tennessee, marriage records (typed transcript), p. 48, 1846",
+      "url": "https://ancestors.familysearch.org/en/L66J-QKB",
+      "type": "Marriage license",
+      "detail": "License issued to John Killion and Matilda Lanham; no return of the ceremony is shown.",
+      "connection": "Settles the name Matilda and the year 1846, as Scalf gives them.",
+      "access": "Original record image read, 27 December 2026"
+    },
+    {
+      "id": "OR034",
+      "date": "August 1870",
+      "people": "John, Sarah, Rebecca and Robert Killion",
+      "branch": "Laurel County, Kentucky",
+      "source": "1870 census, McHargue's precinct, family 132",
+      "url": "https://ancestors.familysearch.org/en/L66J-QKB",
+      "type": "Census",
+      "detail": "John, farmer, born in Tennessee; Sarah, 40; Rebecca, 11; Robert, three months.",
+      "connection": "A record of his birthplace, and of a household after Matilda. Arthur, about 21, is not in it.",
+      "access": "Original record image read, 27 December 2026"
+    },
+    {
+      "id": "OR035",
+      "date": "1813–1890",
+      "people": "John Killion",
+      "branch": "Camp Ground Cemetery, London, Kentucky",
+      "source": "Gravestone photograph, FamilySearch L66J-QKB",
+      "url": "https://ancestors.familysearch.org/en/L66J-QKB",
+      "type": "Gravestone",
+      "detail": "The stone reads John Killion, 1813, 1890.",
+      "connection": "Independent support for the dates carried in Scalf and the tree.",
+      "access": "Original record image read, 27 December 2026"
+    },
+    {
+      "id": "OR036",
+      "date": "1900",
+      "people": "Richard, Patsie, Albert, Alexander, Matilda and Walter Killion",
+      "branch": "Rockcastle County, Kentucky",
+      "source": "1900 census, Rockcastle County, Kentucky, Brodhead precinct, sheet 11, family 209",
+      "url": "https://ancestors.familysearch.org/en/G86V-J98",
+      "type": "Census",
+      "detail": "Richard, born December 1848 in Tennessee, married ten years to Patsie; Alexander, son, born September 1884.",
+      "connection": "Documents Alex as Richard Arthur's son and Patsie as his stepmother.",
+      "access": "Original record image read, 27 December 2026"
+    },
+    {
+      "id": "OR037",
+      "date": "8 June 1910",
+      "people": "Alex Killion; Lizzie Hill; Richard Killion; Susie Goins; J. P. Hill",
+      "branch": "Garrard County, Kentucky",
+      "source": "Garrard County, Kentucky, marriage bond, p. 444, 8 June 1910",
+      "url": "https://ancestors.familysearch.org/en/G86V-J98",
+      "type": "Marriage bond",
+      "detail": "Names both sets of parents: Richard Killion and Susie Goins; J. P. Hill and Eliza, her surname written as Randalls. Alex signed it.",
+      "connection": "One contemporary record for two links of the direct line, Killion and Hill.",
+      "access": "Original record image read, 27 December 2026"
     }
   ],
   "coverage": [

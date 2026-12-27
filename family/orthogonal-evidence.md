@@ -470,3 +470,63 @@ Leopold discusses the time needed for musical examples. He sends oboe and bassoo
 **Family connection:** The same correspondents as OR030 discuss parts and distribution seven weeks later. Neither letter establishes a family link between the printer and Susanne Lotter.
 
 **Source:** [Digital Mozart Edition, letter 0013, lines 1–10](https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0013_LM_Lotter_1755.pdf). Printing correspondence, English translation read.
+
+### OR032 · Johann Michael, Johannes and Maria Elisabetha Kilian
+
+**1732 (17/19 September) · Ittlingen**
+
+“Joh. Michael”, born 17, baptised 19 September 1732, to “Joh. Kilian, Ux. Maria Elisabetha”.
+
+**Family connection:** Documents Johannes as Johann Michael's father. Corrects the published 12 September. The entry gives the mother no family name and the father no trade or home town.
+
+**Source:** [Ittlingen Lutheran baptism register, p. 100, 1732](https://ancestors.familysearch.org/en/LHBT-FFM). Church register, original image read 27 December 2026.
+
+### OR033 · John Killion; Matilda Lanham
+
+**29 May 1846 · Claiborne County, Tennessee**
+
+License issued to John Killion and Matilda Lanham; no return of the ceremony is shown.
+
+**Family connection:** Settles the name Matilda and the year 1846, as Scalf gives them.
+
+**Source:** [Claiborne County, Tennessee, marriage records (typed transcript), p. 48, 1846](https://ancestors.familysearch.org/en/L66J-QKB). Marriage license, original image read 27 December 2026.
+
+### OR034 · John, Sarah, Rebecca and Robert Killion
+
+**August 1870 · Laurel County, Kentucky**
+
+John, farmer, born in Tennessee; Sarah, 40; Rebecca, 11; Robert, three months.
+
+**Family connection:** A record of his birthplace, and of a household after Matilda. Arthur, about 21, is not in it.
+
+**Source:** [1870 census, McHargue's precinct, family 132](https://ancestors.familysearch.org/en/L66J-QKB). Census, original image read 27 December 2026.
+
+### OR035 · John Killion
+
+**1813–1890 · Camp Ground Cemetery, London, Kentucky**
+
+The stone reads John Killion, 1813, 1890.
+
+**Family connection:** Independent support for the dates carried in Scalf and the tree.
+
+**Source:** [Gravestone photograph, FamilySearch L66J-QKB](https://ancestors.familysearch.org/en/L66J-QKB). Gravestone, original image read 27 December 2026.
+
+### OR036 · Richard, Patsie, Albert, Alexander, Matilda and Walter Killion
+
+**1900 · Rockcastle County, Kentucky**
+
+Richard, born December 1848 in Tennessee, married ten years to Patsie; Alexander, son, born September 1884.
+
+**Family connection:** Documents Alex as Richard Arthur's son and Patsie as his stepmother.
+
+**Source:** [1900 census, Rockcastle County, Kentucky, Brodhead precinct, sheet 11, family 209](https://ancestors.familysearch.org/en/G86V-J98). Census, original image read 27 December 2026.
+
+### OR037 · Alex Killion; Lizzie Hill; Richard Killion; Susie Goins; J. P. Hill
+
+**8 June 1910 · Garrard County, Kentucky**
+
+Names both sets of parents: Richard Killion and Susie Goins; J. P. Hill and Eliza, her surname written as Randalls. Alex signed it.
+
+**Family connection:** One contemporary record for two links of the direct line, Killion and Hill.
+
+**Source:** [Garrard County, Kentucky, marriage bond, p. 444, 8 June 1910](https://ancestors.familysearch.org/en/G86V-J98). Marriage bond, original image read 27 December 2026.

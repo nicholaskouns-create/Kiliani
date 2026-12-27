@@ -160,21 +160,17 @@ The maternal plate terminates in **Nicholas "Nick" Kouns**, the paternal in
 Kept because it is a small instance of what the archive is about: one person held
 by two lines, under two versions of a name.
 
-## D-11 · Alex Killion's dates — recorded in FamilySearch
+## D-11 · Alex Killion's dates — partly resolved
 
-**1885–1961**, as FamilySearch records him (`G86V-J98`). The plates' readings
-divide as 1885–1961, **27 Sept 1848** – 5 Jan 1961, 1884–1961 and 1884–1961. The
-1848 would make him 112 and is almost certainly picked up from **Arthur Killion
-(1848–1920)**, directly adjacent on the same plate.
+**27 September 1884 or 1885 – 5 January 1961.** The day and month agree between
+the family plates and [Find a Grave 107655756](https://www.findagrave.com/memorial/107655756).
+The year does not: the 1900 census gives **September 1884**, age 15; the grave
+memorial and FamilySearch (`G86V-J98`) give **1885**. His age on the 1910 marriage
+bond, 24, fits 1885. The 1961 death certificate is a third reading to seek.
 
-*Superseded note, October 2026.* This archive had judged **1884** the better
-reading; the family plates give the day as 27 September. Only a birth or death
-record would fix the day and month.
-
-Same plate, same class of slip: **George Thomas Hill as 17 Aug 1828 –
-11 Jan 1943**, which would be 115 years. Three other plates give **1878**.
-
-Detail: [reynolds-hill-branch.md](reynolds-hill-branch.md).
+The plate that reads 27 Sept **1848** picked up his father's year. On the same
+plate **George Thomas Hill** is given 17 Aug 1828 – 11 Jan 1943; three other
+plates give **1878**. Detail: [reynolds-hill-branch.md](reynolds-hill-branch.md).
 
 ## D-12 · Bigelmair's translation — open
 
@@ -201,14 +197,15 @@ and the original attribution in the research report was right.
 
 Detail: [../cult/worldwide.md](../cult/worldwide.md).
 
-## D-14 · Matilda or Martha Lanham — recorded in FamilySearch
+## D-14 · Matilda or Martha Lanham — resolved
 
-**Martha Lanham, 1817–1869** (`KPWC-VMS`), wife of John Jonas Killion
-(`L66J-QKB`, 1813–1890) and mother of Arthur L. Killion.
+**Matilda Lanham.** The Claiborne County, Tennessee, marriage records (typed
+transcript, p. 48) show a license to **John Killion and Matilda Lanham, 29 May
+1846** ([record image, FamilySearch `L66J-QKB`](https://ancestors.familysearch.org/en/L66J-QKB)). Scalf gives the
+same name and day. Arthur named a daughter Matilda.
 
-*Superseded note, November 2026.* The Scalf family reconstruction, via *Iron and
-Gold*, gives **Matilda** Lanham. Both sources are derivative; the Claiborne or
-Laurel County marriage record would confirm the name from a record of the time.
+FamilySearch has Martha, 1817–1869 (`KPWC-VMS`), married about 1840. The name
+and the marriage date want correcting there, with this record as the source.
 
 ## D-15 · George W. Kouns's death year — recorded in FamilySearch
 
@@ -260,22 +257,19 @@ give **Jerg Conrad Endriss (1535–1610) and Margarette Shad (b. 1535)**, which 
 make Margarette fifty at Susanna's birth in 1585. The correction belongs in
 FamilySearch itself, with NDB as its source.
 
-## D-19 · Alex Killion's mother — open
+## D-19 · Alex Killion's mother — resolved
 
-FamilySearch pairs Arthur Killion (1848–1920) with two wives in different views:
-**Susan "Susie" Goins (1855–1889)** (`G5ZC-3JL`; the March 2025 capture, IMG_7258)
-and **Patsy "Pattie" Goins (1867–1910)** (IMG_7257, and the 14 December fan chart
-IMG_7327, which builds the Gowin–Jett–Pollard ancestry above her). The Lincoln
-County marriage index records A. L. Killion's marriage to **Pattie Goens on
-18 March 1890**, after Susan's death and five years after Alex's birth. If that
-groom is Arthur, Pattie is Alex's stepmother, and the ancestry above her, with
-Joseph Gowin's Revolutionary service, is Alex's only if Susan came of the same
-family.
+**Susie Goins.** Alex's own marriage bond, Garrard County, 8 June 1910, p. 444,
+names his father Richard Killion and his mother Susie Goins. In the 1900 census
+of Rockcastle County, Richard and Patsie have been married ten years, which is
+the Killion–Goens marriage of 18 March 1890; Alexander was already five. Patsy
+"Pattie" Goins is his **stepmother**. Both images are on
+[FamilySearch `G86V-J98`](https://ancestors.familysearch.org/en/G86V-J98), whose tree shows Patsy as his mother and
+wants correcting.
 
-Three records decide it: Alex's 1961 death certificate, which names his mother;
-Franklin M. Goins's 1860 and 1870 census households, where a Susan born about 1855
-would make Susan and Pattie sisters; and Arthur's 1900 household, where the census
-gives the years each wife had been married. See [K3](hinges.md#k3).
+The Gowin–Jett–Pollard ancestry above Pattie, with Joseph Gowin's Revolutionary
+service, is Alex's if Susie came of the same family. Franklin M. Goins's 1860 and
+1870 households are the place to look. See [K3](hinges.md#k3).
 
 ## D-20 · Barbara Comfort Brown's birth year — open
 
@@ -286,6 +280,28 @@ reports John Lanham's marriage to Comfort Brown recorded in North Carolina in 17
 and Abel as the youngest of six children; on that account the birth year, not the
 parentage, is the likelier error. The 1742 marriage record would bound it.
 
+## D-21 · Johann Michael Kilian's birthday — resolved
+
+**Born 17 September, baptised 19 September 1732**, in the Ittlingen Lutheran
+register, p. 100 ([image, FamilySearch `LHBT-FFM`](https://ancestors.familysearch.org/en/LHBT-FFM)). The births on
+the page run 13, 15, 17, 22 September, so the 17 is secure. Indexes and trees
+give 12 September, a misreading of the 7.
+
+## D-22 · Johannes Kilian's wife — open
+
+The register names her **Maria Elisabetha** and gives no family name.
+FamilySearch calls her Maria Regina Elizabeth Heckenenauer (`G6QW-1WH`), born at
+Augsburg in 1693, daughter of Anna Dorothea Warmberger. The sources open to view
+on that profile are the same 1732 baptism twice, which contains neither the
+surname nor Augsburg.
+
+Two checks against the Augsburg tree. Anna Dorothea Warnberger married Wolfgang
+Philipp Kilian in 1696; if she is the mother and Johannes is Philipp's son,
+husband and wife were uncle and niece. And a child of the Heckenauer–Kilian
+marriage of 1694 was not born to it in 1693. The marriage entry of Johannes and
+Maria Elisabetha, before 1732, decides it. See [K8](hinges.md#k8) and
+[K9](hinges.md#k9).
+
 ---
 
 ## Scorecard
@@ -293,10 +309,10 @@ parentage, is the likelier error. The 1742 marriage record would bound it.
 <!-- BEGIN GENERATED: scorecard (tools/build_dossier.py) -->
 | Status | Items |
 |---|---|
-| open | D-02, D-12, D-16, D-17, D-19, D-20 |
-| recorded in FamilySearch | D-00, D-01, D-11, D-14, D-15 |
-| resolved | D-03, D-04, D-05, D-09, D-18 |
-| partly resolved | D-08 |
+| open | D-02, D-12, D-16, D-17, D-20, D-22 |
+| recorded in FamilySearch | D-00, D-01, D-15 |
+| resolved | D-03, D-04, D-05, D-09, D-14, D-18, D-19, D-21 |
+| partly resolved | D-08, D-11 |
 | reversed against this archive | D-06, D-13 |
 | not an error | D-07, D-10 |
 <!-- END GENERATED: scorecard -->

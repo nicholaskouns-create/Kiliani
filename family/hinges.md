@@ -4,9 +4,9 @@
 
 A traversal of the pedigree one link at a time, from the compiler back to the earliest anchor on each line. Each link lists the records that bear on it, who made each record and how far it was seen, what stands in tension, any leads, and the records to seek next, the first being the one most likely to settle the link. Records made by different hands (a court, a church, a census taker, a pension office, a newspaper, a laboratory) can witness a link independently; a tree, and a chart copied from it, cannot.
 
-Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026); Revolutionary records and the 14 December captures (Claude (Anthropic), 14 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). The FamilySearch genealogy presents the family pedigree; the ledger records additional historical witnesses and dated source comparisons.
+Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026); Revolutionary records and the 14 December captures (Claude (Anthropic), 14 December 2026); original records read on FamilySearch (Claude (Anthropic), 27 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). The FamilySearch genealogy presents the family pedigree; the ledger records additional historical witnesses and dated source comparisons.
 
-**41 links:** 3 documented · 34 likely · 0 speculative · 4 open. For 11 of them (K2, K3, K4, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
+**41 links:** 6 documented · 31 likely · 0 speculative · 4 open. For 9 of them (K2, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
 **Grades** — the family README's, applied to links, with *open* added for joins the audit holds open: **documented**, anchored in a primary record, or an authoritative museum, library or biographical reference · **likely**, consistent derivative reconstruction; the underlying record has not been inspected · **speculative**, uncorroborated, or in tension with stronger evidence · **open**, proposed, but no record yet bears on the join.
 
@@ -22,15 +22,15 @@ Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), col
 |---|---|---|---|---|---|---|
 | [K1](#k1) | Nicholas Shane Kouns (b. 1965, Danville, Kentucky) | Anna Rose Killion (1931–2015) and Donald Ray Kouns (1932–2003) | **documented** | 1 | 1 | The compiler's birth certificate is the record of the time; as a living person's record it is not reproduced in this public archive. |
 | [K2](#k2) | Anna Rose Killion (25 May 1931 – 2015) | Alex Killion (1885–1961) and Edna Elizabeth "Lizzie" Hill (1895–1973) | **documented** | 1 | 1 | Anna Rose Kouns's death certificate (2015), which names her parents and settles 18 or 19 June. |
-| [K3](#k3) | Alex J. Killion (1885–1961) | Arthur L. Killion (1848–1920) and Susan Goins (1855–1889) | **likely** | 0 | 3 | Alex Killion's death certificate (1961), which names his parents. |
-| [K4](#k4) | Arthur L. Killion (1848–1920) | John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham | **likely** | 0 | 3 | Arthur L. Killion's death certificate (1920), which would name both parents and so settle Matilda or Martha. |
+| [K3](#k3) | Alex J. Killion (1885–1961) | Richard Arthur Killion (1848–1920) and Susan "Susie" Goins (1855–1889) | **documented** | 2 | 3 | Franklin M. Goins's 1860 and 1870 census households: a Susan born about 1855 there would make Susie and Pattie sisters and carry the Gowin line to Alex. |
+| [K4](#k4) | Richard Arthur L. Killion (1848–1920) | John J. Killion (1813–1890) and Matilda Lanham (FamilySearch: Martha) | **likely** | 2 | 3 | The 1850 and 1860 census households of John Killion in Laurel County, listing Richard or Arthur as a child: the record that makes this link documented. |
 | [K5](#k5) | John J. Killion (1813–1890) | William Killion (1768–1850) and Alley Coleman (b. 1789) | **likely** | 1 | 3 | William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs. |
 | [K6](#k6) | William Killion (c. 1768–1850) | Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816) | **likely** | 2 | 4 | Moravian Archives, Winston-Salem: the Friedland congregation's records for Anna Gertraut Fockel, formerly Kilian, née Balspach (d. 1816): her burial entry and any memoir (Lebenslauf), which may name her children. |
-| [K7](#k7) | Michael Kilian of Pennsylvania and North Carolina | identity with Johann Michael Kilian, baptised at Ittlingen on 12 September 1732 | **likely** | 1 | 2 | EABW Stuttgart (requested 10 December): the 1732 baptism in K 273 with the father's origin and the sponsors, and, if Ittlingen kept one, the 1749 communicants list said to record his departure. |
-| [K8](#k8) | Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) | Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer) | **likely** | 0 | 3 | The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written. |
-| [K9](#k9) | Johannes Kilian (1689–1742) | Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture) | **likely** | 0 | 2 | Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732. |
+| [K7](#k7) | Michael Kilian of Pennsylvania and North Carolina | identity with Johann Michael Kilian, born 17 and baptised 19 September 1732 at Ittlingen | **likely** | 2 | 2 | The 1749 Ittlingen communicants list, said to record his departure: with the Dragon list it would make one man of the two. |
+| [K8](#k8) | Johann Michael Kilian (bapt. 19 September 1732, Ittlingen) | Johannes Kilian and Maria Elisabetha, as the register names them | **documented** | 1 | 3 | The marriage of Johannes Kilian and Maria Elisabetha before 1732, in Ittlingen or a neighbouring parish: it would give her family name and his father or home town. |
+| [K9](#k9) | Johannes Kilian (1689–1742) | Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture) | **likely** | 0 | 2 | The Ittlingen marriage or citizenship entry naming Johannes's father or home town. |
 
-Open or speculative: none. No primary record yet in hand: K3, K4, K8, K9.
+Open or speculative: none. No primary record yet in hand: K9.
 
 ### Kouns (paternal)
 
@@ -66,14 +66,14 @@ Open or speculative: U7. No primary record yet in hand: U6.
 
 | Link | Child | Parents | Grade | Primary | Derivative | First record to seek |
 |---|---|---|---|---|---|---|
-| [H1](#h1) | Edna Elizabeth "Lizzie" Hill (1895–1973) | John Patterson Hill (1849–1923) and Ann Elizabeth "Eliza" Reynolds (1856–1944) | **likely** | 0 | 2 | Lizzie Killion's death certificate (1973), which would name her parents. |
+| [H1](#h1) | Edna Elizabeth "Lizzie" Hill (1895–1973) | John Patterson Hill (1849–1923) and Ann Elizabeth "Eliza" Reynolds (1856–1944) | **documented** | 1 | 2 | Lizzie Killion's death certificate (1973), which would name her parents. |
 | [H2](#h2) | Ann Elizabeth "Eliza" Reynolds (1856–1944) | John Wesley "Creek John" Reynolds (1833–1921) and Francena Baker (1834–1899) | **likely** | 0 | 1 | Ann Elizabeth Hill's death certificate (1944), which would name her parents. |
 | [H3](#h3) | John Wesley Reynolds (1833–1921) | Henry A. Reynolds and Patsy Goins | **likely** | 0 | 1 | John Wesley Reynolds death certificate and Henry A. Reynolds probate. |
 | [H4](#h4) | Henry A. Reynolds (1801–1865) | Henry Reynolds Jr. and Elizabeth Willis | **likely** | 0 | 1 | Henry Jr. probate and 1797 marriage record. |
 | [H5](#h5) | Henry Reynolds Jr. (1771–1856) | Henry Reynolds and Elizabeth McClain | **likely** | 0 | 1 | Henry Reynolds estate and original family Bible; identify the separately listed 1826 Henry L. Reynolds will before associating it. |
 | [H6](#h6) | Henry Reynolds (c. 1737–1824), Kentucky | Thomas Reynolds Sr. (candidate c. 1695–1703) and Margaret (proposed) | **open** | 1 | 1 | Original Mecklenburg Deed Book 4 pp. 367–368; compare pp. 303–304 and 374–375, trace Henry's land sale and Kentucky arrival. |
 
-Open or speculative: H6. No primary record yet in hand: H1, H2, H3, H4, H5.
+Open or speculative: H6. No primary record yet in hand: H2, H3, H4, H5.
 
 ### Dahn–Alsace Kuntz (alternative paternal path; follows P7)
 
@@ -138,17 +138,20 @@ Open or speculative: none. No primary record yet in hand: G1.
 - The 1940 census household of Alex Killion, which states each member's relationship to the head.
 
 <a id="k3"></a>
-### K3 · Alex J. Killion (1885–1961) ← Arthur L. Killion (1848–1920) and Susan Goins (1855–1889)
+### K3 · Alex J. Killion (1885–1961) ← Richard Arthur Killion (1848–1920) and Susan "Susie" Goins (1855–1889)
 
-**likely** · *FamilySearch genealogy:* Arthur and Susan → Alex is displayed in the FamilySearch line (March 2025 capture).
+**documented** · *FamilySearch genealogy:* Arthur and Susan → Alex in the March 2025 capture; the current page shows Patsy as his mother and needs correcting.
 
+- *vital record* · read (original record image on FamilySearch, 27 December 2026) — [Garrard County, Kentucky, marriage bond, p. 444, 8 June 1910](https://ancestors.familysearch.org/en/G86V-J98). Alex Killion, 24, farmer, born Garrard County; father Richard Killion, mother Susie Goins. Alex signed it himself.
+- *census* · read (original record image on FamilySearch, 27 December 2026) — [1900 census, Rockcastle County, Kentucky, Brodhead precinct, sheet 11, family 209](https://ancestors.familysearch.org/en/G86V-J98). Richard Killion, head, born December 1848 in Tennessee, with Alexander, son, born September 1884. Wife Patsie, married ten years: the marriage of 18 March 1890, so she is stepmother to Alexander, Albert and Matilda.
 - *family tree* · archive — FamilySearch G86V-J98, 9QYK-CY4, G5ZC-3JL. Arthur and Susan as Alex's parents; Susan is not otherwise named in this archive.
 - *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch My Family Lines, saved 30 March 2025](https://ancestors.familysearch.org/en/9QYK-CY4). Arthur Killion and Susan Goins followed by Alex Killion.
 - *family tree* · read (supplied FamilySearch screenshot) — FamilySearch fan chart IMG_7327.jpeg, supplied 14 December 2026. Richard Arthur Killion (1848–1920) paired with Patsy "Pattie" Goins (1867–1910) as Alex's parents; Pattie's parents Franklin M. Goins (1827–1895) and Hannah Wheeler (1830–1909); above them Francis Gowin × Nancy Jett, Pvt Joseph Gowin × Judith Pollard and Isaac Jett × Mary Fletcher.
 
 **In tension.**
 
-- Two mothers in one tree: FamilySearch pairs Arthur with Susan Goins (1855–1889) in the March 2025 capture and with Patsy "Pattie" Goins (1867–1910) in IMG_7257 and the 14 December fan chart. If the A. L. Killion who married Pattie Goens on 18 March 1890 is Arthur, that marriage follows Susan's death and Alex's birth, and Pattie is Alex's stepmother; the Gowin–Jett–Pollard ancestry above her is then Alex's only if Susan came of the same family ([D-19](discrepancies.md)).
+- Resolved: his mother is Susie Goins, named on his own marriage bond. Patsy "Pattie" Goins is his stepmother ([D-19](discrepancies.md)). The Gowin–Jett–Pollard ancestry above Pattie is Alex's only if Susie came of the same family.
+- Birth year: September 1884 (1900 census) or 1885 (gravestone); D-11.
 
 **Leads.**
 
@@ -158,34 +161,35 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **Next records.**
 
-- Alex Killion's death certificate (1961), which names his parents.
-- The 1900 census household of Arthur Killion, with Alex about fifteen, and the years-married figure the census gives beside Arthur's wife.
-- Franklin M. Goins's 1860 and 1870 census households: a Susan born about 1855 there would make Susan and Pattie sisters.
+- Franklin M. Goins's 1860 and 1870 census households: a Susan born about 1855 there would make Susie and Pattie sisters and carry the Gowin line to Alex.
+- Alex Killion's death certificate (1961), a third record of his parents.
 
 <a id="k4"></a>
-### K4 · Arthur L. Killion (1848–1920) ← John J. Killion (1813–1890) and Martha (Scalf: Matilda) Lanham
+### K4 · Richard Arthur L. Killion (1848–1920) ← John J. Killion (1813–1890) and Matilda Lanham (FamilySearch: Martha)
 
-**likely** · *FamilySearch genealogy:* D-14 is settled for Martha Lanham; Scalf's Matilda is kept as a reading.
+**likely** · *FamilySearch genealogy:* FamilySearch gives the same father; its Martha should read Matilda.
 
+- *vital record* · read (original record image on FamilySearch, 27 December 2026) — [Claiborne County, Tennessee, marriage records (typed transcript), p. 48, 1846](https://ancestors.familysearch.org/en/L66J-QKB). License issued to John Killion and Matilda Lanham, 29 May 1846. The page shows no return of the ceremony.
+- *census* · read (original record image on FamilySearch, 27 December 2026) — [1900 census, Rockcastle County, Kentucky, Brodhead precinct, sheet 11, family 209](https://ancestors.familysearch.org/en/9QYK-CY4). Richard Killion, born December 1848 in Tennessee, both parents recorded as born in Tennessee. He named children Alexander, Matilda and Walter: the names of his brothers in Scalf and FamilySearch, and of the bride of 1846.
 - *published family history* · read — [E. D. Scalf, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). John J. Killion married Matilda Lanham in Claiborne County, Tennessee, on 29 May 1846; they were already the parents of two sons, Walter and Arthur, when they arrived in Laurel County, Kentucky, in 1849. The family list gives Arthur L. Killion, born 1848.
 - *family tree* · archive — FamilySearch 9QYK-CY4, L66J-QKB, KPWC-VMS. John Jonas Killion and Martha Lanham as Arthur's parents.
 - *family tree* · read (supplied FamilySearch screenshot) — [FamilySearch My Family Lines, saved 30 March 2025](https://ancestors.familysearch.org/en/L66J-QKB). John Killion and Martha Lanham followed by Arthur.
 
 **In tension.**
 
-- Matilda (Scalf) or Martha (FamilySearch): D-14.
+- Matilda is the bride's name in the county record of 1846, as in Scalf; FamilySearch's Martha, married about 1840, has no record behind it seen here (D-14).
 
 **Next records.**
 
-- Arthur L. Killion's death certificate (1920), which would name both parents and so settle Matilda or Martha.
-- The 1850 and 1860 census households of John J. Killion in Laurel County, which list each member by name.
-- The Claiborne County marriage record of 29 May 1846.
+- The 1850 and 1860 census households of John Killion in Laurel County, listing Richard or Arthur as a child: the record that makes this link documented.
+- Arthur's death certificate, or his children's records naming his parents.
 
 <a id="k5"></a>
 ### K5 · John J. Killion (1813–1890) ← William Killion (1768–1850) and Alley Coleman (b. 1789)
 
 **likely** · *FamilySearch genealogy:* Explicit parent–child connector to John Jonas in the supplied pedigree graph.
 
+- *census* · read (original record image on FamilySearch, 27 December 2026) — [1870 census, Laurel County, Kentucky, McHargue's precinct, family 132](https://ancestors.familysearch.org/en/L66J-QKB). John Killion, farmer, born in Tennessee, personal estate $200; Sarah, 40; Rebecca, 11; Robert, three months, the last three born in Kentucky. His age reads as 56, the first digit unclear. Matilda is gone and Sarah keeps house.
 - *published family history* · read — [E. D. Scalf, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). One of William's sons was John J. Killion, born 1813 in North Carolina. William went to Warren County, Tennessee, shortly before 1820 and appears in its 1820 census, then moved to Claiborne County, where his daughter Nancy is in the 1850 census. John sold out in Claiborne County to W. R. Recktor and went to Laurel County, Kentucky; his brother Andrew went with him and settled in Whitley County.
 - *census* · read — [1820 census of Warren County, Tennessee: surname list compiled by Wanda Muncey Gant (TNGenWeb)](https://tngenweb.org/warren/?p=55). William Killian and David Killian are heads of household on page 2. The 1820 schedule names only heads of household, so it places William in Warren County, as Scalf does, but cannot name John J.
 - *family tree* · archive — FamilySearch L66J-QKB. William as John Jonas's father.
@@ -193,11 +197,12 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **In tension.**
 
-- Birthplace: Scalf has North Carolina, 1813; the maternal ledger has Claiborne County, Tennessee. The 1850 census, which records birthplaces, would settle it.
+- Birthplace: the 1870 census says Tennessee; Scalf has North Carolina; FamilySearch has Kentucky. The 1850 census is the next check.
 - Same name, same year: [Goodspeed's 1887 history of Obion County, Tennessee](https://tngenweb.org/obion/?p=407) gives the merchant Henry Killion's parents as John and Christinia (Snider) Killion, the father born in 1813 in Tennessee and dead in February 1886; Henry was born in Missouri in 1841. He is not John J. of Laurel County, who died in 1890, and records for the two must be kept apart.
 
 **Leads.**
 
+- Three Killion–Lanham marriages in Claiborne County in 1846 (Scalf): Andrew and Ann Killion on 15 February, John J. on 29 May. They place John J. with his siblings, in the county where William lived.
 - The same compiler lists a William Killian among the names found in both the 1810 Rutherford County, Tennessee, census and the 1820 Warren list ([USGenWeb Archives](https://files.usgwarchives.us/tn/warren/census/1820/1820cens.txt)). A William in Tennessee by 1810 would bear on where John J. was born; a shared name does not make him the same man.
 - Scalf's Andrew, John J.'s brother, of Whitley County, Kentucky: his records may name their father.
 
@@ -247,10 +252,11 @@ Open or speculative: none. No primary record yet in hand: G1.
 - Y-DNA: a descendant of John Killion and Becky Wilborn, as the 2008 report proposes, and a male-line descendant of John J. Killion (K5), each against the William baseline.
 
 <a id="k7"></a>
-### K7 · Michael Kilian of Pennsylvania and North Carolina ← identity with Johann Michael Kilian, baptised at Ittlingen on 12 September 1732
+### K7 · Michael Kilian of Pennsylvania and North Carolina ← identity with Johann Michael Kilian, born 17 and baptised 19 September 1732 at Ittlingen
 
 **likely** · *FamilySearch genealogy:* The FamilySearch pedigree records Johann Killion (1732–1781).
 
+- *church register* · read (original record image on FamilySearch, 27 December 2026) — [Ittlingen Lutheran baptism register, p. 100, 1732](https://ancestors.familysearch.org/en/LHBT-FFM). “Joh. Michael”, born 17 September, baptised 19 September 1732; parents “Joh. Kilian, Ux. Maria Elisabetha”. Sponsors read as Michael Funck, Bernhard Schültz, Barbara Kru… and Elisabetha Kohlerber(in). No maiden name, trade or home town.
 - *passenger list* · read — [*Pennsylvania German Pioneers*, facsimile volume, List 137 C, p. 467](https://nicholaskouns-create.github.io/Kiliani/assets/family/migration/Dragon-1749-List-137C-p467-Michael-Killian.jpg). Michael Killion, with a cross between the two names: the mark of a man whose name another hand wrote. The Dragon, Philadelphia, 26 September 1749; George Spencer, master, from Rotterdam and last from Deal. The heading on p. 465 counts 503 whole freights, from the Palatinate and Zweibrücken. The vowel before the final n may be o or a.
 - *passenger list* · archive — [Passenger-name index (galliagenealogy.com) and the Strassburger–Hinke voyage index, as recorded in the 10 December audit](https://galliagenealogy.com/Immigration/passenger_karc-kim.htm). Michael Kilian with the Dragon, 1749. The voyage index identifies the Dragon of 26 September 1749 as list 137 (vol. I p. 413, vol. II p. 465), and a secondary transcription names Michael Kilian for that voyage. The Dragon that arrived on 17 October 1749 is a separate voyage, List 143 C.
 - *compiled genealogy* · excerpt — W. Milam, Killian compilation on RootsWeb. Johann Michael Kilian, son of Johannes and Maria Elizabetha Kilian, born 12 September 1732; on the 1749 communicants list at seventeen, leaving on the Dragon; married Anna Gertraut (Balspach), possibly in Lancaster County, Pennsylvania; their first three children born 1756–1759 in Pennsylvania. The compilation writes the town as Ettlingen.
@@ -259,6 +265,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **In tension.**
 
+- Day: the register reads born 17, baptised 19 September. The entries around it run 13, 15, 17, 22, which fixes the reading; the published 12 September is a misreading ([D-21](discrepancies.md)).
 - Place: the compilation writes Ettlingen, a different town; the register this archive tracks is Ittlingen, K 273.
 - Mother: Maria Elizabetha (compilation), Maria Regina Elizabeth Heckenenauer (LHBT-FFM), or Elisabetha Kilian, 1712–1777 (November capture).
 
@@ -268,16 +275,17 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **Next records.**
 
-- EABW Stuttgart (requested 10 December): the 1732 baptism in K 273 with the father's origin and the sponsors, and, if Ittlingen kept one, the 1749 communicants list said to record his departure.
+- The 1749 Ittlingen communicants list, said to record his departure: with the Dragon list it would make one man of the two.
 - The Pennsylvania baptism of Maria Margaret (1758): its congregation is the place to look for the 1756 and 1759 baptisms and a marriage.
 - Burgert, *Eighteenth Century Emigrants from German-Speaking Lands to North America*, vol. 1: *The Northern Kraichgau* (Pennsylvania German Society, 1983): whether it has a Kilian entry for Ittlingen.
 - Pennsylvania State Archives, Record Group 26: the companion lists for the Dragon of 26 September 1749, List A (the captain’s) and List B (the oath of allegiance). Lists B and C carry the signatures or marks of men aged sixteen and over.
 
 <a id="k8"></a>
-### K8 · Johann Michael Kilian (bapt. 12 September 1732, Ittlingen) ← Johannes Killian (1689–1742) and Elisabetha Kilian (1712–1777; alternate reading Maria Regina Elizabeth Heckenenauer)
+### K8 · Johann Michael Kilian (bapt. 19 September 1732, Ittlingen) ← Johannes Kilian and Maria Elisabetha, as the register names them
 
-**likely** · *FamilySearch genealogy:* The 12 December capture also displays the Philipp–Johannes connector; the conflicting readings of Johann Michael's mother remain separately recorded.
+**documented** · *FamilySearch genealogy:* The 12 December capture also displays the Philipp–Johannes connector; the conflicting readings of Johann Michael's mother remain separately recorded.
 
+- *church register* · read (original record image on FamilySearch, 27 December 2026) — [Ittlingen Lutheran baptism register, p. 100, 1732](https://ancestors.familysearch.org/en/LHBT-FFM). “Joh. Michael”, born 17 September, baptised 19 September 1732; parents “Joh. Kilian, Ux. Maria Elisabetha”. Sponsors read as Michael Funck, Bernhard Schültz, Barbara Kru… and Elisabetha Kohlerber(in). No maiden name, trade or home town.
 - *family tree* · archive — [FamilySearch LHBT-FFM](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781). Johannes Killian and Maria Regina Elizabeth Heckenenauer as the parents.
 - *church register* · cited — Two baptism index entries cited on LHBT-FFM. One indexes the child as Joh Michael Kolan; the entries were not read.
 - *family tree* · read (supplied FamilySearch screenshot) — FamilySearch My Family Lines, saved 30 March 2025. Johannes and Elisabetha followed by Johann Killion (1732–1781). Maiden name not shown.
@@ -285,6 +293,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **In tension.**
 
+- Day: the register reads born 17, baptised 19 September. The entries around it run 13, 15, 17, 22, which fixes the reading; the published 12 September is a misreading ([D-21](discrepancies.md)).
 - The mother's name has three readings; see K7.
 - March 2025 capture reads Elisabetha Kilian, 1712–1777; alternate profile reading Maria Regina Elizabeth Heckenenauer, reportedly c.1693, is retained.
 
@@ -294,8 +303,9 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **Next records.**
 
-- The Ittlingen baptism of 12 September 1732 (K 273), requested from EABW Stuttgart on 10 December 2026: the parents' names as written.
-- The marriage of Johannes Kilian before 1732, which the same request asks for, and his burial in 1742.
+- The marriage of Johannes Kilian and Maria Elisabetha before 1732, in Ittlingen or a neighbouring parish: it would give her family name and his father or home town.
+- Baptisms of their other children at Ittlingen, and Johannes's burial.
+- *Ortssippenbuch Oberacker* (Herzer, 1970): FamilySearch puts Johannes's death in Kraichtal, which includes Oberacker, where another Johann Kilian had a son Johann Michael in 1730.
 
 <a id="k9"></a>
 ### K9 · Johannes Kilian (1689–1742) ← Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture)
@@ -307,6 +317,8 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **In tension.**
 
+- The sources open to view on Johannes's FamilySearch page (27 December 2026) are two copies of his son's 1732 baptism, which says nothing of his own parents, birth or origin. The page puts his birth at Augsberg in Illschwang, Amberg-Sulzbach, a different place from Augsburg.
+- His wife's profile makes her a daughter of Anna Dorothea Warmberger, whose namesake married Philipp's son Wolfgang Philipp in 1696. If both links held, Johannes would have married his niece ([D-22](discrepancies.md)).
 - The earlier 11 December capture did not expose this connector; the 12 December capture displays it.
 - Chronology of the mother: [NDB](https://www.deutsche-biographie.de/gnd123380464.html#ndbcontent) dates Philipp's marriage to Susanne, daughter of the art publisher Elias Lotter, to 1651, records no second marriage, and names Wolfgang Philipp and Jeremias I (1665–1730) among twelve children. A son born to her in 1689 would come thirty-eight years into the marriage, and the tree's own 1583 birth for her mother, Barbara Schmidt, puts Susanna in her mid-fifties at the youngest. The father in the tree is untouched; the mother is in tension ([D-17](discrepancies.md)). If Philipp is the father, the mother is a later wife whom NDB does not record.
 
@@ -321,6 +333,8 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **Next records.**
 
+- The Ittlingen marriage or citizenship entry naming Johannes's father or home town.
+- Philipp Kilian's 1693 estate and guardianship papers at Augsburg: a son aged four would be a named ward.
 - Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732.
 - The burial of Elisabeth Kilian, née Müller (1720), and any inventory of her estate naming her son; Hämmerle's 1928 edition of the evangelical death register may hold the burial.
 - Georg Christoph Kilian's family chronicle, *Kunst und Ehrengedächtnis des Kilian'schen Geschlechts*, Staats- und Stadtbibliothek Augsburg.
@@ -609,20 +623,21 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="h1"></a>
 ### H1 · Edna Elizabeth "Lizzie" Hill (1895–1973) ← John Patterson Hill (1849–1923) and Ann Elizabeth "Eliza" Reynolds (1856–1944)
 
-**likely** · *FamilySearch genealogy:* D-01 is settled for Edna Elizabeth Hill.
+**documented** · *FamilySearch genealogy:* D-01 is settled for Edna Elizabeth Hill.
 
+- *vital record* · read (original record image on FamilySearch, 27 December 2026) — [Garrard County, Kentucky, marriage bond, p. 444, 8 June 1910](https://ancestors.familysearch.org/en/G86V-J98). Bride Lizzie Hill, 22, born Garrard County; father J. P. Hill, mother Eliza, whose surname is written as Randalls and answers to Reynolds.
 - *family papers* · archive — The Reynolds–Hill family papers: the plates and Our Family Story. Eliza Reynolds (7 September 1856 – 11 October 1944) married John Patterson Hill (12 September 1849 – 18 April 1923); two children, George Thomas Hill (1878–1943) and Elizabeth "Lizzie" Hill (1895–1973), the direct line.
 - *family tree* · archive — FamilySearch G86V-5MT. Edna Elizabeth Hill, 1895–1973.
 
 **In tension.**
 
 - Her name: Edna Elizabeth (FamilySearch, adopted), Elizabeth (obituary), Edna E. (one plate): D-01.
+- Age: the bond makes her 22 in 1910, so born about 1888; the family papers give 1895, which would make her 14 or 15. The 1900 census household would settle it.
 
 **Next records.**
 
 - Lizzie Killion's death certificate (1973), which would name her parents.
 - The 1900 census household of John P. Hill, with Lizzie about four.
-- The return for her marriage to Alex Killion, 8 June 1910, and the Lancaster Cemetery record, both of which D-01 names.
 
 <a id="h2"></a>
 ### H2 · Ann Elizabeth "Eliza" Reynolds (1856–1944) ← John Wesley "Creek John" Reynolds (1833–1921) and Francena Baker (1834–1899)
