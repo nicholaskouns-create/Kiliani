@@ -6254,3 +6254,166 @@
 {"round":40,"q":"Pesachim 18b:10","c":"Pesachim 18b:1","p":0.592,"y":0}
 {"round":40,"q":"Arakhin 2a:13","c":"Temurah 2a:7","p":0.294,"y":1}
 {"round":40,"q":"Arakhin 2a:13","c":"Bava Metzia 91a:3","p":0.517,"y":0}
+{"round":41,"q":"Avodah Zarah 51b:17","c":"Avodah Zarah 44b:10","p":0.488,"y":1}
+{"round":41,"q":"Bava Batra 57b:11","c":"Bava Batra 57b:12","p":0.53,"y":0}
+{"round":41,"q":"Bava Batra 57b:11","c":"Berakhot 53a:21","p":0.338,"y":1}
+{"round":41,"q":"Zevachim 119a:4","c":"Megillah 10a:3","p":0.095,"y":1}
+{"round":41,"q":"Sukkah 18b:3","c":"Eruvin 90b:5","p":0.265,"y":1}
+{"round":41,"q":"Niddah 26a:14","c":"Rosh Hashanah 27b:11","p":0.289,"y":1}
+{"round":41,"q":"Bava Kamma 106a:12","c":"Bava Kamma 106a:15","p":0.625,"y":0}
+{"round":41,"q":"Yevamot 51b:1","c":"Yevamot 53a:9","p":0.117,"y":1}
+{"round":41,"q":"Bekhorot 44b:14","c":"Bekhorot 40a:5","p":0.07,"y":1}
+{"round":41,"q":"Bava Batra 114b:3","c":"Arakhin 7a:18","p":0.311,"y":1}
+{"round":41,"q":"Bava Batra 114b:3","c":"Bava Batra 159b:8","p":0.117,"y":1}
+{"round":41,"q":"Shabbat 126a:3","c":"Eruvin 102a:2","p":0.194,"y":1}
+{"round":41,"q":"Beitzah 28b:12","c":"Ketubot 61b:7","p":0.062,"y":1}
+{"round":41,"q":"Bekhorot 40a:19","c":"Niddah 28a:13","p":0.618,"y":0}
+{"round":41,"q":"Bekhorot 40a:19","c":"Niddah 29a:17","p":0.69,"y":0}
+{"round":41,"q":"Bekhorot 40a:19","c":"Bava Batra 127a:7","p":0.505,"y":0}
+{"round":41,"q":"Bekhorot 40a:19","c":"Niddah 28a:12","p":0.526,"y":0}
+{"round":41,"q":"Rosh Hashanah 18a:8","c":"Yevamot 105a:13","p":0.01,"y":1}
+{"round":41,"q":"Berakhot 36b:19","c":"Berakhot 44a:11","p":0.104,"y":1}
+{"round":41,"q":"Zevachim 117a:8","c":"Megillah 9b:15","p":0.163,"y":1}
+{"round":41,"q":"Nedarim 85b:7","c":"Ketubot 59a:13","p":0.176,"y":1}
+{"round":41,"q":"Zevachim 97b:5","c":"Pesachim 85a:2","p":0.291,"y":1}
+{"round":41,"q":"Zevachim 97b:5","c":"Pesachim 95a:7","p":0.206,"y":1}
+{"round":41,"q":"Nedarim 16a:4","c":"Shevuot 19b:15","p":0.383,"y":1}
+{"round":41,"q":"Pesachim 43a:2","c":"Moed Katan 9b:20","p":0.025,"y":1}
+{"round":41,"q":"Shabbat 30b:3","c":"Berakhot 6b:36","p":0.392,"y":1}
+{"round":41,"q":"Shabbat 30b:3","c":"Berakhot 6b:35","p":0.09,"y":1}
+{"round":41,"q":"Shabbat 30b:3","c":"Berakhot 6b:34","p":0.029,"y":1}
+{"round":41,"q":"Arakhin 2a:6","c":"Arakhin 4b:4","p":0.87,"y":0}
+{"round":41,"q":"Megillah 4b:13","c":"Megillah 2a:3","p":0.741,"y":0}
+{"round":41,"q":"Arakhin 23b:3","c":"Bava Batra 174b:15","p":0.691,"y":0}
+{"round":41,"q":"Arakhin 23b:3","c":"Gittin 49b:18","p":0.603,"y":0}
+{"round":41,"q":"Arakhin 23b:3","c":"Arakhin 23b:1","p":0.687,"y":0}
+{"round":41,"q":"Berakhot 61a:5","c":"Eruvin 18a:15","p":0.343,"y":1}
+{"round":41,"q":"Berakhot 61a:5","c":"Eruvin 18a:16","p":0.11,"y":1}
+{"round":41,"q":"Berakhot 61a:5","c":"Eruvin 18a:17","p":0.015,"y":1}
+{"round":41,"q":"Eruvin 18a:16","c":"Eruvin 18a:26","p":0.522,"y":0}
+{"round":41,"q":"Eruvin 18a:16","c":"Berakhot 61a:16","p":0.522,"y":0}
+{"round":41,"q":"Eruvin 18a:16","c":"Eruvin 18a:15","p":0.521,"y":0}
+{"round":41,"q":"Eruvin 18a:16","c":"Eruvin 18a:20","p":0.519,"y":0}
+{"round":41,"q":"Shevuot 32b:14","c":"Shevuot 36a:23","p":0.075,"y":1}
+{"round":41,"q":"Shevuot 12a:13","c":"Shevuot 12a:11","p":0.729,"y":0}
+{"round":41,"q":"Shevuot 12a:13","c":"Pesachim 73a:11","p":0.104,"y":1}
+{"round":41,"q":"Keritot 17b:3","c":"Keritot 15b:21","p":0.452,"y":1}
+{"round":41,"q":"Keritot 17b:3","c":"Keritot 12b:8","p":0.399,"y":1}
+{"round":41,"q":"Ketubot 67a:2","c":"Shabbat 33b:4","p":0.078,"y":1}
+{"round":41,"q":"Bava Batra 25b:11","c":"Bava Metzia 117a:9","p":0.451,"y":1}
+{"round":41,"q":"Bava Batra 25b:11","c":"Bava Batra 18b:7","p":0.385,"y":1}
+{"round":41,"q":"Chagigah 25b:8","c":"Berakhot 19b:5","p":0.188,"y":1}
+{"round":41,"q":"Chagigah 25b:8","c":"Eruvin 30b:15","p":0.13,"y":1}
+{"round":41,"q":"Chagigah 25b:8","c":"Niddah 57a:11","p":0.125,"y":1}
+{"round":41,"q":"Yevamot 119a:9","c":"Chullin 77b:13","p":0.375,"y":1}
+{"round":41,"q":"Bava Kamma 50a:21","c":"Eruvin 63a:17","p":0.201,"y":1}
+{"round":41,"q":"Zevachim 66b:16","c":"Zevachim 67a:2","p":0.522,"y":0}
+{"round":41,"q":"Sotah 15b:10","c":"Avodah Zarah 37b:17","p":0.031,"y":1}
+{"round":41,"q":"Ketubot 74a:3","c":"Yevamot 106a:1","p":0.342,"y":1}
+{"round":41,"q":"Ketubot 74a:3","c":"Yevamot 106a:3","p":0.081,"y":1}
+{"round":41,"q":"Bava Kamma 49b:12","c":"Bava Metzia 102a:11","p":0.164,"y":1}
+{"round":41,"q":"Bava Batra 18a:8","c":"Bava Batra 83a:1","p":0.242,"y":1}
+{"round":41,"q":"Bava Batra 18a:8","c":"Bava Batra 83a:2","p":0.402,"y":1}
+{"round":41,"q":"Sotah 47a:16","c":"Chullin 82a:2","p":0.355,"y":1}
+{"round":41,"q":"Eruvin 33a:7","c":"Eruvin 101b:7","p":0.196,"y":1}
+{"round":41,"q":"Sukkah 17b:6","c":"Shabbat 79a:10","p":0.391,"y":1}
+{"round":41,"q":"Beitzah 21a:8","c":"Pesachim 46b:5","p":0.092,"y":1}
+{"round":41,"q":"Beitzah 21a:8","c":"Pesachim 62a:4","p":0.107,"y":1}
+{"round":41,"q":"Bava Kamma 102a:3","c":"Sukkah 40a:8","p":0.611,"y":0}
+{"round":41,"q":"Bava Kamma 102a:3","c":"Megillah 7b:13","p":0.147,"y":1}
+{"round":41,"q":"Bava Metzia 81b:4","c":"Ketubot 27b:3","p":0.424,"y":1}
+{"round":41,"q":"Bava Metzia 81b:4","c":"Bekhorot 36a:10","p":0.02,"y":1}
+{"round":41,"q":"Zevachim 46a:8","c":"Pesachim 26a:12","p":0.911,"y":0}
+{"round":41,"q":"Zevachim 46a:8","c":"Pesachim 26a:13","p":0.902,"y":0}
+{"round":41,"q":"Zevachim 46a:8","c":"Yoma 12b:10","p":0.845,"y":0}
+{"round":41,"q":"Zevachim 46a:8","c":"Yoma 24a:2","p":0.836,"y":0}
+{"round":41,"q":"Bava Batra 65a:3","c":"Bava Batra 7b:2","p":0.444,"y":1}
+{"round":41,"q":"Bava Batra 65a:3","c":"Bava Batra 7b:1","p":0.311,"y":1}
+{"round":41,"q":"Sukkah 17b:10","c":"Sukkah 18a:2","p":0.586,"y":0}
+{"round":41,"q":"Sukkah 17b:10","c":"Sukkah 14a:10","p":0.213,"y":1}
+{"round":41,"q":"Zevachim 55a:2","c":"Zevachim 41a:3","p":0.721,"y":0}
+{"round":41,"q":"Kiddushin 2b:13","c":"Niddah 31b:13","p":0.286,"y":1}
+{"round":41,"q":"Bava Metzia 22a:6","c":"Kiddushin 52b:5","p":0.241,"y":1}
+{"round":41,"q":"Bava Kamma 70a:4","c":"Bekhorot 49a:2","p":0.621,"y":0}
+{"round":41,"q":"Niddah 24b:4","c":"Pesachim 48b:2","p":0.093,"y":1}
+{"round":41,"q":"Bava Batra 84b:11","c":"Bava Batra 76b:3","p":0.125,"y":1}
+{"round":41,"q":"Pesachim 64a:11","c":"Sukkah 51b:2","p":0.036,"y":1}
+{"round":41,"q":"Nazir 24b:4","c":"Sotah 23a:5","p":0.417,"y":1}
+{"round":41,"q":"Sukkah 56b:1","c":"Temurah 9a:1","p":0.066,"y":1}
+{"round":41,"q":"Chullin 16b:10","c":"Kiddushin 56b:13","p":0.37,"y":1}
+{"round":41,"q":"Chullin 16b:10","c":"Chullin 3a:2","p":0.405,"y":1}
+{"round":41,"q":"Sukkah 51a:16","c":"Shabbat 21a:10","p":0.275,"y":1}
+{"round":41,"q":"Sukkah 51a:16","c":"Sukkah 52b:14","p":0.092,"y":1}
+{"round":41,"q":"Yevamot 59b:2","c":"Yevamot 61b:8","p":0.368,"y":1}
+{"round":41,"q":"Beitzah 28a:17","c":"Pesachim 45a:15","p":0.144,"y":1}
+{"round":41,"q":"Chullin 118b:16","c":"Chullin 118b:15","p":0.844,"y":0}
+{"round":41,"q":"Chullin 118b:16","c":"Bava Metzia 95a:19","p":0.744,"y":0}
+{"round":41,"q":"Chullin 118b:16","c":"Bava Metzia 95a:22","p":0.872,"y":0}
+{"round":41,"q":"Chullin 118b:16","c":"Rosh Hashanah 9b:9","p":0.861,"y":0}
+{"round":41,"q":"Chullin 118b:16","c":"Menachot 19a:1","p":0.563,"y":0}
+{"round":41,"q":"Kiddushin 70b:7","c":"Bava Batra 3b:14","p":0.105,"y":1}
+{"round":41,"q":"Ketubot 94a:2","c":"Ketubot 94a:3","p":0.53,"y":0}
+{"round":41,"q":"Ketubot 94a:2","c":"Ketubot 90a:14","p":0.29,"y":1}
+{"round":41,"q":"Ketubot 94a:2","c":"Bava Kamma 34a:1","p":0.186,"y":1}
+{"round":41,"q":"Pesachim 3a:3","c":"Zevachim 56b:6","p":0.32,"y":1}
+{"round":41,"q":"Eruvin 4b:11","c":"Niddah 67b:2","p":0.853,"y":0}
+{"round":41,"q":"Eruvin 4b:11","c":"Sukkah 6b:1","p":0.814,"y":0}
+{"round":41,"q":"Eruvin 4b:11","c":"Eruvin 4b:10","p":0.778,"y":0}
+{"round":41,"q":"Ketubot 17a:9","c":"Sotah 41b:4","p":0.025,"y":1}
+{"round":41,"q":"Yevamot 59b:8","c":"Sotah 26b:11","p":0.037,"y":1}
+{"round":41,"q":"Chullin 17b:7","c":"Chullin 10b:6","p":0.382,"y":1}
+{"round":41,"q":"Sukkah 8a:5","c":"Bava Batra 27a:2","p":0.542,"y":0}
+{"round":41,"q":"Sukkah 8a:5","c":"Sukkah 8a:7","p":0.599,"y":0}
+{"round":41,"q":"Sukkah 8a:5","c":"Sukkah 32b:10","p":0.179,"y":1}
+{"round":41,"q":"Bava Metzia 48a:4","c":"Ketubot 42a:9","p":0.423,"y":1}
+{"round":41,"q":"Bekhorot 45a:15","c":"Nazir 52b:8","p":0.043,"y":1}
+{"round":41,"q":"Niddah 43a:5","c":"Megillah 20a:12","p":0.21,"y":1}
+{"round":41,"q":"Bava Kamma 94a:11","c":"Shabbat 42a:6","p":0.064,"y":1}
+{"round":41,"q":"Megillah 19b:15","c":"Berakhot 15a:17","p":0.225,"y":1}
+{"round":41,"q":"Megillah 19b:15","c":"Berakhot 15a:18","p":0.151,"y":1}
+{"round":41,"q":"Chullin 50a:8","c":"Moed Katan 21b:18","p":0.247,"y":1}
+{"round":41,"q":"Sotah 10b:10","c":"Sotah 36b:10","p":0.044,"y":1}
+{"round":41,"q":"Sukkah 16a:8","c":"Sukkah 16a:6","p":0.843,"y":0}
+{"round":41,"q":"Sukkah 16a:8","c":"Arakhin 27b:10","p":0.051,"y":1}
+{"round":41,"q":"Pesachim 69b:13","c":"Temurah 9a:4","p":0.549,"y":0}
+{"round":41,"q":"Sukkah 27b:5","c":"Sukkah 41b:4","p":0.452,"y":1}
+{"round":41,"q":"Megillah 9b:18","c":"Temurah 21b:8","p":0.181,"y":1}
+{"round":41,"q":"Eruvin 19b:21","c":"Sukkah 4b:13","p":0.182,"y":1}
+{"round":41,"q":"Megillah 10b:3","c":"Megillah 3b:15","p":0.147,"y":1}
+{"round":41,"q":"Eruvin 16b:3","c":"Eruvin 14b:15","p":0.03,"y":1}
+{"round":41,"q":"Meilah 11b:10","c":"Kiddushin 58a:12","p":0.056,"y":1}
+{"round":41,"q":"Moed Katan 26a:21","c":"Shabbat 140a:18","p":0.084,"y":1}
+{"round":41,"q":"Bekhorot 30b:18","c":"Avodah Zarah 39a:17","p":0.139,"y":1}
+{"round":41,"q":"Chullin 118b:15","c":"Chullin 118b:16","p":0.704,"y":0}
+{"round":41,"q":"Chullin 118b:15","c":"Shabbat 32b:4","p":0.425,"y":1}
+{"round":41,"q":"Eruvin 95b:12","c":"Avodah Zarah 44a:16","p":0.142,"y":1}
+{"round":41,"q":"Bava Metzia 48b:10","c":"Shevuot 44b:4","p":0.027,"y":1}
+{"round":41,"q":"Pesachim 45a:7","c":"Nazir 37b:14","p":0.374,"y":1}
+{"round":41,"q":"Kiddushin 39b:16","c":"Kiddushin 29b:12","p":0.059,"y":1}
+{"round":41,"q":"Keritot 17b:8","c":"Makkot 7b:19","p":0.074,"y":1}
+{"round":41,"q":"Yevamot 58a:12","c":"Kiddushin 27b:9","p":0.895,"y":0}
+{"round":41,"q":"Niddah 47b:9","c":"Niddah 47b:10","p":0.528,"y":0}
+{"round":41,"q":"Pesachim 35a:4","c":"Pesachim 39a:2","p":0.524,"y":0}
+{"round":41,"q":"Shevuot 28b:7","c":"Nedarim 20b:14","p":0.041,"y":1}
+{"round":41,"q":"Kiddushin 20b:6","c":"Kiddushin 20b:4","p":0.893,"y":0}
+{"round":41,"q":"Kiddushin 20b:6","c":"Arakhin 30b:14","p":0.356,"y":1}
+{"round":41,"q":"Kiddushin 20b:6","c":"Arakhin 30b:15","p":0.017,"y":1}
+{"round":41,"q":"Keritot 16a:5","c":"Bekhorot 7a:10","p":0.716,"y":0}
+{"round":41,"q":"Keritot 16a:5","c":"Sanhedrin 28a:26","p":0.514,"y":0}
+{"round":41,"q":"Keritot 16a:5","c":"Bava Batra 68b:6","p":0.592,"y":0}
+{"round":41,"q":"Chagigah 17a:2","c":"Megillah 5a:15","p":0.162,"y":1}
+{"round":41,"q":"Ketubot 46b:5","c":"Kiddushin 3b:7","p":0.036,"y":1}
+{"round":41,"q":"Zevachim 35b:5","c":"Chullin 117b:6","p":0.79,"y":0}
+{"round":41,"q":"Zevachim 35b:5","c":"Temurah 31b:19","p":0.027,"y":1}
+{"round":41,"q":"Ketubot 19a:1","c":"Bava Batra 155a:2","p":0.471,"y":1}
+{"round":41,"q":"Pesachim 51a:10","c":"Chullin 110a:7","p":0.131,"y":1}
+{"round":41,"q":"Sukkah 26a:3","c":"Sukkah 10b:5","p":0.061,"y":1}
+{"round":41,"q":"Eruvin 69b:10","c":"Eruvin 26a:13","p":0.263,"y":1}
+{"round":41,"q":"Nazir 37b:15","c":"Sanhedrin 67b:4","p":0.596,"y":0}
+{"round":41,"q":"Nazir 37b:15","c":"Bekhorot 49a:8","p":0.51,"y":0}
+{"round":41,"q":"Yevamot 68b:5","c":"Yevamot 69a:2","p":0.809,"y":0}
+{"round":41,"q":"Kiddushin 33a:10","c":"Shabbat 40b:9","p":0.467,"y":1}
+{"round":41,"q":"Kiddushin 33a:10","c":"Berakhot 24b:16","p":0.383,"y":1}
+{"round":41,"q":"Makkot 3b:16","c":"Chullin 26a:5","p":0.545,"y":0}
+{"round":41,"q":"Shabbat 46b:3","c":"Beitzah 30b:6","p":0.469,"y":1}
+{"round":41,"q":"Sukkah 49b:1","c":"Zevachim 28b:5","p":0.345,"y":1}
