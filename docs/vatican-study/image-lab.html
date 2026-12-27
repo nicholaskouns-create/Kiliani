@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A page in forty-seven numbers · Kiliani</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../assets/kiliani.css">
+<link rel="stylesheet" href="../spectral-folio.css">
+<link rel="icon" type="image/svg+xml" href="../assets/og/favicon.svg">
+<link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/vatican-study/image-lab.html">
+<meta name="description" content="An encoder learns the handwriting of the Kilian manuscripts and stores each patch of the page in E₄₇, tested against other spaces of the same size.">
+<meta name="author" content="Nicholas Shane Kouns">
+<meta name="theme-color" content="#f6f4ed">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kiliani">
+<meta property="og:title" content="A page in forty-seven numbers">
+<meta property="og:description" content="An encoder learns a scribe's hand and stores it in E₄₇. Turn the page, and it still knows the letter.">
+<meta property="og:url" content="https://nicholaskouns-create.github.io/Kiliani/vatican-study/image-lab.html">
+<meta property="og:image" content="https://nicholaskouns-create.github.io/Kiliani/assets/og/image-lab.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A page in forty-seven numbers. Brussels, KBR 9290.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.il{max-width:46rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(3rem,9vw,5rem);padding:1rem 0 2rem;font-size:1.1rem}
+.il header,.il section{display:grid;grid-template-columns:minmax(0,1fr);gap:1.2rem}
+.il h1{font-size:clamp(2.5rem,10vw,4.4rem);line-height:1.04;letter-spacing:-.025em}
+.il h2{font-size:clamp(1.6rem,6vw,2.2rem);line-height:1.12;letter-spacing:-.015em}
+.il h3{font-size:1.15rem}
+.shelf{font:600 .8rem/1.5 var(--mono);color:#8c2f27}
+.il figure{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem}
+.il canvas{display:block;width:100%;height:auto;background:#e6ddcc;border-radius:3px}
+.il figcaption{font-size:.95rem;line-height:1.45}
+.credit,.fine{color:#57615f;font-size:.88rem}
+.bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.bar button,.bar select,.pick{font:inherit;font-size:1rem;min-height:46px;padding:.5rem 1rem;border:1px solid #103b3c;border-radius:5px;background:none;color:#103b3c;max-width:100%}
+.bar button{cursor:pointer}.bar .go{background:#103b3c;color:#f6f4ed}.bar button:disabled{opacity:.55;cursor:default}
+.pick{display:inline-flex;align-items:center;cursor:pointer}.pick input{position:absolute;opacity:0;width:1px;height:1px}.pick:focus-within,.bar :focus-visible,input[type=range]:focus-visible{outline:3px solid #8c2f27;outline-offset:2px}
+.il table{display:table;border-collapse:collapse;width:100%;min-width:0;font-size:1rem}
+.il th,.il td{padding:.6rem .5rem .6rem 0;border-bottom:1px solid #c9cfc6;text-align:left;vertical-align:baseline;background:none;color:inherit;font-family:inherit;text-transform:none;letter-spacing:0}
+.il th{font-weight:600}.il td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.il thead th:not(:first-child){text-align:right}
+.il tr.us th,.il tr.us td{color:#8c2f27;font-weight:700}
+.math{font:1rem/1.75 var(--mono);overflow-wrap:anywhere;border-left:3px solid #103b3c;padding-left:1rem;display:grid;gap:.1rem}
+.turn{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;align-items:center}
+.il input[type=range]{width:100%;accent-color:#8c2f27;min-height:44px}
+#say{min-height:1.6em}
+.il ul{padding-left:1.1rem;display:grid;gap:.6rem}
+.il footer{border-top:1px solid #a9b4a9;padding-top:1.3rem;display:grid;gap:.6rem;font-size:1rem}.il footer a{display:inline-block;padding:.35rem 0}
+</style>
+</head><body>
+<div class="sf-imprint"><a href="../">Kiliani</a><a href="./">Vatican study</a></div>
+<main class="il">
+<header>
+<p class="shelf">Brussels, KBR 9290 · Linz, Hs. 378 · Munich, Clm 22242</p>
+<h1>A page in forty-seven numbers.</h1>
+<p>An encoder looks at a small square of handwriting and writes down 125 numbers. It learns to put everything it saw into 47 of them: the space E₄₇.</p>
+<p>It learned from four strips of the Brussels Passion of Saint Kilian. Then it was shown a strip it had never seen.</p>
+</header>
+
+<section aria-labelledby="learn">
+<h2 id="learn">Watch it learn.</h2>
+<div class="bar"><label for="what">Test it on</label><select id="what"><option value="brussels-f138v-promise">Brussels, new lines</option><option value="linz-f152r-pollicitus">Linz, another scribe</option><option value="windberg-f29r-publicitus">Windberg, another scribe</option></select>
+<label class="pick">Your photograph<input type="file" id="file" accept="image/*"></label></div>
+<div class="bar"><button class="go" id="go" type="button">Train it here</button><button id="stop" type="button" hidden>Stop</button></div>
+<p id="say" role="status">It runs on your device. Nothing is uploaded.</p>
+<figure><canvas id="orig"></canvas><figcaption><b>The page.</b> <span class="credit" id="cred"></span></figcaption></figure>
+<div id="pics"></div>
+</section>
+
+<section aria-labelledby="held">
+<h2 id="held">E₄₇ holds as much as any 47 can.</h2>
+<p>Share of the writing kept on lines the encoder never saw:</p>
+<table><thead><tr><th>Space</th><th>Kept</th><th>In the space</th></tr></thead><tbody id="tab"></tbody></table>
+<p class="fine" id="tabn"></p>
+<p>The best possible 47-number linear code keeps <b id="bestk"></b>. Training gets E₄₇ to within half a point of that. This encoder reaches it exactly, with no training at all:</p>
+<div class="math"><span>Let U hold the 47 best directions in the page.</span><span>Let B hold an orthonormal basis of E₄₇.</span><span>Encoder  E = B Uᵀ</span><span>Decoder  D = U Bᵀ</span><span>Then  P₄₇ E = E   and   D P₄₇ E = U Uᵀ</span></div>
+<p>All of the code lies in E₄₇, and the picture that comes back is the best one 47 numbers allow. The same steps work for any space of dimension 47, so an encoder that is free to choose makes them all equal. That is why the four rows of 47 agree.</p>
+<p>E₄₇ costs nothing. What it adds is below.</p>
+</section>
+
+<section aria-labelledby="turnh">
+<h2 id="turnh">Now turn the page.</h2>
+<p>No two photographs of a manuscript are perfectly square to each other. Turn this letter and watch its two fingerprints, each made of 47 numbers.</p>
+<div class="turn"><canvas id="let" width="240" height="240" role="img" aria-label="A letter from the Brussels manuscript, turning"></canvas><div><label for="ang">Turn: <b id="deg">0°</b></label><input type="range" id="ang" min="0" max="360" value="0"><div class="bar"><button id="next" type="button">Another letter</button></div></div></div>
+<figure><canvas id="f1" width="940" height="150" role="img" aria-label="Fingerprint in E47"></canvas><figcaption><b>In E₄₇</b> · changed by <b id="c1">0%</b></figcaption></figure>
+<figure><canvas id="f2" width="940" height="150" role="img" aria-label="Fingerprint in a random space of dimension 47"></canvas><figcaption><b>In a random space of 47</b> · changed by <b id="c2">0%</b></figcaption></figure>
+<p>E₄₇ commutes with rotation. Turning the picture multiplies each of its coordinates by a phase, and a phase has size one. The few percent left over come from resampling the photograph.</p>
+<div class="math"><span>[P₄₇, J] = 0</span><span>z → e^{iMθ} z</span><span>|⟨J,M|z⟩| does not move</span></div>
+</section>
+
+<section aria-labelledby="find">
+<h2 id="find">Find the letter again.</h2>
+<p>Take 300 places on the page. Turn each one by a random angle in the computer, add grain, and ask which it was. Guessing is right once in 300.</p>
+<table><thead><tr><th>Fingerprint</th><th>Clean</th><th>Some grain</th><th>More grain</th></tr></thead><tbody id="tt"></tbody></table>
+<p class="fine">Mean of 20 runs. Grain is random noise of 10% and 20% of the ink's full contrast, added at every sample.</p>
+<p id="gain"></p>
+<p>The spaces that share E₄₇'s symmetry do equally well, so the credit belongs to the symmetry. Ninety plain ring strengths, nearly twice as many numbers, do better still.</p>
+<div class="bar"><button id="again" type="button">Run it again here</button></div>
+<p id="sayt" role="status"></p>
+</section>
+
+<section aria-labelledby="rome">
+<h2 id="rome">What it can do for Rome.</h2>
+<p>Two uses to build and test before March, and one rule.</p>
+<ul>
+<li><b>Matching.</b> Find the same letter shape across photographs taken at different angles, in Vat. lat. 8565 and the Brussels copy.</li>
+<li><b>Asking.</b> Rank the places where a stroke looks least like the scribe's own, so the hours in the reading room go to those first.</li>
+<li><b>Checking.</b> The parchment decides. A match is a place to look.</li>
+</ul>
+<p><a href="questions.html">The seven questions it can help with</a></p>
+</section>
+
+<section aria-labelledby="exact">
+<h2 id="exact">The numbers behind it.</h2>
+<div class="math"><span>ℋ = V₂ ⊗ V₂ ⊗ V₂, dim ℋ = 125</span><span>C has eigenvalues 0, 2, 6, 12, 20, 30, 42</span><span>with multiplicities 1, 9, 25, 28, 27, 22, 13</span><span>E₄₇ = C₆ ⊕ C₃₀,  25 + 22 = 47</span></div>
+<p>Exactly one other union of these sectors has dimension 47: eigenvalues 2, 6 and 42, 9 + 25 + 13. It is the “twin” in the tables and the closest rival E₄₇ has.</p>
+<p>“Same weights” is a random space with as many states at each M as E₄₇. “Random” is any 47 directions.</p>
+<p>Known before: the best linear code is principal components, and Clebsch–Gordan products give features that survive rotation. New here is the test of E₄₇ itself, against its twin, on these manuscripts.</p>
+</section>
+
+<footer>
+<p>Nicholas Shane Kouns, DO</p>
+<p><a href="../data/e47-image/results.json">Every result</a><br><a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/docs/assets/e47-encoder.js">The encoder</a><br><a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/tools/e47_image_benchmark.cjs">Rerun the benchmark</a><br><a href="https://nicholaskouns-create.github.io/Identity/site/e47-image-lab/">The first image lab</a></p>
+<p class="credit">Brussels, KBR 9290, CC0. Linz, OÖ Landesbibliothek, Hs. 378, CC BY-SA 3.0 AT. Munich, BSB, Clm 22242, public domain.</p>
+</footer>
+</main>
+<script src="../assets/e47-encoder.js"></script>
+<script src="../assets/e47-lab.js"></script>
+</body></html>
