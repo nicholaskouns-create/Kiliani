@@ -1,7 +1,7 @@
 {
   "schema": "kiliani-orthogonal-family-evidence-v1",
   "updated": "2026-12-26",
-  "scope": "Initial cross-era pass. Includes new findings, previously indexed anchors, and explicit candidate leads. No pedigree edges silently altered. No private living-relative details added. 18 December: seven unmodified high-resolution archive images and nine linked records; same-plate impressions, catalogue-only leads and civic testimony distinguished. 26 December: OR026, music engraved and published by Wolfgang Kilian; OR009 names the sonatas and their publisher.",
+  "scope": "Initial cross-era pass. Includes new findings, previously indexed anchors, and explicit candidate leads. No pedigree edges silently altered. No private living-relative details added. 18 December: seven unmodified high-resolution archive images and nine linked records; same-plate impressions, catalogue-only leads and civic testimony distinguished. 26 December: OR026, music engraved and published by Wolfgang Kilian; OR009 names the sonatas and their publisher. OR027–OR031 add the Fugger collection, two military prints and two letters from Leopold Mozart to Lotter.",
   "records": [
     {
       "id": "OR001",
@@ -314,6 +314,66 @@
       "detail": "Wolfgang engraves and publishes two canons by Adam Gumpelzhaimer, Crux Christi cum titulo for six voices and Quatuor Evangelistae for eight, with the music laid out as a cross and four wheels. Signed: Wolf. Kilian scalp. et excud. Aug. Vindel. 1611.",
       "connection": "Shows the workshop as a music engraver and publisher. Wolfgang is in the recorded maternal pedigree.",
       "access": "page image read"
+    },
+    {
+      "id": "OR027",
+      "date": "1593 catalogue date",
+      "people": "Dominicus Custos; Lucas Kilian; Wolfgang Kilian",
+      "branch": "Augsburg / Fugger portraits",
+      "source": "Library of Congress, World Digital Library 8914",
+      "url": "https://www.loc.gov/resource/gdcwdl.wdl_08914/?st=gallery",
+      "type": "Portrait collection",
+      "detail": "The catalogue for The Portraits of the Fugger Family indexes Custos and both Kilian brothers together.",
+      "connection": "This is a collection-level credit. The date belongs to the catalogue entry. Individual plates need their own signatures and dates before assigning work to either brother.",
+      "access": "catalogue excerpt"
+    },
+    {
+      "id": "OR028",
+      "date": "1632",
+      "people": "Wolfgang Kilian",
+      "branch": "Augsburg / Freystadt",
+      "source": "Library of Congress, 2016645758",
+      "url": "https://www.loc.gov/item/2016645758/",
+      "type": "Illustrated war report",
+      "detail": "The Augsburg imprint names Wolfgang Kilian as engraver. A key identifies troop movements and camps on a map that includes Nuremberg, Fürth and Freystadt.",
+      "connection": "Alongside the canons in OR026, this sheet documents another use of the workshop’s engraving skills. Its geographical labels locate the campaign, not Wolfgang himself.",
+      "access": "catalogue excerpt"
+    },
+    {
+      "id": "OR029",
+      "date": "1635",
+      "people": "Wolfgang Kilian",
+      "branch": "Augsburg / Schenkenschans",
+      "source": "Library of Congress, 2016645762",
+      "url": "https://www.loc.gov/item/2016645762/",
+      "type": "Fortress view",
+      "detail": "Schencken Schans identifies the Waal and Rhine and keys features A–M to a legend. The Library credits Wolfgang Kilian and records an Augsburg imprint.",
+      "connection": "A separate print from OR028 places a second military subject in Wolfgang’s workshop three years later. Both catalogue descriptions come from the same institution.",
+      "access": "catalogue read"
+    },
+    {
+      "id": "OR030",
+      "date": "4 October 1755",
+      "people": "Leopold Mozart; Johann Jakob Lotter the Younger",
+      "branch": "Salzburg / Augsburg",
+      "source": "Digital Mozart Edition, letter 0011, opening paragraph",
+      "url": "https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0011_LM_Lotter_1755.pdf",
+      "type": "Printing correspondence",
+      "detail": "Leopold returns a corrected proof of his violin school to Lotter. He flags line spacing on page 10 and asks him to check notation on page 14.",
+      "connection": "This letter documents the working relationship behind the publisher reference in OR009. It gives no parentage for Joseph Killian.",
+      "access": "English translation read"
+    },
+    {
+      "id": "OR031",
+      "date": "24 November 1755",
+      "people": "Leopold Mozart; Johann Jakob Lotter the Younger",
+      "branch": "Salzburg / Augsburg",
+      "source": "Digital Mozart Edition, letter 0013, lines 1–10",
+      "url": "https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0013_LM_Lotter_1755.pdf",
+      "type": "Printing correspondence",
+      "detail": "Leopold discusses the time needed for musical examples. He sends oboe and bassoon parts for Peasants’ Music and asks Lotter to hold back copies until Leopold has received them.",
+      "connection": "The same correspondents as OR030 discuss parts and distribution seven weeks later. Neither letter establishes a family link between the printer and Susanne Lotter.",
+      "access": "English translation read"
     }
   ],
   "coverage": [

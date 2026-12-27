@@ -416,3 +416,57 @@ Wolfgang engraves and publishes two canons by Adam Gumpelzhaimer, Crux Christi c
 **Family connection:** Shows the workshop as a music engraver and publisher. Wolfgang is in the recorded maternal pedigree.
 
 **Source:** [Bavarian State Library, 2 Mus.pr. 156-16/20; RISM A/I G 5142](https://mdz-nbn-resolving.de/details:bsb00091394). Page image read. Study: [Richard Charteris, New Light on Two Canons by Adam Gumpelzhaimer](https://jahrbuch.gfbm-online.de/index.php/mib/article/download/184/179/).
+
+## Portraits and military maps · 26 December 2026
+
+### OR027 · Dominicus Custos; Lucas Kilian; Wolfgang Kilian
+
+**1593 catalogue date · Augsburg / Fugger portraits**
+
+The catalogue for The Portraits of the Fugger Family indexes Custos and both Kilian brothers together.
+
+**Family connection:** This is a collection-level credit. The date belongs to the catalogue entry. Individual plates need their own signatures and dates before assigning work to either brother.
+
+**Source:** [Library of Congress, World Digital Library 8914](https://www.loc.gov/resource/gdcwdl.wdl_08914/?st=gallery). Portrait collection, catalogue excerpt.
+
+### OR028 · Wolfgang Kilian
+
+**1632 · Augsburg / Freystadt**
+
+The Augsburg imprint names Wolfgang Kilian as engraver. A key identifies troop movements and camps on a map that includes Nuremberg, Fürth and Freystadt.
+
+**Family connection:** Alongside the canons in OR026, this sheet documents another use of the workshop’s engraving skills. Its geographical labels locate the campaign, not Wolfgang himself.
+
+**Source:** [Library of Congress, 2016645758](https://www.loc.gov/item/2016645758/). Illustrated war report, catalogue excerpt.
+
+### OR029 · Wolfgang Kilian
+
+**1635 · Augsburg / Schenkenschans**
+
+Schencken Schans identifies the Waal and Rhine and keys features A–M to a legend. The Library credits Wolfgang Kilian and records an Augsburg imprint.
+
+**Family connection:** A separate print from OR028 places a second military subject in Wolfgang’s workshop three years later. Both catalogue descriptions come from the same institution.
+
+**Source:** [Library of Congress, 2016645762](https://www.loc.gov/item/2016645762/). Fortress view, catalogue read.
+
+## Mozart and Lotter in the print shop · 26 December 2026
+
+### OR030 · Leopold Mozart; Johann Jakob Lotter the Younger
+
+**4 October 1755 · Salzburg / Augsburg**
+
+Leopold returns a corrected proof of his violin school to Lotter. He flags line spacing on page 10 and asks him to check notation on page 14.
+
+**Family connection:** This letter documents the working relationship behind the publisher reference in OR009. It gives no parentage for Joseph Killian.
+
+**Source:** [Digital Mozart Edition, letter 0011, opening paragraph](https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0011_LM_Lotter_1755.pdf). Printing correspondence, English translation read.
+
+### OR031 · Leopold Mozart; Johann Jakob Lotter the Younger
+
+**24 November 1755 · Salzburg / Augsburg**
+
+Leopold discusses the time needed for musical examples. He sends oboe and bassoon parts for Peasants’ Music and asks Lotter to hold back copies until Leopold has received them.
+
+**Family connection:** The same correspondents as OR030 discuss parts and distribution seven weeks later. Neither letter establishes a family link between the printer and Susanne Lotter.
+
+**Source:** [Digital Mozart Edition, letter 0013, lines 1–10](https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0013_LM_Lotter_1755.pdf). Printing correspondence, English translation read.
