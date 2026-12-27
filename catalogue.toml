@@ -1032,6 +1032,15 @@ added = "2026-12-15"
 commit = "—"
 
 [[file]]
+path = "family/armorial-rights.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "The Kilian arms: blazon from the engravings, the imperial grants compared, rules of descent, and routes open now."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2026-12-27"
+commit = "—"
+
+[[file]]
 path = "family/records-needed.md"
 section = "Volume II · Family (companion)"
 class = "E6"
