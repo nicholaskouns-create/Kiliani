@@ -39,7 +39,7 @@
    "latitude": 31.76904,
    "longitude": 35.21633,
    "coordinateSource": "https://www.geonames.org/281184/",
-   "held": "Nicholas Kouns’s own account; print from his collection, marked on the back “Dome of the Rock, Jerusalem, 2/88”",
+   "held": "Nicholas Kouns’s own account; his photograph, marked on the back “Dome of the Rock, Jerusalem, 2/88”",
    "image": {
     "src": "../assets/itinera/dome-of-the-rock-1988-small.jpg",
     "full": "../assets/itinera/dome-of-the-rock-1988.jpg",
@@ -61,11 +61,34 @@
    "latitude": 31.779528,
    "longitude": 35.232417,
    "coordinateSource": "https://en.wikipedia.org/wiki/Chapel_of_Simon_of_Cyrene",
-   "held": "Print from his collection, marked on the back “5th Station: Via Delarosa, Jerusalem, 2/88”",
+   "held": "Photograph by Nicholas Kouns, marked on the back “5th Station: Via Delarosa, Jerusalem, 2/88”",
    "image": {
     "src": "../assets/itinera/fifth-station-1988-small.jpg",
     "full": "../assets/itinera/fifth-station-1988.jpg",
     "alt": "Four young men at the Fifth Station of the Via Dolorosa in Jerusalem. One leans in a dark doorway under a stone lintel carved with crosses and the words Simoni Cyrenaeo Crux Imponitur."
+   }
+  },
+  {
+   "id": "jewish-quarter-1988",
+   "place": "The Jewish Quarter",
+   "country": "Jerusalem",
+   "trip": "watson",
+   "start": "1988-02",
+   "end": "1988-02",
+   "year": "1987–88",
+   "on": "February 1988",
+   "when": "February 1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "A stone lane in the Old City. Two people stand beside a green cart at the far end.",
+   "latitude": 31.772331,
+   "longitude": 35.226,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Jewish_Quarter_(Jerusalem)",
+   "precision": "Placed at the quarter; the lane is not identified",
+   "held": "Photograph by Nicholas Kouns, marked on the back “Jerusalem, (The Old City) Israel, The Jewish Quarter, 2/88”",
+   "image": {
+    "src": "../assets/itinera/jewish-quarter-1988-small.jpg",
+    "full": "../assets/itinera/jewish-quarter-1988.jpg",
+    "alt": "A narrow lane between high walls of rough pale stone in the Jewish Quarter of Jerusalem. The paving climbs toward a hanging shop sign, and two people stand by a green handcart in the distance."
    }
   },
   {
