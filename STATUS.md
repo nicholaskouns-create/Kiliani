@@ -293,7 +293,7 @@ where no author was recorded, it says that too.
 | `docs/assets/papers/tapestry-of-time-2025-05-15.pdf` | site | A Tapestry of Time, original PDF, 15 May 2025. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
 | `docs/open-collections.html` | site | Public source directory for Bibliotheca, with per-file checksums, browser extraction and links to expanded Drive collections. | N. S. Kouns; ChatGPT (implementation) | 2026-12-26 |
 | `docs/data/*` (27 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
-| `docs/assets/**` (553 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (558 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 | `docs/monas/**` (3 files) | site | Published MONAS interface and local share artwork. | | |
@@ -353,7 +353,7 @@ where no author was recorded, it says that too.
 | `tools/living-edition.template.html` | tool | Page template for the Living Edition: map, text, lens, keepsake print layout and the E₄₇ room. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1297 files; every one is listed above, individually or under a pattern.*
+*1304 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
