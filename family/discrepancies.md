@@ -315,6 +315,7 @@ gives Philipp's father as Wolfgang and Johann Baptist as Philipp's brother, and
 the [Allgemeine Deutsche Biographie](https://de.wikisource.org/wiki/ADB:Kilian_(Familie)) calls him Wolfgang's son.
 The [Stadtlexikon Augsburg](https://www.wissner.com/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388) prints "son of 1)", which is Lucas, and in the next
 sentence calls him the brother of Philipp, Wolfgang's son: a slip of one number.
+Philipp himself writes "mein Bruder" on the 1689 portrait (OR050).
 The year 1632, given by the dealer Art of the Print, transposes 1623.
 
 ## D-24 · Dates that differ between the prints, the dealers and the biographies — open

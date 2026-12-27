@@ -493,7 +493,7 @@
       "type": "Engraved portrait, recorded in a biography",
       "detail": "Philipp engraves his brother Johann, the goldsmith, in the last year of his own life.",
       "connection": "The same article gives Philipp's father as Wolfgang and Johann Baptist as his brother, so Johann is Wolfgang's son.",
-      "access": "Biography read, 27 December 2026; the print is still to be located"
+      "access": "Biography read, 27 December 2026; the print is OR050"
     },
     {
       "id": "OR042",
@@ -590,6 +590,30 @@
       "detail": "Georg Christoph wrote “Kunst und Ehrengedächtnis des Kilian'schen Geschlechts”, a memorial of the family's art and honour, now in the Staats- und Stadtbibliothek Augsburg. He also engraved 142 portraits of artists.",
       "connection": "The family's own genealogist. The library's Kilian manuscripts 2 Cod H 30 and 2 Cod H 31 are expected in digital form by February 2027.",
       "access": "Read, 27 December 2026"
+    },
+    {
+      "id": "OR050",
+      "date": "1689 and 1693",
+      "people": "Johannes Kilian; Philipp Kilian; Bartholomäus Kilian II",
+      "branch": "Augsburg",
+      "source": "Germanisches Nationalmuseum, Nuremberg, MP 12641 (1689) and MP 12640a (1693); Kunstsammlungen der Veste Coburg, II,251,67 (1693)",
+      "url": "https://www.portraitindex.de/documents/obj/33813731",
+      "type": "Engraved portrait with a signed poem",
+      "detail": "Philipp engraved his brother Johannes, goldsmith and silversmith in Augsburg, and wrote him a poem on the plate. It opens “Johannes heisst dein Nam, mein Bruder” and says he comes “mit Ehren her, vom Kilianischen Samen”: with honour from the Kilian seed. Small hearts stand in place of the word. In 1693 Philipp reworked the same copperplate, with a new head in a full wig and a new date.",
+      "connection": "Philipp calls Johannes his brother and names his “Brüder Par”, the pair of brothers: Philipp and Bartholomäus II. All three are sons of Wolfgang.",
+      "access": "All three impressions viewed, 27 December 2026; the poem read on the 1689 print. The two Nuremberg prints align line for line, so they are one copperplate. Portrait located by N. S. Kouns."
+    },
+    {
+      "id": "OR051",
+      "date": "1615 and before 1637",
+      "people": "Magnus (Mang) Kilian; Wolfgang Kilian; Philipp Kilian",
+      "branch": "Augsburg",
+      "source": "Allgemeine Deutsche Biographie 15 (1882), Kilian (Familie)",
+      "url": "https://de.wikisource.org/wiki/ADB:Kilian_(Familie)",
+      "type": "Portraits painted by one Kilian and engraved by others",
+      "detail": "Magnus painted Duke Wolfgang Wilhelm, engraved by Wolfgang in 1615, and Salomon Codomannus, who died in 1637, later engraved by Philipp.",
+      "connection": "The biography calls Magnus probably a brother of Lucas and Wolfgang. The two prints are the works to follow for his place in the family.",
+      "access": "Biography read, 27 December 2026"
     }
   ],
   "coverage": [
