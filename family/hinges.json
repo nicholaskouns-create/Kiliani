@@ -102,6 +102,13 @@
           "grade": "documented",
           "evidence": [
             {
+              "class": "census",
+              "record": "1880 census, Lincoln County, Kentucky, Stanford precinct, p. 31 (152 C), dwelling 147, family 148",
+              "says": "Richard Killion with wife Susie and son Albert, one year old, four years before Alexander's birth.",
+              "seen": "read (original record image on FamilySearch, 27 December 2026)",
+              "url": "https://ancestors.familysearch.org/en/KPWC-VMS"
+            },
+            {
               "class": "vital record",
               "record": "Garrard County, Kentucky, marriage bond, p. 444, 8 June 1910",
               "says": "Alex Killion, 24, farmer, born Garrard County; father Richard Killion, mother Susie Goins. Alex signed it himself.",
@@ -154,9 +161,16 @@
           "id": "K4",
           "child": "Richard Arthur L. Killion (1848–1920)",
           "parents": "John J. Killion (1813–1890) and Matilda Lanham (FamilySearch: Martha)",
-          "grade": "likely",
+          "grade": "documented",
           "familysearch_note": "FamilySearch gives the same father; its Martha should read Matilda.",
           "evidence": [
+            {
+              "class": "census",
+              "record": "1880 census, Lincoln County, Kentucky, Stanford precinct, p. 31 (152 C), dwelling 147, family 148",
+              "says": "Richard Killion, 35, laborer; Susie, 28, wife; Albert, 1, son; Matilda, in her fifties, mother, marked widowed or divorced, boarder. It names Richard's mother; the license of 29 May 1846 joins Matilda Lanham to John Killion.",
+              "seen": "read (original record image on FamilySearch, 27 December 2026)",
+              "url": "https://ancestors.familysearch.org/en/KPWC-VMS"
+            },
             {
               "class": "vital record",
               "record": "Claiborne County, Tennessee, marriage records (typed transcript), p. 48, 1846",
@@ -193,11 +207,13 @@
             }
           ],
           "conflicts": [
-            "Matilda is the bride's name in the county record of 1846, as in Scalf; FamilySearch's Martha, married about 1840, has no record behind it seen here (D-14)."
+            "Mother's name: Matilda in the 1846 license, the 1880 census and Scalf. FamilySearch has Martha, the name in the index to daughter Josephine's Kentucky birth entry; that image has not been read (D-14).",
+            "FamilySearch has her dead in 1869; the 1880 census has her living. Scalf says she and John divorced after 1857, and that John married Sally Hodge on 4 February 1869, which fits the Sarah of his 1870 household.",
+            "Birthplace: Kentucky in 1880, Tennessee in 1900. Scalf brings the family from Claiborne County in 1849."
           ],
           "next": [
-            "The 1850 and 1860 census households of John Killion in Laurel County, listing Richard or Arthur as a child: the record that makes this link documented.",
-            "Arthur's death certificate, or his children's records naming his parents."
+            "The 1850 and 1860 census households of John Killion in Laurel County: father and son under one roof.",
+            "Richard Arthur's death certificate, about 1920."
           ]
         },
         {
@@ -242,7 +258,7 @@
             }
           ],
           "conflicts": [
-            "Birthplace: the 1870 census says Tennessee; Scalf has North Carolina; FamilySearch has Kentucky. The 1850 census is the next check.",
+            "Birthplace: the 1870 census says Tennessee; Scalf has North Carolina; FamilySearch has Kentucky. The 1850 and 1860 censuses are the next checks.",
             "Same name, same year: [Goodspeed's 1887 history of Obion County, Tennessee](https://tngenweb.org/obion/?p=407) gives the merchant Henry Killion's parents as John and Christinia (Snider) Killion, the father born in 1813 in Tennessee and dead in February 1886; Henry was born in Missouri in 1841. He is not John J. of Laurel County, who died in 1890, and records for the two must be kept apart."
           ],
           "leads": [
@@ -253,7 +269,7 @@
           "next": [
             "William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs.",
             "Claiborne County deeds: John's 1849 sale to W. R. Recktor, and any deed between William and John.",
-            "William's 1850 household in Claiborne County.",
+            "Claiborne County in 1850: William's widow Alley, if living, in the population schedule, since FamilySearch has William dead on 8 January 1850, before the census. The transcribed mortality schedule of the county's 7th subdivision has no Killion; the rest of the county is still to check.",
             "Y-DNA: a male-line descendant of John J. (through Walter or another son) compared with the project's William baseline (K6)."
           ],
           "familysearch_note": "Explicit parent–child connector to John Jonas in the supplied pedigree graph."
@@ -465,7 +481,7 @@
             "March 2025 capture reads Elisabetha Kilian, 1712–1777; alternate profile reading Maria Regina Elizabeth Heckenenauer, reportedly c.1693, is retained."
           ],
           "next": [
-            "The marriage of Johannes Kilian and Maria Elisabetha before 1732, in Ittlingen or a neighbouring parish: it would give her family name and his father or home town.",
+            "The marriage of Johannes and Maria Elisabetha before 1732. Ittlingen's surviving marriages begin in 1739, so the search belongs in the neighbouring books: Oberacker's Lutheran marriages 1718–1758 (Mischbuch 1717–1766; FamilySearch DGS 102060805) and Eppingen's Mischbuch 1707–1744, with Sinsheim and Richen.",
             "Baptisms of their other children at Ittlingen, and Johannes's burial.",
             "*Ortssippenbuch Oberacker* (Herzer, 1970): FamilySearch puts Johannes's death in Kraichtal, which includes Oberacker, where another Johann Kilian had a son Johann Michael in 1730."
           ],
@@ -508,7 +524,8 @@
             "NDB counts both Philipp and Bartholomäus II among Wolfgang's fifteen children ([NDB](https://www.deutsche-biographie.de/sfz40945.html)), so the generations from Wolfgang upward are the same under either candidate father. The December 2026 family pedigree follows Philipp; the collateral records preserve the history of the other brother."
           ],
           "next": [
-            "The Ittlingen marriage or citizenship entry naming Johannes's father or home town.",
+            "A marriage or citizenship entry naming Johannes's father or home town. Ittlingen's surviving marriages begin in 1739; start with Oberacker's Lutheran marriages 1718–1758 (Mischbuch 1717–1766; FamilySearch DGS 102060805) and Eppingen's Mischbuch 1707–1744.",
+            "Johannes's baptism about 1689 in the Augsburg Lutheran registers. Heilig Kreuz has baptisms 1681–1762 on Archion.",
             "Philipp Kilian's 1693 estate and guardianship papers at Augsburg: a son aged four would be a named ward.",
             "Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732.",
             "The burial of Elisabeth Kilian, née Müller (1720), and any inventory of her estate naming her son; Hämmerle's 1928 edition of the evangelical death register may hold the burial.",

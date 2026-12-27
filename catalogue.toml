@@ -1032,6 +1032,15 @@ added = "2026-12-15"
 commit = "—"
 
 [[file]]
+path = "family/records-needed.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Records still needed for each link, with the holding archive and requests ready to send."
+hands = "N. S. Kouns; ChatGPT (research list); Claude (Anthropic)"
+added = "2026-12-27"
+commit = "—"
+
+[[file]]
 path = "family/springboard-tree-1548-1850.md"
 section = "Volume II · Family (companion)"
 class = "E6"

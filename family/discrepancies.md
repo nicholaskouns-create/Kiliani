@@ -204,8 +204,13 @@ transcript, p. 48) show a license to **John Killion and Matilda Lanham, 29 May
 1846** ([record image, FamilySearch `L66J-QKB`](https://ancestors.familysearch.org/en/L66J-QKB)). Scalf gives the
 same name and day. Arthur named a daughter Matilda.
 
-FamilySearch has Martha, 1817–1869 (`KPWC-VMS`), married about 1840. The name
-and the marriage date want correcting there, with this record as the source.
+The **1880 census** of Lincoln County has **Matilda**, mother, in Richard
+Killion's household ([image, `KPWC-VMS`](https://ancestors.familysearch.org/en/KPWC-VMS)).
+
+FamilySearch has Martha, 1817–1869 (`KPWC-VMS`), married about 1840. Martha is
+the name in the index to Josephine Killion's Kentucky birth entry; the image is
+still to read. The 1869 death cannot stand beside the 1880 census. Scalf has the
+couple divorce after 1857 and John marry Sally Hodge on 4 February 1869.
 
 ## D-15 · George W. Kouns's death year — recorded in FamilySearch
 
@@ -299,7 +304,8 @@ Two checks against the Augsburg tree. Anna Dorothea Warnberger married Wolfgang
 Philipp Kilian in 1696; if she is the mother and Johannes is Philipp's son,
 husband and wife were uncle and niece. And a child of the Heckenauer–Kilian
 marriage of 1694 was not born to it in 1693. The marriage entry of Johannes and
-Maria Elisabetha, before 1732, decides it. See [K8](hinges.md#k8) and
+Maria Elisabetha, before 1732, decides it; Ittlingen's surviving marriages begin
+in 1739, so it must be sought in the neighbouring parishes. See [K8](hinges.md#k8) and
 [K9](hinges.md#k9).
 
 ---

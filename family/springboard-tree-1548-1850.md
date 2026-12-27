@@ -15,19 +15,20 @@ is in the [hinge ledger](hinges.md).
 | **Johann Michael Kilian (1732 – c. 1781)** | Anna Gertraut Balspach (FamilySearch: Anne Maria Elizabeth Balschbach) | documented | [Ittlingen baptism register](https://ancestors.familysearch.org/en/LHBT-FFM) |
 | **William Killion (1768–1850)** | Alley Coleman, 1810 | likely | [Compiled genealogy and Y-DNA project](https://ancestors.familysearch.org/en/LC7J-1S7) |
 | **John J. Killion (1813–1890)** | Matilda Lanham, 1846 | likely | [Scalf's published family history](https://scalf-family.com/EDScalf/Chapter_XVIII.htm) |
-| **Richard Arthur Killion (1848 – c. 1920)** | Susie Goins | likely | [Scalf, with the 1846 license and 1900 census](https://scalf-family.com/EDScalf/Chapter_XVIII.htm) |
+| **Richard Arthur Killion (1848 – c. 1920)** | Susie Goins | documented | [1880 census and 1846 license](https://ancestors.familysearch.org/en/KPWC-VMS) |
 | **Alex Killion (1884/85–1961)** | Lizzie Hill, 1910 | documented | [1910 marriage bond and 1900 census](https://ancestors.familysearch.org/en/G86V-J98) |
 | **Anna Rose Killion Kouns (1931–2015)** | Donald Ray Kouns | documented | [Hinge K2](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.md#k2) |
 | **Nicholas Shane Kouns** |  | documented | [Hinge K1](https://github.com/nicholaskouns-create/Kiliani/blob/main/family/hinges.md#k1) |
 
 ## The records that would close the open links
 
-- **Johannes to Philipp:** Marriage or citizenship entry for Johannes at Ittlingen or nearby before 1732; Philipp's 1693 estate and guardianship papers at Augsburg.
+- **Johannes to Philipp:** Marriage or citizenship entry for Johannes before 1732, in the parishes around Ittlingen, whose own marriages begin in 1739; Philipp's 1693 estate and guardianship papers at Augsburg.
 - **The emigrant to the Ittlingen child:** Ittlingen's 1749 communicants list, against the Dragon's list of 26 September 1749.
 - **William to Michael:** Orange County, North Carolina, deeds and estate papers after 1781; a second Y-DNA match through another son of Michael.
 - **John J. to William:** William's estate papers and deeds, Claiborne County, about 1850.
-- **Richard Arthur to John J.:** John Killion's household in the 1850 and 1860 censuses, Laurel County.
 - **Susie Goins's parents:** Franklin M. Goins's household in the 1860 and 1870 censuses.
+
+The full list, with the holding archive for each: [records needed](records-needed.md).
 
 ## Augsburg
 

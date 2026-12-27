@@ -6,7 +6,7 @@ A traversal of the pedigree one link at a time, from the compiler back to the ea
 
 Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), collateral-source update; Dahn–Alsace update (OpenAI, 11 December 2026); supplied FamilySearch captures (11 December 2026); Revolutionary records and the 14 December captures (Claude (Anthropic), 14 December 2026); original records read on FamilySearch (Claude (Anthropic), 27 December 2026). It sits beside the [10 December audit](sources/genealogy-audit-2026-12-10.md) and the [discrepancies](discrepancies.md). The FamilySearch genealogy presents the family pedigree; the ledger records additional historical witnesses and dated source comparisons.
 
-**41 links:** 6 documented · 31 likely · 0 speculative · 4 open. For 9 of them (K2, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
+**41 links:** 7 documented · 30 likely · 0 speculative · 4 open. For 9 of them (K2, P2, P3, P4, U1, U2, H1, H2, H3), the first record to seek is the child's death certificate.
 
 **Grades** — the family README's, applied to links, with *open* added for joins the audit holds open: **documented**, anchored in a primary record, or an authoritative museum, library or biographical reference · **likely**, consistent derivative reconstruction; the underlying record has not been inspected · **speculative**, uncorroborated, or in tension with stronger evidence · **open**, proposed, but no record yet bears on the join.
 
@@ -23,12 +23,12 @@ Compiled 2026-12-11 · Claude (Anthropic) for N. S. Kouns; ChatGPT (OpenAI), col
 | [K1](#k1) | Nicholas Shane Kouns (b. 1965, Danville, Kentucky) | Anna Rose Killion (1931–2015) and Donald Ray Kouns (1932–2003) | **documented** | 1 | 1 | The compiler's birth certificate is the record of the time; as a living person's record it is not reproduced in this public archive. |
 | [K2](#k2) | Anna Rose Killion (25 May 1931 – 2015) | Alex Killion (1885–1961) and Edna Elizabeth "Lizzie" Hill (1895–1973) | **documented** | 1 | 1 | Anna Rose Kouns's death certificate (2015), which names her parents and settles 18 or 19 June. |
 | [K3](#k3) | Alex J. Killion (1885–1961) | Richard Arthur Killion (1848–1920) and Susan "Susie" Goins (1855–1889) | **documented** | 2 | 3 | Franklin M. Goins's 1860 and 1870 census households: a Susan born about 1855 there would make Susie and Pattie sisters and carry the Gowin line to Alex. |
-| [K4](#k4) | Richard Arthur L. Killion (1848–1920) | John J. Killion (1813–1890) and Matilda Lanham (FamilySearch: Martha) | **likely** | 2 | 3 | The 1850 and 1860 census households of John Killion in Laurel County, listing Richard or Arthur as a child: the record that makes this link documented. |
+| [K4](#k4) | Richard Arthur L. Killion (1848–1920) | John J. Killion (1813–1890) and Matilda Lanham (FamilySearch: Martha) | **documented** | 2 | 3 | The 1850 and 1860 census households of John Killion in Laurel County: father and son under one roof. |
 | [K5](#k5) | John J. Killion (1813–1890) | William Killion (1768–1850) and Alley Coleman (b. 1789) | **likely** | 1 | 3 | William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs. |
 | [K6](#k6) | William Killion (c. 1768–1850) | Johann Michael Kilian (bapt. 1732, d. c. 1781) and Anna Gertraut Balspach (1734–1816) | **likely** | 2 | 4 | Moravian Archives, Winston-Salem: the Friedland congregation's records for Anna Gertraut Fockel, formerly Kilian, née Balspach (d. 1816): her burial entry and any memoir (Lebenslauf), which may name her children. |
 | [K7](#k7) | Michael Kilian of Pennsylvania and North Carolina | identity with Johann Michael Kilian, born 17 and baptised 19 September 1732 at Ittlingen | **likely** | 2 | 2 | The 1749 Ittlingen communicants list, said to record his departure: with the Dragon list it would make one man of the two. |
-| [K8](#k8) | Johann Michael Kilian (bapt. 19 September 1732, Ittlingen) | Johannes Kilian and Maria Elisabetha, as the register names them | **documented** | 1 | 3 | The marriage of Johannes Kilian and Maria Elisabetha before 1732, in Ittlingen or a neighbouring parish: it would give her family name and his father or home town. |
-| [K9](#k9) | Johannes Kilian (1689–1742) | Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture) | **likely** | 0 | 2 | The Ittlingen marriage or citizenship entry naming Johannes's father or home town. |
+| [K8](#k8) | Johann Michael Kilian (bapt. 19 September 1732, Ittlingen) | Johannes Kilian and Maria Elisabetha, as the register names them | **documented** | 1 | 3 | The marriage of Johannes and Maria Elisabetha before 1732. Ittlingen's surviving marriages begin in 1739, so the search belongs in the neighbouring books: Oberacker's Lutheran marriages 1718–1758 (Mischbuch 1717–1766; FamilySearch DGS 102060805) and Eppingen's Mischbuch 1707–1744, with Sinsheim and Richen. |
+| [K9](#k9) | Johannes Kilian (1689–1742) | Philipp Kilian (1628–1693) and Susanna Lotter (FamilySearch capture) | **likely** | 0 | 2 | A marriage or citizenship entry naming Johannes's father or home town. Ittlingen's surviving marriages begin in 1739; start with Oberacker's Lutheran marriages 1718–1758 (Mischbuch 1717–1766; FamilySearch DGS 102060805) and Eppingen's Mischbuch 1707–1744. |
 
 Open or speculative: none. No primary record yet in hand: K9.
 
@@ -142,6 +142,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **documented** · *FamilySearch genealogy:* Arthur and Susan → Alex in the March 2025 capture; the current page shows Patsy as his mother and needs correcting.
 
+- *census* · read (original record image on FamilySearch, 27 December 2026) — [1880 census, Lincoln County, Kentucky, Stanford precinct, p. 31 (152 C), dwelling 147, family 148](https://ancestors.familysearch.org/en/KPWC-VMS). Richard Killion with wife Susie and son Albert, one year old, four years before Alexander's birth.
 - *vital record* · read (original record image on FamilySearch, 27 December 2026) — [Garrard County, Kentucky, marriage bond, p. 444, 8 June 1910](https://ancestors.familysearch.org/en/G86V-J98). Alex Killion, 24, farmer, born Garrard County; father Richard Killion, mother Susie Goins. Alex signed it himself.
 - *census* · read (original record image on FamilySearch, 27 December 2026) — [1900 census, Rockcastle County, Kentucky, Brodhead precinct, sheet 11, family 209](https://ancestors.familysearch.org/en/G86V-J98). Richard Killion, head, born December 1848 in Tennessee, with Alexander, son, born September 1884. Wife Patsie, married ten years: the marriage of 18 March 1890, so she is stepmother to Alexander, Albert and Matilda.
 - *family tree* · archive — FamilySearch G86V-J98, 9QYK-CY4, G5ZC-3JL. Arthur and Susan as Alex's parents; Susan is not otherwise named in this archive.
@@ -167,8 +168,9 @@ Open or speculative: none. No primary record yet in hand: G1.
 <a id="k4"></a>
 ### K4 · Richard Arthur L. Killion (1848–1920) ← John J. Killion (1813–1890) and Matilda Lanham (FamilySearch: Martha)
 
-**likely** · *FamilySearch genealogy:* FamilySearch gives the same father; its Martha should read Matilda.
+**documented** · *FamilySearch genealogy:* FamilySearch gives the same father; its Martha should read Matilda.
 
+- *census* · read (original record image on FamilySearch, 27 December 2026) — [1880 census, Lincoln County, Kentucky, Stanford precinct, p. 31 (152 C), dwelling 147, family 148](https://ancestors.familysearch.org/en/KPWC-VMS). Richard Killion, 35, laborer; Susie, 28, wife; Albert, 1, son; Matilda, in her fifties, mother, marked widowed or divorced, boarder. It names Richard's mother; the license of 29 May 1846 joins Matilda Lanham to John Killion.
 - *vital record* · read (original record image on FamilySearch, 27 December 2026) — [Claiborne County, Tennessee, marriage records (typed transcript), p. 48, 1846](https://ancestors.familysearch.org/en/L66J-QKB). License issued to John Killion and Matilda Lanham, 29 May 1846. The page shows no return of the ceremony.
 - *census* · read (original record image on FamilySearch, 27 December 2026) — [1900 census, Rockcastle County, Kentucky, Brodhead precinct, sheet 11, family 209](https://ancestors.familysearch.org/en/9QYK-CY4). Richard Killion, born December 1848 in Tennessee, both parents recorded as born in Tennessee. He named children Alexander, Matilda and Walter: the names of his brothers in Scalf and FamilySearch, and of the bride of 1846.
 - *published family history* · read — [E. D. Scalf, chapter XVIII](https://scalf-family.com/EDScalf/Chapter_XVIII.htm). John J. Killion married Matilda Lanham in Claiborne County, Tennessee, on 29 May 1846; they were already the parents of two sons, Walter and Arthur, when they arrived in Laurel County, Kentucky, in 1849. The family list gives Arthur L. Killion, born 1848.
@@ -177,12 +179,14 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **In tension.**
 
-- Matilda is the bride's name in the county record of 1846, as in Scalf; FamilySearch's Martha, married about 1840, has no record behind it seen here (D-14).
+- Mother's name: Matilda in the 1846 license, the 1880 census and Scalf. FamilySearch has Martha, the name in the index to daughter Josephine's Kentucky birth entry; that image has not been read (D-14).
+- FamilySearch has her dead in 1869; the 1880 census has her living. Scalf says she and John divorced after 1857, and that John married Sally Hodge on 4 February 1869, which fits the Sarah of his 1870 household.
+- Birthplace: Kentucky in 1880, Tennessee in 1900. Scalf brings the family from Claiborne County in 1849.
 
 **Next records.**
 
-- The 1850 and 1860 census households of John Killion in Laurel County, listing Richard or Arthur as a child: the record that makes this link documented.
-- Arthur's death certificate, or his children's records naming his parents.
+- The 1850 and 1860 census households of John Killion in Laurel County: father and son under one roof.
+- Richard Arthur's death certificate, about 1920.
 
 <a id="k5"></a>
 ### K5 · John J. Killion (1813–1890) ← William Killion (1768–1850) and Alley Coleman (b. 1789)
@@ -197,7 +201,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **In tension.**
 
-- Birthplace: the 1870 census says Tennessee; Scalf has North Carolina; FamilySearch has Kentucky. The 1850 census is the next check.
+- Birthplace: the 1870 census says Tennessee; Scalf has North Carolina; FamilySearch has Kentucky. The 1850 and 1860 censuses are the next checks.
 - Same name, same year: [Goodspeed's 1887 history of Obion County, Tennessee](https://tngenweb.org/obion/?p=407) gives the merchant Henry Killion's parents as John and Christinia (Snider) Killion, the father born in 1813 in Tennessee and dead in February 1886; Henry was born in Missouri in 1841. He is not John J. of Laurel County, who died in 1890, and records for the two must be kept apart.
 
 **Leads.**
@@ -210,7 +214,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 - William Killion's will or estate papers in Claiborne County, Tennessee (d. 1850), which would name his heirs.
 - Claiborne County deeds: John's 1849 sale to W. R. Recktor, and any deed between William and John.
-- William's 1850 household in Claiborne County.
+- Claiborne County in 1850: William's widow Alley, if living, in the population schedule, since FamilySearch has William dead on 8 January 1850, before the census. The transcribed mortality schedule of the county's 7th subdivision has no Killion; the rest of the county is still to check.
 - Y-DNA: a male-line descendant of John J. (through Walter or another son) compared with the project's William baseline (K6).
 
 <a id="k6"></a>
@@ -303,7 +307,7 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **Next records.**
 
-- The marriage of Johannes Kilian and Maria Elisabetha before 1732, in Ittlingen or a neighbouring parish: it would give her family name and his father or home town.
+- The marriage of Johannes and Maria Elisabetha before 1732. Ittlingen's surviving marriages begin in 1739, so the search belongs in the neighbouring books: Oberacker's Lutheran marriages 1718–1758 (Mischbuch 1717–1766; FamilySearch DGS 102060805) and Eppingen's Mischbuch 1707–1744, with Sinsheim and Richen.
 - Baptisms of their other children at Ittlingen, and Johannes's burial.
 - *Ortssippenbuch Oberacker* (Herzer, 1970): FamilySearch puts Johannes's death in Kraichtal, which includes Oberacker, where another Johann Kilian had a son Johann Michael in 1730.
 
@@ -333,7 +337,8 @@ Open or speculative: none. No primary record yet in hand: G1.
 
 **Next records.**
 
-- The Ittlingen marriage or citizenship entry naming Johannes's father or home town.
+- A marriage or citizenship entry naming Johannes's father or home town. Ittlingen's surviving marriages begin in 1739; start with Oberacker's Lutheran marriages 1718–1758 (Mischbuch 1717–1766; FamilySearch DGS 102060805) and Eppingen's Mischbuch 1707–1744.
+- Johannes's baptism about 1689 in the Augsburg Lutheran registers. Heilig Kreuz has baptisms 1681–1762 on Archion.
 - Philipp Kilian's 1693 estate and guardianship papers at Augsburg: a son aged four would be a named ward.
 - Stadtarchiv Augsburg (request acknowledged 10 December): guardianship (Pflegschaft) and tax books from 1693 for the minors of Philipp (d. 1693) and Bartholomäus II (d. 1696), and marriage records c. 1690–1732.
 - The burial of Elisabeth Kilian, née Müller (1720), and any inventory of her estate naming her son; Hämmerle's 1928 edition of the evangelical death register may hold the burial.

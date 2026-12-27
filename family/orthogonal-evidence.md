@@ -530,3 +530,13 @@ Names both sets of parents: Richard Killion and Susie Goins; J. P. Hill and Eliz
 **Family connection:** One contemporary record for two links of the direct line, Killion and Hill.
 
 **Source:** [Garrard County, Kentucky, marriage bond, p. 444, 8 June 1910](https://ancestors.familysearch.org/en/G86V-J98). Marriage bond, original image read 27 December 2026.
+
+### OR038 · Richard, Susie, Albert and Matilda Killion
+
+**June 1880 · Lincoln County, Kentucky**
+
+Richard Killion, 35, laborer; Susie, 28, wife; Albert, 1, son; Matilda, in her fifties, mother, marked widowed or divorced, boarder.
+
+**Family connection:** Names Richard Arthur's mother. With the 1846 license it joins him to John Killion and Matilda Lanham.
+
+**Source:** [1880 census, Lincoln County, Kentucky, Stanford precinct, p. 31 (152 C), dwelling 147, family 148](https://ancestors.familysearch.org/en/KPWC-VMS). Census, original image read 27 December 2026.
