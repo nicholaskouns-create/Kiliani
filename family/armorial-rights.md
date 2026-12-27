@@ -105,12 +105,13 @@ is the same list.
 |---|---|---|
 | RAA 221.19, fol. 1–2 | Who was Johann Kilian, and to whom did his arms pass? | Austrian State Archives, Vienna |
 | RAA 221.20, fol. 1–3 | Veit Kilian's home and arms | The same |
+| RAA 221.21, fol. 1–6, and RAA 221.22, fol. 1–10 | Parents, relatives and origin of Caspar, Johann Chrysostomus and Bernhard: were they a collateral branch? | The same |
 | Goldsmiths' tablet, 1587, inv. 2687 | Colours, and arms in Bartholomäus's own lifetime or just after | Maximilianmuseum, Augsburg; image requested 19 December 2026 |
 | 2 Cod H 30 and 31, the family chronicle | What Georg Christoph wrote about the origin of the arms | Staats- und Stadtbibliothek Augsburg |
 | Siebmacher, burgher volumes; Seling, *Augsburger Gold- und Silberschmiede* | A published blazon or an earlier seal | Library |
 
 ### Request for Vienna, ready to send
 
-> Sehr geehrte Damen und Herren, für eine familiengeschichtliche Untersuchung bitte ich um digitale Aufnahmen der vollständigen Akten **AT-OeStA/AVA Adel RAA 221.19** (Kilian, Johann, Wappenbrief mit dem Lehenartikel, o. D., fol. 1–2) und **RAA 221.20** (Kilian, Veit, Kriegsmann, 16. Mai 1548, fol. 1–3). Mich interessieren Herkunft und Beruf der Empfänger, die Beschreibung der Wappen und der Wortlaut der Erbfolge. Bitte teilen Sie mir vorab die Kosten mit. Mit freundlichen Grüßen
+> Sehr geehrte Damen und Herren, für eine familiengeschichtliche Untersuchung bitte ich um digitale Aufnahmen der vollständigen Akten **AT-OeStA/AVA Adel RAA 221.19** (Kilian, Johann, Wappenbrief mit dem Lehenartikel, o. D., fol. 1–2), **RAA 221.20** (Kilian, Veit, Kriegsmann, 16. Mai 1548, fol. 1–3), **RAA 221.21** (Kilian, Caspar, Bozen, 22. Mai 1600, fol. 1–6) und **RAA 221.22** (Kilian, Johann Chrysostomus und Bernhard, Prag, 25. September 1606, fol. 1–10). Mich interessieren Herkunft, Beruf, Eltern und Verwandte der Empfänger, die Beschreibung der Wappen und der Wortlaut der Erbfolge. Bitte teilen Sie mir vorab die Kosten mit. Mit freundlichen Grüßen
 
 This is research, not legal advice.
