@@ -2232,3 +2232,12 @@ class = "tool"
 status = "Reruns the E₄₇ image benchmark."
 hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-27"
+
+[[file]]
+path = "docs/arms.html"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "The Killion coat of arms: the shield, who bears it, and the engravings it comes from. Page made for sharing."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2026-12-27"
+commit = "—"
