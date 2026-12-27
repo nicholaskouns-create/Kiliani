@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p44-45-pictures.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Pages 44–45 · Convention photographs"
+    ]
+  },
+  "width": 1800,
+  "height": 1350,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p44-45-pictures.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p44-45-pictures.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/p44-45-pictures.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1800,
+            "height": 1350
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p44-45-pictures.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Two pages of photographs from New Orleans, November 1991."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p44-45-pictures-169e647677df.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Capture note"
+        ]
+      },
+      "value": {
+        "en": [
+          "Two pages of photographs from New Orleans, November 1991."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "p44-45-pictures.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Nicholas Shane Kouns's own copy; photographed by him, December 2026. Student DOctor, the journal of the Student Osteopathic Medical Association, Chicago."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Photographs of a privately held copy. The articles remain the property of Student DOctor; the masthead requires written permission from the editor to reprint."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "495637"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "169e647677df2aa744fde128dcb83402ec90491c12bc762770c3b04bdab5cdb4"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=7",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Student DOctor, December 1991, and the International Health Program"
+        ]
+      }
+    }
+  ]
+}

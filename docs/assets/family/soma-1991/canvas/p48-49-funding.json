@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p48-49-funding.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Pages 48–49 · Funding Your Experience in International Health Care"
+    ]
+  },
+  "width": 1800,
+  "height": 1350,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p48-49-funding.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p48-49-funding.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/p48-49-funding.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1800,
+            "height": 1350
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p48-49-funding.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "A guide to sources prepared by Linda Barthauer, University of Pittsburgh, for the SOMA National Office: foundations, civic groups, church sponsorship, and failing those, a bank loan."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p48-49-funding-cc4cd5cef356.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Capture note"
+        ]
+      },
+      "value": {
+        "en": [
+          "A guide to sources prepared by Linda Barthauer, University of Pittsburgh, for the SOMA National Office: foundations, civic groups, church sponsorship, and failing those, a bank loan."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "p48-49-funding.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Nicholas Shane Kouns's own copy; photographed by him, December 2026. Student DOctor, the journal of the Student Osteopathic Medical Association, Chicago."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Photographs of a privately held copy. The articles remain the property of Student DOctor; the masthead requires written permission from the editor to reprint."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "651601"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "cc4cd5cef35624c94b8dc853fa1719d76d009610fe430b6dcbb74c3ac65daf1d"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=9",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Student DOctor, December 1991, and the International Health Program"
+        ]
+      }
+    }
+  ]
+}

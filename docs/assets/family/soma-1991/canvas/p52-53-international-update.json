@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p52-53-international-update.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Pages 52–53 · International Update"
+    ]
+  },
+  "width": 1800,
+  "height": 1350,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p52-53-international-update.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p52-53-international-update.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/p52-53-international-update.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1800,
+            "height": 1350
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p52-53-international-update.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "SOMA-IHP Sponsors International Students, signed Nicholas S. Kouns. Seven visiting students are named; five had returned to East Germany, one Austrian and one Swedish student remained at SECOM. The photograph shows osteopathic manipulative treatment being given to Sven Gredevik in the SOMA suite. Sven Gredevik, the Swedish student shown receiving treatment, studied medicine at Lund and became a consultant orthopaedic surgeon specialising in sports injuries, trained at Sahlgrenska and practising near Gothenburg."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p52-53-international-update-f2233e8cf526.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Capture note"
+        ]
+      },
+      "value": {
+        "en": [
+          "SOMA-IHP Sponsors International Students, signed Nicholas S. Kouns. Seven visiting students are named; five had returned to East Germany, one Austrian and one Swedish student remained at SECOM. The photograph shows osteopathic manipulative treatment being given to Sven Gredevik in the SOMA suite. Sven Gredevik, the Swedish student shown receiving treatment, studied medicine at Lund and became a consultant orthopaedic surgeon specialising in sports injuries, trained at Sahlgrenska and practising near Gothenburg."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "p52-53-international-update.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Nicholas Shane Kouns's own copy; photographed by him, December 2026. Student DOctor, the journal of the Student Osteopathic Medical Association, Chicago."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Photographs of a privately held copy. The articles remain the property of Student DOctor; the masthead requires written permission from the editor to reprint."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "725933"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "f2233e8cf5262061a384eba2ad63606aa57d64c9c19fddd07ba1c7e3e81aae20"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=10",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Student DOctor, December 1991, and the International Health Program"
+        ]
+      }
+    }
+  ]
+}

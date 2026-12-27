@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/giza-ifmsa.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Giza · medical students in Egypt"
+    ]
+  },
+  "width": 1284,
+  "height": 1220,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/giza-ifmsa.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/giza-ifmsa.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/giza-ifmsa.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1284,
+            "height": 1220
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/giza-ifmsa.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Medical students on the stone at the foot of a pyramid at Giza, outside Cairo. Standing high on the blocks is Elmārs Rancāns, then president of the Latvian medical students' association and a friend of Nicholas Kouns; he is now Professor and Head of the Department of Psychiatry and Narcology at Rīga Stradiņš University. The photograph cannot predate August 1991, when Latvia regained its independence and a Latvian association could elect a president, and Nicholas Kouns places it in his medical school years, which closes the window at about 1993. He recalls it as an excursion from an IFMSA meeting. IFMSA's published lists record no Federation meeting in Egypt between the Cairo General Assembly of 1980 and the Exchange Meeting of 1996, but those lists do not cover regional or sub-committee meetings."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/giza-ifmsa-3aacfb409b49.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 320,
+      "height": 304
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Capture note"
+        ]
+      },
+      "value": {
+        "en": [
+          "Medical students on the stone at the foot of a pyramid at Giza, outside Cairo. Standing high on the blocks is Elmārs Rancāns, then president of the Latvian medical students' association and a friend of Nicholas Kouns; he is now Professor and Head of the Department of Psychiatry and Narcology at Rīga Stradiņš University. The photograph cannot predate August 1991, when Latvia regained its independence and a Latvian association could elect a president, and Nicholas Kouns places it in his medical school years, which closes the window at about 1993. He recalls it as an excursion from an IFMSA meeting. IFMSA's published lists record no Federation meeting in Egypt between the Cairo General Assembly of 1980 and the Exchange Meeting of 1996, but those lists do not cover regional or sub-committee meetings."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "giza-ifmsa.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family collection of Nicholas Shane Kouns."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Family photograph. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "232076"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "3aacfb409b4940429a7e30ec3547a0f51df94fa395d94ad59d26c15d164cf55b"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=12",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Student DOctor, December 1991, and the International Health Program"
+        ]
+      }
+    }
+  ]
+}

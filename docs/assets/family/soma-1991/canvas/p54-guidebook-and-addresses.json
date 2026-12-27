@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p54-guidebook-and-addresses.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Page 54 · The IHP Guidebook and the contacts"
+    ]
+  },
+  "width": 1350,
+  "height": 1800,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p54-guidebook-and-addresses.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p54-guidebook-and-addresses.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/p54-guidebook-and-addresses.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1350,
+            "height": 1800
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/p54-guidebook-and-addresses.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Michelle Stoudt's companion article on setting up an international rotation, describing the IHP International Health Preceptor Guidebook, 3rd edition, and giving the two co-directors' addresses."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/p54-guidebook-and-addresses-fc14225572e0.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 270,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Capture note"
+        ]
+      },
+      "value": {
+        "en": [
+          "Michelle Stoudt's companion article on setting up an international rotation, describing the IHP International Health Preceptor Guidebook, 3rd edition, and giving the two co-directors' addresses."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "p54-guidebook-and-addresses.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Nicholas Shane Kouns's own copy; photographed by him, December 2026. Student DOctor, the journal of the Student Osteopathic Medical Association, Chicago."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Photographs of a privately held copy. The articles remain the property of Student DOctor; the masthead requires written permission from the editor to reprint."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "640199"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "fc14225572e060600bbb9b22ab3f5299af71510ee9a719fca396e8f2b360d834"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=11",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Student DOctor, December 1991, and the International Health Program"
+        ]
+      }
+    }
+  ]
+}

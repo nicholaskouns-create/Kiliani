@@ -104,6 +104,12 @@ def armorial():
         yield FAMILY / "armorial" / x["file"], x["event"] + " · " + x["title"], x["detail"], x
 
 
+def soma():
+    base = FAMILY / "soma-1991"
+    for x in read(base / "catalogue.json"):
+        yield base / x["file"], x["label"], x["note"], x
+
+
 def collections(inv):
     yield ("KRF-001", BOOK / "manifest.json", inv["title"], "reynolds-baker-facsimile",
            inv["credit"], "Family-supplied public reading facsimile. Reuse rights unspecified.",
@@ -128,6 +134,15 @@ def collections(inv):
            "17th–18th centuries", ["genealogy", "armorial", "portraits", "Kilian", "Heckenauer",
            "Herzog August Bibliothek", "Rijksmuseum"], "Armorial witnesses through time.", armorial())
 
+
+    yield ("KRF-005", FAMILY / "soma-1991/manifest.json",
+           "Student DOctor, December 1991, and the International Health Program",
+           "soma-1991", ARCHIVE, "See individual records.", "English", "20th century (1991)",
+           ["Nicholas Kouns", "SOMA", "IFMSA", "SECOM", "international health", "medical education",
+            "osteopathic medicine", "New Orleans", "Egypt", "Latvia", "Elmars Rancans", "exchange"],
+           "The issue of Student DOctor that records Nicholas Shane Kouns's year as national "
+           "co-director of the Student Osteopathic Medical Association's International Health "
+           "Program, 1991\u201392, with a photograph from a later IFMSA meeting in Egypt.", soma())
 
 def canvas(manifest, row, thumb, note):
     key = Path(row["image"]).stem
