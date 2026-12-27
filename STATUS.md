@@ -174,6 +174,7 @@ where no author was recorded, it says that too.
 | `family/plates/catalogue.json` | E6 | Titles and notes on the current and historical charts and web captures. | Codex (OpenAI) |  |
 | `IMG_7640.png` | E6 | Uploaded photograph of a family-chart page (p. 44) showing the Broadus–Campbell–Smallwood–Kouns descent. Not referenced by any other file; kept pending review. | N. S. Kouns | 2026-12-20 |
 | `docs/arms.html` | E6 | The Killion coat of arms: the shield, who bears it, and the engravings it comes from. Page made for sharing. | N. S. Kouns; Claude (Anthropic) | 2026-12-27 |
+| `family/family-in-copper.md` | E6 | Survey of prints in which the Kilians portray and name their relatives, 1685-1773, with records to request and prints to acquire. | N. S. Kouns; Claude (Anthropic) | 2026-12-27 |
 | `family/plates/*.png` (8 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/plates/*.jpg` (2 files) | **E3** | The family's own charts, kept as issued with their errors listed. | | |
 | `family/sources/heckenauer/**` (317 files) | E4 | Acquired public-domain files and machine provenance; individual relevance recorded separately. | | |
@@ -365,7 +366,7 @@ where no author was recorded, it says that too.
 | `tools/e47_image_benchmark.cjs` | tool | Reruns the E₄₇ image benchmark. | N. S. Kouns, Claude (Anthropic) | 2026-12-27 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1342 files; every one is listed above, individually or under a pattern.*
+*1343 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

@@ -2241,3 +2241,12 @@ status = "The Killion coat of arms: the shield, who bears it, and the engravings
 hands = "N. S. Kouns; Claude (Anthropic)"
 added = "2026-12-27"
 commit = "—"
+
+[[file]]
+path = "family/family-in-copper.md"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "Survey of prints in which the Kilians portray and name their relatives, 1685-1773, with records to request and prints to acquire."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2026-12-27"
+commit = "—"

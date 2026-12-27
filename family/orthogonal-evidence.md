@@ -540,3 +540,117 @@ Richard Killion, 35, laborer; Susie, 28, wife; Albert, 1, son; Matilda, in her f
 **Family connection:** Names Richard Arthur's mother. With the 1846 license it joins him to John Killion and Matilda Lanham.
 
 **Source:** [1880 census, Lincoln County, Kentucky, Stanford precinct, p. 31 (152 C), dwelling 147, family 148](https://ancestors.familysearch.org/en/KPWC-VMS). Census, original image read 27 December 2026.
+
+## The family in copper · 27 December 2026
+
+Prints in which relatives portray, name and remember one another. Compiled from the survey by N. S. Kouns and checked at the sources given. See [The family in copper](family-in-copper.md).
+
+### OR039 · Bartholomäus Kilian II; Philipp Kilian
+
+**1685 · Augsburg**
+
+Philipp engraves his brother and adds twelve lines of German verse. The oval names Bartholomäus as engraver in Augsburg, 1685.
+
+**Family connection:** A brother portrays a brother. The Neue Deutsche Biographie names it among Philipp's best work.
+
+**Source:** [Portret van Bartholomaeus Kilian, Rijksmuseum, RP-P-1907-1102](https://www.rijksmuseum.nl/en/collection/object/Portret-van-Bartholomaeus-Kilian--e992e1db0942d348a88121cbb8a0b4e6). Engraved portrait. Museum record and image seen, 27 December 2026.
+
+### OR040 · Philipp Kilian; Bartholomäus Kilian II
+
+**1686 · Augsburg**
+
+Bartholomäus answers with a portrait of Philipp. The verse is signed “dein getreüer Bruder Bartholomaeus Kilian”, your faithful brother.
+
+**Family connection:** The kinship is stated in the engraver's own words. The verse looks back to “a year ago”, which fits Philipp's portrait of 1685.
+
+**Source:** [Bierl, Eurasburg, stock no. 2378EG](https://www.bierl-antiquariat.de/kilian-philipp-1628-1693-brustbild-nach-viertelrechts-im-schriftoval-des-kupferstechers-unten-inschrift.html). Engraved portrait. Dealer descriptions read; the signature is quoted from Portrait-Antiquariat Hille, Berlin, 27 December 2026.
+
+### OR041 · Johann Baptist Kilian; Philipp Kilian
+
+**1693 · Augsburg**
+
+Philipp engraves his brother Johann, the goldsmith, in the last year of his own life.
+
+**Family connection:** The same article gives Philipp's father as Wolfgang and Johann Baptist as his brother, so Johann is Wolfgang's son.
+
+**Source:** [Neue Deutsche Biographie 11 (1977), p. 604](https://www.deutsche-biographie.de/pnd123380464.html). Engraved portrait, recorded in a biography. Biography read, 27 December 2026; the print is still to be located.
+
+### OR042 · Johann Baptist Kilian
+
+**1693 · Augsburg and Vienna**
+
+Johann, born 24 November 1623, travelled to Florence, Rome and Venice in 1648 with Philipp. The encyclopedia credits him with the copper work of the Trinity Column on the Graben in Vienna.
+
+**Family connection:** Places the goldsmith's trade of Bartholomäus I in the third generation.
+
+**Source:** [Stadtlexikon Augsburg, Kilian](https://www.wissner.com/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388). City encyclopedia. Read, 27 December 2026.
+
+### OR043 · Leonhard Seyfriedt; Samuel Bertermann; Bartholomäus Kilian II; Johann Ulrich Mayr
+
+**1686 · Augsburg**
+
+Portrait of the merchant Leonhard Seyfriedt (3 July 1638 – 12 November 1686), painted by Mayr and engraved by Bartholomäus. The verses are by Bertermann, his brother-in-law and business partner.
+
+**Family connection:** Shows the workshop's standing among Augsburg's merchants. Hollstein 308; an impression is offered by Art of the Print as “Senfriedt” at $365.
+
+**Source:** [Herzog August Bibliothek, A 20272](https://portraits.hab.de/werk/22619). Engraved portrait. Library record read, 27 December 2026.
+
+### OR044 · Philipp Kilian; Wolfgang Kilian; Georg Christoph Kilian
+
+**1770 · Augsburg**
+
+Georg Christoph engraves his great-grandfather Philipp, after Bartholomäus II, and his great-great-grandfather Wolfgang, after Matthias Gundelach.
+
+**Family connection:** One descendant portrays two generations of the direct line.
+
+**Source:** [Bierl, catalogue 169 (2016), nos. 1028 and 1029](https://www.bierl-antiquariat.de/tools/kataloge/katalog_169.pdf). Engraved portraits. Catalogue entries read, 27 December 2026.
+
+### OR045 · Georg Kilian; Bartholomäus Kilian I; Georg Christoph Kilian
+
+**1770 · Augsburg and Berlin**
+
+An impression of Georg drawing the family arms, offered at €280, released from the print collection of the Royal Museums. The dealer names the arms as those of Bartholomäus, founder of the family.
+
+**Family connection:** A further impression of the armorial witness in OR022 and OR023, with its earlier owner.
+
+**Source:** [Bierl, catalogue 169 (2016), no. 1027](https://www.bierl-antiquariat.de/tools/kataloge/katalog_169.pdf). Provenance of a print. Catalogue entry read, 27 December 2026.
+
+### OR046 · Bartholomäus Kilian I; Georg Christoph Kilian
+
+**1773 · Augsburg**
+
+“Porträt Bartholomäus Kilian (1548 – 1588)”, engraved by Georg Christoph Kilian.
+
+**Family connection:** A portrait of the founder of the line, made within the family.
+
+**Source:** [Graphikportal, works of Georg Christoph Kilian](https://www.graphikportal.org/gnd-beacon/116171375). Engraved portrait. Index entry seen, 27 December 2026; the image is still to be viewed.
+
+### OR047 · Twelve members of the Kilian family
+
+**1548–1767 · Augsburg**
+
+“Zwölf Portraits die Mitglieder der berühmten Künstlerfamilie Kilian zeigen”: twelve portraits of members of the family.
+
+**Family connection:** A family portrait gallery held by the city itself.
+
+**Source:** [Stadtarchiv Augsburg, Schätze 79](https://recherche-stadtarchiv.augsburg.de/scopeQuery/detail.aspx?ID=424445). Archive file. Catalogue title seen, 27 December 2026; the file is to be requested.
+
+### OR048 · Martin Engelbrecht; Philipp Andreas Kilian
+
+**1742 · Augsburg**
+
+Philipp Andreas engraves the publisher Martin Engelbrecht from life, with verses signed as his son-in-law.
+
+**Family connection:** A marriage tie stated on the print.
+
+**Source:** [Bierl, Eurasburg, stock no. 10815EG](https://www.bierl-antiquariat.de/catalogsearch/result/?q=Kilian). Engraved portrait. Dealer descriptions read, 27 December 2026.
+
+### OR049 · Georg Christoph Kilian; the Kilian family
+
+**18th century · Augsburg**
+
+Georg Christoph wrote “Kunst und Ehrengedächtnis des Kilian'schen Geschlechts”, a memorial of the family's art and honour, now in the Staats- und Stadtbibliothek Augsburg. He also engraved 142 portraits of artists.
+
+**Family connection:** The family's own genealogist. The library's Kilian manuscripts 2 Cod H 30 and 2 Cod H 31 are expected in digital form by February 2027.
+
+**Source:** [Stadtlexikon Augsburg, Kilian, bibliography](https://www.wissner.com/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388). Family history in manuscript. Read, 27 December 2026.

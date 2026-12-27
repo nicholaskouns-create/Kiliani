@@ -308,6 +308,28 @@ Maria Elisabetha, before 1732, decides it; Ittlingen's surviving marriages begin
 in 1739, so it must be sought in the neighbouring parishes. See [K8](hinges.md#k8) and
 [K9](hinges.md#k9).
 
+## D-23 · Johann Kilian the goldsmith's father and birth year — resolved
+
+**Son of Wolfgang, born 24 November 1623.** The [Neue Deutsche Biographie](https://www.deutsche-biographie.de/pnd123380464.html)
+gives Philipp's father as Wolfgang and Johann Baptist as Philipp's brother, and
+the [Allgemeine Deutsche Biographie](https://de.wikisource.org/wiki/ADB:Kilian_(Familie)) calls him Wolfgang's son.
+The [Stadtlexikon Augsburg](https://www.wissner.com/stadtlexikon-augsburg/artikel/stadtlexikon/kilian/4388) prints "son of 1)", which is Lucas, and in the next
+sentence calls him the brother of Philipp, Wolfgang's son: a slip of one number.
+The year 1632, given by the dealer Art of the Print, transposes 1623.
+
+## D-24 · Dates that differ between the prints, the dealers and the biographies — open
+
+Each reading is kept with its source.
+
+| Question | One reading | Another reading |
+|---|---|---|
+| Death of Bartholomäus I | 1583, print of 1770 and Stadtlexikon | 1588, Bierl and Graphikportal; see D-06 |
+| Death of Wolfgang | 1662, Stadtlexikon and ADB | 1663, Bierl |
+| Death of Georg | 1745, Stadtlexikon and ADB | 1741, Bierl |
+| Death of Bartholomäus II | 11 January 1696, Heckenauer's memorial and ADB | 15 January 1696, NDB and Stadtlexikon |
+| First marriage of Bartholomäus II | 1655, Stadtlexikon | 30 July 1657, NDB |
+| Portrait of Philipp by Bartholomäus II | 1686, Bierl and NDB | 1680, Hille |
+
 ---
 
 ## Scorecard
@@ -315,9 +337,9 @@ in 1739, so it must be sought in the neighbouring parishes. See [K8](hinges.md#k
 <!-- BEGIN GENERATED: scorecard (tools/build_dossier.py) -->
 | Status | Items |
 |---|---|
-| open | D-02, D-12, D-16, D-17, D-20, D-22 |
+| open | D-02, D-12, D-16, D-17, D-20, D-22, D-24 |
 | recorded in FamilySearch | D-00, D-01, D-15 |
-| resolved | D-03, D-04, D-05, D-09, D-14, D-18, D-19, D-21 |
+| resolved | D-03, D-04, D-05, D-09, D-14, D-18, D-19, D-21, D-23 |
 | partly resolved | D-08, D-11 |
 | reversed against this archive | D-06, D-13 |
 | not an error | D-07, D-10 |

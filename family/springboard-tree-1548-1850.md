@@ -34,8 +34,9 @@ The full list, with the holding archive for each: [records needed](records-neede
 
 - **Bartholomäus I** (1548–1583 or 1587/88), goldsmith × Maria Pfeyffelmann, daughter of Christoph Pfeyffelmann and Maria Weyk
   - **Lucas** (1579–1637) × Barbara Miller, 1604; × Magdalena Hartberger, 1620
+  - **Magnus (Mang)**, painter, active about 1615; probably a brother ([Allgemeine Deutsche Biographie](https://de.wikisource.org/wiki/ADB:Kilian_(Familie)))
   - **Wolfgang** (1581–1662) × Susanne Endres, 1611
-    - Johann Baptist (1623–1697), goldsmith; parentage disputed
+    - Johann Baptist (24 November 1623–1697), goldsmith
     - **Philipp** (1628–1693) × Susanna Lotter, 1651
       - Wolfgang Philipp (1654–1732)
         - Johann Jakob (1678–1705), Philipp Marcus (1679–1716) and Johann Friedrich (1682–1747); placed through the published uncle relationships in Philipp Andreas's biography
