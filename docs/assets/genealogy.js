@@ -7,8 +7,9 @@
   const relative = url => url.startsWith(canonical) ? url.slice(canonical.length) : url;
   const normalize = text => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   const names = {
-    "KRF-001": "Reynolds–Baker typescript", "KRF-002": "Family trees and web captures",
-    "KRF-003": "Migration records", "KRF-004": "Augsburg plates"
+    "KRF-001": "Reynolds–Baker typescript", "KRF-002": "Family trees",
+    "KRF-003": "Migration records", "KRF-004": "Augsburg plates",
+    "KRF-005": "SOMA, 1991"
   };
 
   function card(row, count) {

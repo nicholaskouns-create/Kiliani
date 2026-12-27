@@ -56,7 +56,7 @@ which would make many German Kilians onomastic rather than consanguineous.
 That proposition is traceable to a single amateur genealogy page, where its
 author — Richard Killion, on Kevin Killion's site — **describes it himself as
 "pure speculation"**. It is reproduced on the webpage screenshot kept at
-[plates/kilian-webpage-second-saint.jpg](plates/kilian-webpage-second-saint.jpg),
+[plates/kilian-webpage-fictional-bearers.png](plates/kilian-webpage-fictional-bearers.png),
 where the words "This is pure speculation of course" appear in the original.
 
 It should be cited as what it is: an amateur hypothesis, candidly labelled by its

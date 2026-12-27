@@ -4,7 +4,7 @@
   "type": "Canvas",
   "label": {
     "en": [
-      "A family tree for children"
+      "Our family story"
     ]
   },
   "width": 1221,
@@ -32,7 +32,7 @@
   ],
   "summary": {
     "en": [
-      "Illustrated version of the family lines for nieces and nephews."
+      "A narrative in seven eras from Ireland to Augsburg and Appalachia. The connection to Saint Kilian is devotional."
     ]
   },
   "thumbnail": [
@@ -108,7 +108,7 @@
   ],
   "homepage": [
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=8",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=7",
       "type": "Text",
       "format": "text/html",
       "label": {

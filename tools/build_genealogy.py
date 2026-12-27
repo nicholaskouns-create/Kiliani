@@ -82,7 +82,7 @@ def plates():
     for name, title, note in read(PLATES / "catalogue.json"):
         path = FAMILY / name if name.endswith(".svg") else PLATES / name
         yield path, title, note, {"rights": "Capture of another author's web page, kept for reference. Rights remain with its author."
-                                  if name.startswith("kilian-webpage") else OWN}
+                                  if name == "kilian-webpage-fictional-bearers.png" else OWN}
 
 
 def migration():
@@ -121,7 +121,7 @@ def collections(inv):
            f"Partial photographic facsimile. {len(inv['images'])} pages available including 33A. "
            + inv["note"], photographs(inv))
     yield ("KRF-002", FAMILY / "plates/manifest.json", "Family trees and surname research",
-           "family-plates", ARCHIVE, "Family plates \u00a9 Nicholas Shane Kouns, all rights reserved. Web captures belong to their authors.",
+           "family-plates", ARCHIVE, "Family plates \u00a9 Nicholas Shane Kouns, all rights reserved. The web capture belongs to its author.",
            "English", "21st century", ["genealogy", "pedigree", "Kilian", "Reynolds", "Hill",
            "FamilySearch", "Linea Familiae"], "Current and historical charts and web captures. "
            "Earlier readings and disputed relationships are retained. See the family notes.", plates())

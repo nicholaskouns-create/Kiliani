@@ -75,7 +75,7 @@ neighbouring counties.
 
 ## ⚠⚠ A second, incompatible paternal line
 
-The plate [documented-family-tree-alternate-paternal.jpg](plates/documented-family-tree-alternate-paternal.jpg),
+The plate [kouns-family-tree-two-column.png](plates/kouns-family-tree-two-column.png),
 titled *Nicholas Shane Kouns — Documented Family Tree*, gives a **completely
 different paternal line** from every other plate in this archive. Not a variant
 reading — a different set of people.

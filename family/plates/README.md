@@ -19,24 +19,26 @@ Generated from the December 2026 pedigree table by `node tools/make_lineage_plat
 
 ## The charts
 
+Some file names describe a different chart from the one inside. The descriptions here follow the images.
+
 | File | What it is |
 |---|---|
 | [kouns-family-tree-expanded.png](kouns-family-tree-expanded.png) | The fullest chart: both lines, the Hill–Reynolds–Killion branch, burial notes, four archival photographs |
-| [kouns-family-tree-two-column.png](kouns-family-tree-two-column.png) | Both lines side by side, 14 generations each |
-| [kouns-reynolds-hill-killion-tree.png](kouns-reynolds-hill-killion-tree.png) | The Reynolds line from 1737, the ten children, the direct descent |
-| [documented-family-tree-alternate-paternal.jpg](documented-family-tree-alternate-paternal.jpg) | **A different paternal line entirely** — superseded in the FamilySearch genealogy ([D-00](../discrepancies.md)), kept as issued. See [../paternal-kouns-line.md](../paternal-kouns-line.md) |
-| [our-family-story.png](our-family-story.png) | The narrative version — seven eras, the golden thread and the iron thread |
-| [nicks-family-tree-kid-friendly.png](nicks-family-tree-kid-friendly.png) | The version made for children |
-| [killion-lineage-text-chain.png](killion-lineage-text-chain.png) | The bare 14-generation chain as text |
+| [documented-family-tree-alternate-paternal.jpg](documented-family-tree-alternate-paternal.jpg) | The expanded chart, corrected edition: Alex Killion born 27 September 1884 |
+| [our-family-story.png](our-family-story.png) | Both lines side by side, 14 generations each |
+| [killion-lineage-text-chain.png](killion-lineage-text-chain.png) | The Reynolds line from 1737, the ten children, the direct descent |
+| [kouns-family-tree-two-column.png](kouns-family-tree-two-column.png) | **A different paternal line entirely** — superseded in the FamilySearch genealogy ([D-00](../discrepancies.md)), kept as issued. See [../paternal-kouns-line.md](../paternal-kouns-line.md) |
+| [nicks-family-tree-kid-friendly.png](nicks-family-tree-kid-friendly.png) | The narrative version — seven eras, the golden thread and the iron thread |
+| [kouns-reynolds-hill-killion-tree.png](kouns-reynolds-hill-killion-tree.png) | The version made for children |
+| [kilian-webpage-second-saint.jpg](kilian-webpage-second-saint.jpg) | The bare 14-generation chain as text |
 
 ## The source webpages
 
 | File | What it shows |
 |---|---|
-| [kilian-webpage-second-saint.jpg](kilian-webpage-second-saint.jpg) | **Kilian of Aubigny**, the second saint; the Heilbronn claim; and the surname-from-church hypothesis its own author calls "pure speculation" |
-| [kilian-webpage-fictional-bearers.png](kilian-webpage-fictional-bearers.png) | Killian characters in film and television; *Kilian's Chronicle*; the farmer Kilian in *Der Freischütz* |
+| [kilian-webpage-fictional-bearers.png](kilian-webpage-fictional-bearers.png) | **Kilian of Aubigny** and the Heilbronn cathedral; Killian characters in film and television; *Kilian's Chronicle*; the farmer Kilian in *Der Freischütz* |
 
-Both pages are from the amateur Killion/Killian genealogy site that is the
+The page is from the amateur Killion/Killian genealogy site that is the
 single source of all five [Irish leads](../irish-leads.md). Its author labels his
 own speculation as speculation, which is more than many published sources manage.
 

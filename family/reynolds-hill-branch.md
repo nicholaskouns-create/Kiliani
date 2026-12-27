@@ -101,7 +101,7 @@ dates, the marriage date, the parents, and the burial place.
 **And the source of the error is now visible.** *Edna Alice Reynolds*
 (1861–1956) is generation IV above — Eliza's younger sister, and therefore
 Lizzie's **great-aunt**, not her mother. One plate in this archive
-([kouns-family-tree-two-column.png](plates/kouns-family-tree-two-column.png))
+([our-family-story.png](plates/our-family-story.png))
 places a box reading "Edna E. Hill / Killin / Killion" between John Patterson
 Hill and Alex Killion, in the slot that belongs to Lizzie.
 
@@ -141,14 +141,15 @@ and does not infer the relationship beyond that.
 
 ## Alex Killion's dates — a propagating typo
 
-Four plates in this archive, four readings:
+Five plates in this archive:
 
 | Plate | Alex Killion |
 |---|---|
-| [two-column](plates/kouns-family-tree-two-column.png) | 1885–1961 |
+| [two-column](plates/our-family-story.png) | 1885–1961 |
 | [expanded](plates/kouns-family-tree-expanded.png) | **27 Sept 1848** – 5 Jan 1961 |
-| [Reynolds–Hill–Killion](plates/kouns-reynolds-hill-killion-tree.png) | 1884–1961 |
-| [Documented Family Tree](plates/documented-family-tree-alternate-paternal.jpg) | 1884–1961 |
+| [expanded, corrected](plates/documented-family-tree-alternate-paternal.jpg) | 27 Sept 1884 – 5 Jan 1961 |
+| [Reynolds–Hill–Killion](plates/killion-lineage-text-chain.png) | 1884–1961 |
+| [Documented Family Tree](plates/kouns-family-tree-two-column.png) | 1884–1961 |
 
 **27 Sept 1848 – 5 Jan 1961 would be 112 years.** The 1848 is almost certainly
 picked up from **Arthur Killion (1848–1920)**, the generation immediately above,

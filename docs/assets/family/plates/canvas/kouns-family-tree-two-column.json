@@ -4,7 +4,7 @@
   "type": "Canvas",
   "label": {
     "en": [
-      "Maternal and paternal lines"
+      "Alternate paternal tree"
     ]
   },
   "width": 1122,
@@ -32,7 +32,7 @@
   ],
   "summary": {
     "en": [
-      "Fourteen generations side by side. The Hill identification and Francena Baker’s birth year conflict with other records."
+      "Superseded paternal reconstruction with conflicting dates for Donald Ray Kouns. See discrepancy D-00."
     ]
   },
   "thumbnail": [
@@ -108,7 +108,7 @@
   ],
   "homepage": [
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=5",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=10",
       "type": "Text",
       "format": "text/html",
       "label": {

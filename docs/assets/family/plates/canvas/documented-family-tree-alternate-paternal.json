@@ -4,7 +4,7 @@
   "type": "Canvas",
   "label": {
     "en": [
-      "Alternate paternal tree"
+      "Expanded Kouns family tree, corrected"
     ]
   },
   "width": 1284,
@@ -32,7 +32,7 @@
   ],
   "summary": {
     "en": [
-      "Superseded paternal reconstruction with conflicting dates for Donald Ray Kouns. See discrepancy D-00."
+      "The later edition of the expanded chart, with Alex Killion born 27 September 1884."
     ]
   },
   "thumbnail": [
@@ -108,7 +108,7 @@
   ],
   "homepage": [
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=10",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=11",
       "type": "Text",
       "format": "text/html",
       "label": {

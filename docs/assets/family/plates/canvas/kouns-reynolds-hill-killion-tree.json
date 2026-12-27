@@ -4,7 +4,7 @@
   "type": "Canvas",
   "label": {
     "en": [
-      "The Reynolds branch"
+      "A family tree for children"
     ]
   },
   "width": 1055,
@@ -32,7 +32,7 @@
   ],
   "summary": {
     "en": [
-      "The Reynolds line from 1737, the ten children of Creek John and Francena, and the Hill and Killion families."
+      "Illustrated version of the family lines for nieces and nephews."
     ]
   },
   "thumbnail": [
@@ -108,7 +108,7 @@
   ],
   "homepage": [
     {
-      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=6",
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-002&canvas=8",
       "type": "Text",
       "format": "text/html",
       "label": {
