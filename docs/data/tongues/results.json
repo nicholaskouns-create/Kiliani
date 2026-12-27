@@ -167,8 +167,8 @@
   "train": 56346,
   "checked": 1509,
   "tested": 1072,
-  "bleu": 20.0,
-  "chrf": 43.4,
+  "bleu": 19.9,
+  "chrf": 43.5,
   "dev_bleu": 23.5,
   "unknown": 3.7,
   "phrases": 238005,
@@ -176,12 +176,12 @@
    "Amos": {
     "passages": 146,
     "bleu": 24.0,
-    "chrf": 44.9
+    "chrf": 45.0
    },
    "John": {
     "passages": 879,
     "bleu": 19.1,
-    "chrf": 43.4
+    "chrf": 43.5
    },
    "Jonah": {
     "passages": 47,
@@ -198,12 +198,12 @@
   "samples": [
    {
     "source": "ܐܝܬܝܗ ܗܘܬ ܕܝܢ ܒܝܬ-ܥܢܝܐ ܥܠ ܓܢܒ ܐܘܪܫܠܡ ܟܕ ܦܪܝܩܐ ܡܢܗ ܐܝܟ ܐܣܛܕܘܬܐ ܚܡܫܬܥܣܪ",
-    "draft": "is hath been , the bethany , upon them near jerusalem , the redeemed from him , according to furlongs fifteen",
+    "draft": "hath been , the bethany , upon them near jerusalem , the redeemed from him , according to furlongs fifteen",
     "published": "and bethany was nigh to jerusalem , about fifteen furlongs off ,"
    },
    {
     "source": "ܗܘ ܫܪܓܐ ܗܘܐ ܕܕܠܩ ܘܡܢܗܪ ܘܐܢܬܘܢ ܨܒܝܬܘܢ ܕܬܫܬܒܗܪܘܢ ܕܫܥܬܐ ܒܢܘܗܪܗ",
-    "draft": ", a lamp , and was ܕܕܠܩ shineth , and ye are ye would ܕܬܫܬܒܗܪܘܢ season light",
+    "draft": "is a lamp , and was ܕܕܠܩ shineth , and ye are ye would ܕܬܫܬܒܗܪܘܢ season light",
     "published": "he was the burning and shining lamp , and ye did will to be glad , for an hour , in his light ."
    },
    {
@@ -242,7 +242,7 @@
    "rounds": 120,
    "kept": 4,
    "bleu": 19.7,
-   "chrf": 43.3,
+   "chrf": 43.4,
    "used": false
   }
  }

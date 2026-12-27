@@ -199,5 +199,7 @@
     var mains = [].filter.call(document.body.children, function (n) { return n.matches('.wrap, main, .page, .shell, .band'); }), main = mains[mains.length - 1];
     if (main) main.after(foot); else toc.before(foot);
   }
+  // Every page keeps the site on the reader's device.
+  var keep = el('script'); keep.src = new URL('assets/preload.js', base).href; document.head.append(keep);
   if (document.body && document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
 })();
