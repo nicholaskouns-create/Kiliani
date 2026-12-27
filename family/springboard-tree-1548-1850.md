@@ -11,7 +11,7 @@ is in the [hinge ledger](hinges.md).
 | **Bartholomäus I Kilian (1548 – 1583 or 1588)** | Maria Pfeyffelmann | — | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/sfz40945.html) |
 | **Wolfgang Kilian (1581–1662)** | Susanne Endres, 1611 | documented | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/sfz40945.html) |
 | **Philipp Kilian (1628–1693)** | Susanna Lotter, 1651 | documented | [Neue Deutsche Biographie](https://www.deutsche-biographie.de/pnd123380464.html) |
-| **Johannes Kilian (c. 1689 – 1742)** | Maria Elisabetha | tree only | [FamilySearch tree; no record found yet naming his father](https://ancestors.familysearch.org/en/G6QW-G3G) |
+| **Johannes Kilian (c. 1689 – 1742)** | Maria Elisabetha | recorded in FamilySearch | [Johannes Killian, G6QW-G3G](https://ancestors.familysearch.org/en/G6QW-G3G) |
 | **Johann Michael Kilian (1732 – c. 1781)** | Anna Gertraut Balspach (FamilySearch: Anne Maria Elizabeth Balschbach) | documented | [Ittlingen baptism register](https://ancestors.familysearch.org/en/LHBT-FFM) |
 | **William Killion (1768–1850)** | Alley Coleman, 1810 | likely | [Compiled genealogy and Y-DNA project](https://ancestors.familysearch.org/en/LC7J-1S7) |
 | **John J. Killion (1813–1890)** | Matilda Lanham, 1846 | likely | [Scalf's published family history](https://scalf-family.com/EDScalf/Chapter_XVIII.htm) |
