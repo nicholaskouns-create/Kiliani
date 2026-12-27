@@ -3,9 +3,13 @@
 import html, itertools, json, pathlib, re
 D = pathlib.Path(__file__).resolve().parents[1] / "docs/geographia"
 d = json.loads((D / "itinera.json").read_text(encoding="utf-8")); e = html.escape
+def shot(i, cls):
+    cap = f'<figcaption>{e(i["caption"])}</figcaption>' if i.get("caption") else ""
+    return f'<figure class="{cls}"><a href="{e(i["full"])}"><img src="{e(i["src"])}" alt="{e(i["alt"])}" loading="lazy" decoding="async"></a>{cap}</figure>'
 def stop(v):
     i = v.get("image")
-    pic = f'<a class="it-pic" href="{e(i["full"])}"><img src="{e(i["src"])}" alt="{e(i["alt"])}" loading="lazy" decoding="async"></a>' if i else ""
+    pic = shot(i, "it-pic") if i else ""
+    if v.get("more"): pic += '<div class="it-more">' + "".join(shot(x, "it-pic") for x in v["more"]) + "</div>"
     more = f' · <a href="{e(v["uri"])}">Read the story</a>' if v.get("uri") else ""
     return (f'<li id="it-{v["id"]}"><h4>{e(v["place"])} <small>{e(v["country"])}</small></h4><p class="it-when">{e(v["when"])}</p>'
             f'<p class="it-why">{e(v["why"])}</p>{pic}<p>{e(v["text"])}</p><p class="it-src">{e(v["held"])}{more}</p></li>')

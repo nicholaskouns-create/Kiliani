@@ -192,11 +192,49 @@
    "year": "2025",
    "when": "October 2025",
    "why": "Sol Foundation Symposium",
-   "text": "On the western shore of Lake Maggiore.",
+   "text": "On the western shore of Lake Maggiore, at the Grand Hotel Dino. He met Jacques Vallée here on 25 October.",
    "latitude": 45.90818,
    "longitude": 8.50033,
    "coordinateSource": "https://www.geonames.org/3182262/",
-   "held": "Nicholas Kouns’s own account"
+   "held": "Photographs from Nicholas Kouns’s collection",
+   "image": {
+    "src": "../assets/itinera/baveno-vallee-2025-small.jpg",
+    "full": "../assets/itinera/baveno-vallee-2025.jpg",
+    "alt": "Jacques Vallée, white-haired, in a dark jacket and blue turtleneck with a pen in his hand, beside Nicholas Kouns, smiling at the edge of the frame in clear glasses and a bright patterned sweater",
+    "caption": "Jacques Vallée and Nicholas Kouns, 25 October 2025."
+   },
+   "more": [
+    {
+     "src": "../assets/itinera/baveno-stage-2025-small.jpg",
+     "full": "../assets/itinera/baveno-stage-2025.jpg",
+     "alt": "A wide screen reading Sol Symposium 2025 on an empty stage in an ornate ballroom with chandeliers",
+     "caption": "The stage, Sol Symposium 2025."
+    },
+    {
+     "src": "../assets/itinera/baveno-nell-2025-small.jpg",
+     "full": "../assets/itinera/baveno-nell-2025.jpg",
+     "alt": "A slide titled Managing the Problem, AD 1941 to 1951, listing six documents, seen over the heads of the audience",
+     "caption": "A slide from Karl Nell’s talk."
+    },
+    {
+     "src": "../assets/itinera/baveno-lake-2025-small.jpg",
+     "full": "../assets/itinera/baveno-lake-2025.jpg",
+     "alt": "A hotel lawn in low sun with wicker chairs and a rhinoceros made of greenery, and a lake and mountains beyond",
+     "caption": "The hotel lawn and Lake Maggiore."
+    },
+    {
+     "src": "../assets/itinera/baveno-hotel-2025-small.jpg",
+     "full": "../assets/itinera/baveno-hotel-2025.jpg",
+     "alt": "The lit sign of the Grand Hotel Dino at night, with trimmed trees and flags behind it",
+     "caption": "The Grand Hotel Dino at night."
+    },
+    {
+     "src": "../assets/itinera/baveno-badge-2025-small.jpg",
+     "full": "../assets/itinera/baveno-badge-2025.jpg",
+     "alt": "A symposium badge reading Nicholas Kouns, Guest",
+     "caption": "His badge."
+    }
+   ]
   }
  ]
 }
