@@ -20,6 +20,7 @@ CATALOGUE = DOCS / "assets/bibliotheca-catalogue.json"
 SITE = "https://nicholaskouns-create.github.io/Kiliani/"
 ARCHIVE = "Kouns–Killion Family Archive"
 REGISTER = SITE + "assets/family/image-register.json"
+OWN = "\u00a9 Nicholas Shane Kouns. All rights reserved."
 FORMATS = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml"}
 
 
@@ -80,7 +81,8 @@ def photographs(inv):
 def plates():
     for name, title, note in read(PLATES / "catalogue.json"):
         path = FAMILY / name if name.endswith(".svg") else PLATES / name
-        yield path, title, note, {}
+        yield path, title, note, {"rights": "Capture of another author's web page, kept for reference. Rights remain with its author."
+                                  if name.startswith("kilian-webpage") else OWN}
 
 
 def migration():
@@ -119,7 +121,7 @@ def collections(inv):
            f"Partial photographic facsimile. {len(inv['images'])} pages available including 33A. "
            + inv["note"], photographs(inv))
     yield ("KRF-002", FAMILY / "plates/manifest.json", "Family trees and surname research",
-           "family-plates", ARCHIVE, "Preserved as issued. Reuse rights unspecified.",
+           "family-plates", ARCHIVE, "Family plates \u00a9 Nicholas Shane Kouns, all rights reserved. Web captures belong to their authors.",
            "English", "21st century", ["genealogy", "pedigree", "Kilian", "Reynolds", "Hill",
            "FamilySearch", "Linea Familiae"], "Current and historical charts and web captures. "
            "Earlier readings and disputed relationships are retained. See the family notes.", plates())
