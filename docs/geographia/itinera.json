@@ -3,6 +3,29 @@
  "traveller": "Nicholas Shane Kouns",
  "visits": [
   {
+   "id": "oxford-1987",
+   "place": "St John’s College, Oxford",
+   "country": "England",
+   "trip": "watson",
+   "start": "1987-07",
+   "end": "1987-07",
+   "year": "1987–88",
+   "on": "July 1987",
+   "when": "July 1987",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "Nicholas Kouns in the Beehive, the college’s building of six-sided rooms.",
+   "latitude": 51.75222,
+   "longitude": -1.25596,
+   "coordinateSource": "https://www.geonames.org/2640729/",
+   "precision": "Placed at the city of Oxford",
+   "held": "Photograph by Kendall Cox, from Nicholas Kouns’s collection",
+   "image": {
+    "src": "../assets/itinera/beehive-1987-small.jpg",
+    "full": "../assets/itinera/beehive-1987.jpg",
+    "alt": "Nicholas Kouns at twenty-one, in a striped shirt and jeans, lying back on a long couch with one arm behind his head. Summer leaves fill the windows behind him. The print is worn along its top and left edges."
+   }
+  },
+  {
    "id": "jerusalem-1987",
    "place": "Jerusalem",
    "country": "Israel",
