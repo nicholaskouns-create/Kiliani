@@ -88,7 +88,7 @@ Artist record gives the Augsburg birth and Königsberg death dates and indexes t
 
 **18 December 1778 · Augsburg / Kaisheim / Salzburg**
 
-Mozart tells his father that his newly published sonatas may be with Joseph Killian in Augsburg. The editor identifies Joseph as a presumed descendant of Philipp and Susanne Lotter and connects the Lotter family to Leopold Mozart's violin-school publisher.
+Mozart tells his father that his newly published sonatas may be with Joseph Killian in Augsburg. The editor identifies Joseph as a presumed descendant of Philipp and Susanne Lotter and connects the Lotter family to Leopold Mozart's violin-school publisher. The sonatas are K. 301–306, published in Paris by Jean-Georges Sieber in November 1778. No Kilian printing of Mozart's music has been found so far.
 
 **Family connection:** Joseph's mention in the letter is attested; the editorial identification is a hypothesis, not a completed kinship edge. Investigate Joseph's occupation and parents in Augsburg.
 
@@ -404,3 +404,15 @@ Recorded birth in Ittlingen on 12 September 1732; parents Johannes and Maria Reg
 **Family connection:** The family’s designated connection between the German and American records. The siblings’ field confirmation is preserved; register image is not newly acquired or republished.
 
 **Source:** [FamilySearch LHBT-FFM; K 273; films 1189132 and 1189133](https://ancestors.familysearch.org/en/LHBT-FFM/johann-michael-killion-1732-1781). FamilySearch profile and family field transcription; family profile previously inspected; original baptism image locator retained.
+
+## Music in copper · 26 December 2026
+
+### OR026 · Wolfgang Kilian; Adam Gumpelzhaimer
+
+**1611 · Augsburg**
+
+Wolfgang engraves and publishes two canons by Adam Gumpelzhaimer, Crux Christi cum titulo for six voices and Quatuor Evangelistae for eight, with the music laid out as a cross and four wheels. Signed: Wolf. Kilian scalp. et excud. Aug. Vindel. 1611.
+
+**Family connection:** Shows the workshop as a music engraver and publisher. Wolfgang is in the recorded maternal pedigree.
+
+**Source:** [Bavarian State Library, 2 Mus.pr. 156-16/20; RISM A/I G 5142](https://mdz-nbn-resolving.de/details:bsb00091394). Page image read. Study: [Richard Charteris, New Light on Two Canons by Adam Gumpelzhaimer](https://jahrbuch.gfbm-online.de/index.php/mib/article/download/184/179/).

@@ -1,7 +1,7 @@
 {
   "schema": "kiliani-orthogonal-family-evidence-v1",
-  "updated": "2026-12-18",
-  "scope": "Initial cross-era pass. Includes new findings, previously indexed anchors, and explicit candidate leads. No pedigree edges silently altered. No private living-relative details added. 18 December: seven unmodified high-resolution archive images and nine linked records; same-plate impressions, catalogue-only leads and civic testimony distinguished.",
+  "updated": "2026-12-26",
+  "scope": "Initial cross-era pass. Includes new findings, previously indexed anchors, and explicit candidate leads. No pedigree edges silently altered. No private living-relative details added. 18 December: seven unmodified high-resolution archive images and nine linked records; same-plate impressions, catalogue-only leads and civic testimony distinguished. 26 December: OR026, music engraved and published by Wolfgang Kilian; OR009 names the sonatas and their publisher.",
   "records": [
     {
       "id": "OR001",
@@ -107,7 +107,7 @@
       "source": "Digital Mozart Edition, letter 0510, p. 3, lines 80–82 and note 27",
       "url": "https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf_eng/0510_WAM_LM_1778.pdf",
       "type": "Edited correspondence with scholarly annotation",
-      "detail": "Mozart tells his father that his newly published sonatas may be with Joseph Killian in Augsburg. The editor identifies Joseph as a presumed descendant of Philipp and Susanne Lotter and connects the Lotter family to Leopold Mozart's violin-school publisher.",
+      "detail": "Mozart tells his father that his newly published sonatas may be with Joseph Killian in Augsburg. The editor identifies Joseph as a presumed descendant of Philipp and Susanne Lotter and connects the Lotter family to Leopold Mozart's violin-school publisher. The sonatas are K. 301–306, published in Paris by Jean-Georges Sieber in November 1778. No Kilian printing of Mozart's music has been found so far.",
       "connection": "Joseph's mention in the letter is attested; the editorial identification is a hypothesis, not a completed kinship edge. Investigate Joseph's occupation and parents in Augsburg.",
       "access": "text read; page image retrieval failed"
     },
@@ -302,6 +302,18 @@
       "detail": "Recorded birth in Ittlingen on 12 September 1732; parents Johannes and Maria Regina Elizabeth Heckenenauer; family profile lists spouse Anne Maria Elizabeth Balschbach and son William.",
       "connection": "The family’s designated connection between the German and American records. The siblings’ field confirmation is preserved; register image is not newly acquired or republished.",
       "access": "family profile previously inspected; original baptism image locator retained"
+    },
+    {
+      "id": "OR026",
+      "date": "1611",
+      "people": "Wolfgang Kilian; Adam Gumpelzhaimer",
+      "branch": "Augsburg",
+      "source": "Bavarian State Library, 2 Mus.pr. 156-16/20; RISM A/I G 5142",
+      "url": "https://mdz-nbn-resolving.de/details:bsb00091394",
+      "type": "Engraved music; plate signed by the maker",
+      "detail": "Wolfgang engraves and publishes two canons by Adam Gumpelzhaimer, Crux Christi cum titulo for six voices and Quatuor Evangelistae for eight, with the music laid out as a cross and four wheels. Signed: Wolf. Kilian scalp. et excud. Aug. Vindel. 1611.",
+      "connection": "Shows the workshop as a music engraver and publisher. Wolfgang is in the recorded maternal pedigree.",
+      "access": "page image read"
     }
   ],
   "coverage": [

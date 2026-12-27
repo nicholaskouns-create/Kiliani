@@ -234,3 +234,7 @@ IMG_7256 and IMG_7257 display George W. Kouns × Lucy Huffman → Edgar Kouns ×
 ## Orthogonal civic and occupational evidence · 16 December 2026
 
 See [OR010–OR011 and OR013](orthogonal-evidence.md): emigration and guild record locators, collateral Cuntze migrants, and Boone County probate/census references for John Lamp Kouns and Christian Kouns. These are contextual and documentary leads; see the individual source-access labels.
+
+## Greenup County, 1817–1818
+
+Jacob Kouns, most likely the younger (1786–1841), was a defendant with Thompson Ward in *America et al. v. Thompson Ward and Jacob Kouns* (1818), after Harry Black sued for the freedom of his wife Mariam and their children. The account and its sources: [Six suits for freedom](https://nicholaskouns-create.github.io/Kiliani/greenup.html). His relationship to the direct line through John Lamp and Christian Kouns is to be confirmed.

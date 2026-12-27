@@ -26,6 +26,9 @@
       ['genetic-recursion.html', 'Cities in copper and code', 'Augsburg in 1626 and the Mathematical City, side by side.']]],
     ['The family', [
       ['family.html', 'Iron and Gold', 'Family documentary history: the Killion and Kouns lines, and the records that carry them.'],
+      ['many-hands.html', 'One Line, Many Hands', 'The family in pictures through time, 1548 to 2026.', 'apart'],
+      ['greenup.html', 'Six suits for freedom', 'Greenup County, 1817: Harry Black, Mariam, their children, and Jacob Kouns.'],
+      ['papers.html', 'Papers and first drafts', 'The original papers and the first family histories, with their dates.'],
       ['genealogy.html', 'Family images', 'Photographs, trees, migration records and plates.'],
       ['genealogia-aperta.html', 'Search your family history', 'Free tools for a search of your own.'],
       ['family-archive-kit.html', 'Family archive kit', 'A way to keep a family’s records.', 'apart']]],

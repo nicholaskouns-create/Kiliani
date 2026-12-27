@@ -99,6 +99,10 @@ where no author was recorded, it says that too.
 | `recensions/README.md` | E4 | Why the first plate is kept unaltered; the three kinds of correction. | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
 | `recensions/01-source-plate.md` | **E3** | ⚠ Superseded first state, **errors intact by design**. | N. S. Kouns, Claude (Anthropic). *Content:* The compiler's private source plate (references.bib: kouns-plate-minor), kept verbatim. | 2026-10-26 |
 | `recensions/CHANGES.md` | E4 | Complete change record with reasons, including version 1.0 and the rebase on Levison (21 December 2026). | N. S. Kouns, Claude (Anthropic) | 2026-10-26 |
+| `recensions/family-drafts/2025-05-15-echoes-of-time.txt` | site | First telling of the family history, kept word for word and dated in its name. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
+| `recensions/family-drafts/2025-05-15-tapestry-of-time.txt` | site | First telling of the family history, kept word for word and dated in its name. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
+| `recensions/family-drafts/2026-06-14-kouns-and-kilian-lines.txt` | site | First telling of the family history, kept word for word and dated in its name. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
+| `recensions/family-drafts/2026-09-24-kouns-family-and-slavery-in-greenup-county.txt` | site | First telling of the family history, kept word for word and dated in its name. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
 
 ### Volume I · Scholarship
 
@@ -282,8 +286,13 @@ where no author was recorded, it says that too.
 | `docs/assets/targem.js` | site | The Aramaic translator. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/assets/targem-page.js` | site | The page of Targem. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/many-hands.html` | site | One Line, Many Hands: the family told in pictures through time, 1548 to 2026. | N. S. Kouns / Claude (implementation) | 2026-12-25 |
+| `docs/greenup.html` | site | Six suits for freedom: Harry Black, Mariam and their children against Ward and Jacob Kouns, Greenup County, 1817-1818. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
+| `docs/papers.html` | site | Papers and first drafts of the family history, dated. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
+| `docs/assets/papers/killion-lineage-of-sacred-craft-2026-02-11.pdf` | site | The Killion Lineage of Sacred Craft, original PDF, 11 February 2026. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
+| `docs/assets/papers/studia-kilianea-2026-07-31.pdf` | site | Studia Kilianea, original PDF, 31 July 2026. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
+| `docs/assets/papers/tapestry-of-time-2025-05-15.pdf` | site | A Tapestry of Time, original PDF, 15 May 2025. | N. S. Kouns, Claude (Anthropic) | 2026-12-26 |
 | `docs/data/*` (27 files) | site | Verified copies of the collation data alongside viewer documentation and annotation files. | | |
-| `docs/assets/**` (506 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
+| `docs/assets/**` (508 files) | site | Site assets: style sheet, link-share cards, web copies of the family plates and collation figure, Vatican manuscript captures, offline reader and registers. | | |
 | `docs/exports/thumbs/*.jpg` (7 files) | site | 240-pixel navigation thumbnails for the plates viewer, made by tools/make_plates_manifest.py; the armorial originals are only read, never rewritten. | | |
 | `docs/data/geographia/places-*.json` (9 files) | site | Published Pleiades gazetteer shards (CC BY 3.0), enumerated by the adjacent manifest. Independent geographical data, not a manuscript-collation mirror. | | |
 | `docs/monas/**` (3 files) | site | Published MONAS interface and local share artwork. | | |
@@ -343,7 +352,7 @@ where no author was recorded, it says that too.
 | `tools/living-edition.template.html` | tool | Page template for the Living Edition: map, text, lens, keepsake print layout and the E₄₇ room. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1238 files; every one is listed above, individually or under a pattern.*
+*1249 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---

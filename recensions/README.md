@@ -13,6 +13,7 @@ withdrawn.
 | [01-source-plate.md](01-source-plate.md) | The earlier plate **verbatim, errors intact** |
 | [CHANGES.md](CHANGES.md) | Every change, with the reason |
 | [../texts/passio-minor/reading-text-la-en.md](../texts/passio-minor/reading-text-la-en.md) | The current text: Levison's Latin since 21 December 2026 |
+| [family-drafts/](family-drafts/) | The first tellings of the family history, word for word, 2025 and 2026. Also on the site: [Papers and first drafts](https://nicholaskouns-create.github.io/Kiliani/papers.html) |
 
 ## Why the first plate is kept unaltered
 

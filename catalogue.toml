@@ -2061,3 +2061,75 @@ class = "site"
 status = "One Line, Many Hands: the family told in pictures through time, 1548 to 2026."
 hands = "N. S. Kouns / Claude (implementation)"
 added = "2026-12-25"
+
+[[file]]
+path = "docs/greenup.html"
+section = "Site"
+class = "site"
+status = "Six suits for freedom: Harry Black, Mariam and their children against Ward and Jacob Kouns, Greenup County, 1817-1818."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "docs/papers.html"
+section = "Site"
+class = "site"
+status = "Papers and first drafts of the family history, dated."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "docs/assets/papers/killion-lineage-of-sacred-craft-2026-02-11.pdf"
+section = "Site"
+class = "site"
+status = "The Killion Lineage of Sacred Craft, original PDF, 11 February 2026."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "docs/assets/papers/studia-kilianea-2026-07-31.pdf"
+section = "Site"
+class = "site"
+status = "Studia Kilianea, original PDF, 31 July 2026."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "docs/assets/papers/tapestry-of-time-2025-05-15.pdf"
+section = "Site"
+class = "site"
+status = "A Tapestry of Time, original PDF, 15 May 2025."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "recensions/family-drafts/2025-05-15-echoes-of-time.txt"
+section = "Volume I · Recensions"
+class = "site"
+status = "First telling of the family history, kept word for word and dated in its name."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "recensions/family-drafts/2025-05-15-tapestry-of-time.txt"
+section = "Volume I · Recensions"
+class = "site"
+status = "First telling of the family history, kept word for word and dated in its name."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "recensions/family-drafts/2026-06-14-kouns-and-kilian-lines.txt"
+section = "Volume I · Recensions"
+class = "site"
+status = "First telling of the family history, kept word for word and dated in its name."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"
+
+[[file]]
+path = "recensions/family-drafts/2026-09-24-kouns-family-and-slavery-in-greenup-county.txt"
+section = "Volume I · Recensions"
+class = "site"
+status = "First telling of the family history, kept word for word and dated in its name."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-26"

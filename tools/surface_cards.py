@@ -26,6 +26,12 @@ S = {
  'many-hands': ('many-hands.html', 'many-hands.html', 'The family', 'One Line, Many Hands', 'What passes from copper to ink to light',
    'Where Kiliani, informational invariance and the Mathematical City meet, in objects you can see: a copper portrait, a cross on a ship’s list, a signed photograph, a city.',
    'four objects in order: an engraver on copper in 1696, a cross between the words Michael and Killion in 1749, a photograph Anna Rose Killion signed with love, and the Mathematical City'),
+ 'greenup': ('greenup.html', 'greenup.html', 'The family', 'Six Suits for Freedom', 'Greenup County, Kentucky, 1817',
+   'Harry Black, a free man of colour, sued for the freedom of his wife Mariam and their children. Jacob Kouns was a defendant.',
+   'six court papers standing above a river'),
+ 'papers': ('papers.html', 'papers.html', 'The family', 'Papers and First Drafts', 'As they were written, with their dates',
+   'The original papers behind Kiliani: the Sacred Craft monograph, Studia Kilianea and the first family histories of 2025 and 2026.',
+   'five sheets of paper, one behind another'),
  'geographia': ('geographia/index.html', 'geographia/', 'Land, kings and languages', 'Geographia Sacra', 'Historical and manuscript geography',
    'Terra, Tempus et Memoria: an atlas of the manuscripts, the archives and the historical places around them.',
    'a map of Europe and the Mediterranean made of the atlas’s own places, with Würzburg marked'),
@@ -94,6 +100,11 @@ def art(k):
         for i in range(5):
             y = 96 + i * 72; x += f'<circle cx="{118+i*13}" cy="{y}" r="6.5" fill="{G}" stroke="#b9c6c8" stroke-width="3"/><circle cx="{322-i*13}" cy="{y}" r="6.5" fill="{G}" stroke="{A}" stroke-width="3"/>'
         return svg(f'<path d="M118 0V96L170 384C178 430 220 440 220 486" fill="none" stroke="#b9c6c8" stroke-width="4"/><path d="M322 0V96L270 384C262 430 220 440 220 486V630" fill="none" stroke="{A}" stroke-width="4"/><path d="M216 486V630" stroke="#b9c6c8" stroke-width="4"/>{x}<circle cx="219" cy="486" r="13" fill="{C}"/>')
+    if k == 'greenup':
+        x = ''.join(f'<g transform="translate({64+i%3*110},{84+i//3*170})"><path d="M0 0H70L92 22V136H0Z" fill="{A if i == 0 else C}"/>' + ''.join(f'<path d="M14 {y}H{78 if y < 100 else 50}" stroke="{G}" stroke-width="3" opacity=".6"/>' for y in (40, 58, 76, 94, 112)) + '</g>' for i in range(6))
+        return svg(x + ''.join(f'<path d="M-20 {y}C80 {y-34} 150 {y+30} 240 {y}S400 {y-30} 470 {y+6}" fill="none" stroke="{M}" stroke-width="3" opacity="{o}"/>' for y, o in ((474, .9), (508, .7), (542, .5), (576, .35))))
+    if k == 'papers':
+        return svg(''.join(f'<path d="M{150-i*22} {80+i*44}H{350-i*22}V{340+i*44}H{150-i*22}Z" fill="{G}" stroke="{A if i == 4 else C}" stroke-width="3"/>' for i in range(5)) + ''.join(f'<path d="M88 {y}H{w}" stroke="{M}" stroke-width="3" opacity=".7"/>' for y, w in ((300, 236), (332, 236), (364, 220), (396, 236), (428, 236), (460, 170))))
     if k == 'many-hands':
         cut = lambda s, y, h, pos, fit='cover', bg='none': f'<div style="position:absolute;left:0;top:{y}px;width:440px;height:{h}px;overflow:hidden;background:{bg}"><img style="width:100%;height:100%;object-fit:{fit};object-position:{pos}" src="data:image/jpeg;base64,{b64(D / s)}"></div>'
         return cut('assets/passage/1696-bartholomaeus.jpg', 0, 196, '50% 34%') + cut('assets/michael-killion-mark-1749.jpg', 204, 68, '50% 50%', 'contain', '#f0f0dc') + cut('assets/passage/anna-rose-signed.jpg', 280, 206, '50% 22%') + cut('assets/genetic-recursion-city.webp', 494, 136, '50% 42%')

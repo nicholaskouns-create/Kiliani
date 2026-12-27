@@ -34,3 +34,5 @@ maternal line with St Kilian as generation 1. Both are superseded. See
 Neither is edited here. Correcting a document in place would destroy the evidence
 of what it said, which is the same principle that keeps the first source plate
 intact in [recensions/](../recensions/).
+
+The original PDFs of *Studia Kilianea* (31 July 2026) and *The Killion Lineage of Sacred Craft* (11 February 2026) are on the site at [Papers and first drafts](https://nicholaskouns-create.github.io/Kiliani/papers.html).
