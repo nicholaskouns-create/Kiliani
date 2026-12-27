@@ -827,6 +827,22 @@
         500
       ],
       "me": true
+    },
+    {
+      "id": "996877399-seal",
+      "label": "Uruk · Count, seal, bless",
+      "description": "Barley counted in round dots of clay, with a cylinder seal rolled across the count, about 3100–2900 BCE. The tablet is probably from Uruk. Shown at Eanna, the temple of An and Inana.",
+      "latitude": 31.3243321,
+      "longitude": 45.6402127,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/geographia/#count-seal-bless",
+      "coordinateSource": "https://pleiades.stoa.org/places/996877399",
+      "source": "Kiliani · Pleiades CC BY 3.0 · Metropolitan Museum of Art 1988.433.1",
+      "precision": "city-level reference; the findspot is not recorded",
+      "when": [
+        -3100,
+        -2900
+      ],
+      "seal": true
     }
   ]
 }
