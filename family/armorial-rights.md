@@ -87,7 +87,7 @@ is the same list.
 ## Routes open now
 
 1. **Display the historic arms as Anna Rose's.** Caption: "Arms of Kilian of
-   Augsburg, ancestors of Anna Rose Killion Kouns." No registration is needed.
+   Augsburg, ancestors of Anna Rose Killion Kouns." No registration is needed. They now stand at the head of the [home page](../docs/index.html).
 2. **Adopt arms for Nicholas and Melanie** with the hares and a clear difference,
    for the name Kouns, and register them. The [American College of Heraldry](https://americancollegeofheraldry.org/?page_id=1725)
    and the [Committee on Heraldry, Boston](https://www.americanancestors.org/committee-heraldry)
