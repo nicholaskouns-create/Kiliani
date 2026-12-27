@@ -102,6 +102,88 @@
       own.forEach(function (x) { var a = el('a', '', x[1]); a.href = x[0]; o.append(a); }); parts.append(o);
     }
     toc.append(head, parts); document.body.append(toc);
+
+    // Use the browser HTTP cache. Keep the original URLs, including gzip shards.
+    (function preloadPanel() {
+      const box = el('section'), button = el('button', '', 'Preload full site'), info = el('small');
+      box.style.cssText = 'padding:1rem 1.25rem;border-block-end:1px solid #b5c0b7';
+      button.type = 'button';
+      button.style.cssText = 'font:inherit;background:#103b3c;color:#f6f4ed;border:0;border-radius:.35rem;padding:.6rem .9rem;cursor:pointer';
+      info.style.cssText = 'display:block;margin-top:.45rem;line-height:1.45;overflow-wrap:anywhere';
+      info.textContent = 'Pages, images, six text collections, maps, museum records and Targem. Large download. Wi-Fi recommended.';
+      box.append(button, info); toc.insertBefore(box, parts);
+      const key = 'kiliani-preload-1', queue = [], seen = new Set(), failed = new Set();
+      let running = false, done = 0, position = 0;
+      function remember(v) { try { if(v) sessionStorage.setItem(key,'1'); else sessionStorage.removeItem(key); } catch {} }
+      function add(path, parent = base) {
+        if (!path || /^(#|data:|blob:|javascript:)/i.test(path)) return;
+        try {
+          const u = new URL(path, parent);
+          if (u.pathname.split('/').length>24 || !u.href.startsWith(base) || u.search || u.username || u.password) return;
+          u.hash = '';
+          if (!seen.has(u.href)) { seen.add(u.href); queue.push(u.href); }
+        } catch {}
+      }
+      function page(path,parent) {
+        if (path && /(?:\/|\.html?)(?:#.*)?$/i.test(path)) add(path,parent);
+      }
+      ['.', 'bibliotheca.html','targem/','sitemap.xml','assets/texts/index.json','assets/texts-search.js',
+       'assets/met-search.js','assets/acquisition/met-kilian.json','data/geographia/manifest.json',
+       'geographia/local-places.json','data/geographia-index.json','data/talmud/targem.json.gz',
+       'data/tongues/results.json','data/tongues/rounds.json'].forEach(x=>add(x));
+      list.forEach(x=>add(x.href));
+      for(let i=1;i<=26;i++) {
+        add('assets/acquisition/met-'+String(i).padStart(3,'0')+'.json.gz');
+        if(i<=6) add('assets/acquisition/ecodices-00'+i+'.json');
+      }
+      for(const l of ['syc','sux','akk']) for(const s of ['','-practice']) add('data/tongues/'+l+s+'.json.gz');
+      function show() {
+        info.textContent = done+' / '+seen.size+' loaded'+(failed.size?' · '+failed.size+' unavailable · '+[...failed][0].slice(base.length):'')+(running?' · You can close Contents.':'');
+      }
+      async function read(url) {
+        const r=await fetch(url,{priority:'low',cache:'default',mode:'same-origin'});
+        if (!r.ok || !r.url.startsWith(base)) throw Error(url);
+        const p=url.slice(base.length);
+        if(p==='sitemap.xml') {
+          new DOMParser().parseFromString(await r.text(),'application/xml').querySelectorAll('loc').forEach(n=>page(n.textContent.trim(),base));
+        } else if(p==='assets/texts/index.json') {
+          for(const [name,v] of Object.entries(await r.json())) for(let i=1;i<=v.shards;i++) add('assets/texts/'+name+'-'+String(i).padStart(2,'0')+'.json.gz');
+        } else if(p==='data/geographia/manifest.json') {
+          for(const f of (await r.json()).files) add('data/geographia/'+f);
+        } else if(p==='data/tongues/results.json') {
+          for(const [lang,v] of Object.entries(await r.json())) if(v.after_rounds?.used) add('data/tongues/'+lang+'-learned.json');
+        } else if(r.headers.get('content-type')?.includes('text/html')) {
+          if(!/(\/|\.html?)$/i.test(r.url)) throw Error(url);
+          const tpl=document.createElement('template');tpl.innerHTML=await r.text();
+          const doc=tpl.content;
+          doc.querySelectorAll('a[href]').forEach(n=>page(n.getAttribute('href'),r.url));
+          doc.querySelectorAll('script[src],img[src],source[src],link[rel=stylesheet],link[rel=icon],link[rel=preload]').forEach(n=>add(n.getAttribute('src')||n.getAttribute('href'),r.url));
+        } else if(p.endsWith('.css')) {
+          for(const m of (await r.text()).matchAll(/url\(\s*['"]?([^'")\s]+)/g)) add(m[1],r.url);
+        } else if(r.body) {
+          const reader=r.body.getReader();while(!(await reader.read()).done) {}
+        } else await r.arrayBuffer();
+      }
+      async function run(){
+        if(running)return;
+        running=true;remember(true);button.textContent='Pause preload';show();
+        while(running && position<queue.length) {
+          const batch=queue.slice(position,position+3);
+          await Promise.all(batch.map(async u=>{try{await read(u);done++}catch{failed.add(u)}}));
+          position+=batch.length;show();
+        }
+        running=false;remember(false);button.disabled=false;show();
+        if(position<queue.length) button.textContent='Resume preload';
+        else if(failed.size) {
+          button.textContent='Retry unavailable files';
+          queue.length=0;position=0;
+          queue.push(...failed);failed.clear();
+        } else {button.disabled=true;button.textContent='Preload complete';}
+      }
+      button.onclick=()=>{if(running){running=false;remember(false);button.disabled=true;}else run()};
+      try {if(sessionStorage.getItem(key)==='1') run();} catch {}
+    })();
+
     open.onclick = function () { toc.showModal(); }; shut.onclick = function () { toc.close(); };
     toc.addEventListener('click', function (e) { if (e.target === toc || e.target.closest('a')) toc.close(); });
 
