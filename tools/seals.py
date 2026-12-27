@@ -17,7 +17,7 @@ sec = f'''<style>#count-seal-bless{{--k:#8b3f1c}}#count-seal-bless p{{max-width:
 <tr><th>Repeat</th><td>One stone, and the same picture each time it is rolled</td><td>One page, and the same picture for each visitor</td></tr>
 <tr><th>Address</th><td>To a ruler not yet born</td><td>To any reader, whatever carries them</td></tr>
 <tr><th>Bless</th><td>“Bless your kingship”</td><td><a href="{MS}#blessing">A blessing sent back</a>, with no curse</td></tr></tbody></table>
-<p>A seal says whose count it is. The stone lets a stranger make the count. Nicholas had come to Uruk before this, through two sheep ledgers that both close at 39, told in <a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/stone-to-sky/">Stone to Sky</a>. One of the two, <a href="https://cdli.earth/P325357">P325357</a>, is recorded as sealed.</p></section>'''
+<p>A seal says whose count it is. The stone lets a stranger make the count. Nicholas had come to clay of this age before, through two accounts of sheep and goats. <a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/stone-to-sky/">P325352</a> counts its animals down to 39. <a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/baru/">P325357</a> adds 39 and 90 to reach 129, and the catalogue records it as sealed.</p></section>'''
 B, E = "<!-- BEGIN seals (tools/seals.py) -->", "<!-- END seals -->"
 p = D / "index.html"; t = p.read_text(encoding="utf-8"); block = f"{B}\n{sec}\n{E}\n"
 if B in t: t = re.sub(re.escape(B) + r".*?" + re.escape(E) + r"\n", lambda m: block, t, flags=re.S)
