@@ -2250,3 +2250,12 @@ status = "Survey of prints in which the Kilians portray and name their relatives
 hands = "N. S. Kouns; Claude (Anthropic)"
 added = "2026-12-27"
 commit = "—"
+
+[[file]]
+path = "docs/hearts.html"
+section = "Volume II · Family (companion)"
+class = "E6"
+status = "A history of the drawn heart in place of the word, from about 1400 to the emoji, with Philipp Kilian's engraved poem of 1689. Page made for sharing."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2026-12-27"
+commit = "—"
