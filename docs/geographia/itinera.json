@@ -23,7 +23,15 @@
     "src": "../assets/itinera/beehive-1987-small.jpg",
     "full": "../assets/itinera/beehive-1987.jpg",
     "alt": "Nicholas Kouns at twenty-one, in a striped shirt and jeans, lying back on a long couch with one arm behind his head. Summer leaves fill the windows behind him. The print is worn along its top and left edges."
-   }
+   },
+   "more": [
+    {
+     "src": "../assets/itinera/watson-clipping-1987-small.jpg",
+     "full": "../assets/itinera/watson-clipping-1987.jpg",
+     "alt": "Newspaper photograph of Nick Kouns, smiling, in a striped polo shirt. The caption reads: Nick Kouns, winner of a 1987 Watson Fellowship, will leave in July for England and Greece to conduct his year-long research project.",
+     "caption": "The news at home in 1987: one of 75 winners from 178 candidates, due to leave for England on 15 July. Staff photo by Jill Slater."
+    }
+   ]
   },
   {
    "id": "jerusalem-1987",
