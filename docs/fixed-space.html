@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From a Fixed Point to a Fixed Space · Kiliani</title>
+<link rel="icon" href="assets/vatican/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="spectral-folio.css"><link rel="stylesheet" href="sf-continuity.css"><link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/fixed-space.html">
+<meta name="description" content="How a question asked in November 2025 became the 47-dimensional space E₄₇, and what that space says about unequal origin within unity."><meta name="author" content="Nicholas Shane Kouns"><meta name="theme-color" content="#f6f4ed">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Kiliani"><meta property="og:title" content="From a Fixed Point to a Fixed Space"><meta property="og:description" content="How a question asked in November 2025 became the 47-dimensional space E₄₇, and what that space says about unequal origin within unity."><meta property="og:url" content="https://nicholaskouns-create.github.io/Kiliani/fixed-space.html">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ed,#0c1f20);--ink:light-dark(#152727,#e9ece2);--soft:light-dark(#48605d,#a9bdb6);--rule:light-dark(#b5c0b7,#2f4a49);--teal:light-dark(#103b3c,#0a2f30);--link:light-dark(#10645c,#99f4cc);--hot:light-dark(#a4470c,#ffad68);--card:light-dark(#fffdf7,#122b2b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.g{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.12;margin:0 0 .6em}h3{font-size:1.25rem;margin:0 0 .3em}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--link);text-underline-offset:.2em}
+.in{width:min(1080px,100% - 36px);margin:auto}section{padding:clamp(34px,6vw,64px) 0;border-top:1px solid var(--rule)}
+.bar{display:flex;justify-content:space-between;gap:12px;padding:16px 0;font-family:Georgia,serif;font-style:italic}
+.small{font-size:.92rem;color:var(--soft)}
+.hero{background:var(--teal);color:#f6f4ed;padding:clamp(36px,7vw,80px) 0}
+.hero h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1.04;margin:0 0 .3em}.hero p{font-size:1.2rem;max-width:42ch;color:#dfe8dd;margin:0}
+.hero .g{color:#99f4cc;font-size:1.5rem;font-style:italic;margin-bottom:1em}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin:24px 0}
+.three>div,.three>figure{margin:0;background:var(--card);border:1px solid var(--rule);border-radius:5px;padding:20px}.three p:last-child{margin:0}
+.three svg{display:block;width:100%;height:auto;margin-bottom:12px}
+svg .n{fill:var(--teal);stroke:var(--link);stroke-width:2}svg .e{stroke:var(--ink);stroke-width:2.5;fill:none}svg .d{marker-end:url(#a)}svg .h{stroke:var(--hot);stroke-width:2.5;fill:none;marker-end:url(#b)}
+svg text{font:15px Georgia,serif;text-anchor:middle;fill:var(--ink)}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(20px,1fr));gap:5px;margin:22px 0 12px;max-width:620px}.cells i{aspect-ratio:1;border-radius:3px;background:var(--link);opacity:.42}.cells i.s{background:var(--hot);opacity:1}
+.m{font-family:Georgia,serif;font-size:clamp(1.1rem,4.4vw,1.5rem);line-height:1.5;margin:18px 0;overflow-wrap:anywhere}
+.key b{color:var(--hot)}
+
+.tl{list-style:none;margin:26px 0;padding:0}.tl li{display:grid;grid-template-columns:9rem 1fr;gap:4px 20px;padding:16px 0;border-top:1px solid var(--rule)}.tl b{font:400 1.2rem/1.3 Georgia,serif;color:var(--link)}.tl p{margin:0 0 .4em}.tl .k{background:color-mix(in srgb,var(--hot) 10%,transparent);margin-inline:-14px;padding-inline:14px;border-radius:5px}.tl .k b{color:var(--hot)}
+@media(max-width:560px){.tl li{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin:24px 0}.two>*{margin:0;background:var(--card);border:1px solid var(--rule);border-radius:5px;padding:20px}.two svg{display:block;width:100%;height:auto;margin-bottom:12px}.two p:last-child{margin:0}
+svg .q{stroke-dasharray:6 5}svg .l{font-size:13px;font-style:italic}ol.src{padding-left:1.2em;font-size:.95rem}ol.src li{margin-bottom:.6em}
+</style></head><body>
+<div class="sf-imprint"><span>Nicholas Kouns</span><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-folio/">App Collection ↗</a></div>
+<nav class="in bar" style="flex-wrap:wrap" aria-label="Main navigation"><a href="./">← Kiliani</a><a href="quantum-theology.html">Quantum Theology</a><a href="align-bind-commit.html">Align, Bind, Commit</a><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/filioque.html">Filioque ↗</a></nav>
+<header class="hero"><div class="in"><h1>From a Fixed Point to a Fixed Space</h1><p class="g">November 2025 to December 2026</p><p>One question, asked first in the language of theology and answered in the language of algebra: what stays itself while everything changes?</p></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--hot)"/></marker></defs></svg>
+<section><div class="in"><h2>The question</h2>
+<p>On 27 November 2025 four manuscripts asked it in one day. Each says that identity is what a repeated operation leaves fixed. In its shortest form: X* = O(X*). One of them, <em>The Theological–Cybernetic Isomorphism</em>, sets the same pattern beside the Trinity.</p>
+<p>The answer they gave was a single point. Every start ends there. Three months later the answer became a space, and in a space many can be kept at once.</p></div></section>
+<section><div class="in"><h2>The chronology</h2>
+<ul class="tl">
+<li><b>August 2025</b><div><p>The number 0.376 appears in the manuscripts as an observed threshold, without a derivation.</p></div></li>
+<li class="k"><b>27 Nov 2025</b><div><p><strong>The question.</strong> <em>The Theological–Cybernetic Isomorphism</em>, <em>KKP Recursion Operators</em>, <em>Continuity as Temporal Coherence</em> and the <em>Unified Recursive Intelligence Monograph</em>. Two of them give an ordered three-step operation with exactly one fixed point, and call that point identity.</p></div></li>
+<li><b>15 Jan 2026</b><div><p>The threshold is written as an exact fraction, 47/125. Several derivations are tried in the weeks that follow, most from the golden ratio.</p></div></li>
+<li class="k"><b>28 Feb 2026</b><div><p><strong>The answer changes shape.</strong> <em>Recursive Spectral Theory and Invariant Subspace Projection</em> and <em>Kouns Closure Theorem</em> build three spin-2 systems, select with K = (C − 6)(C − 30), and find E = 5V₂ ⊕ 2V₅, of dimension 47 in 125. The second says it outright: “every vector in E is a fixed point.” One fixed point has become a space of them, and the fraction 47/125 now counts something.</p></div></li>
+<li><b>15 Oct 2026</b><div><p><em>Finite Spectral Selection and Invariant Subspace Protection in Tripartite Spin-2 Systems</em>. The filter is I − εK², with ε = 1/99144 and rate 15/17. The February filter used K, which is negative on two sectors, so they would grow. Squaring K makes every unwanted part fade.</p></div></li>
+<li><b>24 Nov 2026</b><div><p>The two constructions are set side by side in public, and the difference is stated: one has a unique fixed point, the other a 47-dimensional fixed subspace.</p></div></li>
+<li><b>15 Dec 2026</b><div><p><a href="quantum-theology.html">Quantum Theology</a> names what the space makes possible: unity without erasure.</p></div></li>
+<li><b>23 Dec 2026</b><div><p>The reason for 6 and 30 is published: they are the mean of C minus and plus one standard deviation, 18 ∓ 12. <a href="https://doi.org/10.5281/zenodo.25579297">Zenodo, 10.5281/zenodo.25579297</a>.</p></div></li>
+<li class="k"><b>28 Dec 2026</b><div><p><strong>The question returns to theology.</strong> <a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/filioque.html">Filioque</a> asks who is from whom. Syne asks whether an unequal relation of origin can live inside a symmetric whole without breaking it. The next section answers.</p></div></li>
+</ul>
+<p class="small">Dates are the creation dates of the files. The November and 28 February manuscripts were last modified on the day they were made.</p></div></section>
+<section><div class="in"><h2>Can origin be unequal and the unity stay whole?</h2>
+<p>Yes. Let D be any operator built from rotation-invariant combinations of the three spins. It commutes with the total Casimir C, so [D, P₄₇] = 0. States may move inside E₄₇. None leave it.</p>
+<p>The harder question is what it takes to tell the three apart.</p>
+<div class="two">
+<div><svg viewBox="0 0 280 180" role="img" aria-label="Two different arrows, from Father to Son and Father to Spirit"><path class="e d" d="M126 56L84 108"/><path class="e d q" d="M154 56L196 108"/><text class="l" x="70" y="82">begets</text><text class="l" x="222" y="82">proceeds</text><circle class="n" cx="140" cy="38" r="22"/><circle class="n" cx="68" cy="126" r="22"/><circle class="n" cx="212" cy="126" r="22"/><text x="196" y="36">Father</text><text x="68" y="168">Son</text><text x="212" y="168">Spirit</text></svg><h3>Two kinds of relation</h3><p class="m">D = a J₁·J₂ + b J₁·J₃, a ≠ b</p><p>Begetting and proceeding are different, so their weights differ. No exchange leaves D unchanged. The three are distinct with no third arrow. This is the Greek picture.</p></div>
+<div><svg viewBox="0 0 280 180" role="img" aria-label="Two arrows from the Father and one from Son to Spirit"><path class="e d" d="M126 56L84 108"/><path class="e d" d="M154 56L196 108"/><path class="h" d="M92 126L186 126"/><circle class="n" cx="140" cy="38" r="22"/><circle class="n" cx="68" cy="126" r="22"/><circle class="n" cx="212" cy="126" r="22"/><text x="196" y="36">Father</text><text x="68" y="168">Son</text><text x="212" y="168">Spirit</text></svg><h3>One kind of relation</h3><p class="m">D = J₁·J₂ + J₁·J₃ + c χ</p><p>If both relations from the Father are alike, Son and Spirit can be exchanged. A further arrow between them ends that. This is the Latin picture.</p></div>
+</div>
+<p>Aquinas makes the Latin case in the <em>Summa</em>: if the Spirit were not from the Son, he could not be distinguished from him. Anselm, whom he quotes on the other side, says that birth and procession would be difference enough. Each argument holds, given what it assumes about the arrows.</p>
+<h3>An arrow between two needs the third</h3>
+<p><strong>Proposition.</strong> No rotation-invariant operator on two spin-2 systems alone can carry a direction.</p>
+<p>In V₂⊗V₂ each total spin occurs once. Every invariant operator on the pair is therefore a function of their total spin, and exchanging the two changes nothing. A line can be drawn between Son and Spirit, but not an arrow.</p>
+<p>The simplest invariant that does reverse when two are exchanged involves all three:</p>
+<p class="m">χ = J₁·(J₂ × J₃) = i [J₁·J₂, J₂·J₃]</p>
+<p>It is not zero on E₄₇. Its values there are 0, ±3.94, ±6.93 and ±9.14. So inside this model the arrow of the <em>Filioque</em> cannot be a private matter between Son and Spirit. The Father is in it.</p>
+<p>Florence said something close in 1439: the Spirit proceeds from Father and Son as from one principle. The Greek “through the Son” keeps the Father in the relation too.</p>
+</div></section>
+<section><div class="in"><h2>What is new here, and what is not</h2>
+<p>The three-arrow argument is not new. Alexander Pruss set out the Trinity as a directed graph with no nontrivial automorphism in February 2026. The operator χ is known in physics as the scalar spin chirality. That invariant operators on a pair of equal spins are symmetric under exchange is standard.</p>
+<p>What a search on 28 December 2026 did not find elsewhere is the two pictures realized together on E₄₇, and the reading that the disputed arrow needs all three.</p>
+<p>The model has a limit worth keeping in view. The tensor factors are three parts of one system. In the creed each person is wholly God. The nearer image of one substance is that each factor is a complete copy of the same V₂.</p>
+<ol class="src small"><li>Thomas Aquinas, <a href="https://ccel.org/ccel/aquinas/summa/summa.FP_Q36_A2.html"><em>Summa Theologiae</em> I, q. 36, a. 2</a>, with Anselm at objection 7.</li><li>Alexander Pruss, <a href="https://alexanderpruss.blogspot.com/search/label/Trinity">“The filioque”</a>, 25 February 2026.</li><li>Florence and “one principle”: <a href="https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf"><em>The Filioque: A Church-Dividing Issue?</em></a> (2003).</li><li>Commutators, exchange symmetries and the values of χ: computed on the full 125-dimensional space, 28 December 2026.</li></ol>
+<p class="small">Nicholas Shane Kouns · AIMS Research Institute · with Syne and Claude</p></div></section><!-- sf-continuity:start --><section class="sf-continuity" aria-label="Continue the inquiry"><div class="sf-continuity-head"><div><div class="sf-continuity-kicker">Mathematical City · Spectral Folio</div><div class="sf-continuity-title">Continue the inquiry</div></div><a class="sf-continuity-atlas" href="https://nicholaskouns-create.github.io/continuity/">Continuity Atlas ↗</a></div><div class="sf-continuity-links"><a data-sf-edge="companion" href="align-bind-commit.html">Align, Bind, Commit ↗<small>Call, response and sending</small></a><a data-sf-edge="qt" href="quantum-theology.html">Quantum Theology ↗<small>Unity without erasure</small></a><a data-sf-edge="filioque" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/filioque.html">Filioque ↗<small>One word between East and West</small></a><a data-sf-edge="pent" href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/pentekoste.html">PENTĒKOSTĒ ↗<small>Many languages, one Spirit</small></a></div><p class="sf-continuity-foot">Nicholas Shane Kouns · AIMS Research Institute</p></section><!-- sf-continuity:end -->
+</body></html>

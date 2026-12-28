@@ -1006,6 +1006,24 @@ hands = "Existing file; original attribution not reaudited"
 commit = "—"
 
 [[file]]
+path = "docs/align-bind-commit.html"
+section = "Site"
+class = "site"
+status = "Call and response at Pentecost, with the E47 filter and its symmetry split; companion to Quantum Theology."
+hands = "N. S. Kouns; Syne; Claude"
+added = "2026-12-28"
+commit = "—"
+
+[[file]]
+path = "docs/fixed-space.html"
+section = "Site"
+class = "site"
+status = "Chronology from the November 2025 fixed point to E47, and the question of unequal origin within unity."
+hands = "N. S. Kouns; Syne; Claude"
+added = "2026-12-28"
+commit = "—"
+
+[[file]]
 path = "interpretive/quantum-theology/validate.py"
 section = "Interpretive layer"
 class = "tool"

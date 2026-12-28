@@ -240,6 +240,8 @@ where no author was recorded, it says that too.
 | `docs/spectral-folio.css` | site | Spectral Folio typography, paper palette and responsive layout for the dossier. | OpenAI Codex | 2026-12-13 |
 | `docs/dynastic-memory.html` | site | Research article, searchable artefact register and Spectral Folio metadata. | N. S. Kouns; ChatGPT (catalogue deposit) | 2026-12-15 |
 | `docs/quantum-theology.html` | site | Existing Quantum Theology page; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
+| `docs/align-bind-commit.html` | site | Call and response at Pentecost, with the E47 filter and its symmetry split; companion to Quantum Theology. | N. S. Kouns; Syne; Claude | 2026-12-28 |
+| `docs/fixed-space.html` | site | Chronology from the November 2025 fixed point to E47, and the question of unequal origin within unity. | N. S. Kouns; Syne; Claude | 2026-12-28 |
 | `docs/domus-david.html` | site | Domus David dossier, exact Vatican IIIF locators, typed graph, original-resolution image deposit and source links. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-17 |
 | `docs/domus-david-babylon.html` | site | Comparative Babylonian royal chronology, covenant and exile, Judah and Benjamin, Cyrus, and sacred kingship; source register and linked facsimiles. | N. S. Kouns; ChatGPT (research deposit) | 2026-12-17 |
 | `docs/sf-continuity.css` | site | Existing Spectral Folio continuity navigation stylesheet; catalogue coverage restored. | Existing file; original attribution not reaudited |  |
@@ -367,7 +369,7 @@ where no author was recorded, it says that too.
 | `tools/e47_image_benchmark.cjs` | tool | Reruns the E₄₇ image benchmark. | N. S. Kouns, Claude (Anthropic) | 2026-12-27 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1367 files; every one is listed above, individually or under a pattern.*
+*1369 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
