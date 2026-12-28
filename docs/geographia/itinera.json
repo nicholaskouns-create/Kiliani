@@ -100,6 +100,29 @@
    }
   },
   {
+   "id": "golgotha-1988",
+   "place": "Golgotha",
+   "country": "Jerusalem",
+   "trip": "watson",
+   "start": "1988-02",
+   "end": "1988-02",
+   "year": "1987–88",
+   "on": "February 1988",
+   "when": "February 1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "The rock of Calvary behind its window in the Church of the Holy Sepulchre. A crack runs down it. By tradition the earthquake at the Crucifixion made it.",
+   "latitude": 31.77833,
+   "longitude": 35.22972,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+   "precision": "Placed at the church",
+   "held": "Photograph by Nicholas Kouns, marked on the back “Golgotha: Hill of Crucifixion, Jerusalem, 2/88”",
+   "image": {
+    "src": "../assets/itinera/golgotha-1988-small.jpg",
+    "full": "../assets/itinera/golgotha-1988.jpg",
+    "alt": "A square window in a dark metal frame, set in an old wall of pale stone under courses of red brick. Behind the glass is brown rock, split from top to bottom by a deep crack."
+   }
+  },
+  {
    "id": "jewish-quarter-1988",
    "place": "The Jewish Quarter",
    "country": "Jerusalem",
