@@ -34,6 +34,29 @@
    ]
   },
   {
+   "id": "perissa-1987",
+   "place": "Perissa Beach, Santorini",
+   "country": "Greece",
+   "trip": "watson",
+   "start": "1987-07",
+   "end": "1987-07",
+   "year": "1987–88",
+   "on": "July 1987",
+   "when": "July 1987",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "Nicholas Kouns with Cynthia Ball, Centre College class of 1988.",
+   "latitude": 36.35694,
+   "longitude": 25.47361,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Perissa,_Santorini",
+   "precision": "Placed at the village of Perissa",
+   "held": "Photograph from Nicholas Kouns’s collection; place and date from his own account",
+   "image": {
+    "src": "../assets/itinera/perissa-1987-small.jpg",
+    "full": "../assets/itinera/perissa-1987.jpg",
+    "alt": "Nicholas Kouns, tanned and smiling in an open dark shirt, with his arm around Cynthia Ball, who hugs him in a white top and bright red patterned trousers. Behind them a sandy lane runs past low white buildings, dry grass and a flowering hedge."
+   }
+  },
+  {
    "id": "jerusalem-1987",
    "place": "Jerusalem",
    "country": "Israel",
@@ -97,6 +120,28 @@
     "src": "../assets/itinera/jewish-quarter-1988-small.jpg",
     "full": "../assets/itinera/jewish-quarter-1988.jpg",
     "alt": "A narrow lane between high walls of rough pale stone in the Jewish Quarter of Jerusalem. The paving climbs toward a hanging shop sign, and two people stand by a green handcart in the distance."
+   }
+  },
+  {
+   "id": "capernaum-1988",
+   "place": "Capernaum",
+   "country": "Israel",
+   "trip": "watson",
+   "start": "1988-02",
+   "end": "1988-02",
+   "year": "1987–88",
+   "on": "February 1988",
+   "when": "February 1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "Nicholas Kouns in the ruined limestone synagogue, on the shore of the Sea of Galilee.",
+   "latitude": 32.88111,
+   "longitude": 35.575,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Capernaum",
+   "held": "Photograph from Nicholas Kouns’s collection, marked on the back “Capernaum, Israel, 2/88”",
+   "image": {
+    "src": "../assets/itinera/capernaum-1988-small.jpg",
+    "full": "../assets/itinera/capernaum-1988.jpg",
+    "alt": "Nicholas Kouns in a white Benetton sweatshirt and jeans, hands in his pockets, among the carved columns and pale stone walls of the ruined synagogue at Capernaum. Scaffolding stands behind him, and a red blur crosses the lower left of the print."
    }
   },
   {
