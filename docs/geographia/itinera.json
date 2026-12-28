@@ -78,6 +78,29 @@
    }
   },
   {
+   "id": "crewe-1988",
+   "place": "Crewe",
+   "country": "England",
+   "trip": "watson",
+   "start": "1988-01",
+   "end": "1988-01",
+   "year": "1987–88",
+   "on": "January 1988",
+   "when": "January 1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "Paul, Jen, Melanie and Mike outside the White Lion Inn.",
+   "latitude": 53.099,
+   "longitude": -2.44,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Crewe",
+   "precision": "Placed at the town",
+   "held": "Photograph by Nicholas Kouns, marked on the back “Paul Jen, Melanie & Mike, Crewe, England, 1/88”",
+   "image": {
+    "src": "../assets/itinera/crewe-1988-small.jpg",
+    "full": "../assets/itinera/crewe-1988.jpg",
+    "alt": "Two men and two women in winter coats and scarves stand arm to arm outside a black and white timbered inn. Gold letters above them read White Lion Inn."
+   }
+  },
+  {
    "id": "fifth-station-1988",
    "place": "Fifth Station, Via Dolorosa",
    "country": "Jerusalem",
@@ -115,12 +138,20 @@
    "longitude": 35.22972,
    "coordinateSource": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
    "precision": "Placed at the church",
-   "held": "Photograph by Nicholas Kouns, marked on the back “Golgotha: Hill of Crucifixion, Jerusalem, 2/88”",
+   "held": "Photographs by Nicholas Kouns, marked on the back “Golgotha: Hill of Crucifixion, Jerusalem, 2/88” and “Memorial: Site of Crucifixion, C.O.H. Sepulcher / Jerusalem, 2/88”",
    "image": {
     "src": "../assets/itinera/golgotha-1988-small.jpg",
     "full": "../assets/itinera/golgotha-1988.jpg",
     "alt": "A square window in a dark metal frame, set in an old wall of pale stone under courses of red brick. Behind the glass is brown rock, split from top to bottom by a deep crack."
-   }
+   },
+   "more": [
+    {
+     "src": "../assets/itinera/crucifixion-altar-1988-small.jpg",
+     "full": "../assets/itinera/crucifixion-altar-1988.jpg",
+     "alt": "Beneath a marble altar on short carved columns, a jewelled icon in a white frame stands behind a round metal disc set in the stone, with an opening at its centre.",
+     "caption": "The altar at the site of the Crucifixion, above the rock."
+    }
+   ]
   },
   {
    "id": "jewish-quarter-1988",
@@ -143,6 +174,29 @@
     "src": "../assets/itinera/jewish-quarter-1988-small.jpg",
     "full": "../assets/itinera/jewish-quarter-1988.jpg",
     "alt": "A narrow lane between high walls of rough pale stone in the Jewish Quarter of Jerusalem. The paving climbs toward a hanging shop sign, and two people stand by a green handcart in the distance."
+   }
+  },
+  {
+   "id": "shrine-of-the-book-1988",
+   "place": "Shrine of the Book",
+   "country": "Jerusalem",
+   "trip": "watson",
+   "start": "1988-02",
+   "end": "1988-02",
+   "year": "1987–88",
+   "on": "February 1988",
+   "when": "February 1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "The white dome of the Israel Museum’s home for the Dead Sea Scrolls.",
+   "latitude": 31.77333,
+   "longitude": 35.20278,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Shrine_of_the_Book",
+   "precision": "Placed at the shrine",
+   "held": "Photograph by Nicholas Kouns, marked on the back “Shrine of the Book (Housing Dead Sea Scrolls), Jerusalem, 2/88”",
+   "image": {
+    "src": "../assets/itinera/shrine-of-the-book-1988-small.jpg",
+    "full": "../assets/itinera/shrine-of-the-book-1988.jpg",
+    "alt": "The wide white dome of the Shrine of the Book under a grey sky, narrowing to a round neck at the top. Two people work beside it, behind a wall of rough stone."
    }
   },
   {
@@ -182,6 +236,52 @@
    "longitude": 34.94821,
    "coordinateSource": "https://www.geonames.org/295277/",
    "held": "Nicholas Kouns’s own account"
+  },
+  {
+   "id": "great-pyramid-1988",
+   "place": "The Great Pyramid, Giza",
+   "country": "Egypt",
+   "trip": "watson",
+   "start": "1988",
+   "end": "1988",
+   "year": "1987–88",
+   "on": "1988",
+   "when": "1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "A passage inside the pyramid of Khufu, whom the Greeks called Cheops.",
+   "latitude": 29.97917,
+   "longitude": 31.13417,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+   "precision": "Placed at the pyramid",
+   "held": "Photograph by Nicholas Kouns, marked on the back “Inside the Pyramid of Cheops, Giza, Egypt, ’88”",
+   "image": {
+    "src": "../assets/itinera/great-pyramid-1988-small.jpg",
+    "full": "../assets/itinera/great-pyramid-1988.jpg",
+    "alt": "A low square passage between smooth pale stone walls, running back into darkness, with a wooden post standing on the left."
+   }
+  },
+  {
+   "id": "memphis-1988",
+   "place": "Memphis",
+   "country": "Egypt",
+   "trip": "watson",
+   "start": "1988",
+   "end": "1988",
+   "year": "1987–88",
+   "on": "1988",
+   "when": "1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "The colossus of Ramesses II. Its feet are broken off, so it lies on its back.",
+   "latitude": 29.84944,
+   "longitude": 31.255,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
+   "precision": "Placed at Mit Rahina, the site of the museum",
+   "held": "Photograph by Nicholas Kouns, marked on the back “Statue of Ramses II, Memphis, Egypt, 1988”",
+   "image": {
+    "src": "../assets/itinera/memphis-1988-small.jpg",
+    "full": "../assets/itinera/memphis-1988.jpg",
+    "alt": "A huge stone statue of a king lying on its back in an open hall, seen from the legs toward the head. Visitors walk beside it and look down from a gallery."
+   }
   },
   {
    "id": "aland-1991",
