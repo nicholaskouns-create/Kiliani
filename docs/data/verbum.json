@@ -1269,6 +1269,77 @@
      "href": "../E47-Kartekeya/interfaces/ars-sacra/filioque.html"
     }
    ]
+  },
+  {
+   "id": "enoch",
+   "word": "Enoch",
+   "title": "The book a translation kept",
+   "line": "Lost in Aramaic, broken in Greek, whole in Ethiopic.",
+   "made_from": [
+    "Genesis 5:24",
+    "4Q201, 4Q204",
+    "Jude 14–15",
+    "P. Chester Beatty XII",
+    "Vatican Library, Aeth. 71"
+   ],
+   "entries": [
+    {
+     "form": "חֲנוֹךְ",
+     "language": "he",
+     "citation": "Genesis 5:24",
+     "note": "He walks with God, and then he is not there, for God took him. The giants enter one chapter later.",
+     "href": "https://www.sefaria.org/Genesis.5.24"
+    },
+    {
+     "form": "חנוך",
+     "language": "arc",
+     "citation": "Qumran, 4Q201 and 4Q204",
+     "note": "The Aramaic book, found in fragments. It tells of the Watchers and their children, the giants. Radiocarbon most likely puts 4Q201 between 165 and 40 BCE.",
+     "href": "https://doi.org/10.1371/journal.pone.0323185"
+    },
+    {
+     "form": "Ἑνώχ",
+     "language": "grc",
+     "citation": "Jude 14–15",
+     "note": "The New Testament quotes the book and names him, “the seventh from Adam”. Part of the same sentence survives in Aramaic in 4Q204.",
+     "href": "https://library.biblicalarchaeology.org/?p=9306"
+    },
+    {
+     "form": "Ἑνώχ",
+     "language": "grc",
+     "citation": "Greek papyrus, 4th century",
+     "note": "The last chapters, in Egypt. The leaves are now divided between Dublin and Michigan, as are the leaves of the oldest copy of Paul’s letters.",
+     "href": "https://papyri.info/dclp/61462"
+    },
+    {
+     "form": "Enoch",
+     "language": "la",
+     "citation": "Augustine",
+     "note": "He allows that Enoch wrote some divine things. The Latin West let the book go.",
+     "href": "#augustine"
+    },
+    {
+     "form": "ሄኖክ",
+     "language": "gez",
+     "citation": "Ethiopia",
+     "note": "Made from the Greek, between the fourth and sixth centuries. This is the only language that kept the whole book.",
+     "href": "https://bibleinterp.arizona.edu/node/92"
+    },
+    {
+     "form": "መጽሐፈ ሄኖክ",
+     "language": "gez",
+     "citation": "Rome, Vatican Library, Aeth. 71",
+     "note": "James Bruce brought copies out of Ethiopia and gave this one to Pope Clement XIV, probably in December 1773.",
+     "href": "https://betamasaheft.eu/BAVet71"
+    },
+    {
+     "form": "Enoch",
+     "language": "en",
+     "citation": "Oxford, 1821",
+     "note": "Richard Laurence’s English, from another of Bruce’s copies. Filioque was a word added and the Nephilim a word lost. Here a translation of a translation saved the book.",
+     "href": "https://eprints-gro.gold.ac.uk/33264/3/09_Hessayon_Enoch_01_copyedited.pdf"
+    }
+   ]
   }
  ],
  "ready_for_the_same_schema": [
