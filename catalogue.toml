@@ -1980,6 +1980,30 @@ hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-24"
 
 [[file]]
+path = "docs/assets/enoch/bl-or-485-f102r.jpg"
+section = "Site"
+class = "site"
+status = "The first page of the Book of Enoch in Ge’ez, British Library Or. 485, f. 102r, about 1500–1525. Public domain, by way of Wikimedia Commons."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-28"
+
+[[file]]
+path = "docs/assets/enoch/p-chester-beatty-xii-leaf-3v.jpg"
+section = "Site"
+class = "site"
+status = "Enoch in Greek, P. Chester Beatty XII, leaf 3 verso, University of Michigan inv. 5552, 4th century. Public domain, by way of Wikimedia Commons."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-28"
+
+[[file]]
+path = "docs/assets/enoch/blake-enoch-great-glory.jpg"
+section = "Site"
+class = "site"
+status = "William Blake, Enoch before the Great Glory, about 1824–1827, National Gallery of Art 1944.14.8. Public domain; pencil darkened for legibility."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-28"
+
+[[file]]
 path = "docs/assets/verbum.css"
 section = "Site"
 class = "site"

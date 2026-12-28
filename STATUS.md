@@ -283,6 +283,9 @@ where no author was recorded, it says that too.
 | `docs/edition/passio-minor-kiliani-living-edition.pdf` | site | The keepsake: the Living Edition printed as a book, Latin facing English, the page breaks of Cod. 552 marked in the Latin, the textual notes at the end; A4, 11 pages, set in Cardo. | Claude (Anthropic) for N. S. Kouns | 2026-12-21 |
 | `docs/passio-maior.html` | site | The close of the *Passio maior*, word by word, with the readings to examine in Rome. Generated between markers by tools/build_maior.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-22 |
 | `docs/nephilim/index.html` | site | Nephilim: one word through the ages. Written by tools/verbum.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
+| `docs/assets/enoch/bl-or-485-f102r.jpg` | site | The first page of the Book of Enoch in Ge’ez, British Library Or. 485, f. 102r, about 1500–1525. Public domain, by way of Wikimedia Commons. | Claude (Anthropic) for N. S. Kouns | 2026-12-28 |
+| `docs/assets/enoch/p-chester-beatty-xii-leaf-3v.jpg` | site | Enoch in Greek, P. Chester Beatty XII, leaf 3 verso, University of Michigan inv. 5552, 4th century. Public domain, by way of Wikimedia Commons. | Claude (Anthropic) for N. S. Kouns | 2026-12-28 |
+| `docs/assets/enoch/blake-enoch-great-glory.jpg` | site | William Blake, Enoch before the Great Glory, about 1824–1827, National Gallery of Art 1944.14.8. Public domain; pencil darkened for legibility. | Claude (Anthropic) for N. S. Kouns | 2026-12-28 |
 | `docs/assets/verbum.css` | site | Styles of the word threads. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/talmud/index.html` | site | Talmud: passages that remember each other. Written by tools/machina_pages.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
 | `docs/machina/index.html` | site | Machina Ex Deus: the engine that learns. Written by tools/machina_pages.py. | N. S. Kouns, Claude (Anthropic) | 2026-12-24 |
@@ -369,7 +372,7 @@ where no author was recorded, it says that too.
 | `tools/e47_image_benchmark.cjs` | tool | Reruns the E₄₇ image benchmark. | N. S. Kouns, Claude (Anthropic) | 2026-12-27 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1371 files; every one is listed above, individually or under a pattern.*
+*1374 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
