@@ -1216,6 +1216,59 @@
      "href": "passio-maior.html"
     }
    ]
+  },
+  {
+   "id": "filioque",
+   "word": "Filioque",
+   "title": "And from the Son",
+   "line": "A Greek verb, the Latin that carried it, and the word that was added.",
+   "made_from": [
+    "E47-Kartekeya/website/interfaces/ars-sacra/filioque.html"
+   ],
+   "entries": [
+    {
+     "form": "ἐκπορεύεται",
+     "language": "grc",
+     "citation": "John 15:26",
+     "note": "The Spirit goes out from the Father.",
+     "href": "../E47-Kartekeya/interfaces/ars-sacra/filioque.html"
+    },
+    {
+     "form": "procedit",
+     "language": "la",
+     "citation": "John 15:26, Vulgate",
+     "note": "The broader Latin verb: to come forth, from any point.",
+     "href": "../E47-Kartekeya/interfaces/ars-sacra/filioque.html"
+    },
+    {
+     "form": "ἐκπορευόμενον",
+     "language": "grc",
+     "citation": "Creed of 381",
+     "note": "In Greek theology, the coming forth that belongs to the Father alone as source.",
+     "href": "../E47-Kartekeya/interfaces/ars-sacra/filioque.html"
+    },
+    {
+     "form": "procedentem",
+     "language": "la",
+     "citation": "Creed of 381, in Latin",
+     "note": "The same broader verb, now in the creed.",
+     "href": "../E47-Kartekeya/interfaces/ars-sacra/filioque.html"
+    },
+    {
+     "form": "ex Patre et Filio",
+     "language": "la",
+     "citation": "Hatfield, 680",
+     "note": "From the Father and the Son, confessed in England under a Greek archbishop, six years before the Passion brings Kilian to Conon.",
+     "href": "../E47-Kartekeya/interfaces/ars-sacra/filioque.html"
+    },
+    {
+     "form": "Filioque",
+     "language": "la",
+     "citation": "The creed sung in Rome, 1014",
+     "note": "One word added, where the giants had been one word lost.",
+     "href": "../E47-Kartekeya/interfaces/ars-sacra/filioque.html"
+    }
+   ]
   }
  ],
  "ready_for_the_same_schema": [
