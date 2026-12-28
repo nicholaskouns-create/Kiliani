@@ -62,20 +62,33 @@
    "country": "Israel",
    "trip": "watson",
    "start": "1987-11-02",
-   "end": "1988-02",
+   "end": "1987-12",
    "year": "1987–88",
-   "when": "2 November 1987 to February 1988",
+   "when": "2 November to December 1987",
    "why": "Thomas J. Watson Fellowship",
-   "text": "He was in the city when the First Intifada broke out in December, and stayed into February. He visited the Church of the Holy Sepulchre.",
+   "text": "He was in the city when the First Intifada broke out in December.",
    "latitude": 31.76904,
    "longitude": 35.21633,
    "coordinateSource": "https://www.geonames.org/281184/",
-   "held": "Nicholas Kouns’s own account; his photograph, marked on the back “Dome of the Rock, Jerusalem, 2/88”",
-   "image": {
-    "src": "../assets/itinera/dome-of-the-rock-1988-small.jpg",
-    "full": "../assets/itinera/dome-of-the-rock-1988.jpg",
-    "alt": "The Dome of the Rock in Jerusalem, its gold dome under a cloudy sky above blue and green tilework. Two people walk toward the arched doorway across a wide stone pavement."
-   }
+   "held": "Nicholas Kouns’s own account",
+   "on": "November 1987"
+  },
+  {
+   "id": "eilat-1987",
+   "place": "Eilat",
+   "country": "Israel",
+   "trip": "watson",
+   "start": "1987-12",
+   "end": "1987-12",
+   "year": "1987–88",
+   "when": "December 1987",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "On the Red Sea, at the southern tip of the country. He fled here from Jerusalem because of the First Intifada and a bombing in the city.",
+   "latitude": 29.55805,
+   "longitude": 34.94821,
+   "coordinateSource": "https://www.geonames.org/295277/",
+   "held": "Nicholas Kouns’s own account",
+   "on": "December 1987"
   },
   {
    "id": "crewe-1988",
@@ -98,6 +111,28 @@
     "src": "../assets/itinera/crewe-1988-small.jpg",
     "full": "../assets/itinera/crewe-1988.jpg",
     "alt": "Two men and two women in winter coats and scarves stand arm to arm outside a black and white timbered inn. Gold letters above them read White Lion Inn."
+   }
+  },
+  {
+   "id": "dome-of-the-rock-1988",
+   "place": "Dome of the Rock",
+   "country": "Jerusalem",
+   "trip": "watson",
+   "start": "1988-02",
+   "end": "1988-02",
+   "year": "1987–88",
+   "on": "February 1988",
+   "when": "February 1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "Back in Jerusalem, two months after he had fled the city.",
+   "latitude": 31.778,
+   "longitude": 35.2354,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Dome_of_the_Rock",
+   "held": "Photograph by Nicholas Kouns, marked on the back “Dome of the Rock, Jerusalem, 2/88”",
+   "image": {
+    "src": "../assets/itinera/dome-of-the-rock-1988-small.jpg",
+    "full": "../assets/itinera/dome-of-the-rock-1988.jpg",
+    "alt": "The Dome of the Rock in Jerusalem, its gold dome under a cloudy sky above blue and green tilework. Two people walk toward the arched doorway across a wide stone pavement."
    }
   },
   {
@@ -220,22 +255,6 @@
     "full": "../assets/itinera/capernaum-1988.jpg",
     "alt": "Nicholas Kouns in a white Benetton sweatshirt and jeans, hands in his pockets, among the carved columns and pale stone walls of the ruined synagogue at Capernaum. Scaffolding stands behind him, and a red blur crosses the lower left of the print."
    }
-  },
-  {
-   "id": "eilat-1987",
-   "place": "Eilat",
-   "country": "Israel",
-   "trip": "watson",
-   "start": null,
-   "end": null,
-   "year": "1987–88",
-   "when": "During the fellowship",
-   "why": "Thomas J. Watson Fellowship",
-   "text": "On the Red Sea, at the southern tip of the country. He fled here from Jerusalem because of the First Intifada and a bombing in the city.",
-   "latitude": 29.55805,
-   "longitude": 34.94821,
-   "coordinateSource": "https://www.geonames.org/295277/",
-   "held": "Nicholas Kouns’s own account"
   },
   {
    "id": "great-pyramid-1988",
