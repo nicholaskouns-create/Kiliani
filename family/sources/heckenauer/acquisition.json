@@ -47,25 +47,25 @@
     },
     {
       "url": "https://www.hollstein.com/running-research-projects/leonhard-ii-heckenauer.html",
-      "response_sha256": "746c40f830339f7a0cb1935c03db3657eb88c324f3468e72207405c699ba7cb7",
+      "response_sha256": "2600491b8c8dd440f950e567cbafef9398e45474f209fee4b9e609caed7efc4a",
       "status": "HTTP retrieved; content and rights not independently verified"
     }
   ],
   "city_clock": {
-    "run_id": "52522494753",
+    "run_id": "52610717846",
     "source": "https://raw.githubusercontent.com/nicholaskouns-create/E47-Kartekeya/main/website/data/city-clock-reconciliation-latest.json",
     "receipt": {
       "schema": "CITY-CLOCK-RECONCILIATION-RECEIPT-1.0",
-      "checked_at_utc": "2026-12-29T12:40:02.860Z",
+      "checked_at_utc": "2026-12-29T20:48:56.499Z",
       "schedule_clock": "UTC wall-time observation; not quantum proper time",
       "mathematical_clock": {
         "source": "Quantum Clock modsyncOrbit: z_(n+1)=z_n² mod 5875",
         "transient": 2,
         "period": 220,
-        "cycle_index": 196,
-        "residue": 2916,
+        "cycle_index": 204,
+        "residue": 5366,
         "crosscheck": "match-to-existing-quantum-clock",
-        "epoch_hour": 499596
+        "epoch_hour": 499604
       },
       "inputs": {
         "ledger": "website/data/city-clock-reconciliation-sources.json",
@@ -226,15 +226,15 @@
         "No Google Drive OAuth credentials stored in this workflow",
         "External runner artifact is distinct from browser clock and physical hardware"
       ],
-      "sha256": "c1bdc968791db0bda5ff37b427f7af811c2d80bafc77c5c6402d11a0133f5d7f",
+      "sha256": "ba4815feb0676de494c7529c6bf9282c3542e0e039182fc7a8d78bdf5d8dfbed",
       "ci": {
         "world": "success",
         "clock": "success",
         "terrain": "success",
         "formalism": "success",
         "node": "v22.24.0",
-        "github_sha": "d46acc8ebfcb4d35a213e97430a95401733d02bf",
-        "github_run_id": "52522494753"
+        "github_sha": "a5fa7abcaa3889f610296d8dea44a5ab3a7f19e9",
+        "github_run_id": "52610717846"
       }
     }
   }
