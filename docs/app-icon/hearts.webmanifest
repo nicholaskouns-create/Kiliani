@@ -1,0 +1,29 @@
+{
+  "name": "A history of the drawn heart",
+  "short_name": "Drawn Heart",
+  "start_url": "../hearts.html",
+  "scope": "../hearts.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "hearts-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "hearts-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "hearts-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

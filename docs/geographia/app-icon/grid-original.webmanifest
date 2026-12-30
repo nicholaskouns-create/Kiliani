@@ -1,0 +1,29 @@
+{
+  "name": "Grid × Radar · Local Earth Library",
+  "short_name": "Earth Library",
+  "start_url": "../grid-original.html",
+  "scope": "../grid-original.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "grid-original-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "grid-original-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "grid-original-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

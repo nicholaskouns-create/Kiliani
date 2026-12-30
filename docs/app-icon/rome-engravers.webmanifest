@@ -1,0 +1,29 @@
+{
+  "name": "The Kilian Engravers and the Roman Church",
+  "short_name": "Rome Engravers",
+  "start_url": "../rome-engravers.html",
+  "scope": "../rome-engravers.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "rome-engravers-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "rome-engravers-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "rome-engravers-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "The close of the Passio maior, word by word · Kiliani",
+  "short_name": "Passio Maior",
+  "start_url": "../passio-maior.html",
+  "scope": "../passio-maior.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "passio-maior-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "passio-maior-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "passio-maior-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

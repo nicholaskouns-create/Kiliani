@@ -1,0 +1,29 @@
+{
+  "name": "Align, Bind, Commit",
+  "short_name": "Align·Bind",
+  "start_url": "../align-bind-commit.html",
+  "scope": "../align-bind-commit.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "align-bind-commit-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "align-bind-commit-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "align-bind-commit-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

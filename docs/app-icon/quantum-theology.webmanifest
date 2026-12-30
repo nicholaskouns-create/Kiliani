@@ -1,0 +1,29 @@
+{
+  "name": "Quantum Theology · Χαρμολύπη",
+  "short_name": "Q Theology",
+  "start_url": "../quantum-theology.html",
+  "scope": "../quantum-theology.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "quantum-theology-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "quantum-theology-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "quantum-theology-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

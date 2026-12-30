@@ -1,0 +1,29 @@
+{
+  "name": "De auctoritate Romana · Kiliani",
+  "short_name": "Auctoritas",
+  "start_url": "../auctoritas.html",
+  "scope": "../auctoritas.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "auctoritas-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "auctoritas-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "auctoritas-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

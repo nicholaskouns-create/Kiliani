@@ -1,0 +1,29 @@
+{
+  "name": "From a Fixed Point to a Fixed Space",
+  "short_name": "Fixed Space",
+  "start_url": "../fixed-space.html",
+  "scope": "../fixed-space.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "fixed-space-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "fixed-space-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "fixed-space-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

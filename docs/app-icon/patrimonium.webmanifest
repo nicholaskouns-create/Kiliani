@@ -1,0 +1,29 @@
+{
+  "name": "Patrimonium: Property and institutional continuity",
+  "short_name": "Patrimonium",
+  "start_url": "../patrimonium.html",
+  "scope": "../patrimonium.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "patrimonium-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "patrimonium-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "patrimonium-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

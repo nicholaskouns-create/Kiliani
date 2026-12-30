@@ -114,7 +114,11 @@ page = f'''<!doctype html>
 <title>{title} · Kiliani</title>
 <meta name="description" content="">
 <link rel="canonical" href="https://nicholaskouns-create.github.io/Kiliani/declarations/">
-<link rel="icon" type="image/svg+xml" href="../assets/og/favicon.svg"><link rel="stylesheet" href="../assets/kiliani.css"><link rel="stylesheet" href="../spectral-folio.css">
+<link rel="icon" type="image/svg+xml" href="../assets/og/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="app-icon/index-180.png">
+<link rel="manifest" href="app-icon/index.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Declarations">
+<link rel="stylesheet" href="../assets/kiliani.css"><link rel="stylesheet" href="../spectral-folio.css">
 <style>{css}</style>
 <link rel="stylesheet" href="../assets/surface.css"><script defer src="../assets/surface.js"></script></head>
 <body><div class="sf-imprint"><span>Nicholas Kouns</span><a href="../">Kiliani</a></div><main class="dc">

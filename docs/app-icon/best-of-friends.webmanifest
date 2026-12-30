@@ -1,0 +1,29 @@
+{
+  "name": "Best of friends: A clipping his mother kept",
+  "short_name": "Best of friends",
+  "start_url": "../best-of-friends.html",
+  "scope": "../best-of-friends.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "best-of-friends-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "best-of-friends-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "best-of-friends-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

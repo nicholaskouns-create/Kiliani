@@ -1,0 +1,29 @@
+{
+  "name": "Iter Romanum · Kiliani",
+  "short_name": "Iter Romanum",
+  "start_url": "../iter-romanum.html",
+  "scope": "../iter-romanum.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "iter-romanum-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "iter-romanum-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "iter-romanum-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Genealogia Aperta · Kiliani",
+  "short_name": "Genealogia",
+  "start_url": "../genealogia-aperta.html",
+  "scope": "../genealogia-aperta.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "genealogia-aperta-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "genealogia-aperta-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "genealogia-aperta-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

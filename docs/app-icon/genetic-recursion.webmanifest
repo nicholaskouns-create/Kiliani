@@ -1,0 +1,29 @@
+{
+  "name": "Genetic Recursion: Cities In Copper And Code",
+  "short_name": "Genetic Rec.",
+  "start_url": "../genetic-recursion.html",
+  "scope": "../genetic-recursion.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#f6f4ed",
+  "icons": [
+    {
+      "src": "genetic-recursion-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "genetic-recursion-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "genetic-recursion-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
