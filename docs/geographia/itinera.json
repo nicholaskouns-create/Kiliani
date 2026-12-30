@@ -19,6 +19,10 @@
    "coordinateSource": "https://www.geonames.org/2640729/",
    "precision": "Placed at the city of Oxford",
    "held": "Photograph by Kendall Cox, from Nicholas Kouns’s collection",
+   "archive": {
+     "label": "His Watson proposal, 1986, in the Centre College archives (CC-32.1)",
+     "url": "https://centre.omeka.net/cc32#watson1"
+   },
    "image": {
     "src": "../assets/itinera/beehive-1987-small.jpg",
     "full": "../assets/itinera/beehive-1987.jpg",

@@ -11,6 +11,7 @@ def stop(v):
     pic = shot(i, "it-pic") if i else ""
     if v.get("more"): pic += '<div class="it-more">' + "".join(shot(x, "it-pic") for x in v["more"]) + "</div>"
     more = f' · <a href="{e(v["uri"])}">Read the story</a>' if v.get("uri") else ""
+    arc = v.get("archive"); more += f' · <a href="{e(arc["url"])}">{e(arc["label"])}</a>' if arc else ""
     return (f'<li id="it-{v["id"]}"><h4>{e(v["place"])} <small>{e(v["country"])}</small></h4><p class="it-when">{e(v["when"])}</p>'
             f'<p class="it-why">{e(v["why"])}</p>{pic}<p>{e(v["text"])}</p><p class="it-src">{e(v["held"])}{more}</p></li>')
 years = "".join(f'<li class="it-year"><h3>{e(y)}</h3><ol>{"".join(map(stop, g))}</ol></li>' for y, g in itertools.groupby(d["visits"], key=lambda v: v["year"]))
