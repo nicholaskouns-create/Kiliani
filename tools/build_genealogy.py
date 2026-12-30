@@ -144,7 +144,8 @@ def collections(inv):
             "osteopathic medicine", "New Orleans", "Egypt", "Latvia", "Elmars Rancans", "exchange"],
            "The issue of Student DOctor that records Nicholas Shane Kouns's year as national "
            "co-director of the Student Osteopathic Medical Association's International Health "
-           "Program, 1991\u201392, with a photograph from a later IFMSA meeting in Egypt.", soma())
+           "Program, 1991\u201392, with his certificate from the "
+           "IFMSA meeting at Alexandria in March 1992 and a photograph from that trip.", soma())
 
 def canvas(manifest, row, thumb, note):
     key = Path(row["image"]).stem

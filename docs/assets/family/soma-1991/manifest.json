@@ -9,7 +9,7 @@
   },
   "summary": {
     "en": [
-      "The issue of Student DOctor that records Nicholas Shane Kouns's year as national co-director of the Student Osteopathic Medical Association's International Health Program, 1991–92, with a photograph from a later IFMSA meeting in Egypt."
+      "The issue of Student DOctor that records Nicholas Shane Kouns's year as national co-director of the Student Osteopathic Medical Association's International Health Program, 1991–92, with his certificate from the IFMSA meeting at Alexandria in March 1992 and a photograph from that trip."
     ]
   },
   "metadata": [
@@ -1536,7 +1536,7 @@
       "type": "Canvas",
       "label": {
         "en": [
-          "Giza · medical students in Egypt"
+          "Giza · medical students in Egypt, March 1992"
         ]
       },
       "width": 1284,
@@ -1564,7 +1564,7 @@
       ],
       "summary": {
         "en": [
-          "Medical students on the stone at the foot of a pyramid at Giza, outside Cairo. Standing high on the blocks is Elmārs Rancāns, then president of the Latvian medical students' association and a friend of Nicholas Kouns; he is now Professor and Head of the Department of Psychiatry and Narcology at Rīga Stradiņš University. The photograph cannot predate August 1991, when Latvia regained its independence and a Latvian association could elect a president, and Nicholas Kouns places it in his medical school years, which closes the window at about 1993. He recalls it as an excursion from an IFMSA meeting. IFMSA's published lists record no Federation meeting in Egypt between the Cairo General Assembly of 1980 and the Exchange Meeting of 1996, but those lists do not cover regional or sub-committee meetings."
+          "Medical students on the stone at the foot of a pyramid at Giza, outside Cairo. Standing high on the blocks is Elmārs Rancāns, then president of the Latvian medical students' association and a friend of Nicholas Kouns; he is now Professor and Head of the Department of Psychiatry and Narcology at Rīga Stradiņš University. Nicholas Kouns remembered it as an excursion from an IFMSA meeting in Alexandria. His certificate, found on 30 December 2026, shows that meeting: the 81st Exchange Officers' Meeting, Alexandria, 1–5 March 1992."
         ]
       },
       "thumbnail": [
@@ -1585,7 +1585,7 @@
           },
           "value": {
             "en": [
-              "Medical students on the stone at the foot of a pyramid at Giza, outside Cairo. Standing high on the blocks is Elmārs Rancāns, then president of the Latvian medical students' association and a friend of Nicholas Kouns; he is now Professor and Head of the Department of Psychiatry and Narcology at Rīga Stradiņš University. The photograph cannot predate August 1991, when Latvia regained its independence and a Latvian association could elect a president, and Nicholas Kouns places it in his medical school years, which closes the window at about 1993. He recalls it as an excursion from an IFMSA meeting. IFMSA's published lists record no Federation meeting in Egypt between the Cairo General Assembly of 1980 and the Exchange Meeting of 1996, but those lists do not cover regional or sub-committee meetings."
+              "Medical students on the stone at the foot of a pyramid at Giza, outside Cairo. Standing high on the blocks is Elmārs Rancāns, then president of the Latvian medical students' association and a friend of Nicholas Kouns; he is now Professor and Head of the Department of Psychiatry and Narcology at Rīga Stradiņš University. Nicholas Kouns remembered it as an excursion from an IFMSA meeting in Alexandria. His certificate, found on 30 December 2026, shows that meeting: the 81st Exchange Officers' Meeting, Alexandria, 1–5 March 1992."
             ]
           }
         },
@@ -1653,6 +1653,270 @@
       "homepage": [
         {
           "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=12",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Certificate · 81st Exchange Officers' Meeting, Alexandria, 1992"
+        ]
+      },
+      "width": 1205,
+      "height": 1689,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/alexandria-1992-certificate.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1205,
+                "height": 1689
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "Issued by the International Federation of Medical Students' Associations and the Egyptian Medical Students' Association. It certifies that “Kouns Nicholas”, from the U.S.A., attended the 81st Exchange Officers' Meeting in Alexandria, 1–5 March 1992. Stamped by the meeting and by IFMSA. The published histories consulted for this archive do not list the meeting."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/alexandria-1992-certificate-ebf58550a7a9.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 257,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Capture note"
+            ]
+          },
+          "value": {
+            "en": [
+              "Issued by the International Federation of Medical Students' Associations and the Egyptian Medical Students' Association. It certifies that “Kouns Nicholas”, from the U.S.A., attended the 81st Exchange Officers' Meeting in Alexandria, 1–5 March 1992. Stamped by the meeting and by IFMSA. The published histories consulted for this archive do not list the meeting."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "alexandria-1992-certificate.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Certificate in the collection of Nicholas Shane Kouns; photographed by him, December 2026."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Photograph of a privately held document. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "466799"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "ebf58550a7a9e0fa48670b498b63386af9842a37fb8faf2c064669c592da48e2"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=13",
+          "type": "Text",
+          "format": "text/html",
+          "label": {
+            "en": [
+              "Read in Bibliotheca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-cover.json",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "Certificate cover · Alexandria, March 1992"
+        ]
+      },
+      "width": 1304,
+      "height": 1800,
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-cover.json#page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-cover.json#painting",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/alexandria-1992-cover.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 1304,
+                "height": 1800
+              },
+              "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-cover.json"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "en": [
+          "The cover of the certificate. The emblem of the 81st Exchange Officers' Meeting is a cartouche, with Alexandria, EOM and March 92 inside it, above the letters EMSA."
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/alexandria-1992-cover-4e07555395a8.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 261,
+          "height": 360
+        }
+      ],
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Capture note"
+            ]
+          },
+          "value": {
+            "en": [
+              "The cover of the certificate. The emblem of the 81st Exchange Officers' Meeting is a cartouche, with Alexandria, EOM and March 92 inside it, above the letters EMSA."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Source file"
+            ]
+          },
+          "value": {
+            "en": [
+              "alexandria-1992-cover.jpg"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Credit"
+            ]
+          },
+          "value": {
+            "en": [
+              "Certificate in the collection of Nicholas Shane Kouns; photographed by him, December 2026."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Rights"
+            ]
+          },
+          "value": {
+            "en": [
+              "Photograph of a privately held document. Reuse rights unspecified."
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Bytes"
+            ]
+          },
+          "value": {
+            "en": [
+              "516471"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "SHA-256"
+            ]
+          },
+          "value": {
+            "en": [
+              "4e07555395a825fe92dc5a198a8639d4c0da6f0515150a09db2217dac17762c9"
+            ]
+          }
+        }
+      ],
+      "homepage": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=14",
           "type": "Text",
           "format": "text/html",
           "label": {

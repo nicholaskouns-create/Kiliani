@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json",
+  "type": "Canvas",
+  "label": {
+    "en": [
+      "Certificate · 81st Exchange Officers' Meeting, Alexandria, 1992"
+    ]
+  },
+  "width": 1205,
+  "height": 1689,
+  "items": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json#page",
+      "type": "AnnotationPage",
+      "items": [
+        {
+          "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json#painting",
+          "type": "Annotation",
+          "motivation": "painting",
+          "body": {
+            "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/images/alexandria-1992-certificate.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 1205,
+            "height": 1689
+          },
+          "target": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/canvas/alexandria-1992-certificate.json"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "Issued by the International Federation of Medical Students' Associations and the Egyptian Medical Students' Association. It certifies that “Kouns Nicholas”, from the U.S.A., attended the 81st Exchange Officers' Meeting in Alexandria, 1–5 March 1992. Stamped by the meeting and by IFMSA. The published histories consulted for this archive do not list the meeting."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/thumbs/alexandria-1992-certificate-ebf58550a7a9.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 257,
+      "height": 360
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Capture note"
+        ]
+      },
+      "value": {
+        "en": [
+          "Issued by the International Federation of Medical Students' Associations and the Egyptian Medical Students' Association. It certifies that “Kouns Nicholas”, from the U.S.A., attended the 81st Exchange Officers' Meeting in Alexandria, 1–5 March 1992. Stamped by the meeting and by IFMSA. The published histories consulted for this archive do not list the meeting."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Source file"
+        ]
+      },
+      "value": {
+        "en": [
+          "alexandria-1992-certificate.jpg"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Credit"
+        ]
+      },
+      "value": {
+        "en": [
+          "Certificate in the collection of Nicholas Shane Kouns; photographed by him, December 2026."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Photograph of a privately held document. Reuse rights unspecified."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Bytes"
+        ]
+      },
+      "value": {
+        "en": [
+          "466799"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "SHA-256"
+        ]
+      },
+      "value": {
+        "en": [
+          "ebf58550a7a9e0fa48670b498b63386af9842a37fb8faf2c064669c592da48e2"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/bibliotheca.html?bibliotheca=KRF-005&canvas=13",
+      "type": "Text",
+      "format": "text/html",
+      "label": {
+        "en": [
+          "Read in Bibliotheca"
+        ]
+      }
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://nicholaskouns-create.github.io/Kiliani/assets/family/soma-1991/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Student DOctor, December 1991, and the International Health Program"
+        ]
+      }
+    }
+  ]
+}

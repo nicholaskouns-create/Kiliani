@@ -20,8 +20,8 @@
    "precision": "Placed at the city of Oxford",
    "held": "Photograph by Kendall Cox, from Nicholas Kouns’s collection",
    "archive": {
-     "label": "His Watson proposal, 1986, in the Centre College archives (CC-32.1)",
-     "url": "https://centre.omeka.net/cc32#watson1"
+    "label": "His Watson proposal, 1986, in the Centre College archives (CC-32.1)",
+    "url": "https://centre.omeka.net/cc32#watson1"
    },
    "image": {
     "src": "../assets/itinera/beehive-1987-small.jpg",
@@ -325,20 +325,42 @@
    "uri": "https://nicholaskouns-create.github.io/Kiliani/soma-1991.html"
   },
   {
-   "id": "giza-1991",
+   "id": "alexandria-1992",
+   "place": "Alexandria",
+   "country": "Egypt",
+   "trip": "egypt",
+   "start": "1992-03-01",
+   "end": "1992-03-05",
+   "year": "1992",
+   "when": "1–5 March 1992",
+   "why": "81st Exchange Officers’ Meeting, International Federation of Medical Students’ Associations",
+   "text": "He came for the United States. The Egyptian Medical Students’ Association was host, and put its emblem in a cartouche.",
+   "latitude": 31.20176,
+   "longitude": 29.91582,
+   "coordinateSource": "https://www.geonames.org/361058/",
+   "held": "His certificate of attendance",
+   "uri": "https://nicholaskouns-create.github.io/Kiliani/soma-1991.html",
+   "image": {
+    "src": "../assets/family/thumbs/alexandria-1992-certificate-ebf58550a7a9.jpg",
+    "full": "../assets/family/soma-1991/images/alexandria-1992-certificate.jpg",
+    "alt": "A gold paper certificate printed in blue, from the International Federation of Medical Students’ Associations and the Egyptian Medical Students’ Association, with the name Kouns Nicholas written by hand."
+   }
+  },
+  {
+   "id": "giza-1992",
    "place": "Giza and Cairo",
    "country": "Egypt",
    "trip": "egypt",
-   "start": "1991",
-   "end": "1993",
-   "year": "1991–93",
-   "when": "Between 1991 and 1993",
-   "why": "Excursion with medical students from an IFMSA meeting",
+   "start": "1992-03",
+   "end": "1992-03",
+   "year": "1992",
+   "when": "March 1992",
+   "why": "Excursion from the IFMSA meeting at Alexandria",
    "text": "High on the blocks is Elmārs Rancāns, then president of the Latvian medical students’ association, and his friend.",
    "latitude": 30.00944,
    "longitude": 31.20861,
    "coordinateSource": "https://www.geonames.org/360995/",
-   "held": "Family photograph",
+   "held": "Family photograph; the meeting is dated by his certificate",
    "uri": "https://nicholaskouns-create.github.io/Kiliani/soma-1991.html",
    "image": {
     "src": "../assets/family/thumbs/giza-ifmsa-3aacfb409b49.jpg",
