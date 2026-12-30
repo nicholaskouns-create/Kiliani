@@ -2747,6 +2747,92 @@
       "local_file": "bb20a5c91596f26310c75106564b1a1c04dc81a9c8728ec275f0d26408d0175a.jpg"
     },
     {
+      "title": "File:Portret van Abraham Calovius, RP-P-1908-1735.jpg",
+      "pageid": 151130710,
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Portret_van_Abraham_Calovius%2C_RP-P-1908-1735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Abraham_Calovius,_RP-P-1908-1735.jpg",
+      "sha256": "d5d9a0fd4faaff0a33b32c8250034b7a8e6d6cffa0d7b8a0e9c2390d4ecce967",
+      "width": 4176,
+      "height": 5526,
+      "license": "CC0",
+      "metadata": {
+        "DateTime": {
+          "value": "2024-08-03 19:07:39",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Portret van Abraham Calovius, RP-P-1908-1735",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|17th-century portrait engravings in the Rijksmuseum Amsterdam",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<br><br><big><b>Identificatie</b></big><br><b>Titel(s):</b> Portret van Abraham Calovius<br><b>Objecttype:</b> prent <br><b>Objectnummer:</b> RP-P-1908-1735<br><b>Catalogusreferentie:</b> Hollstein German 26, HAB A 3313 <br><b>Opschriften / Merken:</b> verzamelaarsmerk, verso, gestempeld: Lugt 2228 <br><br><big><b>Vervaardiging</b></big><br><b>Vervaardiger:</b> prentmaker: Leonhard Heckenauer (vermeld op object) <br><b>Plaats vervaardiging:</b> Augsburg<br><b>Datering:</b> 25-feb-1685 - 1704<br><br><big><b>Materiaal en Techniek</b></big><br><b>Materiaal:</b> papier <br><b>Techniek:</b> graveren (drukprocedé)<br><b>Afmetingen:</b> blad: hoogte 361 mm (binnen plaatrand afgesneden) × breedte 254 mm (binnen plaatrand afgesneden)<br><br><big><b>Onderwerp</b></big><br><b>Wat:</b> historical persons, book, bookshelves, crucifix ~ personal devotion <br><b>Wie:</b> Abraham Calovius <br><br><big><b>Verwerving en rechten:</b></big><br><b>Verwerving:</b> aankoop 1908<br><b>Copyright:</b> Publiek domein",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "25-feb-1685 - 1704",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://hdl.handle.net/10934/RM0001.COLLECT.121854\">http://hdl.handle.net/10934/RM0001.COLLECT.121854</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Rijksmuseum",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "local_file": "d5d9a0fd4faaff0a33b32c8250034b7a8e6d6cffa0d7b8a0e9c2390d4ecce967.jpg"
+    },
+    {
       "title": "File:Portret van Anna Christina Heiland, RP-P-1912-1664.jpg",
       "pageid": 151434409,
       "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Portret_van_Anna_Christina_Heiland%2C_RP-P-1912-1664.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -2831,92 +2917,6 @@
         }
       },
       "local_file": "f3b4206587f03659bfb26d0c5f7bc8b69a4647aae824f3f19c06d33d83116f5a.jpg"
-    },
-    {
-      "title": "File:Portret van Johann Ulrich Meurer, RP-P-1912-1671.jpg",
-      "pageid": 151436323,
-      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Portret_van_Johann_Ulrich_Meurer%2C_RP-P-1912-1671.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Johann_Ulrich_Meurer,_RP-P-1912-1671.jpg",
-      "sha256": "176a20c0dde1850a3e9035b0e0f82c38cb6499306707450365df0b9acd522105",
-      "width": 3192,
-      "height": 4294,
-      "license": "CC0",
-      "metadata": {
-        "DateTime": {
-          "value": "2024-08-13 04:18:33",
-          "source": "mediawiki-metadata",
-          "hidden": ""
-        },
-        "ObjectName": {
-          "value": "Portret van Johann Ulrich Meurer, RP-P-1912-1671",
-          "source": "mediawiki-metadata"
-        },
-        "CommonsMetadataExtension": {
-          "value": 1.2,
-          "source": "extension",
-          "hidden": ""
-        },
-        "Categories": {
-          "value": "CC-Zero|17th-century portrait engravings in the Rijksmuseum Amsterdam",
-          "source": "commons-categories",
-          "hidden": ""
-        },
-        "Assessments": {
-          "value": "",
-          "source": "commons-categories",
-          "hidden": ""
-        },
-        "ImageDescription": {
-          "value": "<br><br><big><b>Identificatie</b></big><br><b>Titel(s):</b> Portret van Johann Ulrich Meurer<br><b>Objecttype:</b> prent <br><b>Objectnummer:</b> RP-P-1912-1671<br><b>Catalogusreferentie:</b> Hollstein German 77 <br><b>Opschriften / Merken:</b> verzamelaarsmerk, verso, gestempeld: Lugt 2228 <br><br><big><b>Vervaardiging</b></big><br><b>Vervaardiger:</b> prentmaker: Leonhard Heckenauer (vermeld op object) <br><b>Datering:</b> 22-mar-1693 - 1704<br><br><big><b>Materiaal en Techniek</b></big><br><b>Materiaal:</b> papier <br><b>Techniek:</b> graveren (drukprocedé)<br><b>Afmetingen:</b> plaatrand: hoogte 204 mm × breedte 168 mm<br><br><big><b>Onderwerp</b></big><br><b>Wat:</b> historical persons, theologian, Abstract Ideas and Concepts (+ emblematical representation of concept), book, trees: palm-tree (+ branch, stick) <br><b>Wie:</b> Johann Ulrich Meurer <br><br><big><b>Verwerving en rechten:</b></big><br><b>Verwerving:</b> aankoop 1905<br><b>Copyright:</b> Publiek domein",
-          "source": "commons-desc-page"
-        },
-        "DateTimeOriginal": {
-          "value": "22-mar-1693 - 1704",
-          "source": "commons-desc-page"
-        },
-        "Credit": {
-          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://hdl.handle.net/10934/RM0001.COLLECT.121888\">https://hdl.handle.net/10934/RM0001.COLLECT.121888</a>",
-          "source": "commons-desc-page"
-        },
-        "Artist": {
-          "value": "Rijksmuseum",
-          "source": "commons-desc-page"
-        },
-        "LicenseShortName": {
-          "value": "CC0",
-          "source": "commons-desc-page",
-          "hidden": ""
-        },
-        "UsageTerms": {
-          "value": "Creative Commons Zero, Public Domain Dedication",
-          "source": "commons-desc-page"
-        },
-        "AttributionRequired": {
-          "value": "false",
-          "source": "commons-desc-page",
-          "hidden": ""
-        },
-        "LicenseUrl": {
-          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "source": "commons-desc-page"
-        },
-        "Copyrighted": {
-          "value": "True",
-          "source": "commons-desc-page",
-          "hidden": ""
-        },
-        "Restrictions": {
-          "value": "",
-          "source": "commons-desc-page",
-          "hidden": ""
-        },
-        "License": {
-          "value": "cc0",
-          "source": "commons-templates",
-          "hidden": ""
-        }
-      },
-      "local_file": "176a20c0dde1850a3e9035b0e0f82c38cb6499306707450365df0b9acd522105.jpg"
     },
     {
       "title": "File:Portret van Johanna Regina Winckler, RP-P-1912-1685.jpg",
@@ -3220,25 +3220,25 @@
     },
     {
       "url": "https://www.hollstein.com/running-research-projects/leonhard-ii-heckenauer.html",
-      "response_sha256": "f0443b47f1b68a00b07850c60e6703de03cda6314a318f6481937b48fdd94d7c",
+      "response_sha256": "f26378c921b2cff0a04617b97e89a5dd1c1b9a4dbe2b599ad429d9e37fdb6acb",
       "status": "HTTP retrieved; content and rights not independently verified"
     }
   ],
   "city_clock": {
-    "run_id": "52720701624",
+    "run_id": "52804937422",
     "source": "https://raw.githubusercontent.com/nicholaskouns-create/E47-Kartekeya/main/website/data/city-clock-reconciliation-latest.json",
     "receipt": {
       "schema": "CITY-CLOCK-RECONCILIATION-RECEIPT-1.0",
-      "checked_at_utc": "2026-12-30T09:25:00.393Z",
+      "checked_at_utc": "2026-12-30T17:41:57.433Z",
       "schedule_clock": "UTC wall-time observation; not quantum proper time",
       "mathematical_clock": {
         "source": "Quantum Clock modsyncOrbit: z_(n+1)=z_n² mod 5875",
         "transient": 2,
         "period": 220,
-        "cycle_index": 217,
-        "residue": 806,
+        "cycle_index": 5,
+        "residue": 1706,
         "crosscheck": "match-to-existing-quantum-clock",
-        "epoch_hour": 499617
+        "epoch_hour": 499625
       },
       "inputs": {
         "ledger": "website/data/city-clock-reconciliation-sources.json",
@@ -3399,15 +3399,15 @@
         "No Google Drive OAuth credentials stored in this workflow",
         "External runner artifact is distinct from browser clock and physical hardware"
       ],
-      "sha256": "074640c406928a38bcc64d760c1076fe78f1d4c453b86798174dd71566e59ef2",
+      "sha256": "ac66520cfb8dcdbafa8d71f53cdcb6da57120fd8e915e3f2a8af7b4dc91897a3",
       "ci": {
         "world": "success",
         "clock": "success",
         "terrain": "success",
         "formalism": "success",
         "node": "v22.24.0",
-        "github_sha": "b63bc7beba7260633460ad0b84f80bb0d5985c62",
-        "github_run_id": "52720701624"
+        "github_sha": "83cc8a782768b73fa7c7fd3122de091580e778a6",
+        "github_run_id": "52804937422"
       }
     }
   }
