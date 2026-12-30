@@ -261,6 +261,43 @@
    }
   },
   {
+   "id": "khafre-1988",
+   "place": "Khafre’s pyramid and the Sphinx, Giza",
+   "country": "Egypt",
+   "trip": "watson",
+   "start": "1988-02",
+   "end": "1988-02",
+   "year": "1987–88",
+   "when": "February 1988",
+   "why": "Thomas J. Watson Fellowship",
+   "text": "The second pyramid, with smooth casing stone still on its peak, and the Sphinx below it. The back of a print from this set says Sakara, the great burial ground to the south; the views are of Giza.",
+   "latitude": 29.97611,
+   "longitude": 31.13083,
+   "coordinateSource": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre",
+   "precision": "Placed at the pyramid of Khafre",
+   "held": "Photographs by Nicholas Kouns; one print is marked on the back “Sakara, Egypt, 2/1988”",
+   "image": {
+    "src": "../assets/itinera/khafre-1988-small.jpg",
+    "full": "../assets/itinera/khafre-1988.jpg",
+    "alt": "A stone causeway running toward a large pyramid under a cloudy sky. The top of the pyramid is smoother than the rest. The tip of another pyramid shows on the far left.",
+    "caption": "Khafre’s pyramid, up the causeway"
+   },
+   "more": [
+    {
+     "src": "../assets/itinera/sphinx-1988-small.jpg",
+     "full": "../assets/itinera/sphinx-1988.jpg",
+     "alt": "The body, paws and chest of the Sphinx, its head cut off by the top edge of the photograph, with the side of a pyramid behind it.",
+     "caption": "The Sphinx, up to the chin"
+    },
+    {
+     "src": "../assets/itinera/khafre-1988-back-small.jpg",
+     "full": "../assets/itinera/khafre-1988-back.jpg",
+     "alt": "The back of a photographic print, with Sakara, Egypt, 2/1988 written in blue pen.",
+     "caption": "His note on the back"
+    }
+   ]
+  },
+  {
    "id": "great-pyramid-1988",
    "place": "The Great Pyramid, Giza",
    "country": "Egypt",
