@@ -50,6 +50,9 @@ S = {
  'nephilim': ('nephilim/index.html', 'nephilim/', 'Land, kings and languages', 'Nephilim', 'One word through the ages',
    'A Hebrew word that sounds like falling, followed from Genesis through Greek, Aramaic and Latin to the books of Kilian’s world and the Irish after him.',
    'the Hebrew letters nun, pe and lamed, each lower than the last'),
+ 'men-d-rish': ('men-d-rish/index.html', 'men-d-rish/', 'Land, kings and languages', 'From the Head', 'A form in six words',
+   'Introduction, capitulation, improvisation, recapitulation, conclusion, introduction: a form by Nicholas Kouns, followed word by word through the Syriac Bible, with Pentecost at its centre.',
+   'a circle with five points of light, the Syriac words for “from the head” inside it, and the first point larger than the rest'),
  'talmud': ('talmud/index.html', 'talmud/', 'Land, kings and languages', 'Talmud', 'Passages that remember each other',
    'The Babylonian Talmud, 37 tractates and 1.8 million words, read backward to find where it says a thing twice.',
    'two columns of lines, with threads joining the lines that match'),
@@ -151,6 +154,9 @@ def art(k):
     if k == 'nephilim':
         t = ''.join(f'<path d="M{x} 0V{y-104}" stroke="{M}" stroke-opacity=".55" stroke-width="2"/><text x="{x}" y="{y}" text-anchor="middle" font-size="138" fill="{c}">{l}</text>' for l, x, y, c in (('נ', 342, 238, C), ('פ', 220, 372, C), ('ל', 98, 506, A)))
         return svg(t + f'<path d="M0 548H440" stroke="{M}" stroke-width="2"/>')
+    if k == 'men-d-rish':
+        P = [(220 + 160 * math.sin(2*math.pi*i/5), 315 - 160 * math.cos(2*math.pi*i/5)) for i in range(5)]
+        return svg(f'<circle cx="220" cy="315" r="160" fill="none" stroke="{M}" stroke-width="2.5"/><text x="220" y="332" text-anchor="middle" font-size="60" fill="{C}" direction="rtl">ܡܢ ܕܪܝܫ</text>' + ''.join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{19 if i == 0 else 11}" fill="{M if i == 0 else A}"/>' for i, (x, y) in enumerate(P)))
     if k == 'talmud':
         hit = {1: 3, 4: 5, 6: 2, 8: 9, 11: 10}; y = lambda i: 76 + i * 40; w = lambda i, s: 92 + (i * 37 + s * 23) % 40
         x = ''.join(f'<path d="M{48} {y(i)}h{w(i, 0)}" stroke="{A if i in hit else M}" stroke-opacity="{1 if i in hit else .45}" stroke-width="7"/><path d="M{392} {y(i)}h-{w(i, 1)}" stroke="{A if i in hit.values() else M}" stroke-opacity="{1 if i in hit.values() else .45}" stroke-width="7"/>' for i in range(13))

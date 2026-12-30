@@ -41,6 +41,7 @@
       ['domus-david-babylon.html', 'Domus David in Babylon', 'The Babylonian evidence.'],
       ['linguae/', 'Linguae Kiliani', 'Comparative philology: one word for spirit and breath, in eight languages.'],
       ['nephilim/', 'Nephilim', 'One word through the ages: a Hebrew word that sounds like falling, from Genesis to the books of Kilian’s world.'],
+      ['men-d-rish/', 'From the Head', 'A form in six words, followed through the Syriac Bible.'],
       ['talmud/', 'Talmud', 'Passages that remember each other: the Babylonian Talmud, read backward.'],
       ['targem/', 'Targem', 'Aramaic into English, word by word.'],
       ['machina/', 'Machina Ex Deus', 'The engine that learns, and keeps its failures.']]],

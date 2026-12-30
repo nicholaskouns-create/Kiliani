@@ -57,7 +57,7 @@ $('tr').onchange=()=>{at=12;show()};$('more').onclick=()=>{at+=24;show()};show()
 const get=async f=>{for(const b of ['https://raw.githubusercontent.com/nicholaskouns-create/Kiliani/main/docs/data/','../data/'])try{const r=await fetch(b+f);if(r.ok)return r.json()}catch{}};const r=await get('talmud/rounds.json');if(r)$('now').textContent=r.rounds.at(-1).precision.toFixed(3)})()</script>''')
 
 # ---- Targem ---------------------------------------------------------------------------------
-frame("targem/index.html", "Targem — Aramaic into English", '<a href="../talmud/">Talmud</a><a href="../nephilim/">Nephilim</a><a href="../linguae/">Linguae</a>', f'''
+frame("targem/index.html", "Targem — Aramaic into English", '<a href="../talmud/">Talmud</a><a href="../nephilim/">Nephilim</a><a href="../men-d-rish/">From the Head</a><a href="../linguae/">Linguae</a>', f'''
 <header class="mx-top"><h1>Targem</h1><p class="vb-sub">Aramaic into English, word by word</p><p><i>Targem</i> means “translate”. Write or paste Aramaic, or the Hebrew of the Talmud, and touch any word for its senses. Name a page of the Talmud and the published translation stands beneath.</p></header>
 <section id="work" class="tg"><form id="pg"><label for="ref">A page of the Talmud</label><div class="mx-row"><input id="ref" value="Sotah 35a:10" placeholder="Sotah 35a:10" autocomplete="off" spellcheck="false"><button class="chip">Open</button></div></form>
 <label for="tx">Aramaic</label><textarea id="tx" lang="arc" dir="rtl" rows="4" spellcheck="false">ולא היא כי הוו מברי אבילי תותי ארזי הוו מברי וכי חזינהו סלקו יתבי באילני שמעי דקאמרי קחזינן אינשי דדמו לקמצי באילני</textarea>

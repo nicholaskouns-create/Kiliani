@@ -1,0 +1,156 @@
+{
+ "title": "From the Head: a form in six words",
+ "author": "Nicholas Shane Kouns",
+ "date": "2026-12",
+ "source": "Digital Syriac Corpus, CC BY 4.0",
+ "related": [
+  "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/pentekoste.html"
+ ],
+ "form": [
+  {
+   "part": "Introduction",
+   "syriac": "ܡܥܠܬܐ",
+   "transliteration": "maʿʿaltā",
+   "sense": "an entering",
+   "kind": "A dictionary word",
+   "citation": "Hebrews 4:1",
+   "quotation": "ܡܘܠܟܢܐ ܕܡܥܠܬܐ ܕܠܢܝܚܬܗ",
+   "translation": "the promise of entrance into his rest",
+   "source": "https://syriaccorpus.org/137"
+  },
+  {
+   "part": "Capitulation",
+   "syriac": "ܡܫܠܡܢܘܬܐ",
+   "transliteration": "mašlmānūtā",
+   "sense": "a handing over",
+   "kind": "A dictionary word",
+   "citation": "Mark 7:13",
+   "quotation": "ܡܫܠܡܢܘܬܐ ܕܐܫܠܡܬܘܢ",
+   "translation": "the tradition that you have handed down",
+   "source": "https://syriaccorpus.org/119"
+  },
+  {
+   "part": "Improvisation",
+   "syriac": "ܡܢ ܫܠܝܐ",
+   "transliteration": "men šelyā",
+   "sense": "out of the stillness",
+   "kind": "A chosen rendering",
+   "citation": "Acts 2:2",
+   "quotation": "ܗܘܐ ܡܢ ܫܠܝܐ ܡܢ ܫܡܝܐ ܁ ܩܠܐ ܂ ܐܝܟ ܪܘܚܐ ܥܙܝܙܬܐ",
+   "translation": "suddenly there was, from heaven, a sound like a mighty wind",
+   "source": "https://syriaccorpus.org/122"
+  },
+  {
+   "part": "Recapitulation",
+   "syriac": "ܡܢ ܕܪܝܫ",
+   "transliteration": "men d-rīš",
+   "sense": "from the head",
+   "kind": "A chosen rendering, with a verse behind it",
+   "citation": "Ephesians 1:10",
+   "quotation": "ܕܟܠܡܕܡ ܡܢ ܕܪܝܫ ܢܬܚܕܬ ܒܡܫܝܚܐ",
+   "translation": "that everything be made new, from the head, in the Messiah",
+   "source": "https://syriaccorpus.org/128"
+  },
+  {
+   "part": "Conclusion",
+   "syriac": "ܫܘܠܡܐ",
+   "transliteration": "šūlāmā",
+   "sense": "completion",
+   "kind": "A dictionary word",
+   "citation": "Luke 1:45",
+   "quotation": "ܕܗܘܐ ܫܘܠܡܐ ܠܐܝܠܝܢ ܕܐܬܡܠܠ ܥܡܗ",
+   "translation": "that there is completion for the things that were spoken with her",
+   "source": "https://syriaccorpus.org/120"
+  },
+  {
+   "part": "Introduction",
+   "syriac": "ܡܥܠܬܐ",
+   "transliteration": "maʿʿaltā",
+   "sense": "an entering",
+   "kind": "The first word again",
+   "citation": "2 Peter 1:11",
+   "quotation": "ܡܥܠܬܐ ܕܡܠܟܘܬܐ ܕܠܥܠܡ",
+   "translation": "the entrance of the kingdom that is forever",
+   "source": "https://syriaccorpus.org/140"
+  }
+ ],
+ "men_d_rish": [
+  {
+   "citation": "John 3:3",
+   "times": 1,
+   "birth": true,
+   "quotation": "ܡܬܝܠܕ ܡܢ ܕܪܝܫ",
+   "translation": "born from the head"
+  },
+  {
+   "citation": "John 3:7",
+   "times": 1,
+   "birth": true,
+   "quotation": "ܠܡܬܝܠܕܘ ܡܢ ܕܪܝܫ",
+   "translation": "to be born from the head"
+  },
+  {
+   "citation": "2 Corinthians 3:1",
+   "times": 1,
+   "birth": false,
+   "quotation": "ܡܫܪܝܢܢ ܠܢ ܬܘܒ ܡܢ ܕܪܝܫ",
+   "translation": "do we begin again, from the head?"
+  },
+  {
+   "citation": "Galatians 4:9",
+   "times": 1,
+   "birth": false,
+   "quotation": "ܘܡܢ ܕܪܝܫ ܨܒܝܬܘܢ ܠܡܫܬܥܒܕܘ",
+   "translation": "and from the head you wish to be enslaved"
+  },
+  {
+   "citation": "Galatians 4:19",
+   "times": 1,
+   "birth": true,
+   "quotation": "ܕܡܢ ܕܪܝܫ ܡܚܒܠ ܐ̱ܢܐ",
+   "translation": "for whom I am in labour from the head"
+  },
+  {
+   "citation": "Ephesians 1:10",
+   "times": 1,
+   "birth": false,
+   "quotation": "ܡܢ ܕܪܝܫ ܢܬܚܕܬ",
+   "translation": "be made new from the head"
+  },
+  {
+   "citation": "Titus 3:5",
+   "times": 1,
+   "birth": true,
+   "quotation": "ܒܣܚܬܐ ܕܡܘܠܕܐ ܕܡܢ ܕܪܝܫ",
+   "translation": "by the washing of the birth that is from the head"
+  },
+  {
+   "citation": "Hebrews 6:6",
+   "times": 2,
+   "birth": false,
+   "quotation": "ܕܡܢ ܕܪܝܫ ܢܬܚܕܬܘܢ ܠܬܝܒܘܬܐ",
+   "translation": "to be renewed from the head to repentance"
+  },
+  {
+   "citation": "1 Peter 1:3",
+   "times": 1,
+   "birth": true,
+   "quotation": "ܐܘܠܕܢ ܡܢ ܕܪܝܫ",
+   "translation": "he gave us birth from the head"
+  },
+  {
+   "citation": "1 Peter 1:23",
+   "times": 1,
+   "birth": true,
+   "quotation": "ܕܡܢ ܕܪܝܫ ܐܬܝܠܕܬܘܢ",
+   "translation": "you who were born from the head"
+  },
+  {
+   "citation": "Jude 20",
+   "times": 1,
+   "birth": false,
+   "quotation": "ܐܬܒܢܘ ܡܢ ܕܪܝܫ",
+   "translation": "be built up from the head"
+  }
+ ]
+}

@@ -491,6 +491,8 @@ def check_site_data() -> None:
         "skins.json",
         # Written by tools/verbum.py: one word followed through its witnesses.
         "verbum.json",
+        # Written by tools/men_d_rish.py: a form in six Syriac words.
+        "men-d-rish.json",
         # Written by tools/name_locator.py: the spelling of Würzburg.
         "name-locator.json",
         # Written by tools/scribe_hand.py: the scribe's hand and the rubbed word.

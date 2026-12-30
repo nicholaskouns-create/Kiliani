@@ -1972,6 +1972,22 @@ hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-24"
 
 [[file]]
+path = "tools/men_d_rish.py"
+section = "Tools"
+class = "tool"
+status = "From the Head: cuts six Syriac words and their verses from the Digital Syriac Corpus; writes docs/men-d-rish/index.html and docs/data/men-d-rish.json."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-30"
+
+[[file]]
+path = "docs/men-d-rish/index.html"
+section = "Site"
+class = "site"
+status = "From the Head: a form in six words, with a Syriac companion to Pentēkostē. Written by tools/men_d_rish.py."
+hands = "N. S. Kouns, Claude (Anthropic)"
+added = "2026-12-30"
+
+[[file]]
 path = "docs/nephilim/index.html"
 section = "Site"
 class = "site"
