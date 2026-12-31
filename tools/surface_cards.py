@@ -51,7 +51,7 @@ S = {
    'A Hebrew word that sounds like falling, followed from Genesis through Greek, Aramaic and Latin to the books of Kilian’s world and the Irish after him.',
    'the Hebrew letters nun, pe and lamed, each lower than the last'),
  'vaticanum': ('vaticanum.html', 'vaticanum.html', 'Land, kings and languages', 'Vaticanum', 'A Vatican on the Rhine',
-   'In 236, spear-bearers at Mainz-Kastel rebuilt a hill they called the Vatican. The Great Mother at Rome, Lyon and Mainz, the altar at Peter’s grave, and Kilian’s road to Rome.',
+   'In 236, spear-bearers at Mainz-Kastel rebuilt a holy place they called the Vatican Hill. The Great Mother at Rome, Lyon and Mainz, the altar at Peter’s grave, and Kilian’s road to Rome.',
    'the words MONTEM VATICANVM cut in red sandstone'),
  'men-d-rish': ('men-d-rish/index.html', 'men-d-rish/', 'Land, kings and languages', 'From the Head', 'A form in six words',
    'Introduction, capitulation, improvisation, recapitulation, conclusion, introduction: a form by Nicholas Kouns, followed word by word through the Syriac Bible, with Pentecost at its centre.',

@@ -862,7 +862,7 @@
     {
       "id": "pleiades-108864-vaticanum",
       "label": "Mainz-Kastel · Vaticanum",
-      "description": "Spear-bearers restored a hill called the Vatican, fallen with age, on 23 August 236. Their altar of 24 March 224 is dated to the Day of Blood.",
+      "description": "Spear-bearers restored a holy place called the Vatican Hill, fallen with age, on 23 August 236. Their altar of 24 March 224 is dated to the Day of Blood.",
       "latitude": 50.0086305,
       "longitude": 8.2827325,
       "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#kastel",
@@ -929,6 +929,66 @@
       "coordinateSource": "https://pleiades.stoa.org/places/167719",
       "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
       "precision": "ancient place; the exact site is not marked"
+    },
+    {
+      "id": "pleiades-422995-vaticanum",
+      "label": "Ostia · Vaticanum",
+      "description": "The hall of the spear-bearers, facing the temple of Bellona in the precinct of the Great Mother. The tree-bearers’ statue of 24 March 203.",
+      "latitude": 41.7535757522,
+      "longitude": 12.2893574183,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#ostia",
+      "coordinateSource": "https://pleiades.stoa.org/places/422995",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        117,
+        203
+      ]
+    },
+    {
+      "id": "pleiades-246459-vaticanum",
+      "label": "Lectoure · Vaticanum",
+      "description": "Valeria Gemina’s altar to the Mother of the Gods, 24 March 239. CIL XIII 510.",
+      "latitude": 43.933383,
+      "longitude": 0.620535,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#blood",
+      "coordinateSource": "https://pleiades.stoa.org/places/246459",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        239,
+        239
+      ]
+    },
+    {
+      "id": "pleiades-109205-vaticanum",
+      "label": "Nida, Frankfurt · Vaticanum",
+      "description": "The tree-bearers’ hall, 131 to 170, and the silver prayer to Jesus Christ from a grave of 230 to 270, the oldest Christian writing known north of the Alps.",
+      "latitude": 50.154109,
+      "longitude": 8.637743,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#nida",
+      "coordinateSource": "https://pleiades.stoa.org/places/109205",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        131,
+        270
+      ]
+    },
+    {
+      "id": "heden-wuerzburg-704",
+      "label": "Würzburg · Heden",
+      "description": "Duke Heden, his wife Theodrada and their son Thuring give land to Willibrord in the fortress of Würzburg, 1 May 704.",
+      "latitude": 49.79391,
+      "longitude": 9.95121,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/dynastic-memory.html#household",
+      "coordinateSource": "https://www.geonames.org/2805615/",
+      "source": "Kiliani, Dynastic Memory · GeoNames CC BY 4.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        704,
+        704
+      ]
     }
   ]
 }
