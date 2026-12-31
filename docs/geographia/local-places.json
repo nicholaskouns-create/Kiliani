@@ -843,6 +843,92 @@
         -2900
       ],
       "seal": true
+    },
+    {
+      "id": "pleiades-463398874-vaticanum",
+      "label": "Rome · Vaticanum",
+      "description": "The Phrygianum, sanctuary of the Great Mother on the Vatican, known from inscriptions of 160 to 390.",
+      "latitude": 41.9027753,
+      "longitude": 12.449895,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#rome",
+      "coordinateSource": "https://pleiades.stoa.org/places/463398874",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        160,
+        390
+      ]
+    },
+    {
+      "id": "pleiades-108864-vaticanum",
+      "label": "Mainz-Kastel · Vaticanum",
+      "description": "Spear-bearers restored a hill called the Vatican, fallen with age, on 23 August 236. Their altar of 24 March 224 is dated to the Day of Blood.",
+      "latitude": 50.0086305,
+      "longitude": 8.2827325,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#kastel",
+      "coordinateSource": "https://pleiades.stoa.org/places/108864",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        224,
+        236
+      ]
+    },
+    {
+      "id": "pleiades-167717-vaticanum",
+      "label": "Lyon · Vaticanum",
+      "description": "Aemilius Carpus carried the offering of a bull from the Vatican, in 160. CIL XIII 1751.",
+      "latitude": 45.758866,
+      "longitude": 4.8194815,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#lyon",
+      "coordinateSource": "https://pleiades.stoa.org/places/167717",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        160,
+        160
+      ]
+    },
+    {
+      "id": "pleiades-109169-vaticanum",
+      "label": "Mainz · Vaticanum",
+      "description": "The Great Mother in Mainz: a stone set up at her command under Vespasian, and a curse on lead that names the priests of Bellona, the Great Mother and Attis.",
+      "latitude": 49.998912,
+      "longitude": 8.273869,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#mainz",
+      "coordinateSource": "https://pleiades.stoa.org/places/109169",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        69,
+        117
+      ]
+    },
+    {
+      "id": "pleiades-108751-vaticanum",
+      "label": "Cologne · Vaticanum",
+      "description": "A statue to the spirit of the spear-bearers, third century. CIL XIII 8184.",
+      "latitude": 50.940662,
+      "longitude": 6.9599065,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#blood",
+      "coordinateSource": "https://pleiades.stoa.org/places/108751",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        201,
+        300
+      ]
+    },
+    {
+      "id": "pleiades-167719-vaticanum",
+      "label": "Vienne · Vaticanum",
+      "description": "An officer of the spear-bearers left his name here. CIL XII 1814.",
+      "latitude": 45.5245105,
+      "longitude": 4.875982,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#blood",
+      "coordinateSource": "https://pleiades.stoa.org/places/167719",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked"
     }
   ]
 }

@@ -1595,6 +1595,22 @@ hands = "N. S. Kouns, Claude (Anthropic)"
 added = "2026-12-26"
 
 [[file]]
+path = "docs/vaticanum.html"
+section = "Site"
+class = "site"
+status = "Vaticanum: the Vatican Hill restored at Mainz-Kastel in 236, the Great Mother at Rome, Lyon and Mainz, the altar at Peter's grave, and Kilian in Rome."
+hands = "N. S. Kouns; Syne; Claude"
+added = "2026-12-31"
+
+[[file]]
+path = "docs/assets/og/surface-vaticanum.png"
+section = "Site"
+class = "site"
+status = "Share card for Vaticanum."
+hands = "Claude (Anthropic) for N. S. Kouns"
+added = "2026-12-31"
+
+[[file]]
 path = "docs/vatican-study/lost-words.html"
 section = "Residency dossier"
 class = "E4 · apparatus"

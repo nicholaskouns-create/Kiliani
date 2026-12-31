@@ -149,6 +149,10 @@
       "output": "Object register with provenance and rights",
       "sources": [
         {
+          "label": "Vaticanum",
+          "url": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html"
+        },
+        {
           "label": "Campo Santo dossier",
           "url": "https://nicholaskouns-create.github.io/Kiliani/rome-engravers.html"
         },
