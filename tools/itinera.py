@@ -14,7 +14,10 @@ def stop(v):
     arc = v.get("archive"); more += f' · <a href="{e(arc["url"])}">{e(arc["label"])}</a>' if arc else ""
     return (f'<li id="it-{v["id"]}"><h4>{e(v["place"])} <small>{e(v["country"])}</small></h4><p class="it-when">{e(v["when"])}</p>'
             f'<p class="it-why">{e(v["why"])}</p>{pic}<p>{e(v["text"])}</p><p class="it-src">{e(v["held"])}{more}</p></li>')
-years = "".join(f'<li class="it-year"><h3>{e(y)}</h3><ol>{"".join(map(stop, g))}</ol></li>' for y, g in itertools.groupby(d["visits"], key=lambda v: v["year"]))
+def note(y):
+    n = d.get("notes", {}).get(y)
+    return f'<li class="it-note"><h4>{e(n["title"])}</h4><p>{e(n["text"])}</p><p class="it-src">{e(n["held"])}</p></li>' if n else ""
+years = "".join(f'<li class="it-year"><h3>{e(y)}</h3><ol>{note(y)}{"".join(map(stop, g))}</ol></li>' for y, g in itertools.groupby(d["visits"], key=lambda v: v["year"]))
 B, E = "<!-- BEGIN itinera (tools/itinera.py) -->", "<!-- END itinera -->"
 block = f'''{B}
 <link rel="stylesheet" href="../assets/itinera.css"><section class="atlas-panel" id="itinera"><h2>Itinera</h2>
