@@ -989,6 +989,62 @@
         704,
         704
       ]
+    },
+    {
+      "id": "pleiades-108820-vaticanum",
+      "label": "Worms · Vaticanum",
+      "description": "Perhaps from here: Bassiana Tacita’s vow to Virtus Bellona, naming a priest or priestess of the Great Mother. In 250 Gratinus and Decorata honoured the Great Mother in this country.",
+      "latitude": 49.630359,
+      "longitude": 8.3588465,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#tacita",
+      "coordinateSource": "https://pleiades.stoa.org/places/108820",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "pleiades-109020-vaticanum",
+      "label": "Groß-Gerau · Vaticanum",
+      "description": "A curse on lead, 71 to 130, calls on Attis and the Mother of the Gods against Priscilla.",
+      "latitude": 49.921439,
+      "longitude": 8.481843,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#tacita",
+      "coordinateSource": "https://pleiades.stoa.org/places/109020",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked",
+      "when": [
+        71,
+        130
+      ]
+    },
+    {
+      "id": "pleiades-187438-vaticanum",
+      "label": "Kempraten · Vaticanum",
+      "description": "Four curses on lead addressed to the Great Mother, in a sanctuary on Lake Zürich.",
+      "latitude": 47.234765,
+      "longitude": 8.818089,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#tacita",
+      "coordinateSource": "https://pleiades.stoa.org/places/187438",
+      "source": "Kiliani, Vaticanum · Pleiades CC BY 3.0",
+      "precision": "ancient place; the exact site is not marked"
+    },
+    {
+      "id": "kostheim-vaticanum",
+      "label": "Kostheim · Vaticanum",
+      "description": "The church of Saint Kilian beside Kastel, at the mouth of the Main. Given to the nuns of Altmünster in Mainz in 1239.",
+      "latitude": 50.0,
+      "longitude": 8.305,
+      "uri": "https://nicholaskouns-create.github.io/Kiliani/vaticanum.html#kostheim",
+      "coordinateSource": "https://de.wikipedia.org/wiki/Mainz-Kostheim",
+      "source": "Kiliani, Vaticanum · position approximate",
+      "precision": "village; approximate position, on the fiftieth parallel",
+      "when": [
+        1239,
+        1239
+      ]
     }
   ]
 }
