@@ -28,6 +28,7 @@
       ['family.html', 'Iron and Gold', 'Family documentary history: the Killion and Kouns lines, and the records that carry them.'],
       ['many-hands.html', 'One Line, Many Hands', 'The family in pictures through time, 1548 to 2026.', 'apart'],
       ['greenup.html', 'Six suits for freedom', 'Greenup County, 1817: Harry Black, Mariam, their children, and Jacob Kouns.'],
+      ['watson-1987.html', 'The Watson Year', 'Oxford, Santorini, Jerusalem, Galilee and Giza, 1987–88, in his own photographs.'],
       ['papers.html', 'Papers and first drafts', 'The original papers and the first family histories, with their dates.'],
       ['genealogy.html', 'Family images', 'Photographs, trees, migration records and plates.'],
       ['genealogia-aperta.html', 'Search your family history', 'Free tools for a search of your own.'],

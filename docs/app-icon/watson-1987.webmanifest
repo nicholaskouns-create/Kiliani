@@ -1,0 +1,29 @@
+{
+  "name": "The Watson Year: a year abroad, 1987–88",
+  "short_name": "Watson Year",
+  "start_url": "../watson-1987.html",
+  "scope": "../watson-1987.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "watson-1987-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watson-1987-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "watson-1987-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

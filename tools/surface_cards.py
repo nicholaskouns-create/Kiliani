@@ -29,6 +29,9 @@ S = {
  'greenup': ('greenup.html', 'greenup.html', 'The family', 'Six Suits for Freedom', 'Greenup County, Kentucky, 1817',
    'Harry Black, a free man of colour, sued for the freedom of his wife Mariam and their children. Jacob Kouns was a defendant.',
    'six court papers standing above a river'),
+ 'watson-1987': ('watson-1987.html', 'watson-1987.html', 'The family', 'The Watson Year', 'England, Greece, Jerusalem, Galilee and Egypt, 1987–88',
+   'Nicholas Kouns’s year abroad on a Thomas J. Watson Fellowship, straight out of college: Oxford, Santorini, Jerusalem, Capernaum and Giza, in his own photographs.',
+   'Nicholas Kouns among the carved columns of the ruined synagogue at Capernaum, February 1988'),
  'papers': ('papers.html', 'papers.html', 'The family', 'Papers and First Drafts', 'As they were written, with their dates',
    'The original papers behind Kiliani: the Sacred Craft monograph, Studia Kilianea and the first family histories of 2025 and 2026.',
    'five sheets of paper, one behind another'),
@@ -99,6 +102,7 @@ def art(k):
     if k == 'not-one-leaf':
         l = ''.join(f'<path d="M104 {y}H336" stroke="{M}" stroke-opacity=".45" stroke-width="2"/>' for y in (344, 372, 484, 512, 540))
         return svg(f'<path d="M220 66C262 122 280 154 262 194C252 220 188 220 178 194C160 154 206 134 220 66Z" fill="{A}"/><path d="M222 140C240 166 244 180 236 194C228 206 212 206 206 194C200 180 216 168 222 140Z" fill="{C}"/><path d="M70 280H330L370 320V640H70Z" fill="none" stroke="{C}" stroke-width="3" stroke-linejoin="round"/><path d="M330 280V320H370" fill="none" stroke="{C}" stroke-width="3" stroke-linejoin="round"/>{l}<text x="220" y="438" text-anchor="middle" font-size="37" font-style="italic" fill="{C}">nec unum folium</text>')
+    if k == 'watson-1987': return photo('assets/itinera/capernaum-1988.jpg', (400, 480, 1100, 1482), '50% 30%')
     if k == 'best-of-friends': return photo('assets/best-of-friends.jpg', (300, 245, 740, 875), '50% 30%')
     if k == 'domus-david': return photo('assets/domus-david/kilian-bible-1758-title.jpg', (300, 120, 2800, 3700), '50% 40%')
     if k == 'iron-and-gold':
