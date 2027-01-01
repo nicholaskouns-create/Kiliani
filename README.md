@@ -182,6 +182,11 @@ edition of the *maior* begins here with its closing chapter.
 > Kilian and the Würzburg cult, with the Killion–Kouns family archive as a
 > companion volume.* Version 1.0.0. 2026.
 > https://github.com/nicholaskouns-create/Kiliani
+> ORCID: [0009-0008-9292-8450](https://orcid.org/0009-0008-9292-8450)
+
+By the same author, in mathematics: *Moment selection in tensor powers of SU(2)
+representations: Fibonacci–Lucas carriers and a Pell ladder*, preprint, 2026.
+DOI: [10.5281/zenodo.25579297](https://doi.org/10.5281/zenodo.25579297)
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff). The companion volume
 has its own citation in [`family/CITATION.cff`](family/CITATION.cff).
