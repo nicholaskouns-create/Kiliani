@@ -759,6 +759,60 @@ added = "2026-10-28"
 commit = "cd892b1"
 
 [[file]]
+path = "docs/family-memoir.html"
+section = "Site"
+class = "site"
+status = "Iron and Gold, chapter: The Family Memoir. From the courts of Europe to the dirt floors of Kentucky. Divided from docs/family.html with the text unchanged."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2027-01-01"
+commit = "—"
+
+[[file]]
+path = "docs/family-lines.html"
+section = "Site"
+class = "site"
+status = "Iron and Gold, chapter: The Two Lines. Killion and Kouns, generation by generation. Divided from docs/family.html with the text unchanged."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2027-01-01"
+commit = "—"
+
+[[file]]
+path = "docs/family-evidence.html"
+section = "Site"
+class = "site"
+status = "Iron and Gold, chapter: The Evidence. What the records support, and what is still open. Divided from docs/family.html with the text unchanged."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2027-01-01"
+commit = "—"
+
+[[file]]
+path = "docs/family-copper.html"
+section = "Site"
+class = "site"
+status = "Iron and Gold, chapter: Copper and Maps. The Kilian workshop in Augsburg. Divided from docs/family.html with the text unchanged."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2027-01-01"
+commit = "—"
+
+[[file]]
+path = "docs/family-arms.html"
+section = "Site"
+class = "site"
+status = "Iron and Gold, chapter: Arms and Plates. The coat of arms, and the family’s own charts. Divided from docs/family.html with the text unchanged."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2027-01-01"
+commit = "—"
+
+[[file]]
+path = "docs/family-margins.html"
+section = "Site"
+class = "site"
+status = "Iron and Gold, chapter: Family in the Margins. Fifty-one records from other people’s archives. Divided from docs/family.html with the text unchanged."
+hands = "N. S. Kouns; Claude (Anthropic)"
+added = "2027-01-01"
+commit = "—"
+
+[[file]]
 path = "docs/family.html"
 section = "Site"
 class = "site"
@@ -951,7 +1005,7 @@ status = "The family's own charts, kept as issued with their errors listed."
 pattern = "docs/vatican-study/**"
 section = "Residency dossier"
 class = "E4/E5 · planning"
-status = "Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning). No award or inspection asserted."
+status = "Applicant-prepared 2027 residency plan and application drafts: source inventory (E4), bibliography (E5), methods and logistics (planning)."
 
 [[file]]
 path = "docs/genetic-recursion.html"

@@ -60,6 +60,8 @@
 .flow figure{margin:.4rem 0}.flow figure img,.flow figure svg{display:block;width:100%;height:auto;border-radius:3px;background:#e4dac6}.flow figcaption{margin-top:.5rem;font-size:.9rem;line-height:1.5;color:var(--muted)}
 .flow details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:400 1.16rem/1.3 var(--serif);color:#103b3c;border-top:1px solid var(--rule)}.flow details>summary::before{content:"+";width:1.3em;color:var(--siglum)}.flow details[open]>summary::before{content:"–"}
 </style>
+<script>/* The library moved to its own page; old addresses still open there. */
+(function(){function go(){if(/^#(bib|kiliani-findings|findings-title|K\d+-|RAA-)/.test(location.hash)||/[?&]bibliotheca=/.test(location.search))location.replace('bibliotheca.html'+location.search+location.hash)}go();addEventListener('hashchange',go)})();</script>
 </head><body>
 <div class="sf-imprint"><span>Nicholas Kouns</span><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-folio/">App Collection ↗</a></div>
 <div class="wrap flow">
@@ -79,7 +81,7 @@
   <a href="engravers.html">Engravers · monograph</a>
   <a href="https://github.com/nicholaskouns-create/Kiliani/blob/main/STATUS.md">Status</a>
   <a href="https://github.com/nicholaskouns-create/Kiliani">Repository</a>
-  <a href="family.html#dahn-alsace">Dahn–Alsace lineage</a>
+  <a href="family-lines.html#dahn-alsace">Dahn–Alsace lineage</a>
 <a href="rome-engravers.html">Rome · witness dossier</a>
 <a href="quantum-theology.html">Quantum Theology</a><a href="https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/baru/">BĀRÛ · companion research</a><a href="dynastic-memory.html">Dynastic memory</a><a href="patrimonium.html">Patrimonium</a><a href="https://nicholaskouns-create.github.io/Kiliani/patrimonium.html#restitutio">Restitutio Iuris · institutional continuity ↗</a></nav>
 
@@ -197,9 +199,9 @@
 <li><a href="watson-1987.html"><strong>The Watson Year</strong><span>Oxford, Santorini, Jerusalem, Galilee and Giza, 1987–88, in his own photographs.</span></a></li>
 <li><a href="papers.html"><strong>Papers and First Drafts</strong><span>The original papers and the first family histories, each with its date.</span></a></li>
 <li><a href="genealogy.html"><strong>Family image archive</strong><span>Search the Reynolds–Baker photographs, family trees, migration records and Augsburg plates. Compare originals or save an offline edition.</span></a></li>
-<li><a href="family.html#linea-familiae"><strong>Linea Familiae</strong><span>The narrow Kilian–Killion–Kouns pedigree transcription, with its dedication to Anna Rose and links to the source register.</span></a></li>
+<li><a href="family-lines.html#linea-familiae"><strong>Linea Familiae</strong><span>The narrow Kilian–Killion–Kouns pedigree transcription, with its dedication to Anna Rose and links to the source register.</span></a></li>
 </ul>
-  <p><a href="family.html#dahn-alsace">The Dahn–Alsace lineage</a> · <a href="genealogia-aperta.html">Search your own family history, free</a> · <a href="family-archive-kit.html">Family archive kit</a></p>
+  <p><a href="family-lines.html#dahn-alsace">The Dahn–Alsace lineage</a> · <a href="genealogia-aperta.html">Search your own family history, free</a> · <a href="family-archive-kit.html">Family archive kit</a></p>
   <p><strong>The surname is polygenetic.</strong> Irish Killian and Killion descend from <em>Ó Cillín / Ó Cilleáin</em>, a diminutive of <em>Ceallach</em>; German Kilian from the saint’s name used as a baptismal name, which spread through Franconia <em>because</em> of the Würzburg cult. Two unrelated roots, one spelling. Bearers of the name were never one kin group and were never expected to be — which is how a chain of the name crosses fourteen centuries without a chain of bodies.</p>
 </section>
 
@@ -242,37 +244,11 @@
   <p>Everything above rests on manuscripts, prints and family papers that can be opened and searched here.</p>
   <ul class="rooms">
 <li><a href="bibliotheca.html"><strong>Bibliotheca Kiliani</strong><span>Digital library and acquisition catalogue: search, open and compare manuscripts, prints and family collections.</span></a></li>
+<li><a href="bibliotheca.html#bibliotheca"><strong>Search the collections</strong><span>Manuscripts, artwork and family papers by shelfmark, title, language, century or subject.</span></a></li>
+<li><a href="bibliotheca.html#kiliani-findings"><strong>Research notes</strong><span>What the sources showed, note by note, with the evidence for each.</span></a></li>
+<li><a href="open-collections.html"><strong>Open collections</strong><span>Museums and libraries whose records can be searched from here.</span></a></li>
 </ul>
 </section>
-<section id="bibliotheca" aria-labelledby="bib-title" data-base="./" data-catalogue="assets/bibliotheca-catalogue.json">
-  <p><a href="open-collections.html"><strong>Browse expanded sources</strong></a> · <a href="bibliotheca.html?archive=full#bib-acquisitions">Search all 503,713 Met records</a> · <a href="bibliotheca.html?archive=ecodices#bib-acquisitions">Swiss manuscripts</a></p><h3 id="bib-title">Search the collections</h3>
-  <p>Related independent humanities collection: <a href="https://nicholaskouns-create.github.io/ars-vivendi/poetica/">Ars Poetica</a> · <a href="https://nicholaskouns-create.github.io/ars-vivendi/poetica/this-dream-my-urn/">This Dream, My Urn</a> (contemporary literary archive, poetry, source witnesses and TEI).</p>
-  <p>Search manuscripts, artwork and family collections. <a href="genealogy.html">Find a family image by name, place or page</a> or save an offline edition.</p>
-  <p id="bib-metrics" aria-live="polite">Loading catalogue…</p>
-  <div class="bib-tools">
-    <div><label for="bib-search">Search by shelfmark, title, language, century or subject</label><input type="search" id="bib-search" placeholder="Reynolds, Clm 4585, Vatican…"></div>
-    <div><label for="bib-institution">Institution</label><select id="bib-institution"><option value="">All institutions</option></select></div>
-  </div>
-  <p id="bib-status" role="status"></p><div class="bib-results" id="bib-results"></div>
-  <div id="bib-viewer" hidden>
-    <div class="bib-controls"><h3 id="bib-view-title"></h3><button id="bib-close" type="button">Close viewer</button></div>
-    <p id="bib-view-rights" class="bib-meta"></p><div id="bib-view-links"></div><p id="bib-view-status" role="status" class="bib-meta"></p>
-    <div class="bib-controls"><button type="button" id="bib-prev">Previous</button><label for="bib-page">Canvas</label><input type="number" min="1" value="1" id="bib-page"><button type="button" id="bib-next">Next</button><button type="button" id="bib-zoom">Deep zoom</button><span id="bib-page-label" class="bib-meta"></span></div>
-    <div id="bib-image"></div><div id="bib-source-image"></div>
-  </div>
-  <h4>Reusable downloads</h4><div id="bib-packages"></div>
-  <p class="bib-meta">Private study packages are not linked. Source images retain institutional attribution and reuse conditions. Indexed canvases are not downloaded-image counts.</p>
-  <p><a href="assets/bibliotheca-catalogue.json" id="bib-catalogue-link">Machine-readable catalogue (JSON)</a></p>
-  <noscript><p>JavaScript enables searching and viewing. Open the catalogue JSON for manifest links.</p></noscript>
-</section>
-<link rel="stylesheet" href="assets/bibliotheca.css"><script defer src="assets/bibliotheca-db.js"></script><script defer src="assets/bibliotheca.js"></script>
-<section id="kiliani-findings" data-tracks="12345678" aria-labelledby="findings-title" class="note">
-  <h3 id="findings-title">Research notes</h3>
-  <div data-results>Open the source register below for the findings, facsimiles and references.</div>
-  <p><a href="assets/kiliani-findings.json">Source register · JSON</a> · <a href="family.html#kiliani-findings">Family evidence</a> · <a href="vatican.html#kiliani-findings">Vatican collation</a> · <a href="patrimonium.html#kiliani-findings">Fiscal records</a></p>
-</section>
-<script defer src="assets/kiliani-findings.js"></script>
-
 <section class="part" id="cite">
   <h2>Open data, and how to cite it</h2>
   <div class="cite">

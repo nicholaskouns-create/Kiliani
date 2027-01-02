@@ -41,3 +41,6 @@ dialog.kn-toc::backdrop{background:#152727a6}
 @media print{.kn-bar,.kn-way,.kn-next,.kn-toc{display:none}}
 
 aside.note .refs{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}
+
+/* On a phone the Grid doorway sits at the foot of the page, clear of the text. */
+@media(max-width:760px){#kkp-grid-door{position:static!important;margin:0 0 1.5rem 16px}}
