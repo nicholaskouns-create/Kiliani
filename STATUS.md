@@ -226,6 +226,8 @@ where no author was recorded, it says that too.
 |---|---|---|---|---|
 | `docs/index.html` | site | Front door of the published site. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/reader.html` | site | Searchable reader: Levison's text of the Passio minor with a facing translation (since 21 December 2026), Emmerich's printed pages of both Passiones (OCR, unproofed) and the family chronology. | N. S. Kouns, Codex (OpenAI), Claude (Anthropic) | 2026-11-20 |
+| `docs/duae-viduae.html` | site | Duae Viduae compares Africanus on Joseph’s genealogy with the marriage dispute in Passio minor 8. | N. S. Kouns, Codex (OpenAI) | 2027-01-01 |
+| `docs/assets/og/duae-viduae.png` | site | Spectral Folio share card for Duae Viduae. | Codex (OpenAI) for N. S. Kouns | 2027-01-01 |
 | `docs/collation.html` | site | Apparatus browser over docs/data/. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/witnesses.html` | site | The seven witnesses Emmerich collated, with IIIF where the library serves it. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
 | `docs/verification.html` | site | What was read and from what; the counts; why the affinity figures are not a stemma. | N. S. Kouns, Claude (Anthropic) | 2026-10-28 |
@@ -381,7 +383,7 @@ where no author was recorded, it says that too.
 | `tools/e47_image_benchmark.cjs` | tool | Reruns the E₄₇ image benchmark. | N. S. Kouns, Claude (Anthropic) | 2026-12-27 |
 | `bibliotheca-vivens/**` (12 files) | tool | Bibliotheca Vivens: portable Python adapters that discover Google Drive resources incrementally and pass them to GitHub, Linear, Notion, IIIF resolution and W3C Web Annotations, with an example configuration and basic tests. Originals and permissions stay in Drive. | | |
 
-*1706 files; every one is listed above, individually or under a pattern.*
+*1708 files; every one is listed above, individually or under a pattern.*
 <!-- END GENERATED: catalogue -->
 
 ---
@@ -444,4 +446,3 @@ accommodation, or formal application asserted.
 
 The full record of what changed and why is in
 [recensions/CHANGES.md](recensions/CHANGES.md).
-

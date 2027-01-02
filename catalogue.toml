@@ -732,6 +732,22 @@ added = "2026-11-20"
 commit = "8e77edc"
 
 [[file]]
+path = "docs/duae-viduae.html"
+section = "Site"
+class = "site"
+status = "Duae Viduae compares Africanus on Joseph’s genealogy with the marriage dispute in Passio minor 8."
+hands = "N. S. Kouns, Codex (OpenAI)"
+added = "2027-01-01"
+
+[[file]]
+path = "docs/assets/og/duae-viduae.png"
+section = "Site"
+class = "site"
+status = "Spectral Folio share card for Duae Viduae."
+hands = "Codex (OpenAI) for N. S. Kouns"
+added = "2027-01-01"
+
+[[file]]
 path = "docs/collation.html"
 section = "Site"
 class = "site"
