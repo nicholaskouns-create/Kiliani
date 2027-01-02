@@ -19,3 +19,9 @@
 .it-more{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:26rem;margin:.4rem 0 1rem;align-items:start}.it-more .it-pic{margin:0}
 .it-more:has(>:only-child){grid-template-columns:1fr}
 @media(max-width:600px){.it-year{display:block}.it-year h3{margin-bottom:.8rem}.it-year>ol{padding-left:1.1rem}.it-year>ol>li::before{left:calc(-1.1rem - 6px)}}
+.since{max-width:38rem;margin:1rem 0 .4rem;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid #c57d41}
+.since h3,.since h5{font:400 1.25rem/1.3 Georgia,serif!important;color:#103b3c;margin:0 0 .3rem}
+.since p{margin:0;line-height:1.6}.since .since-src{font:14px/1.6 system-ui,sans-serif;margin-top:.45rem;color:#445858}
+.dark .since{border-color:#ffad68}.dark .since h3{color:#ffad68}.dark .since a,.dark .since-src{color:#c9d6cf}
+.sinces{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}.sinces .since{margin:0}
+.since .since-at{font:600 14px/1.5 system-ui,sans-serif;color:#8a4a12}.dark .since .since-at{color:#c9d6cf}

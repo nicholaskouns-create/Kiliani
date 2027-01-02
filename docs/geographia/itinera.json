@@ -35,7 +35,25 @@
      "alt": "Newspaper photograph of Nick Kouns, smiling, in a striped polo shirt. The caption reads: Nick Kouns, winner of a 1987 Watson Fellowship, will leave in July for England and Greece to conduct his year-long research project.",
      "caption": "The news at home in 1987: one of 75 winners from 178 candidates, due to leave for England on 15 July. Staff photo by Jill Slater."
     }
-   ]
+   ],
+   "since": {
+    "title": "The college of the man who brought Kilian’s books to England",
+    "text": "William Laud was President of St John’s from 1611 to 1621. In the 1630s, while armies were breaking up the libraries of the Rhineland and southern Germany, his agents gathered manuscripts from Würzburg Cathedral, Saint Kilian’s own church. Laud gave his collection to the Bodleian Library, a short walk from the Beehive. One of its Würzburg books, Laud Misc. 155b, carries the Passio maior of Saint Kilian from folio 153. It is a witness in the edition Nicholas Kouns is now making.",
+    "links": [
+     {
+      "label": "The witnesses of the Passio maior",
+      "url": "passio-maior.html"
+     },
+     {
+      "label": "Bodleian · Laud and the German manuscripts",
+      "url": "https://hab.bodleian.ox.ac.uk/en/collections"
+     },
+     {
+      "label": "Laud’s life and presidency",
+      "url": "https://archiveshub.ac.uk/search/archives/b8bebcec-7547-399f-8df4-631503c4cd59"
+     }
+    ]
+   }
   },
   {
    "id": "perissa-1987",
@@ -58,6 +76,20 @@
     "src": "../assets/itinera/perissa-1987-small.jpg",
     "full": "../assets/itinera/perissa-1987.jpg",
     "alt": "Nicholas Kouns, tanned and smiling in an open dark shirt, with his arm around Cynthia Ball, who hugs him in a white top and bright red patterned trousers. Behind them a sandy lane runs past low white buildings, dry grass and a flowering hedge."
+   },
+   "since": {
+    "title": "An island named for a martyr",
+    "text": "Santorini means Saint Irene. The name is usually traced to her church here at Perissa. In 1992, five years after this photograph, a large basilica of about the fifth century was found beneath a later ruined church of hers. A martyr’s name became the name of a place. Kiliani follows the same thing happening to Kilian’s name, in Würzburg and in families.",
+    "links": [
+     {
+      "label": "Greek Ministry of Culture · the basilica",
+      "url": "https://cyclades.culture.gov.gr/en/location/the-three-aisled-basilica-of-agia-irini-in-perissa-thera/"
+     },
+     {
+      "label": "The 1992 discovery",
+      "url": "https://www.exploring-greece.gr/en/show/46825/"
+     }
+    ]
    }
   },
   {
@@ -75,7 +107,17 @@
    "longitude": 35.21633,
    "coordinateSource": "https://www.geonames.org/281184/",
    "held": "Nicholas Kouns’s own account",
-   "on": "November 1987"
+   "on": "November 1987",
+   "since": {
+    "title": "The church the family of Jesus led",
+    "text": "The first two leaders of the church in Jerusalem were relatives of Jesus: James, his brother, and then Symeon, son of Joseph’s brother Clopas. Both were put to death. Their family, the Desposyni, is now a chapter of Domus David.",
+    "links": [
+     {
+      "label": "The Desposyni",
+      "url": "domus-david-babylon.html#desposyni"
+     }
+    ]
+   }
   },
   {
    "id": "eilat-1987",
@@ -92,7 +134,21 @@
    "longitude": 34.94821,
    "coordinateSource": "https://www.geonames.org/295277/",
    "held": "Nicholas Kouns’s own account",
-   "on": "December 1987"
+   "on": "December 1987",
+   "since": {
+    "title": "Solomon’s harbour, and a bishop at Nicaea",
+    "text": "Eilat takes its name from ancient Elath, near the harbour where 1 Kings 9:26 says Solomon, David’s son, built his fleet. Across the head of the gulf, at Aqaba, the Roman town was called Aila. Its bishop, Peter, sat at the Council of Nicaea in 325. In 1998 archaeologists announced the remains of a church there from about the year 300, perhaps the oldest known building made to be one.",
+    "links": [
+     {
+      "label": "Livius · Aila",
+      "url": "https://livius.org/articles/place/aila-akaba"
+     },
+     {
+      "label": "Archaeology · the church at Aqaba",
+      "url": "https://archive.archaeology.org/9811/newsbriefs/aqaba.html"
+     }
+    ]
+   }
   },
   {
    "id": "crewe-1988",
@@ -115,6 +171,20 @@
     "src": "../assets/itinera/crewe-1988-small.jpg",
     "full": "../assets/itinera/crewe-1988.jpg",
     "alt": "Two men and two women in winter coats and scarves stand arm to arm outside a black and white timbered inn. Gold letters above them read White Lion Inn."
+   },
+   "since": {
+    "title": "Another local saint",
+    "text": "The name Crewe belonged first to a township in the parish of Barthomley, a few miles away. Barthomley’s church is dedicated to Saint Bertoline, an eighth-century prince who became a hermit, and is thought to be the only one in England that is. His legend belongs to the century when Kilian’s relics were raised at Würzburg. Each saint was kept by one place that would not let the name go.",
+    "links": [
+     {
+      "label": "Barthomley and its church",
+      "url": "https://wikipedia.com/wiki/Barthomley"
+     },
+     {
+      "label": "The legend of Bertoline",
+      "url": "https://www.crsbi.ac.uk/view-item?i=8489"
+     }
+    ]
    }
   },
   {
@@ -137,6 +207,28 @@
     "src": "../assets/itinera/dome-of-the-rock-1988-small.jpg",
     "full": "../assets/itinera/dome-of-the-rock-1988.jpg",
     "alt": "The Dome of the Rock in Jerusalem, its gold dome under a cloudy sky above blue and green tilework. Two people walk toward the arched doorway across a wide stone pavement."
+   },
+   "since": {
+    "title": "Built in Kilian’s own time",
+    "text": "The date in the mosaic is the year 72 of the Hijra, AD 691–692. Tradition puts Kilian’s death at Würzburg in about 689. The Dome stands on the Temple Mount, held to be the threshing floor David bought for an altar. Its inscription speaks to Christians directly. It calls Jesus, son of Mary, the Messiah, God’s messenger and his word, and it denies that God has a son. The argument of Nicaea was being carried on in gold letters here while Kilian’s story was beginning on the Main.",
+    "links": [
+     {
+      "label": "The inscriptions, translated",
+      "url": "https://www.islamic-awareness.org/history/islam/inscriptions/dotr"
+     },
+     {
+      "label": "David’s purchase · 2 Samuel 24",
+      "url": "https://bible.usccb.org/bible/2samuel/24"
+     },
+     {
+      "label": "Domus David",
+      "url": "domus-david.html"
+     },
+     {
+      "label": "Nicaea",
+      "url": "https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/ars-sacra/nicaea.html"
+     }
+    ]
    }
   },
   {
@@ -159,6 +251,28 @@
     "src": "../assets/itinera/fifth-station-1988-small.jpg",
     "full": "../assets/itinera/fifth-station-1988.jpg",
     "alt": "Four young men at the Fifth Station of the Via Dolorosa in Jerusalem. One leans in a dark doorway under a stone lintel carved with crosses and the words Simoni Cyrenaeo Crux Imponitur."
+   },
+   "since": {
+    "title": "Simon here, Veronica up the hill",
+    "text": "Matthew, Mark and Luke name Simon of Cyrene, and Mark adds that he was “the father of Alexander and Rufus,” as if his readers knew the sons. The next station, a short climb up this street, is Veronica’s. Her scene is not in the Gospels. The Acts of Pilate names a healed woman Berenike; by the eleventh century she has a cloth with Christ’s face; by the thirteenth or fourteenth she meets him on the way to Calvary. A cloth shown as hers is kept in St Peter’s Basilica, and its keeper is recorded as early as 1011. The story that starts at this door ends in the building beside the library where he goes to read.",
+    "links": [
+     {
+      "label": "Mark 15:21",
+      "url": "https://bible.usccb.org/bible/mark/15"
+     },
+     {
+      "label": "The Veil of Veronica",
+      "url": "https://en.wikipedia.org/wiki/Veil_of_Veronica"
+     },
+     {
+      "label": "Saint Veronica",
+      "url": "https://en.wikipedia.org/wiki/Saint_Veronica"
+     },
+     {
+      "label": "The chapel",
+      "url": "https://en.wikipedia.org/wiki/Chapel_of_Simon_of_Cyrene"
+     }
+    ]
    }
   },
   {
@@ -190,7 +304,25 @@
      "alt": "Beneath a marble altar on short carved columns, a jewelled icon in a white frame stands behind a round metal disc set in the stone, with an opening at its centre.",
      "caption": "The altar at the site of the Crucifixion, above the rock."
     }
-   ]
+   ],
+   "since": {
+    "title": "The place an Irish abbot drew",
+    "text": "In the 680s Adomnán, the Irish abbot of Iona, wrote a book on the holy places from the account of a bishop named Arculf. It includes a plan of this church, among the earliest known drawings of a church in the Holy Land. The book was finished between about 683 and 689. In those same years Kilian, an Irishman, came to Rome and died at Würzburg. It shows what an Irish monk of Kilian’s day could know of this rock.",
+    "links": [
+     {
+      "label": "Oxford · Adomnán, On the Holy Places",
+      "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E06076_Adomn_n_in_his_On_the_Holy_Places_reports_the_recent_visit_of_the_Franco-Gallic_bishop_Arculf_to_Jerusalem_where_he_saw_a_cloth_said_to_be_woven_by_Mary_Mother_of_Christ_S00033_depicting_Christ_and_the_twelve_Apostles_S00084_Written_/13878485"
+     },
+     {
+      "label": "The drawings",
+      "url": "https://en.wikipedia.org/wiki/De_locis_sanctis"
+     },
+     {
+      "label": "Vaticanum · Kilian in Rome",
+      "url": "vaticanum.html"
+     }
+    ]
+   }
   },
   {
    "id": "jewish-quarter-1988",
@@ -213,6 +345,24 @@
     "src": "../assets/itinera/jewish-quarter-1988-small.jpg",
     "full": "../assets/itinera/jewish-quarter-1988.jpg",
     "alt": "A narrow lane between high walls of rough pale stone in the Jewish Quarter of Jerusalem. The paving climbs toward a hanging shop sign, and two people stand by a green handcart in the distance."
+   },
+   "since": {
+    "title": "A wall of David’s heirs",
+    "text": "In the 1970s Nahman Avigad uncovered a city wall seven metres thick in this quarter. He dated it to King Hezekiah. Radiocarbon work published in 2024 moved it back to King Uzziah. Both kings are in Matthew’s line from David to Jesus, so this is a place where the genealogy can be touched.",
+    "links": [
+     {
+      "label": "The Broad Wall",
+      "url": "https://en.wikipedia.org/wiki/Broad_Wall_(Jerusalem)"
+     },
+     {
+      "label": "Matthew 1",
+      "url": "https://bible.usccb.org/bible/matthew/1"
+     },
+     {
+      "label": "The two genealogies",
+      "url": "domus-david-babylon.html#genealogies"
+     }
+    ]
    }
   },
   {
@@ -236,6 +386,24 @@
     "src": "../assets/itinera/shrine-of-the-book-1988-small.jpg",
     "full": "../assets/itinera/shrine-of-the-book-1988.jpg",
     "alt": "The wide white dome of the Shrine of the Book under a grey sky, narrowing to a round neck at the top. Two people work beside it, behind a wall of rough stone."
+   },
+   "since": {
+    "title": "Isaiah, before the Gospels",
+    "text": "The scroll this dome was built around holds all sixty-six chapters of Isaiah, copied more than a century before Jesus. Two of them carry Domus David: the shoot from the stump of Jesse in chapter 11, and Cyrus called God’s anointed in chapter 45. In the 1950s the Vatican Library was among the institutions that bought fragments from Qumran Cave 4, which stayed in Jerusalem while scholars pieced them together.",
+    "links": [
+     {
+      "label": "The Great Isaiah Scroll",
+      "url": "https://www.wikipedia.org/wiki/1QIs-a"
+     },
+     {
+      "label": "The Cave 4 purchases, reported in 1955",
+      "url": "https://www.gospelstudies.org.uk/biblicalstudies/pdf/cjt/01-1_051.pdf"
+     },
+     {
+      "label": "Cyrus the anointed",
+      "url": "domus-david-babylon.html#cyrus"
+     }
+    ]
    }
   },
   {
@@ -258,6 +426,24 @@
     "src": "../assets/itinera/capernaum-1988-small.jpg",
     "full": "../assets/itinera/capernaum-1988.jpg",
     "alt": "Nicholas Kouns in a white Benetton sweatshirt and jeans, hands in his pockets, among the carved columns and pale stone walls of the ruined synagogue at Capernaum. Scaffolding stands behind him, and a red blur crosses the lower left of the print."
+   },
+   "since": {
+    "title": "From Peter’s house to Peter’s church",
+    "text": "A few steps from this synagogue is the house remembered as Saint Peter’s. Franciscan archaeologists dug it from 1968. They found a first-century house, its walls later plastered and scratched with prayers, and over it an eight-sided church of the fifth century. He stood at the start of Peter’s road in 1988. In March 2027 he goes to its end, to the library beside St Peter’s.",
+    "links": [
+     {
+      "label": "Vatican News · Capernaum",
+      "url": "https://www.vaticannews.va/en/church/news/2026-08/following-in-jesus-footsteps-capernaum-the-town-of-jesus.html"
+     },
+     {
+      "label": "The Church of the House of Peter",
+      "url": "https://jewishvirtuallibrary.org/history-wing/ancient-jewish-history/miscellaneous/the-church-of-the-house-of-peter"
+     },
+     {
+      "label": "The Rome study",
+      "url": "vatican-study/"
+     }
+    ]
    }
   },
   {
@@ -295,7 +481,21 @@
      "alt": "The back of a photographic print, with Sakara, Egypt, 2/1988 written in blue pen.",
      "caption": "His note on the back"
     }
-   ]
+   ],
+   "since": {
+    "title": "The stone in St Peter’s Square",
+    "text": "The obelisk at the centre of St Peter’s Square is Egyptian. By Pliny’s account it came from Heliopolis, across the Nile from these pyramids. It stood in Alexandria, and Caligula shipped it to Rome. In 1586 Sixtus V had it moved to the square. It carries no hieroglyphs. Everyone who walks to the Vatican Library from the square passes it.",
+    "links": [
+     {
+      "label": "Vatican · the obelisk",
+      "url": "https://www.vatican.va/content/vatican/en/ra/obelisco.html"
+     },
+     {
+      "label": "Its history",
+      "url": "https://en.wikipedia.org/wiki/Vatican_obelisk"
+     }
+    ]
+   }
   },
   {
    "id": "great-pyramid-1988",
@@ -341,6 +541,28 @@
     "src": "../assets/itinera/memphis-1988-small.jpg",
     "full": "../assets/itinera/memphis-1988.jpg",
     "alt": "A huge stone statue of a king lying on its back in an open hall, seen from the legs toward the head. Visitors walk beside it and look down from a gallery."
+   },
+   "since": {
+    "title": "Egypt’s books in the Vatican",
+    "text": "Between 1715 and 1717 Giuseppe Simonio Assemani travelled Egypt for Pope Clement XI and bought Coptic manuscripts at the Monastery of Saint Macarius, in the desert north-west of Cairo. One that came from that monastery is now Vat. copt. 66. It holds the History of Joseph the Carpenter, which names Joseph’s sons and daughters. It is one of three Vatican manuscripts marked for Domus David.",
+    "links": [
+     {
+      "label": "The manuscript",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.copt.66"
+     },
+     {
+      "label": "Where it came from",
+      "url": "https://www.nasscal.com/manuscripta-apocryphorum/maca-de/"
+     },
+     {
+      "label": "Assemani’s journey",
+      "url": "https://www.aai.uni-hamburg.de/en/comst/pdf/bulletin4-2/161-194.pdf"
+     },
+     {
+      "label": "The witness register",
+      "url": "domus-david-babylon.html#witnesses"
+     }
+    ]
    }
   },
   {
