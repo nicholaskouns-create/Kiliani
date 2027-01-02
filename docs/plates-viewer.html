@@ -67,17 +67,17 @@
   <a href="verification.html">Verification</a>
   <a href="family.html">Family</a>
   <a href="genealogy.html">Image archive</a>
-  <a href="family.html#armorial-witnesses">Armorial witnesses</a>
+  <a href="family-arms.html#armorial-witnesses">Armorial witnesses</a>
   <a href="engravers.html">Engravers · monograph</a>
   <a href="plates-viewer.html" aria-current="page">Plates</a>
   <a href="https://github.com/nicholaskouns-create/Kiliani">Repository</a>
-<a href="index.html#bibliotheca">Bibliotheca · manuscript search</a>
+<a href="bibliotheca.html#bibliotheca">Bibliotheca · manuscript search</a>
 </nav>
 
 <header>
   <p class="lbl">IIIF viewer · Spectral Folio</p>
   <h1>Kiliani · Augsburg Plates</h1>
-  <p>The seven armorial witnesses from <a href="family.html#armorial-witnesses">Iron and Gold</a>,
+  <p>The seven armorial witnesses from <a href="family-arms.html#armorial-witnesses">Iron and Gold</a>,
      opened for deep zoom. Each plate is the original-resolution IIIF JPEG downloaded from its
      institution, unmodified, and checked against its SHA-256 in the
      <a href="assets/family/armorial/manifest.json">image inventory</a> when this viewer's
@@ -89,7 +89,7 @@
 <section aria-label="Plates viewer">
   <div id="kiliani-mirador"><p class="msg">Loading the viewer…</p></div>
   <noscript><p class="muted">The viewer needs JavaScript. The same plates are in the
-     <a href="family.html#armorial-witnesses">family gallery</a>, and the
+     <a href="family-arms.html#armorial-witnesses">family gallery</a>, and the
      <a href="exports/manifest.json">IIIF manifest</a> opens in any IIIF viewer.</p></noscript>
 </section>
 
@@ -167,7 +167,7 @@
   if (!window.Mirador || typeof window.Mirador.viewer !== "function") {
     if(requested){var fallback=document.createElement("a");fallback.href=manifestId;fallback.textContent="Open IIIF manifest";el.replaceChildren(document.createTextNode("Mirador did not load. "),fallback);return;}
     el.innerHTML = '<p class="msg">The viewer library (Mirador, hosted locally) did not load. ' +
-      'The same seven plates are in the <a href="family.html#armorial-witnesses">family gallery</a>, ' +
+      'The same seven plates are in the <a href="family-arms.html#armorial-witnesses">family gallery</a>, ' +
       'and the <a href="exports/manifest.json">IIIF manifest</a> opens in any IIIF viewer.</p>';
     return;
   }

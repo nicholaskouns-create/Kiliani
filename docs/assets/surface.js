@@ -16,6 +16,7 @@
       ['rasurae.html', 'Rasurae', 'Corrections, erased writing and one obscured line.'],
       ['auctoritas.html', 'Auctoritas', 'Roman authority in the two Passions and the Life of Burchard.']]],
     ['Rome', [
+      ['vaticanum.html', 'A Vatican on the Rhine', 'In 236 a holy place at Mainz-Kastel was called the Vatican Hill. Then Kilian came to the one in Rome.'],
       ['vatican.html', 'Vatican manuscripts', 'Four codices that carry Kilian, with their folios.'],
       ['vatican-study/', 'From Mission to Manuscript', 'The research proposal for the Vatican Library.'],
       ['vatican-study/roma-2027.html', 'Roma MMXXVII', '8–20 March 2027, day by day, with a private notebook.']]],
@@ -26,6 +27,12 @@
       ['genetic-recursion.html', 'Cities in copper and code', 'Augsburg in 1626 and the Mathematical City, side by side.']]],
     ['The family', [
       ['family.html', 'Iron and Gold', 'Family documentary history: the Killion and Kouns lines, and the records that carry them.'],
+      ['family-memoir.html', 'The Family Memoir', 'Written for Melanie: goldsmiths in Augsburg, the Atlantic crossing, the Revolution in the backcountry, and a little girl in Lancaster, Kentucky.', 'chapter'],
+      ['family-lines.html', 'The Two Lines', 'The maternal line out of Augsburg and the paternal line out of Nassau-Siegen, 1429 to 2026, with Donald Ray Kouns, the Dahn–Alsace line and the trees.', 'chapter'],
+      ['family-evidence.html', 'The Evidence', 'FamilySearch, the church registers, the confidence labels, the findings of November 2026 and the archives still being searched.', 'chapter'],
+      ['family-copper.html', 'Copper and Maps', 'The engravers: four centuries of maps, the lateral workshop, portraits of the family, plates for teaching, and the imperial privileges.', 'chapter'],
+      ['family-arms.html', 'Arms and Plates', 'The family’s charts as they were made, the Armorialia Kiliani, and the armorial witnesses through time.', 'chapter'],
+      ['family-margins.html', 'Family in the Margins', 'Family names in letters, prints, registers and catalogues that were kept for some other reason. They can be searched.', 'chapter'],
       ['many-hands.html', 'One Line, Many Hands', 'The family in pictures through time, 1548 to 2026.', 'apart'],
       ['greenup.html', 'Six suits for freedom', 'Greenup County, 1817: Harry Black, Mariam, their children, and Jacob Kouns.'],
       ['watson-1987.html', 'The Watson Year', 'Oxford, Santorini, Jerusalem, Galilee and Giza, 1987–88, in his own photographs.'],
@@ -63,7 +70,7 @@
     ['edition/', 'Text'], ['collation.html', 'Apparatus'], ['witnesses.html', 'Witnesses'],
     ['regions.html', 'Vatican page'], ['passio-maior.html', 'Passio maior'], ['verification.html', 'Verification']];
   var list = [];
-  PARTS.forEach(function (p) { p[1].forEach(function (x) { list.push({ part: p[0], href: x[0], title: x[1], line: x[2], apart: x[3] }); }); });
+  PARTS.forEach(function (p) { p[1].forEach(function (x) { list.push({ part: p[0], href: x[0], title: x[1], line: x[2], apart: x[3] === 'apart', chapter: x[3] === 'chapter' }); }); });
   function clean(u) { return u.split(/[?#]/)[0].replace(/index\.html$/, ''); }
   var here = clean(location.href), at = -1;
   list.forEach(function (x, i) { if (x.href.indexOf('#') < 0 && clean(new URL(x.href, base).href) === here) at = i; });
@@ -91,6 +98,13 @@
       PATH.forEach(function (x) { var a = link(x[0], '', x[1]); if (list[at].href === x[0]) a.setAttribute('aria-current', 'page'); way.append(a); });
       bar.after(way);
     }
+    // Iron and Gold is read in chapters, with the same strip on each.
+    if (at >= 0 && (list[at].chapter || list[at].href === 'family.html')) {
+      var fam = el('div', 'kn-way'); fam.setAttribute('role', 'navigation'); fam.setAttribute('aria-label', 'Iron and Gold');
+      fam.append(link('family.html', 'kn-wing', 'Iron and Gold'));
+      list.forEach(function (x) { if (!x.chapter) return; var a = link(x.href, '', x.title.replace(/^(The|Family in the) /, '')); if (x === list[at]) a.setAttribute('aria-current', 'page'); fam.append(a); });
+      bar.after(fam);
+    }
     if (parseFloat(getComputedStyle(document.body).paddingLeft) < 8 && document.body.clientWidth > innerWidth - 24) root.classList.add('kn-gut');
 
     var toc = el('dialog', 'kn-toc'), head = el('header'), shut = el('button', '', '×'), parts = el('div', 'kn-parts');
@@ -99,7 +113,7 @@
     PARTS.forEach(function (p, i) {
       if (i === 0) parts.append(el('p', 'kn-group', WING)); else if (i === EDITION.length) parts.append(el('p', 'kn-group', 'Broader studies'));
       var s = el('section'); s.style.cssText = 'display:block;margin:0;padding:0;border:0;background:none'; s.append(el('h2', '', p[0]));
-      p[1].forEach(function (x) { var a = link(x[0], '', x[1]); if (at >= 0 && list[at].href === x[0]) a.setAttribute('aria-current', 'page'); s.append(a); });
+      p[1].forEach(function (x) { if (x[3] === 'chapter') return; var a = link(x[0], '', x[1]); if (at >= 0 && (list[at].href === x[0] || list[at].chapter && x[0] === 'family.html')) a.setAttribute('aria-current', 'page'); s.append(a); });
       parts.append(s);
     });
     if (own.length) {

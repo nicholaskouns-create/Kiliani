@@ -198,7 +198,7 @@ has its own citation in [`family/CITATION.cff`](family/CITATION.cff).
 [Reviewer overview](docs/vatican-study/index.html). Applicant-prepared plan for
 RIGG visiting researcher consideration, including the Campo Santo Kilian
 Brotherhood register, primary witnesses, methods, budget and draft
-correspondence. No award or institutional endorsement implied.
+correspondence.
 
 **Supplied lineage and artistic-output sources (22 November 2026).** Three
 documents indexed with SHA-256 digests, claim-level differences and fifteen

@@ -3,7 +3,7 @@
 
 **Nicholas Shane Kouns, DO · Independent researcher · Research visit to Rome, 8–20 March 2027**  
 **Proposed host:** Roman Institute of the Görres Society (RIGG), Campo Santo Teutonico, Vatican City.  
-**Status:** Applicant-prepared study plan, version 1.0, 9 December 2026. No award, affiliation, reader's pass, archival authorization, or accommodation is implied.
+**Status:** Applicant-prepared study plan, version 1.0, 9 December 2026.
 
 ### Reviewer's synopsis
 The project establishes a source-linked annotated Latin–English translation of the *Passio minor* (BHL 4660), compares it with the authentic *Passio maior* (BHL 4661), and distinguishes narrated Roman authority from independently attested events. An independent second historical strand examines the early modern Roman reception of Kilian through the Kiliansbruderschaft register documented at Campo Santo Teutonico. The register is the concrete Rome-specific archival rationale; no uninterrupted transmission from the medieval texts to the register is presumed.

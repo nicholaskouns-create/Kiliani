@@ -23,6 +23,24 @@ S = {
  'iron-and-gold': ('family.html', 'family.html', 'The family', 'Iron and Gold', 'Family documentary history',
    'The Killion and Kouns lines, and the records that carry them: family trees, migration records, photographs and the Augsburg engravers.',
    'an iron-grey line and a gold line that run down the panel and meet'),
+ 'family-memoir': ('family-memoir.html', 'family-memoir.html', 'Iron and Gold', 'The Family Memoir', 'From the courts of Europe to the dirt floors of Kentucky',
+   'Written for Melanie: goldsmiths in Augsburg, the Atlantic crossing, the Revolution in the backcountry, and a little girl in Lancaster, Kentucky.',
+   'Anna Rose Killion Kouns on a couch in 1966, with Nicholas as a baby in her lap and Melanie standing beside her'),
+ 'family-lines': ('family-lines.html', 'family-lines.html', 'Iron and Gold', 'The Two Lines', 'Killion and Kouns, generation by generation',
+   'The maternal line out of Augsburg and the paternal line out of Nassau-Siegen, 1429 to 2026, with Donald Ray Kouns, the Dahn–Alsace line and the trees.',
+   'an iron-grey line and a gold line running side by side, generation by generation'),
+ 'family-evidence': ('family-evidence.html', 'family-evidence.html', 'Iron and Gold', 'The Evidence', 'What the records support, and what is still open',
+   'FamilySearch, the church registers, the confidence labels, the findings of November 2026 and the archives still being searched.',
+   'three records: the mark of Michael Killion in 1749, a Moravian diary entry, and a typed line for Anna Rose Killion'),
+ 'family-copper': ('family-copper.html', 'family-copper.html', 'Iron and Gold', 'Copper and Maps', 'The Kilian workshop in Augsburg',
+   'The engravers: four centuries of maps, the lateral workshop, portraits of the family, plates for teaching, and the imperial privileges.',
+   'Bartholomaeus Kilian in an oval engraved frame, 1696'),
+ 'family-arms': ('family-arms.html', 'family-arms.html', 'Iron and Gold', 'Arms and Plates', 'The coat of arms, and the family’s own charts',
+   'The family’s charts as they were made, the Armorialia Kiliani, and the armorial witnesses through time.',
+   'a hand drawing the Kilian arms on paper, from an engraving of 1770'),
+ 'family-margins': ('family-margins.html', 'family-margins.html', 'Iron and Gold', 'Family in the Margins', 'Fifty-one records from other people’s archives',
+   'Family names in letters, prints, registers and catalogues that were kept for some other reason. They can be searched.',
+   'a page of ruled lines with short notes in its margin'),
  'many-hands': ('many-hands.html', 'many-hands.html', 'The family', 'One Line, Many Hands', 'What passes from copper to ink to light',
    'Where Kiliani, informational invariance and the Mathematical City meet, in objects you can see: a copper portrait, a cross on a ship’s list, a signed photograph, a city.',
    'four objects in order: an engraver on copper in 1696, a cross between the words Michael and Killion in 1749, a photograph Anna Rose Killion signed with love, and the Mathematical City'),
@@ -110,6 +128,16 @@ def art(k):
         for i in range(5):
             y = 96 + i * 72; x += f'<circle cx="{118+i*13}" cy="{y}" r="6.5" fill="{G}" stroke="#b9c6c8" stroke-width="3"/><circle cx="{322-i*13}" cy="{y}" r="6.5" fill="{G}" stroke="{A}" stroke-width="3"/>'
         return svg(f'<path d="M118 0V96L170 384C178 430 220 440 220 486" fill="none" stroke="#b9c6c8" stroke-width="4"/><path d="M322 0V96L270 384C262 430 220 440 220 486V630" fill="none" stroke="{A}" stroke-width="4"/><path d="M216 486V630" stroke="#b9c6c8" stroke-width="4"/>{x}<circle cx="219" cy="486" r="13" fill="{C}"/>')
+    if k == 'family-memoir': return photo('assets/passage/1966-anna-rose-melanie-nick.jpg', (80, 60, 900, 1150), '50% 20%')
+    if k == 'family-copper': return photo('assets/passage/1696-bartholomaeus.jpg', (110, 60, 940, 1150), '50% 30%')
+    if k == 'family-arms': return photo('assets/passage/1548-founder-arms.jpg', (380, 760, 980, 1230), '60% 50%')
+    if k == 'family-lines':
+        return svg(''.join(f'<path d="M{x} 0V630" stroke="{c}" stroke-width="4"/>' + ''.join(f'<circle cx="{x}" cy="{58+i*64+o}" r="9" fill="{G}" stroke="{c}" stroke-width="3.5"/><path d="M{x+d*24} {58+i*64+o}h{d*(58+(i*31+o)%34)}" stroke="{c}" stroke-width="6" opacity=".55"/>' for i in range(9)) for x, c, o, d in ((188, '#b9c6c8', 0, -1), (252, A, 32, 1))))
+    if k == 'family-evidence':
+        strip = lambda f, y, h: f'<div style="position:absolute;left:24px;right:24px;top:{y}px;height:{h}px;background:#f0f0dc;overflow:hidden"><img style="width:100%;height:100%;object-fit:cover;object-position:0 50%" src="data:image/jpeg;base64,{b64(D / f)}"></div>'
+        return strip('assets/michael-killion-mark-1749.jpg', 120, 92) + strip('assets/passage/1789-diary.jpg', 262, 110) + strip('assets/passage/1931-typescript.jpg', 422, 98)
+    if k == 'family-margins':
+        return svg(f'<path d="M150 60H470V640H150Z" fill="none" stroke="{C}" stroke-width="3"/>' + ''.join(f'<path d="M180 {y}H470" stroke="{M}" stroke-opacity=".4" stroke-width="3"/>' for y in range(104, 630, 34)) + ''.join(f'<path d="M{40+d} {y}h{w}M{40+d} {y+18}h{w-22}" stroke="{A}" stroke-width="5"/><path d="M134 {y+8}H176" stroke="{A}" stroke-width="2.5"/>' for y, w, d in ((130, 84, 0), (268, 70, 10), (338, 84, 0), (510, 62, 16))))
     if k == 'greenup':
         x = ''.join(f'<g transform="translate({64+i%3*110},{84+i//3*170})"><path d="M0 0H70L92 22V136H0Z" fill="{A if i == 0 else C}"/>' + ''.join(f'<path d="M14 {y}H{78 if y < 100 else 50}" stroke="{G}" stroke-width="3" opacity=".6"/>' for y in (40, 58, 76, 94, 112)) + '</g>' for i in range(6))
         return svg(x + ''.join(f'<path d="M-20 {y}C80 {y-34} 150 {y+30} 240 {y}S400 {y-30} 470 {y+6}" fill="none" stroke="{M}" stroke-width="3" opacity="{o}"/>' for y, o in ((474, .9), (508, .7), (542, .5), (576, .35))))
