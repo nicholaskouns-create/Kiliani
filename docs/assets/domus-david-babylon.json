@@ -213,44 +213,268 @@
     {
       "invariant": "Imperial sovereignty",
       "recurrence": "Nimrod → successive Mesopotamian kings → Cyrus (archetypal comparison)"
+    },
+    {
+      "invariant": "House of David before empire",
+      "recurrence": "Nebuchadnezzar holds Jeconiah → Vespasian searches for David’s descendants → Domitian questions Zoker and James → Trajan’s governor crucifies Symeon"
+    },
+    {
+      "invariant": "Kept genealogy",
+      "recurrence": "Chronicles → Matthew and Luke → the family book of the Desposyni"
     }
   ],
   "manuscript_archaeological_witnesses": [
     {
-      "witness": "Codex Vaticanus",
-      "identifier": "Vat.gr.1209"
-    },
-    {
+      "group": "Clay and stone",
       "witness": "Sumerian King List",
-      "identifier": "AN1923.444"
+      "identifier": "AN1923.444",
+      "date": "c. 1800 BCE",
+      "attests": "Kingship passes from city to city across the Flood",
+      "links": [
+        "assets/domus-david/sumerian-king-list.jpg"
+      ]
     },
     {
-      "witness": "Babylonian King List A",
-      "identifier": "BM 33332"
-    },
-    {
+      "group": "Clay and stone",
       "witness": "Babylonian King List B",
-      "identifier": "BM 38122"
+      "identifier": "BM 38122",
+      "date": "—",
+      "attests": "First Dynasty of Babylon, with reign lengths",
+      "links": [
+        "https://www.austriaca.at/0xc1aa5576_0x00237bba.pdf"
+      ]
     },
     {
-      "witness": "Uruk King List",
-      "identifier": "IM 65066"
+      "group": "Clay and stone",
+      "witness": "Babylonian King List A",
+      "identifier": "BM 33332",
+      "date": "—",
+      "attests": "From the First Dynasty toward the Neo-Babylonian kings",
+      "links": [
+        "https://www.austriaca.at/0xc1aa5576_0x00237bba.pdf"
+      ]
     },
     {
-      "witness": "Jerusalem Chronicle",
-      "identifier": "BM 21946"
-    },
-    {
-      "witness": "Nabonidus Chronicle",
-      "identifier": "BM 35382"
-    },
-    {
-      "witness": "Cyrus Cylinder",
-      "identifier": "BM 90920"
-    },
-    {
+      "group": "Clay and stone",
       "witness": "Tel Dan Stele",
-      "identifier": "IAA 1996-125; 1993-3162"
+      "identifier": "IAA 1996-125; 1993-3162",
+      "date": "9th c. BCE",
+      "attests": "Names the House of David",
+      "links": [
+        "assets/domus-david/tel-dan-stele.jpg"
+      ]
+    },
+    {
+      "group": "Clay and stone",
+      "witness": "Jerusalem Chronicle",
+      "identifier": "BM 21946",
+      "date": "records 597 BCE",
+      "attests": "Capture of Jerusalem and replacement of its king",
+      "links": [
+        "assets/domus-david/jerusalem-chronicle.jpg"
+      ]
+    },
+    {
+      "group": "Clay and stone",
+      "witness": "Nabonidus Chronicle",
+      "identifier": "BM 35382",
+      "date": "records 539 BCE",
+      "attests": "Babylon passes to Cyrus",
+      "links": [
+        "assets/domus-david/nabonidus-chronicle.jpg"
+      ]
+    },
+    {
+      "group": "Clay and stone",
+      "witness": "Cyrus Cylinder",
+      "identifier": "BM 90920",
+      "date": "after 539 BCE",
+      "attests": "Cyrus chosen, named and taken by the hand",
+      "links": [
+        "assets/domus-david/cyrus-cylinder.jpg"
+      ]
+    },
+    {
+      "group": "Clay and stone",
+      "witness": "Uruk King List",
+      "identifier": "IM 65066",
+      "date": "—",
+      "attests": "Succession from Nabopolassar through Cyrus",
+      "links": [
+        "https://www.jhalsey.com/jerusalem-book/standard/im65066.html"
+      ]
+    },
+    {
+      "group": "The Gospels and the family",
+      "witness": "Codex Vaticanus",
+      "identifier": "Vat. gr. 1209",
+      "date": "4th c.",
+      "attests": "Both genealogies: Matthew p. 1235, Luke p. 1304",
+      "links": [
+        "https://digi.vatlib.it/view/MSS_Vat.gr.1209"
+      ]
+    },
+    {
+      "group": "The Gospels and the family",
+      "witness": "Matthew in Arabic",
+      "identifier": "Vat. ar. 13",
+      "date": "9th c.",
+      "attests": "Matthew 1:1, “son of David,” f. 1r",
+      "links": [
+        "https://digi.vatlib.it/view/MSS_Vat.ar.13/0005"
+      ]
+    },
+    {
+      "group": "The Gospels and the family",
+      "witness": "Josephus, Antiquities 20.200",
+      "identifier": "Greek text",
+      "date": "AD 93–94",
+      "attests": "James, brother of Jesus, and his death",
+      "links": [
+        "https://lexundria.com/j_aj/20.200/wst"
+      ]
+    },
+    {
+      "group": "Eusebius: Africanus and Hegesippus",
+      "witness": "Ecclesiastical History, Syriac",
+      "identifier": "St Petersburg, Syr. 1",
+      "date": "AD 462, by its colophon",
+      "attests": "Dated copy of the ancient Syriac translation; with gaps",
+      "links": [
+        "https://en.wikipedia.org/wiki/National_Library_of_Russia,_Codex_Syriac_1"
+      ]
+    },
+    {
+      "group": "Eusebius: Africanus and Hegesippus",
+      "witness": "Ecclesiastical History, Greek, T",
+      "identifier": "Florence, Laur. 70, 7",
+      "date": "10th–11th c.",
+      "attests": "Desposyni I.7; Symeon III.11, 32; Jude’s grandchildren III.19–20",
+      "links": [
+        "https://tertullian.org/rpearse/manuscripts/eusebius_history.htm"
+      ]
+    },
+    {
+      "group": "Eusebius: Africanus and Hegesippus",
+      "witness": "Ecclesiastical History, Greek, E",
+      "identifier": "Florence, Laur. 70, 20",
+      "date": "10th c.",
+      "attests": "The same chapters",
+      "links": [
+        "https://tertullian.org/rpearse/manuscripts/eusebius_history.htm"
+      ]
+    },
+    {
+      "group": "Eusebius: Africanus and Hegesippus",
+      "witness": "Ecclesiastical History, Greek, A",
+      "identifier": "Paris, gr. 1430",
+      "date": "11th c.",
+      "attests": "The same chapters",
+      "links": [
+        "https://tertullian.org/rpearse/manuscripts/eusebius_history.htm"
+      ]
+    },
+    {
+      "group": "Eusebius: Africanus and Hegesippus",
+      "witness": "Ecclesiastical History, Greek",
+      "identifier": "Vat. gr. 150",
+      "date": "copy of T",
+      "attests": "The same chapters, in the Vatican",
+      "links": [
+        "https://digi.vatlib.it/view/MSS_Vat.gr.150"
+      ]
+    },
+    {
+      "group": "The names of Jude’s descendants",
+      "witness": "Epitome of church history",
+      "identifier": "Oxford, Barocci 142, ff. 212r–216r",
+      "date": "late 13th–early 14th c.",
+      "attests": "Zoker and James, credited to Hegesippus",
+      "links": [
+        "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_969",
+        "https://tertullian.org/fathers/philip_of_side_fragments.htm"
+      ]
+    },
+    {
+      "group": "The names of Jude’s descendants",
+      "witness": "Epitome of church history",
+      "identifier": "Paris, gr. 1555A",
+      "date": "—",
+      "attests": "Zoker and James",
+      "links": [
+        "https://biblicalstudies.org.uk/article_relatives_bauckham.html"
+      ]
+    },
+    {
+      "group": "The names of Jude’s descendants",
+      "witness": "Related extracts",
+      "identifier": "Athos, Vatopedi 286, ff. 91r–218r",
+      "date": "—",
+      "attests": "Carries part of the same series of extracts",
+      "links": [
+        "https://tertullian.org/fathers/philip_of_side_fragments.htm"
+      ]
+    },
+    {
+      "group": "The East, and later family witnesses",
+      "witness": "Kitāb al-Majdal, the chronicle used for Mari",
+      "identifier": "Vat. ar. 109",
+      "date": "1213",
+      "attests": "Abris, Abraham and Yaʿqub at Seleucia-Ctesiphon",
+      "links": [
+        "https://digi.vatlib.it/view/MSS_Vat.ar.109",
+        "https://archive.org/details/akhbarfatarikatk02mrib"
+      ]
+    },
+    {
+      "group": "The East, and later family witnesses",
+      "witness": "Martyrdom of Conon",
+      "identifier": "BHG 361",
+      "date": "text probably 5th–7th c.",
+      "attests": "A gardener of Nazareth, “of the family of Christ,” 4.2",
+      "links": [
+        "https://portal.sds.ox.ac.uk/articles/online_resource/E00359_The_Greek_Martyrdom_of_Konon_gardener_and_martyr_of_Magydos_S00177_probably_of_the_5th_7th_c_recounts_the_arrest_interrogation_and_martyrdom_of_the_elderly_gardener_and_relative_of_Jesus_living_near_Magydos_in_Pamphylia_southern_Asia/13745296/1"
+      ]
+    },
+    {
+      "group": "The East, and later family witnesses",
+      "witness": "History of Joseph, Bohairic",
+      "identifier": "Vat. copt. 66, item 11",
+      "date": "9th–11th c.",
+      "attests": "Joseph’s sons and daughters by name",
+      "links": [
+        "https://digi.vatlib.it/view/MSS_Vat.copt.66"
+      ]
+    },
+    {
+      "group": "The East, and later family witnesses",
+      "witness": "History of Joseph, Bohairic",
+      "identifier": "Manchester, Rylands 440",
+      "date": "c. 951–1025",
+      "attests": "Parts of chapters 2–4 and 10–13, with the married children",
+      "links": [
+        "https://atlas.paths-erc.eu/manuscripts/1645"
+      ]
+    },
+    {
+      "group": "The East, and later family witnesses",
+      "witness": "History of Joseph, Arabic",
+      "identifier": "Paris, BnF Arabe 177, ff. 133v–145v",
+      "date": "14th c., from a copy of 1289",
+      "attests": "The same family list",
+      "links": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b11004087q"
+      ]
+    },
+    {
+      "group": "The East, and later family witnesses",
+      "witness": "History of Joseph, Arabic",
+      "identifier": "Paris, BnF Arabe 69, ff. 1r–79v",
+      "date": "1344",
+      "attests": "The same family list",
+      "links": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b11000397w"
+      ]
     }
   ],
   "image_register": "domus-david.json",
@@ -488,6 +712,228 @@
       "id": "Vaticanus",
       "title": "DigiVatLib · Vat.gr.1209",
       "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1209"
+    },
+    {
+      "id": "DSP-mk",
+      "title": "Mark 6:3",
+      "url": "https://bible.usccb.org/bible/mark/6"
+    },
+    {
+      "id": "DSP-mt",
+      "title": "Matthew 13:55–56",
+      "url": "https://bible.usccb.org/bible/matthew/13"
+    },
+    {
+      "id": "DSP-ga",
+      "title": "Galatians 1:19",
+      "url": "https://bible.usccb.org/bible/galatians/1"
+    },
+    {
+      "id": "DSP-co9",
+      "title": "1 Corinthians 9:5",
+      "url": "https://bible.usccb.org/bible/1corinthians/9"
+    },
+    {
+      "id": "DSP-co15",
+      "title": "1 Corinthians 15:7",
+      "url": "https://bible.usccb.org/bible/1corinthians/15"
+    },
+    {
+      "id": "DSP-ac",
+      "title": "Acts 21:18",
+      "url": "https://bible.usccb.org/bible/acts/21"
+    },
+    {
+      "id": "DSP-jn",
+      "title": "John 19:25",
+      "url": "https://bible.usccb.org/bible/john/19"
+    },
+    {
+      "id": "DSP-jos",
+      "title": "Josephus · Antiquities 20.200",
+      "url": "https://lexundria.com/j_aj/20.200/wst"
+    },
+    {
+      "id": "DSP-h1",
+      "title": "Eusebius I.7 · Africanus to Aristides",
+      "url": "https://www.newadvent.org/fathers/250101.htm"
+    },
+    {
+      "id": "DSP-h3",
+      "title": "Eusebius III.11–12, 19–20, 32, 35",
+      "url": "https://www.newadvent.org/fathers/250103.htm"
+    },
+    {
+      "id": "DSP-h4",
+      "title": "Eusebius IV.5, 22",
+      "url": "https://www.newadvent.org/fathers/250104.htm"
+    },
+    {
+      "id": "DSP-apc",
+      "title": "Apostolic Constitutions VII.46",
+      "url": "https://www.newadvent.org/fathers/07157.htm"
+    },
+    {
+      "id": "DSP-phi",
+      "title": "Philip of Side · fragments 4.1–4.7",
+      "url": "https://tertullian.org/fathers/philip_of_side_fragments.htm"
+    },
+    {
+      "id": "DSP-car",
+      "title": "Carlson · English of the Barocci fragments",
+      "url": "https://hypotyposeis.org/weblog/some-bits-of-philip-of-side-now-in-english"
+    },
+    {
+      "id": "DSP-bar",
+      "title": "Bodleian · MS. Barocci 142",
+      "url": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_969"
+    },
+    {
+      "id": "DSP-bau",
+      "title": "Bauckham · The Relatives of Jesus",
+      "url": "https://biblicalstudies.org.uk/article_relatives_bauckham.html"
+    },
+    {
+      "id": "DSP-hjc",
+      "title": "History of Joseph the Carpenter 2 and 11",
+      "url": "https://www.newadvent.org/fathers/0805.htm"
+    },
+    {
+      "id": "DSP-nas",
+      "title": "e-Clavis · manuscripts of the History of Joseph",
+      "url": "https://www.nasscal.com/e-clavis-christian-apocrypha/history-of-joseph-the-carpenter/"
+    },
+    {
+      "id": "DSP-con",
+      "title": "Oxford Cult of Saints E00359 · Martyrdom of Conon",
+      "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E00359_The_Greek_Martyrdom_of_Konon_gardener_and_martyr_of_Magydos_S00177_probably_of_the_5th_7th_c_recounts_the_arrest_interrogation_and_martyrdom_of_the_elderly_gardener_and_relative_of_Jesus_living_near_Magydos_in_Pamphylia_southern_Asia/13745296/1"
+    },
+    {
+      "id": "DSP-mari",
+      "title": "Gismondi 1899 · Mari, Arabic text and Latin",
+      "url": "https://archive.org/details/akhbarfatarikatk02mrib"
+    },
+    {
+      "id": "DSP-maj",
+      "title": "Manuscripts of the Kitāb al-Majdal",
+      "url": "https://groups.google.com/g/nascas/c/xzHryDupl_8"
+    },
+    {
+      "id": "DSP-abr",
+      "title": "Abris · Mari and Bar Hebraeus",
+      "url": "https://en.wikipedia.org/wiki/Abris"
+    },
+    {
+      "id": "DSP-yaq",
+      "title": "Yaʿqob I · Mari and Bar Hebraeus",
+      "url": "https://en.wikipedia.org/wiki/Yaqob_I"
+    },
+    {
+      "id": "DSP-eus",
+      "title": "Pearse · manuscripts of Eusebius’ History",
+      "url": "https://tertullian.org/rpearse/manuscripts/eusebius_history.htm"
+    },
+    {
+      "id": "DSP-syr",
+      "title": "St Petersburg · Codex Syriac 1",
+      "url": "https://en.wikipedia.org/wiki/National_Library_of_Russia,_Codex_Syriac_1"
     }
-  ]
+  ],
+  "modified": "2027-01-01",
+  "desposyni": {
+    "relations": [
+      {
+        "from": "Joseph",
+        "to": "Jesus",
+        "type": "legal_paternity",
+        "source": "Matthew 1:16"
+      },
+      {
+        "from": "Mary",
+        "to": "Jesus",
+        "type": "maternal",
+        "source": "Luke 1:31"
+      },
+      {
+        "from": "Joseph",
+        "to": "Clopas",
+        "type": "brother",
+        "source": "Hegesippus in Eusebius III.11"
+      },
+      {
+        "from": "Clopas",
+        "to": "Symeon of Jerusalem",
+        "type": "father",
+        "source": "Eusebius III.11; IV.22"
+      },
+      {
+        "from": "James the Just",
+        "to": "Jesus",
+        "type": "brother_parentage_by_three_views",
+        "source": "Mark 6:3; Matthew 13:55"
+      },
+      {
+        "from": "Joses",
+        "to": "Jesus",
+        "type": "brother_parentage_by_three_views",
+        "source": "Mark 6:3; Matthew 13:55"
+      },
+      {
+        "from": "Simon",
+        "to": "Jesus",
+        "type": "brother_parentage_by_three_views",
+        "source": "Mark 6:3; Matthew 13:55"
+      },
+      {
+        "from": "Jude",
+        "to": "Jesus",
+        "type": "brother_parentage_by_three_views",
+        "source": "Mark 6:3; Matthew 13:55"
+      },
+      {
+        "from": "Jude",
+        "to": "Zoker",
+        "type": "grandfather",
+        "source": "Eusebius III.19–20; name from Barocci 142 and Paris gr. 1555A, which read sons"
+      },
+      {
+        "from": "Jude",
+        "to": "James, questioned with Zoker",
+        "type": "grandfather",
+        "source": "Eusebius III.19–20; name from Barocci 142 and Paris gr. 1555A, which read sons"
+      },
+      {
+        "from": "Joseph",
+        "to": "Abris",
+        "type": "family_unspecified",
+        "source": "Mari, ed. Gismondi"
+      },
+      {
+        "from": "James the Just",
+        "to": "Abraham of Seleucia-Ctesiphon",
+        "type": "kin_unspecified",
+        "source": "Medieval chronicles, in Bauckham"
+      },
+      {
+        "from": "Abraham of Seleucia-Ctesiphon",
+        "to": "Yaʿqub",
+        "type": "father",
+        "source": "Medieval chronicles, in Bauckham"
+      },
+      {
+        "from": "Symeon of Jerusalem",
+        "to": "Abris",
+        "type": "chose_as_bishop",
+        "source": "Mari, ed. Gismondi"
+      },
+      {
+        "from": "Conon",
+        "to": "Christ",
+        "type": "kinship_claimed",
+        "source": "Martyrdom of Conon 4.2"
+      }
+    ],
+    "latest_named_generation": "Zoker and James, living under Trajan, AD 98–117",
+    "open_search": "The next name after Zoker and James; the ancient source for Judah Kyriakos as great-grandson of Jude."
+  }
 }
